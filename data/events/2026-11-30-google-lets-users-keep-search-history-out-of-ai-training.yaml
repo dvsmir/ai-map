@@ -1,6 +1,7 @@
 date: 2026-11-30
 date_precision: day
 title: Google lets users keep search history out of AI training
+label: "Search-history opt-out"
 organization: Google
 category: policy
 event_type: update

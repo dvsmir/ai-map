@@ -1,6 +1,7 @@
 date: 2024-12-19
 date_precision: day
 title: Anthropic publishes 'Building effective agents'
+label: "Building effective agents"
 organization: Anthropic
 category: research_benchmark
 event_type: release

@@ -1,6 +1,7 @@
 date: 2024-10-22
 date_precision: day
 title: Claude 3.5 Sonnet (new) with computer use; Claude 3.5 Haiku announced
+label: "Claude 3.5 Sonnet v2"
 organization: Anthropic
 product:
   - Claude 3.5 Sonnet (new)

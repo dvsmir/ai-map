@@ -1,6 +1,7 @@
 date: 2025-07-19
 date_precision: day
 title: OpenAI and Google DeepMind models reach IMO gold-medal level
+label: "IMO gold"
 organization: OpenAI / Google DeepMind
 category: research_benchmark
 event_type: milestone

@@ -1,6 +1,7 @@
 date: 2026-05-01
 date_precision: month
 title: Cursor passes $3B ARR
+label: "Cursor $3B ARR"
 organization: Anysphere
 product:
   - Cursor

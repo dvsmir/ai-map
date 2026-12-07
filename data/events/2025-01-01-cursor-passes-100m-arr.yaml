@@ -1,6 +1,7 @@
 date: 2025-01-01
 date_precision: month
 title: Cursor passes $100M ARR
+label: "Cursor $100M ARR"
 organization: Anysphere
 product:
   - Cursor

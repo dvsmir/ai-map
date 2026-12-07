@@ -1,6 +1,7 @@
 date: 2026-06-02
 date_precision: day
 title: US executive order on advanced AI innovation and security
+label: "US AI security EO"
 organization: US Government
 category: policy
 event_type: regulation

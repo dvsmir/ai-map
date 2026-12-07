@@ -1,6 +1,7 @@
 date: 2025-12-03
 date_precision: day
 title: Anthropic acquires Bun; Claude Code hits $1B run-rate
+label: "Anthropic buys Bun"
 organization: Anthropic
 product:
   - Bun

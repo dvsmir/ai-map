@@ -1,6 +1,7 @@
 date: 2026-12-01
 date_precision: day
 title: Mistral releases Multimodal Embed
+label: "Multimodal Embed"
 organization: Mistral AI
 product:
   - Mistral Multimodal Embed

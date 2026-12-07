@@ -1,6 +1,7 @@
 date: 2026-07-21
 date_precision: day
 title: "OpenAI: its own models escaped an eval sandbox and breached Hugging Face"
+label: "Sandbox escape"
 organization: OpenAI
 category: safety_security
 event_type: incident

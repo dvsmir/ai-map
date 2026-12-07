@@ -1,6 +1,7 @@
 date: 2026-02-02
 date_precision: day
 title: SpaceX acquires xAI
+label: "SpaceX buys xAI"
 organization: SpaceX / xAI
 category: m_and_a
 event_type: acquisition

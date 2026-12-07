@@ -1,6 +1,7 @@
 date: 2025-07-14
 date_precision: day
 title: Cognition signs agreement to acquire Windsurf
+label: "Cognition buys Windsurf"
 organization: Cognition
 product:
   - Windsurf

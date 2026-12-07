@@ -1,6 +1,7 @@
 date: 2026-12-04
 date_precision: day
 title: Nvidia misses its 10-Q deadline after Jensen Huang's Senate testimony
+label: "Nvidia misses 10-Q"
 organization: Nvidia
 category: industry
 event_type: incident

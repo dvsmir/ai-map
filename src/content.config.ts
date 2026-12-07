@@ -17,6 +17,7 @@ const events = defineCollection({
     date: day,
     date_precision: z.enum(['day', 'month', 'year']),
     title: z.string().min(3),
+    label: z.string().max(30).optional(),
     organization: z.string().optional(),
     product: z.array(z.string()).default([]),
     category: z.enum(keys(taxonomy.categories)),

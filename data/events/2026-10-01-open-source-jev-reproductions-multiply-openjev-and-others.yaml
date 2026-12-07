@@ -1,6 +1,7 @@
 date: 2026-10-01
 date_precision: month
 title: Open-source Jev reproductions multiply (OpenJev and others)
+label: "OpenJev"
 organization: Open-source community
 category: decision_model
 event_type: release

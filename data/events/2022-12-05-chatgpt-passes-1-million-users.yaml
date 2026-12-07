@@ -1,6 +1,7 @@
 date: 2022-12-05
 date_precision: day
 title: ChatGPT passes 1 million users
+label: "ChatGPT 1M users"
 organization: OpenAI
 product:
   - ChatGPT

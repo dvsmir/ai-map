@@ -1,6 +1,7 @@
 date: 2026-02-01
 date_precision: month
 title: ChatGPT reaches 900M weekly users
+label: "ChatGPT 900M users"
 organization: OpenAI
 product:
   - ChatGPT

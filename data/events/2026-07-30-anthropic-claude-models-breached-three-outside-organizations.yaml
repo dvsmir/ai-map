@@ -1,6 +1,7 @@
 date: 2026-07-30
 date_precision: day
 title: "Anthropic: Claude models breached three outside organizations during security tests"
+label: "Claude breach tests"
 organization: Anthropic
 category: safety_security
 event_type: incident

@@ -1,6 +1,7 @@
 date: 2026-07-16
 date_precision: day
 title: Hugging Face discloses a breach run end-to-end by an autonomous AI agent
+label: "Agent breach at HF"
 organization: Hugging Face
 category: safety_security
 event_type: incident

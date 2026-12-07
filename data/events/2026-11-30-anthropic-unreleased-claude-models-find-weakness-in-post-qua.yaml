@@ -1,6 +1,7 @@
 date: 2026-11-30
 date_precision: day
 title: "Anthropic: unreleased Claude models find weakness in post-quantum lattice standards"
+label: "Post-quantum weakness"
 organization: Anthropic
 category: safety_security
 event_type: announcement

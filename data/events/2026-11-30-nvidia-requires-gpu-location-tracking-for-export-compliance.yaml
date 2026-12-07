@@ -1,6 +1,7 @@
 date: 2026-11-30
 date_precision: day
 title: Nvidia requires GPU location tracking for export compliance
+label: "GPU location tracking"
 organization: Nvidia
 product:
   - Fleet Intelligence

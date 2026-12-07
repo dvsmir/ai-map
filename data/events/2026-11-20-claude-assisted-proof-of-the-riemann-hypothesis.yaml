@@ -1,6 +1,7 @@
 date: 2026-11-20
 date_precision: day
 title: Claude-assisted proof of the Riemann Hypothesis
+label: "Riemann proof"
 organization: Anthropic
 category: research_benchmark
 event_type: milestone

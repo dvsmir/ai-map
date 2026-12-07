@@ -1,6 +1,7 @@
 date: 2025-01-20
 date_precision: day
 title: Trump revokes the Biden AI executive order
+label: "Biden EO revoked"
 organization: US Government
 category: policy
 event_type: regulation

@@ -1,6 +1,7 @@
 date: 2024-07-25
 date_precision: day
 title: DeepMind AlphaProof and AlphaGeometry 2 reach IMO silver level
+label: "AlphaProof IMO silver"
 organization: Google DeepMind
 category: research_benchmark
 event_type: milestone

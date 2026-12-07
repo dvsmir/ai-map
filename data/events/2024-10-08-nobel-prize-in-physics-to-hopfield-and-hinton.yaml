@@ -1,6 +1,7 @@
 date: 2024-10-08
 date_precision: day
 title: Nobel Prize in Physics to Hopfield and Hinton
+label: "Physics Nobel"
 organization: Nobel Committee
 category: research_benchmark
 event_type: milestone

@@ -1,6 +1,7 @@
 date: 2026-06-16
 date_precision: day
 title: SpaceX agrees to acquire Cursor (Anysphere) for $60B in stock
+label: "SpaceX buys Cursor"
 organization: SpaceX / Anysphere
 product:
   - Cursor

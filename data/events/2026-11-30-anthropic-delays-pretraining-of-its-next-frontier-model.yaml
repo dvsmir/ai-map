@@ -1,6 +1,7 @@
 date: 2026-11-30
 date_precision: day
 title: Anthropic delays pretraining of its next frontier model
+label: "Pretraining delayed"
 organization: Anthropic
 category: safety_security
 event_type: announcement

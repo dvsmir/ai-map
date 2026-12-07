@@ -1,6 +1,7 @@
 date: 2026-12-02
 date_precision: day
 title: OpenAI result on the matrix-multiplication exponent
+label: "Matrix-multiplication result"
 organization: OpenAI
 category: research_benchmark
 event_type: announcement
