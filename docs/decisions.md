@@ -1,0 +1,100 @@
+# Decisions
+
+Why the project is built the way it is. Newest last. Each entry says what was decided, why, and what
+would make us revisit it.
+
+## 2026-12-07: Plain files in git, not SQLite
+
+**Decision.** Store events and tools as YAML files in the repo. The JSON and CSV downloads are
+generated at build time.
+
+**Why.**
+- The collection pipeline is semi-automated: a bot proposes, a person reviews. A new event file in a
+  pull request is easy to read; a changed `.db` file cannot be diffed.
+- Git history is the audit trail of who changed what, when and why.
+- Astro checks every file against the schema at build time.
+- At about 460 rows growing by a few hundred a year, a query engine adds nothing.
+
+**Revisit when** metrics snapshots arrive (phase 7). Even then, SQLite should be a throwaway copy built
+in CI from the committed snapshot files, not the source of truth.
+
+## 2026-12-07: One file per event, not one big JSON
+
+**Decision.** `data/events/<id>.yaml`, one event per file. The file name is the id.
+
+**Why.** A single JSON works if only one person edits it and pull requests merge one at a time. Here it
+causes trouble:
+1. **Parallel pull requests conflict.** Source backfill and weekly collection pull requests are open at
+   the same time; new events sort by date, so they all land at the end of the array.
+2. **Commas spread every change.** Adding an item to a JSON array also changes the line before it.
+3. **Stored counts change on every edit.** The old `meta.counts` block was a guaranteed conflict
+   hotspot. Counts are now computed at build time.
+4. **Rewriting the file can make huge diffs.** A script that loads and dumps the file can reorder keys.
+5. **Hand editing is awkward.** JSON has no comments, quotes need escaping, and the file was 11k lines.
+
+This was proven on 2026-12-07: merging two branches that both added events to the single JSON
+conflicted and needed a script (3 duplicates were folded by hand).
+
+**Middle option, if ever needed.** JSONL sorted by id with `merge=union` in `.gitattributes`.
+
+## 2026-12-07: Event ids are permanent
+
+**Decision.** An id is `YYYY-MM-DD-slug` and never changes, even if the date is corrected later.
+
+**Why.** Ids are used in deep links (`/timeline/#<id>`) and in tool pages.
+
+## 2026-12-07: Dedicated repo, mounted under dsmirnov.dev
+
+**Decision.** The project lives in `dvsmir/ai-map`, not in the personal site repo. It deploys its own
+assets-only Cloudflare Worker, mounted at `dsmirnov.dev/ai-map` by a Worker route.
+
+**Why.**
+- It will hold several products (timeline, tools, later metrics and the map), its own pipeline and
+  frequent bot pull requests. None of that belongs in the personal site repo.
+- It deploys independently of the main site.
+
+**Cloudflare facts this relies on** (checked against the Cloudflare docs on 2026-12-07):
+- A route on the same hostname takes precedence over a custom domain. So `dsmirnov.dev/ai-map*` reaches
+  this Worker, and the main site's custom-domain Worker serves everything else unchanged.
+- `assets.base_path` (Wrangler 4.148+) serves static files under a URL prefix. The files stay at the root
+  of `dist/`; Astro's `base` must match.
+- `wrangler deploy` overwrites routes edited in the dashboard when the config has routes. So routes
+  live in `wrangler.jsonc`, not in the dashboard.
+- The route pattern `/ai-map*` also matches `/ai-mapping`. Avoid main-site paths that start with the
+  same name.
+- `wrangler deploy --dry-run` warns that routes "will match assets: dist/ai-map*". That warning ignores
+  `base_path` and can be disregarded. Wrangler would separately warn if the base path were unreachable.
+
+**Switching to a subdomain.** `wrangler.jsonc` has a `subdomain` environment (`ai.dsmirnov.dev`). Set
+the repo variable `MOUNT=subdomain`; the build switches Astro's base to `/`.
+
+## 2026-12-07: Tools are files that double as the watchlist
+
+**Decision.** Each tracked tool is `data/tools/<id>.yaml`. It holds the profile (features, pricing,
+numbers), what to monitor (`monitor.tier`, `monitor.sources`) and the pages to screenshot. There is no
+separate watchlist file.
+
+**Why.** The tools overview and the monitoring list are the same set of things. Events link to tools
+by id (`tools: [...]`), matched from names, former names and aliases.
+
+**Rules.**
+- Every number has a `source` and an `as_of` date.
+- Profiles are written from the vendors' current pages, not from memory. On 2026-12-07 several tools
+  had changed since the model's training data: Cursor became Grok Build, Windsurf became Devin Desktop,
+  and Jules was shutting down.
+
+## 2026-12-07: Screenshots are captured, not drawn or downloaded
+
+**Decision.** `npm run screenshots` captures each tool's listed public pages with the locally installed
+Chrome (`playwright-core`, no browser download).
+
+**Rules.**
+- Cookie banners are hidden with CSS, never accepted.
+- Sites that block headless browsers (openai.com, chatgpt.com) are skipped, not worked around.
+- Each image records its source URL and capture date, shown under it on the tool page.
+
+## 2026-12-07: Semi-automated collection (planned)
+
+**Decision.** A weekly GitHub Action fetches tool sources (guaranteed) and broad discovery feeds,
+extracts candidate events with Claude, removes duplicates and opens one pull request. A person
+reviews and merges it, and the merge deploys. See `plan.md` (phase 6) and `pipeline-diagram.html`.

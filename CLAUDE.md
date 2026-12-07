@@ -1,6 +1,7 @@
 # AI map
 
-Static Astro site + plain-file dataset, published under dsmirnov.dev/ai-map. See README.md for layout and commands.
+Static Astro site + plain-file dataset, published under dsmirnov.dev/ai-map. See README.md for layout and commands,
+and docs/ for the plan and the reasons behind decisions (check docs/decisions.md before changing storage or hosting).
 
 - Data lives in `data/` as YAML, one file per event and per tool. Never hand-edit `dist/` or generated
   JSON/CSV; they come from the build.

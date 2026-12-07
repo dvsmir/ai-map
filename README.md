@@ -19,6 +19,7 @@ data/
   taxonomy.yaml          categories, lanes, event types, verification levels
   screenshots.json       written by `npm run screenshots`
 public/screenshots/      captured images, one folder per tool
+docs/                    plan, pipeline diagram, decisions
 scripts/
   capture-screenshots.mjs  captures each tool's `screenshots:` pages with the local Chrome
   migrate-from-json.mjs    one-off import from the original single-file JSON
@@ -63,5 +64,5 @@ edit them here rather than in the Cloudflare dashboard (a deploy overwrites dash
 ## Status
 
 Not deployed yet. Before going public: about 145 events have no source and 146 are unchecked
-(`verification: knowledge`); see the plan in the Ideas repo (`experiments/ai-world-map/PLAN.md`).
-Next phases: source backfill, weekly collection pull requests, metrics snapshots.
+(`verification: knowledge`). Next: source backfill, weekly collection pull requests, metrics snapshots.
+The plan, diagrams and decisions are in [docs/](docs/README.md).
