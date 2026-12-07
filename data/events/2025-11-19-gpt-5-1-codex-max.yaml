@@ -1,0 +1,18 @@
+date: 2025-11-19
+date_precision: day
+title: GPT-5.1-Codex-Max
+organization: OpenAI
+product:
+  - GPT-5.1-Codex-Max
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Long-running agentic coding with compaction.
+tags:
+  - coding
+  - agents
+source_type: none
+verification: knowledge
+tools:
+  - codex

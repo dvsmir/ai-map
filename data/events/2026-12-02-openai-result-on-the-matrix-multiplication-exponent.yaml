@@ -1,0 +1,16 @@
+date: 2026-12-02
+date_precision: day
+title: OpenAI result on the matrix-multiplication exponent
+organization: OpenAI
+category: research_benchmark
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: OpenAI publishes a theoretical result putting the matrix-multiplication exponent at 2.25; it does not give a faster practical algorithm and still awaits wider review.
+tags:
+  - math
+  - research
+source_url: https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/
+source_type: press
+verification: secondary
+notes: Day approximate (Dec 2 digest).

@@ -1,0 +1,17 @@
+date: 2026-03-01
+date_precision: month
+title: Conductor raises $22M Series A
+organization: Melty Labs
+product:
+  - Conductor
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: true
+description: Led by Spark Capital and Matrix.
+tags:
+  - multi-agent
+  - coding
+source_url: https://www.implicator.ai/meta-acquires-conductor-which-lets-developers-run-multiple/
+source_type: secondary
+verification: secondary

@@ -1,0 +1,18 @@
+date: 2026-09-29
+date_precision: day
+title: OpenAI launches dots, always-on agents in ChatGPT
+organization: OpenAI
+product:
+  - dots
+category: always_on_agent
+event_type: launch
+significance: 2
+is_developer_tooling: false
+description: Persistent GPT-6 Astra agents with their own cloud computer and browser, reachable in ChatGPT, Slack and Teams. Pro and Business Premium first.
+tags:
+  - agents
+  - computer-use
+source_url: https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/
+source_type: press
+verification: verified
+notes: Announced at DevDay 2026. Can be launched from Codex or ChatGPT; specialist dots for Microsoft Agent 365.

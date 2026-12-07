@@ -1,0 +1,18 @@
+date: 2026-04-01
+date_precision: month
+title: Moonshot Kimi K2.6
+organization: Moonshot AI
+product:
+  - Kimi K2.6
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: 256K context, 300-agent swarms.
+tags:
+  - open-source
+  - china
+source_url: https://rits.shanghai.nyu.edu/ai/kimi-k3-hits-third-on-artificial-analysis-open-weights-due-july-27/
+source_type: secondary
+verification: secondary

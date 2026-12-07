@@ -1,0 +1,16 @@
+date: 2023-05-10
+date_precision: day
+title: "Google I/O 2023: PaLM 2, Bard for everyone, Codey, Gemini teased"
+organization: Google
+product:
+  - PaLM 2
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: PaLM 2 powers Bard and Duet AI; Google previews Gemini as its next model.
+tags:
+  - coding
+source_url: https://en.wikipedia.org/wiki/Gemini_(language_model)
+source_type: reference
+verification: partially_verified

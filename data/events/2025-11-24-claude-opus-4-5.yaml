@@ -1,0 +1,17 @@
+date: 2025-11-24
+date_precision: day
+title: Claude Opus 4.5
+organization: Anthropic
+product:
+  - Claude Opus 4.5
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: Leads SWE-bench; effort parameter, tool search and programmatic tool calling.
+tags:
+  - coding
+  - agents
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

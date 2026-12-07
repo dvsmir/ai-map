@@ -1,0 +1,17 @@
+date: 2025-01-31
+date_precision: day
+title: OpenAI o3-mini
+organization: OpenAI
+product:
+  - o3-mini
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Cheap reasoning model, strong at coding.
+tags:
+  - reasoning
+  - coding
+source_url: https://en.wikipedia.org/wiki/OpenAI_o3
+source_type: reference
+verification: verified

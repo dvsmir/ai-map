@@ -1,0 +1,17 @@
+date: 2026-09-01
+date_precision: month
+title: Cognition engineer factors RSA-260 with Devin-built GPU code
+organization: Cognition
+product:
+  - Devin
+category: research_benchmark
+event_type: milestone
+significance: 1
+is_developer_tooling: true
+description: Largest RSA challenge number publicly factored.
+tags:
+  - agents
+  - math
+source_url: https://en.wikipedia.org/wiki/Devin_AI
+source_type: reference
+verification: verified

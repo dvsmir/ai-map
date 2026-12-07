@@ -1,0 +1,19 @@
+date: 2025-07-11
+date_precision: day
+title: Moonshot Kimi K2 (1T-parameter MoE) open weights
+organization: Moonshot AI
+product:
+  - Kimi K2
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+open_weights: true
+description: Agentic-coding-focused open model; popular in coding tools.
+tags:
+  - coding
+  - open-source
+  - china
+source_url: https://en.wikipedia.org/wiki/Kimi_(chatbot)
+source_type: reference
+verification: partially_verified

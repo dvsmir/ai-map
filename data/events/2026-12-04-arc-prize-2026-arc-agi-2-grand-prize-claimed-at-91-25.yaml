@@ -1,0 +1,17 @@
+date: 2026-12-04
+date_precision: day
+title: "ARC Prize 2026: ARC-AGI-2 Grand Prize claimed at 91.25%"
+organization: ARC Prize Foundation
+category: research_benchmark
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Yi-Chia Chen (team Fields Model) wins the open-source Grand Prize on the private set, up from 24% in 2025. Final year ARC-AGI-2 runs on Kaggle.
+tags:
+  - benchmark
+  - reasoning
+  - open-source
+source_url: https://explainx.ai/catch-up-on-ai/2026-12-07
+source_type: secondary
+verification: secondary
+notes: About $450k went to Chen's team across score and paper tracks.

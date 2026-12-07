@@ -1,0 +1,17 @@
+date: 2023-05-01
+date_precision: month
+title: "Aider released: open-source terminal pair programmer"
+organization: Paul Gauthier
+product:
+  - Aider
+category: cli_agent
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Git-aware CLI coding assistant; an early precursor of today's terminal agents.
+tags:
+  - coding
+  - open-source
+  - terminal
+source_type: none
+verification: knowledge

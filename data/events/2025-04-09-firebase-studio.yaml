@@ -1,0 +1,15 @@
+date: 2025-04-09
+date_precision: day
+title: Firebase Studio
+organization: Google
+product:
+  - Firebase Studio
+category: app_builder
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Browser-based agentic app builder (Project IDX successor).
+tags:
+  - vibe-coding
+source_type: none
+verification: knowledge

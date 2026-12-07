@@ -1,0 +1,18 @@
+date: 2026-10-09
+date_precision: day
+title: System One API becomes the shared decision-model contract
+organization: TypeSafe AI
+product:
+  - System One API
+category: protocol_standard
+event_type: milestone
+significance: 2
+is_developer_tooling: true
+description: AWS, Upstage (Solar Decide) and Ollama (/v1/systemone in v0.35) adopt TypeSafe's API, so decision-model SDKs work across servers. OpenAI keeps its own API.
+tags:
+  - decision-model
+  - system-one
+  - interop
+source_url: https://thenewstack.io/decision-models-system-one/
+source_type: press
+verification: verified

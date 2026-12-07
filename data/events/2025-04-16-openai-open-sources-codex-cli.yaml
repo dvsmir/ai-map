@@ -1,0 +1,20 @@
+date: 2025-04-16
+date_precision: day
+title: OpenAI open-sources Codex CLI
+organization: OpenAI
+product:
+  - Codex CLI
+category: cli_agent
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: Terminal coding agent (Apache 2.0); later rewritten in Rust.
+tags:
+  - agents
+  - coding
+  - terminal
+  - open-source
+source_type: none
+verification: knowledge
+tools:
+  - codex

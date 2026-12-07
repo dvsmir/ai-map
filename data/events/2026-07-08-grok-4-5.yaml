@@ -1,0 +1,14 @@
+date: 2026-07-08
+date_precision: day
+title: Grok 4.5
+organization: SpaceXAI
+product:
+  - Grok 4.5
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Grok 5 still in training.
+source_url: https://theaidude.net/blog/spacex-xai-axis-starlink-grok-compute-deals-fueling-ai-race
+source_type: secondary
+verification: secondary

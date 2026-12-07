@@ -1,0 +1,17 @@
+date: 2025-07-14
+date_precision: day
+title: AWS launches Kiro, a spec-driven agentic IDE (preview)
+organization: Amazon
+product:
+  - Kiro
+category: ai_ide
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: VS Code-based IDE built around specs, hooks and agent steering.
+tags:
+  - coding
+  - agents
+source_url: https://redmonk.com/jgovernor/giants-awaken-google-geminicli-aws-kiro-developer-experience-and-the-need-to-ship-and-keep-shipping/
+source_type: secondary
+verification: partially_verified

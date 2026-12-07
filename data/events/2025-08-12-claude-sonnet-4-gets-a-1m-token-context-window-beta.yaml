@@ -1,0 +1,17 @@
+date: 2025-08-12
+date_precision: day
+title: Claude Sonnet 4 gets a 1M-token context window (beta)
+organization: Anthropic
+product:
+  - Claude Sonnet 4
+category: frontier_model
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Whole-codebase context for agents.
+tags:
+  - long-context
+  - coding
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

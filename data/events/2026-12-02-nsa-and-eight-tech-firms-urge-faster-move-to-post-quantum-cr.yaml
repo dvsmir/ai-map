@@ -1,0 +1,17 @@
+date: 2026-12-02
+date_precision: day
+title: NSA and eight tech firms urge faster move to post-quantum cryptography
+organization: NSA / industry
+category: safety_security
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: US guidance cites AI-driven findings; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back it in a joint statement.
+tags:
+  - cybersecurity
+  - cryptography
+  - policy
+source_url: https://www.techzine.eu/news/security/146277/as-ai-shakes-up-encryption-its-disclosure-is-a-confusing-mess/
+source_type: secondary
+verification: verified
+notes: OpenAI separately confirmed its unreleased models also found cryptographic weaknesses.

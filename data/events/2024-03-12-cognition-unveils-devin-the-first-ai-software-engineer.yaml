@@ -1,0 +1,17 @@
+date: 2024-03-12
+date_precision: day
+title: Cognition unveils Devin, 'the first AI software engineer'
+organization: Cognition
+product:
+  - Devin
+category: cloud_coding_agent
+event_type: announcement
+significance: 3
+is_developer_tooling: true
+description: Autonomous agent with its own shell, browser and editor; defines the autonomous SWE-agent category.
+tags:
+  - agents
+  - coding
+source_url: https://www.taskade.com/blog/ai-coding-history
+source_type: secondary
+verification: verified

@@ -1,0 +1,11 @@
+date: 2024-10-09
+date_precision: day
+title: Nobel Prize in Chemistry to Hassabis, Jumper and Baker
+organization: Nobel Committee
+category: research_benchmark
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: Recognizes AlphaFold and protein design.
+source_type: none
+verification: knowledge

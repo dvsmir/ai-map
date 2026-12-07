@@ -1,0 +1,19 @@
+date: 2026-09-22
+date_precision: day
+title: JetBrains Air becomes umbrella for agent-driven development
+organization: JetBrains
+product:
+  - JetBrains Air
+category: agent_dev_env
+event_type: announcement
+significance: 1
+is_developer_tooling: true
+description: Air in IDEs, Air Teams and Air Governance (formerly JetBrains Central).
+tags:
+  - jetbrains
+  - agents
+source_url: https://theaiagentindex.com/agents/jetbrains-ai-assistant
+source_type: secondary
+verification: secondary
+tools:
+  - junie

@@ -1,0 +1,19 @@
+date: 2025-05-16
+date_precision: day
+title: OpenAI Codex cloud agent (research preview)
+organization: OpenAI
+product:
+  - Codex
+category: cloud_coding_agent
+event_type: preview
+significance: 3
+is_developer_tooling: true
+description: Parallel tasks in cloud sandboxes that open PRs, powered by codex-1.
+tags:
+  - agents
+  - coding
+source_url: https://medium.com/@authority_94905/the-assisted-coding-revolution-1952-present-from-autocode-to-vibe-coding-timeline-f83c33581887
+source_type: secondary
+verification: verified
+tools:
+  - codex

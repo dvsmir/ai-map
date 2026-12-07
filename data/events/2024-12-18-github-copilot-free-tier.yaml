@@ -1,0 +1,18 @@
+date: 2024-12-18
+date_precision: day
+title: GitHub Copilot Free tier
+organization: GitHub
+product:
+  - GitHub Copilot
+category: ide_assistant
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: Free Copilot in VS Code (limited completions/chats).
+tags:
+  - coding
+  - pricing
+source_type: none
+verification: knowledge
+tools:
+  - github-copilot

@@ -1,0 +1,16 @@
+date: 2025-09-02
+date_precision: day
+title: Anthropic raises $13B Series F at $183B; Claude Code passes $500M run-rate
+organization: Anthropic
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: true
+description: Claude Code usage up 10x in three months.
+tags:
+  - coding
+source_url: https://presenc.ai/research/claude-code-usage-statistics-2026
+source_type: secondary
+verification: verified
+tools:
+  - claude-code

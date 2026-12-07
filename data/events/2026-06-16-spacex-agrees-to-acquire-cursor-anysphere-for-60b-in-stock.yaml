@@ -1,0 +1,19 @@
+date: 2026-06-16
+date_precision: day
+title: SpaceX agrees to acquire Cursor (Anysphere) for $60B in stock
+organization: SpaceX / Anysphere
+product:
+  - Cursor
+category: m_and_a
+event_type: acquisition
+significance: 3
+is_developer_tooling: true
+description: Largest acquisition of a venture-backed startup on record.
+tags:
+  - coding
+  - consolidation
+source_url: https://en.wikipedia.org/wiki/Cursor_(company)
+source_type: reference
+verification: verified
+tools:
+  - grok-build

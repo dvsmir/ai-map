@@ -1,0 +1,18 @@
+date: 2026-06-01
+date_precision: day
+title: GitHub Copilot moves to token-based AI Credits billing
+organization: GitHub
+product:
+  - GitHub Copilot
+category: ide_assistant
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Premium requests replaced by usage-based credits.
+tags:
+  - pricing
+source_url: https://cheatsheets.davidveksler.com/ai-coding-agents-compared.html
+source_type: secondary
+verification: secondary
+tools:
+  - github-copilot

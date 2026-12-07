@@ -1,0 +1,21 @@
+date: 2025-10-29
+date_precision: day
+title: Cursor 2.0 and Composer, its first in-house coding model
+organization: Anysphere
+product:
+  - Cursor 2.0
+  - Composer
+category: ai_ide
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: Multi-agent interface and a fast proprietary agent model.
+tags:
+  - coding
+  - agents
+  - in-house-model
+source_url: https://thenewstack.io/cursors-composer-2-beats-opus/
+source_type: press
+verification: partially_verified
+tools:
+  - grok-build

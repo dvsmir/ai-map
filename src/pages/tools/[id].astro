@@ -1,0 +1,110 @@
+---
+import Base from '../../layouts/Base.astro';
+import EventRow from '../../components/EventRow.astro';
+import '../../styles/tools.css';
+import { getEvents, getTools, url, screenshotsFor, type Tool } from '../../lib/data';
+import { fmtDate, host, statusLabel } from '../../lib/format';
+import { catName } from '../../lib/taxonomy';
+
+export async function getStaticPaths() {
+  const tools = await getTools();
+  return tools.map(tool => ({ params: { id: tool.id }, props: { tool } }));
+}
+
+const { tool } = Astro.props as { tool: Tool };
+const t = tool.data;
+const events = (await getEvents()).filter(e => e.tools.includes(tool.id));
+const shots = screenshotsFor(tool.id);
+const links = [
+  ['Website', t.links.site], ['Docs', t.links.docs], ['Pricing', t.links.pricing], ['Changelog', t.links.changelog],
+  ['GitHub', t.links.repo ? `https://github.com/${t.links.repo}` : undefined],
+].filter((l): l is [string, string] => !!l[1]);
+const monitorLabel = { core: 'core: checked every run, silence is flagged', watch: 'watch: checked every run', off: 'not monitored' }[t.monitor.tier];
+---
+<Base title={t.name} section="tools" description={`${t.name} by ${t.org}: ${t.summary}`}>
+  <div class="crumbs"><a href={url('tools/')}>Tools</a> / {t.name}</div>
+
+  <header class="tool-head">
+    <h1>{t.name}</h1>
+    <div class="meta">
+      <span>{t.org}</span>
+      <span class="pill">{catName(t.category)}</span>
+      <span class:list={['status', t.status]}>{statusLabel[t.status]}</span>
+      {t.formerly.length > 0 && <span class="muted">formerly {t.formerly.join(', ')}</span>}
+    </div>
+    <p class="lede">{t.summary}</p>
+    {t.status_note && <div class:list={[t.status === 'active' ? 'small' : 'notice']}>{t.status_note}</div>}
+    <nav class="linkrow" aria-label={`${t.name} links`}>{links.map(([label, href]) => <a href={href} rel="noopener" target="_blank">{label} ↗</a>)}</nav>
+  </header>
+
+  <section style="display:grid;gap:8px" aria-label="Screenshots">
+    <h2 class="sec">Screenshots</h2>
+    {shots.length > 0 ? (
+      <div class="gallery">
+        {shots.map(s => (
+          <figure>
+            <a href={url(s.file)} target="_blank"><img src={url(s.file)} alt={`${t.name}: ${s.caption}`} loading="lazy" width={s.width} height={s.height} /></a>
+            <figcaption>{s.caption} <span>· {host(s.url)}, captured {fmtDate(s.captured)}</span></figcaption>
+          </figure>
+        ))}
+      </div>
+    ) : (
+      <div class="panel gallery-empty">No screenshots yet. Run <code>npm run screenshots -- --tool {tool.id}</code>.</div>
+    )}
+  </section>
+
+  <div class="cols">
+    <section class="panel card" aria-label="Key features">
+      <h2 class="sec">Key features</h2>
+      <ul class="features">{t.features.map(f => <li>{f}</li>)}</ul>
+      {t.surfaces.length > 0 && (
+        <div style="display:grid;gap:6px;margin-top:6px"><span class="label">Runs in</span><div class="chips">{t.surfaces.map(s => <span class="pill">{s}</span>)}</div></div>
+      )}
+    </section>
+
+    <section class="panel card" aria-label="Key numbers">
+      <h2 class="sec">Key numbers</h2>
+      {t.numbers.length > 0 ? (
+        <dl class="numbers">
+          {t.numbers.map(n => (
+            <div>
+              <dt>{n.label}</dt>
+              <dd>{n.value}</dd>
+              <span class="src"><a href={n.source} rel="noopener" target="_blank">{host(n.source)}</a> · {fmtDate(n.as_of)}</span>
+            </div>
+          ))}
+        </dl>
+      ) : <p class="muted">No sourced numbers yet.</p>}
+    </section>
+  </div>
+
+  {t.pricing.length > 0 && (
+    <section style="display:grid;gap:8px" aria-label="Pricing">
+      <h2 class="sec">Pricing</h2>
+      <div class="panel table-scroll">
+        <table class="cmp">
+          <thead><tr><th>Plan</th><th>Price</th><th>Notes</th></tr></thead>
+          <tbody>{t.pricing.map(p => <tr><td>{p.plan}</td><td>{p.price}</td><td>{p.note ?? ''}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="small">
+        {t.pricing_note && <>{t.pricing_note} </>}
+        {t.pricing_source && <>Source: <a href={t.pricing_source} rel="noopener" target="_blank">{host(t.pricing_source)}</a>, checked {fmtDate(t.reviewed)}.</>}
+      </p>
+    </section>
+  )}
+
+  <section style="display:grid;gap:8px" aria-label="Timeline">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap">
+      <h2 class="sec">On the timeline</h2>
+      <span class="label">{events.length} events</span>
+    </div>
+    {events.length > 0
+      ? <div class="evlist">{[...events].reverse().map(e => <EventRow e={e} />)}</div>
+      : <p class="muted">No timeline events mention this tool yet.</p>}
+  </section>
+
+  <p class="small">
+    Profile reviewed {fmtDate(t.reviewed)}. Monitoring: {monitorLabel}{t.monitor.sources.length > 0 && <> ({t.monitor.sources.map(s => s.repo ?? host(s.url ?? '')).join(', ')})</>}.
+  </p>
+</Base>

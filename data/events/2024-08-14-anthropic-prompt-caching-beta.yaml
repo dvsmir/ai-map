@@ -1,0 +1,17 @@
+date: 2024-08-14
+date_precision: day
+title: Anthropic prompt caching (beta)
+organization: Anthropic
+product:
+  - Claude API
+category: agent_platform
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: "Cuts cost/latency of long repeated context: key economics for coding agents."
+tags:
+  - api
+  - cost
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

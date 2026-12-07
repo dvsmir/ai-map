@@ -1,0 +1,14 @@
+date: 2025-07-19
+date_precision: day
+title: OpenAI and Google DeepMind models reach IMO gold-medal level
+organization: OpenAI / Google DeepMind
+category: research_benchmark
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: General reasoning models solve 5 of 6 IMO problems in natural language.
+tags:
+  - math
+  - reasoning
+source_type: none
+verification: knowledge

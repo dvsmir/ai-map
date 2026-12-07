@@ -1,0 +1,14 @@
+date: 2023-11-17
+date_precision: day
+title: OpenAI board fires Sam Altman
+organization: OpenAI
+category: industry
+event_type: leadership
+significance: 3
+is_developer_tooling: false
+description: Five-day governance crisis; most staff threaten to leave for Microsoft.
+tags:
+  - governance
+source_url: https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI
+source_type: reference
+verification: verified

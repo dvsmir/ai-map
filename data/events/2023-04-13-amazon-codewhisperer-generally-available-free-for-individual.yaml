@@ -1,0 +1,15 @@
+date: 2023-04-13
+date_precision: day
+title: Amazon CodeWhisperer generally available, free for individuals
+organization: Amazon
+product:
+  - CodeWhisperer
+category: ide_assistant
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: AWS's Copilot competitor; later folded into Amazon Q Developer.
+tags:
+  - coding
+source_type: none
+verification: knowledge

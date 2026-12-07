@@ -1,0 +1,17 @@
+date: 2025-06-01
+date_precision: month
+title: Replit crosses $100M ARR
+organization: Replit
+product:
+  - Replit
+category: industry
+event_type: milestone
+significance: 1
+is_developer_tooling: true
+description: Up from ~$10M at end of 2024 after Replit Agent.
+tags:
+  - vibe-coding
+  - adoption
+source_url: https://redmonk.com/jgovernor/giants-awaken-google-geminicli-aws-kiro-developer-experience-and-the-need-to-ship-and-keep-shipping/
+source_type: secondary
+verification: verified

@@ -1,0 +1,15 @@
+date: 2024-04-30
+date_precision: day
+title: Amazon Q Developer generally available
+organization: Amazon
+product:
+  - Amazon Q Developer
+category: ide_assistant
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: CodeWhisperer folded into Q Developer with agent features.
+tags:
+  - coding
+source_type: none
+verification: knowledge

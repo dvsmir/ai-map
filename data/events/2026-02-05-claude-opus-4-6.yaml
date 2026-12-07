@@ -1,0 +1,17 @@
+date: 2026-02-05
+date_precision: day
+title: Claude Opus 4.6
+organization: Anthropic
+product:
+  - Claude Opus 4.6
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: 1M context, adaptive thinking, compaction API; leads GDPval-AA.
+tags:
+  - coding
+  - agents
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

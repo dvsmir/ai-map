@@ -1,0 +1,20 @@
+date: 2026-12-02
+date_precision: day
+title: "EU AI Act: bans on AI intimate-image and CSAM generators take effect"
+organization: European Union
+product:
+  - AI Act
+  - Digital Omnibus
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: Two new Article 5 prohibitions from the Digital Omnibus apply; generative systems already on the market must also mark their output as AI-made.
+tags:
+  - regulation
+  - eu
+  - eu-ai-act
+source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601744
+source_type: primary
+verification: verified
+notes: "High-risk obligations were pushed to 2027-12-02 (Annex III) and 2028-08-02 (Annex I). Regulation (EU) 2026/1744; Article 50(2) marking deadline. Also: https://www.williamfry.com/?p=163653"

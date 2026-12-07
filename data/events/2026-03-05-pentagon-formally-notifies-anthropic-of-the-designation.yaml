@@ -1,0 +1,14 @@
+date: 2026-03-05
+date_precision: day
+title: Pentagon formally notifies Anthropic of the designation
+organization: US Government
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: "'Effective immediately'; defense contractors told to stop using Claude for defense work."
+tags:
+  - defense
+source_url: https://www.bloomberg.com/news/articles/2026-03-05/pentagon-says-it-s-told-anthropic-the-firm-is-supply-chain-risk
+source_type: press
+verification: verified

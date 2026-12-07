@@ -1,0 +1,17 @@
+date: 2024-09-05
+date_precision: day
+title: Replit Agent launches
+organization: Replit
+product:
+  - Replit Agent
+category: app_builder
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: Agent that builds and deploys full apps in the browser; drives Replit's revenue surge.
+tags:
+  - vibe-coding
+  - agents
+source_url: https://sacra.com/chat/h/61b7a8c4-48da-43d9-8faf-340428eef4d7/
+source_type: secondary
+verification: partially_verified

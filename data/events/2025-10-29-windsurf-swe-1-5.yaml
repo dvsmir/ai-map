@@ -1,0 +1,18 @@
+date: 2025-10-29
+date_precision: day
+title: Windsurf SWE-1.5
+organization: Cognition
+product:
+  - SWE-1.5
+category: ai_ide
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Fast agent model from Cognition/Windsurf.
+tags:
+  - coding
+  - in-house-model
+source_type: none
+verification: knowledge
+tools:
+  - devin-desktop

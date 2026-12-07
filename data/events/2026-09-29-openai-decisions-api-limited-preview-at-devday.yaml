@@ -1,0 +1,17 @@
+date: 2026-09-29
+date_precision: day
+title: OpenAI Decisions API (limited preview at DevDay)
+organization: OpenAI
+product:
+  - Decisions API
+category: decision_model
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: "OpenAI's answer to Jev: typed decisions with probabilities, served on GPT-6 Luna."
+tags:
+  - decision-model
+  - agents
+source_url: https://thenewstack.io/openai-decision-api-luna/
+source_type: press
+verification: verified

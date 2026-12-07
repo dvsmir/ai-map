@@ -1,0 +1,17 @@
+date: 2026-11-10
+date_precision: day
+title: Gemini 4 Carbon
+organization: Google DeepMind
+product:
+  - Gemini 4 Carbon
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Google's strongest model for long-horizon engineering and security.
+tags:
+  - coding
+  - cybersecurity
+source_url: https://en.wikipedia.org/wiki/Gemini_(language_model)
+source_type: reference
+verification: verified

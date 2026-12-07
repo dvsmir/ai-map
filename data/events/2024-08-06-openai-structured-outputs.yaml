@@ -1,0 +1,15 @@
+date: 2024-08-06
+date_precision: day
+title: OpenAI Structured Outputs
+organization: OpenAI
+product:
+  - Structured Outputs
+category: agent_platform
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Guaranteed JSON-schema conformance in the API.
+tags:
+  - api
+source_type: none
+verification: knowledge

@@ -1,0 +1,15 @@
+date: 2025-04-09
+date_precision: day
+title: Google Agent2Agent (A2A) protocol
+organization: Google
+product:
+  - A2A
+category: protocol_standard
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: Open protocol for agent-to-agent communication (later donated to the Linux Foundation).
+tags:
+  - agents
+source_type: none
+verification: knowledge

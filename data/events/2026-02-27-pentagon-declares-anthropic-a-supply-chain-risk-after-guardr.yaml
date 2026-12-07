@@ -1,0 +1,15 @@
+date: 2026-02-27
+date_precision: day
+title: Pentagon declares Anthropic a 'supply chain risk' after guardrail dispute
+organization: US Government / Anthropic
+category: policy
+event_type: regulation
+significance: 3
+is_developer_tooling: false
+description: Trump orders federal agencies off Anthropic after a dispute over usage limits for military use; Anthropic vows a legal challenge.
+tags:
+  - defense
+  - governance
+source_url: https://www.axios.com/2026/02/27/anthropic-pentagon-supply-chain-risk-claude
+source_type: press
+verification: verified

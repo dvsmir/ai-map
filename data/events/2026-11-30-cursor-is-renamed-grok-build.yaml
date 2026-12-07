@@ -1,0 +1,22 @@
+date: 2026-11-30
+date_precision: day
+title: Cursor is renamed Grok Build
+organization: SpaceXSI
+product:
+  - Grok Build
+  - Cursor
+category: ai_ide
+event_type: rebrand
+significance: 3
+is_developer_tooling: true
+description: Cursor becomes the Grok Build desktop app with a rewritten Agents Window; the Grok Build TUI becomes its terminal companion on Cursor's agent harness. @Cursor becomes @Build on Dec 7.
+tags:
+  - coding
+  - agents
+  - consolidation
+source_url: https://forum.cursor.com/t/cursor-is-now-grok-build/179623
+source_type: primary
+verification: verified
+notes: "Coverage: https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+tools:
+  - grok-build

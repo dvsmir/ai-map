@@ -1,0 +1,20 @@
+date: 2025-05-19
+date_precision: day
+title: "Microsoft Build: GitHub Copilot coding agent"
+organization: GitHub / Microsoft
+product:
+  - Copilot coding agent
+category: cloud_coding_agent
+event_type: preview
+significance: 3
+is_developer_tooling: true
+description: Assign an issue, get a PR; Microsoft also commits to open-sourcing Copilot Chat in VS Code.
+tags:
+  - agents
+  - coding
+  - open-source
+source_url: https://www.taskade.com/blog/ai-coding-history
+source_type: secondary
+verification: partially_verified
+tools:
+  - github-copilot

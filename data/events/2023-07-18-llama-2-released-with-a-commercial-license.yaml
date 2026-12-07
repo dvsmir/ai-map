@@ -1,0 +1,17 @@
+date: 2023-07-18
+date_precision: day
+title: Llama 2 released with a commercial license
+organization: Meta
+product:
+  - Llama 2
+category: open_weights_model
+event_type: release
+significance: 3
+is_developer_tooling: false
+open_weights: true
+description: 7B-70B models free for most commercial use; partnered with Microsoft.
+tags:
+  - open-source
+source_url: https://www.axios.com/2023/07/18/meta-llama-2-release-commercial-use
+source_type: press
+verification: verified

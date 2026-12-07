@@ -1,0 +1,19 @@
+date: 2026-02-19
+date_precision: day
+title: "cmux: Ghostty-based terminal for coding agents"
+organization: Manaflow
+product:
+  - cmux
+category: agent_dev_env
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Native macOS terminal with vertical tabs, attention rings and a scriptable browser that agents can drive. Open source (AGPL), YC-backed.
+tags:
+  - multi-agent
+  - coding
+  - open-source
+  - terminal
+source_url: https://cmux.com/blog/show-hn-launch
+source_type: secondary
+verification: verified

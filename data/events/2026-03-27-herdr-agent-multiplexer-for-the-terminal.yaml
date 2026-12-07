@@ -1,0 +1,20 @@
+date: 2026-03-27
+date_precision: day
+title: "herdr: agent multiplexer for the terminal"
+organization: herdr
+product:
+  - herdr
+category: agent_dev_env
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Rust, tmux-style multiplexer that shows each agent's state (blocked, working, done), keeps sessions alive and attaches over SSH.
+tags:
+  - multi-agent
+  - coding
+  - open-source
+  - terminal
+source_url: https://github.com/ogulcancelik/herdr
+source_type: secondary
+verification: secondary
+notes: "Repo created 2026-03-27 by Ogulcan Celik. #1 on GitHub Trending on 2026-06-30. ThoughtWorks Radar 'Assess' in Nov 2026. Now AGPL-3.0 with a commercial licence."

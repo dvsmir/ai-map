@@ -1,0 +1,19 @@
+date: 2025-05-21
+date_precision: day
+title: Mistral Devstral (with All Hands AI)
+organization: Mistral AI
+product:
+  - Devstral
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+open_weights: true
+description: Apache-2.0 agentic coding model that runs on a single GPU.
+tags:
+  - coding
+  - open-source
+  - europe
+source_url: https://techcrunch.com/2025/05/21/mistrals-new-devstral-model-was-designed-for-coding/
+source_type: press
+verification: verified

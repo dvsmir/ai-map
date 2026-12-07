@@ -1,0 +1,18 @@
+date: 2026-11-30
+date_precision: day
+title: "Anthropic: unreleased Claude models find weakness in post-quantum lattice standards"
+organization: Anthropic
+category: safety_security
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: Four papers describe an algorithm that attacks the maths behind ML-KEM and ML-DSA faster than known methods. No practical attack, but Anthropic urges hybrid encryption.
+tags:
+  - cybersecurity
+  - cryptography
+  - research
+  - security
+source_url: https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/
+source_type: secondary
+verification: verified
+notes: "Results were shared in draft with outside cryptographers and the US government first. Exact day unclear (Nov 29-30 across sources); rumors claimed RSA-2048 was cracked, which Anthropic denied. Also: https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/"

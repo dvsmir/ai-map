@@ -1,0 +1,18 @@
+date: 2025-09-01
+date_precision: month
+title: Imbue launches Sculptor
+organization: Imbue
+product:
+  - Sculptor
+category: agent_dev_env
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Desktop app that runs parallel Claude Code agents in separate containers, with Pairing Mode to sync one into your IDE.
+tags:
+  - multi-agent
+  - coding
+source_url: https://imbue.com/sculptor/
+source_type: secondary
+verification: secondary
+notes: Research preview since April 2025; rebuilt and launched on Show HN around 2025-09-30; later open-sourced (MIT).

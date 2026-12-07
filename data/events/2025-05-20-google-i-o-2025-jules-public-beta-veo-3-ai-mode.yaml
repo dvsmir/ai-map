@@ -1,0 +1,19 @@
+date: 2025-05-20
+date_precision: day
+title: "Google I/O 2025: Jules public beta, Veo 3, AI Mode"
+organization: Google
+product:
+  - Jules
+category: cloud_coding_agent
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: Jules async coding agent opens to everyone; AI Mode in Search; Veo 3 video.
+tags:
+  - agents
+  - coding
+source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
+source_type: reference
+verification: partially_verified
+tools:
+  - jules

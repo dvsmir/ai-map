@@ -1,0 +1,16 @@
+date: 2025-10-21
+date_precision: day
+title: ChatGPT Atlas browser
+organization: OpenAI
+product:
+  - ChatGPT Atlas
+category: consumer_ai
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: Agentic web browser (discontinued July 2026, folded into ChatGPT Work).
+tags:
+  - browser
+  - agents
+source_type: none
+verification: knowledge

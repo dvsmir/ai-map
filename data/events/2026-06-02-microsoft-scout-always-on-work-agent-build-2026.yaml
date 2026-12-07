@@ -1,0 +1,17 @@
+date: 2026-06-02
+date_precision: day
+title: Microsoft Scout always-on work agent (Build 2026)
+organization: Microsoft
+product:
+  - Microsoft Scout
+category: always_on_agent
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: Always-on personal agent for Microsoft 365, built on OpenClaw; lives in Teams with a desktop app for local resources and MCP.
+tags:
+  - agents
+  - enterprise
+source_url: https://rcpmag.com/articles/2026/06/02/microsoft-puts-scout-at-the-center.aspx
+source_type: secondary
+verification: verified

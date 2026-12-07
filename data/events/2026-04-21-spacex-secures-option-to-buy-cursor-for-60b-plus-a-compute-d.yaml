@@ -1,0 +1,15 @@
+date: 2026-04-21
+date_precision: day
+title: SpaceX secures option to buy Cursor for $60B plus a compute deal
+organization: SpaceX / Anysphere
+category: m_and_a
+event_type: partnership
+significance: 2
+is_developer_tooling: false
+description: Call option signed alongside compute agreement; halts Cursor's planned ~$50B round.
+source_url: https://growthnavigatefunding.net/cursor-valuation/
+source_type: secondary
+verification: secondary
+notes: SpaceX 8-K reportedly dates the signing to April 19.
+tools:
+  - grok-build

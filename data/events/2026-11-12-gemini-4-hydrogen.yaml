@@ -1,0 +1,16 @@
+date: 2026-11-12
+date_precision: day
+title: Gemini 4 Hydrogen
+organization: Google DeepMind
+product:
+  - Gemini 4 Hydrogen
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Everyday coding and agents, up to 1M output tokens.
+tags:
+  - coding
+source_url: https://en.wikipedia.org/wiki/Gemini_(language_model)
+source_type: reference
+verification: verified

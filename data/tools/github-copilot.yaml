@@ -1,0 +1,42 @@
+name: GitHub Copilot
+org: GitHub (Microsoft)
+category: ide_assistant
+status: active
+summary: >-
+  GitHub's AI coding agent, taking work from an issue or pull request through to a merged change.
+  It runs in a desktop app, the terminal, most IDEs, github.com, mobile, Slack and Teams, and
+  sessions move between them. Usage is billed in AI Credits.
+links:
+  site: https://github.com/features/copilot
+  docs: https://docs.github.com/en/copilot
+  pricing: https://github.com/features/copilot/plans
+  changelog: https://github.blog/changelog/label/copilot/
+surfaces: [desktop, terminal, IDE, web, mobile, Slack, Teams]
+features:
+  - Start a session from an issue or pull request with repository context
+  - Several tasks in parallel, tracked in one view
+  - Continue a session across app, CLI, editor, github.com or mobile
+  - Automations on a schedule or on repository events
+  - Code review of local changes and PRs, with fixes handed to the cloud agent
+  - Model choice incl. automatic routing (Copilot Fusion), bring-your-own-key or local models
+  - Custom instructions, skills, custom agents and MCP servers
+pricing:
+  - { plan: Free, price: $0, note: "2,000 completions/month, entry-level models" }
+  - { plan: Pro, price: $10/user/month, note: $15 monthly credits; cloud agent and code review }
+  - { plan: Pro+, price: $39/user/month, note: premium models; $70 monthly credits }
+  - { plan: Max, price: $100/user/month, note: priority access to new models; $200 monthly credits }
+  - { plan: Business / Enterprise, price: see plans page, note: admin-set usage limits }
+pricing_source: https://github.com/features/copilot/plans
+numbers:
+  - { label: AI Credit value, value: "1 credit = $0.01", source: "https://github.com/features/copilot", as_of: 2026-12-07 }
+  - { label: Free plan completions, value: "2,000 / month", source: "https://github.com/features/copilot/plans", as_of: 2026-12-07 }
+  - { label: Suggestions matching public code, value: under 1%, source: "https://github.com/features/copilot", as_of: 2026-12-07 }
+aliases: [GitHub Copilot, Copilot CLI, Copilot coding agent, Copilot agent mode, Copilot Workspace, Copilot Fusion, Copilot app, Copilot SDK, Copilot Chat, Copilot X]
+monitor:
+  tier: core
+  sources:
+    - { type: rss, url: "https://github.blog/changelog/label/copilot/feed/" }
+screenshots:
+  - { url: "https://github.com/features/copilot", caption: Product page }
+  - { url: "https://github.com/features/copilot/plans", caption: Plans }
+reviewed: 2026-12-07

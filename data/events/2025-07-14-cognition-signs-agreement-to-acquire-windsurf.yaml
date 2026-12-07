@@ -1,0 +1,18 @@
+date: 2025-07-14
+date_precision: day
+title: Cognition signs agreement to acquire Windsurf
+organization: Cognition
+product:
+  - Windsurf
+category: m_and_a
+event_type: acquisition
+significance: 3
+is_developer_tooling: true
+description: Remaining Windsurf product, brand and team join Devin's maker days after the Google deal.
+tags:
+  - coding
+source_url: https://nhimg.org/ai-coding-tools-timeline
+source_type: secondary
+verification: verified
+tools:
+  - devin-desktop

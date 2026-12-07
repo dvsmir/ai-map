@@ -1,0 +1,17 @@
+date: 2025-03-11
+date_precision: day
+title: OpenAI Responses API and Agents SDK
+organization: OpenAI
+product:
+  - Responses API
+  - Agents SDK
+category: agent_platform
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: New agent-oriented API primitive with built-in tools, plus an open-source agents framework.
+tags:
+  - api
+  - agents
+source_type: none
+verification: knowledge

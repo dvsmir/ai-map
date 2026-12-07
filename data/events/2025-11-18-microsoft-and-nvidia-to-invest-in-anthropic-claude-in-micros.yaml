@@ -1,0 +1,12 @@
+date: 2025-11-18
+date_precision: day
+title: Microsoft and Nvidia to invest in Anthropic; Claude in Microsoft Foundry
+organization: Anthropic / Microsoft / Nvidia
+category: funding
+event_type: partnership
+significance: 2
+is_developer_tooling: false
+description: Up to $5B (Microsoft) and $10B (Nvidia); Anthropic commits $30B to Azure compute.
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: partially_verified

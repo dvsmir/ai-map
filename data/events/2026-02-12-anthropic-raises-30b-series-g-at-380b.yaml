@@ -1,0 +1,14 @@
+date: 2026-02-12
+date_precision: day
+title: Anthropic raises $30B Series G at $380B
+organization: Anthropic
+category: funding
+event_type: funding
+significance: 3
+is_developer_tooling: true
+description: Run-rate $14B; Claude Code >$2.5B run-rate and ~4% of public GitHub commits.
+tags:
+  - coding
+source_url: https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation
+source_type: primary
+verification: verified

@@ -1,0 +1,16 @@
+date: 2025-05-07
+date_precision: day
+title: Claude API web search tool
+organization: Anthropic
+product:
+  - Claude API
+category: agent_platform
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Server-side web search for Claude.
+tags:
+  - tools
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

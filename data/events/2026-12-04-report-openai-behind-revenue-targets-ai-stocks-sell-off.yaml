@@ -1,0 +1,15 @@
+date: 2026-12-04
+date_precision: day
+title: "Report: OpenAI behind revenue targets; AI stocks sell off"
+organization: OpenAI
+category: industry
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: A WSJ report that OpenAI is trailing its revenue targets, plus the Nvidia filing delay, pull AI and chip stocks down.
+tags:
+  - markets
+source_url: https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/
+source_type: secondary
+verification: secondary
+notes: "Same week: ChatGPT ads reportedly hit a $3B annual run rate (Adweek)."

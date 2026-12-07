@@ -1,0 +1,16 @@
+date: 2026-10-13
+date_precision: day
+title: Gemini 4 Argon generally available (API, Gemini app, Antigravity)
+organization: Google DeepMind
+product:
+  - Gemini 4 Argon
+category: frontier_model
+event_type: ga
+significance: 2
+is_developer_tooling: true
+description: Frontier model for long-running engineering and cyber-defense work.
+tags:
+  - coding
+source_url: https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/
+source_type: primary
+verification: verified

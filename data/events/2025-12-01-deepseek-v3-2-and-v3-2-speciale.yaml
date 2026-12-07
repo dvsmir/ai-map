@@ -1,0 +1,19 @@
+date: 2025-12-01
+date_precision: day
+title: DeepSeek-V3.2 and V3.2-Speciale
+organization: DeepSeek
+product:
+  - DeepSeek-V3.2
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+open_weights: true
+description: Open models reaching gold-medal olympiad performance.
+tags:
+  - open-source
+  - china
+  - reasoning
+source_url: https://api-docs.deepseek.com/news/news260424
+source_type: primary
+verification: verified

@@ -1,0 +1,16 @@
+date: 2026-08-14
+date_precision: day
+title: SpaceX completes the Cursor acquisition
+organization: SpaceX
+product:
+  - Cursor
+category: m_and_a
+event_type: acquisition
+significance: 2
+is_developer_tooling: false
+description: Cursor folded into the SpaceXAI division; Grok models come to Cursor.
+source_url: https://en.wikipedia.org/wiki/Cursor_(company)
+source_type: reference
+verification: verified
+tools:
+  - grok-build

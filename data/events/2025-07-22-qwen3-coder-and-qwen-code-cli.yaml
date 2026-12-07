@@ -1,0 +1,19 @@
+date: 2025-07-22
+date_precision: day
+title: Qwen3-Coder and Qwen Code CLI
+organization: Alibaba
+product:
+  - Qwen3-Coder
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+open_weights: true
+description: 480B open agentic coder plus a Gemini-CLI-derived terminal agent.
+tags:
+  - coding
+  - open-source
+  - china
+  - terminal
+source_type: none
+verification: knowledge

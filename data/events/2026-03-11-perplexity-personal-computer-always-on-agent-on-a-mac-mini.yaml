@@ -1,0 +1,18 @@
+date: 2026-03-11
+date_precision: day
+title: Perplexity Personal Computer (always-on agent on a Mac mini)
+organization: Perplexity
+product:
+  - Personal Computer
+category: always_on_agent
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Runs 24/7 on a dedicated Mac mini, joining local files and apps with Perplexity Computer in the cloud. Perplexity Max only.
+tags:
+  - agents
+  - computer-use
+source_url: https://9to5mac.com/2026/03/11/perplexitys-personal-computer-is-a-cloud-based-ai-agent-running-on-mac-mini/
+source_type: press
+verification: verified
+notes: Available to Max subscribers from 2026-04-16.

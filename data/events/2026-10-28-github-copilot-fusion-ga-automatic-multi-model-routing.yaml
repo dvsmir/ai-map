@@ -1,0 +1,21 @@
+date: 2026-10-28
+date_precision: day
+title: "GitHub Copilot Fusion GA: automatic multi-model routing"
+organization: GitHub
+product:
+  - Copilot Fusion
+category: ide_assistant
+event_type: ga
+significance: 2
+is_developer_tooling: true
+description: Instead of picking a model, developers pick an effort level and Copilot routes or combines models per task. GitHub claims Claude Code-level results at about half the cost.
+tags:
+  - coding
+  - routing
+  - multi-model
+source_url: https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion
+source_type: primary
+verification: verified
+notes: Grew out of the HydraFusion research preview (Sep 2026). Available in VS Code, the Copilot app, Copilot CLI and JetBrains IDEs.
+tools:
+  - github-copilot

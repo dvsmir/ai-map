@@ -1,0 +1,19 @@
+date: 2025-07-11
+date_precision: day
+title: OpenAI-Windsurf deal collapses; Google licenses Windsurf tech and hires its leaders (~$2.4B)
+organization: Google / Windsurf
+product:
+  - Windsurf
+category: m_and_a
+event_type: acquisition
+significance: 3
+is_developer_tooling: true
+description: "Reverse acqui-hire: CEO Varun Mohan and team join Google DeepMind (later building Antigravity)."
+tags:
+  - coding
+  - acqui-hire
+source_url: https://cheatsheets.davidveksler.com/ai-coding-agents-compared.html
+source_type: secondary
+verification: partially_verified
+tools:
+  - devin-desktop

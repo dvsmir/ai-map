@@ -1,0 +1,19 @@
+date: 2026-05-19
+date_precision: day
+title: "Google I/O 2026: Gemini 3.5 Flash, Antigravity 2.0 and Antigravity CLI"
+organization: Google
+product:
+  - Antigravity 2.0
+  - Gemini 3.5 Flash
+category: agent_dev_env
+event_type: launch
+significance: 3
+is_developer_tooling: true
+description: Standalone agent desktop app; Gemini CLI users told to migrate to Antigravity CLI; Managed Agents in the Gemini API.
+tags:
+  - agents
+  - terminal
+  - coding
+source_url: https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/
+source_type: primary
+verification: verified

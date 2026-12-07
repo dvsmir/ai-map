@@ -1,0 +1,14 @@
+date: 2026-11-12
+date_precision: day
+title: Jensen Huang resigns as Nvidia CEO
+organization: Nvidia
+category: industry
+event_type: leadership
+significance: 3
+is_developer_tooling: false
+description: CFO Colette Kress named interim CEO.
+tags:
+  - chips
+source_url: https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition
+source_type: primary
+verification: verified

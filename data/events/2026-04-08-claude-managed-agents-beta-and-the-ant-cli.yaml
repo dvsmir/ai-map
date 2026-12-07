@@ -1,0 +1,17 @@
+date: 2026-04-08
+date_precision: day
+title: Claude Managed Agents (beta) and the ant CLI
+organization: Anthropic
+product:
+  - Claude Managed Agents
+category: agent_platform
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: Hosted agent runtime on the Claude Platform.
+tags:
+  - agents
+  - api
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

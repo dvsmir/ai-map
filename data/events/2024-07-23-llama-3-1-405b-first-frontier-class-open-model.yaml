@@ -1,0 +1,17 @@
+date: 2024-07-23
+date_precision: day
+title: "Llama 3.1 405B: first frontier-class open model"
+organization: Meta
+product:
+  - Llama 3.1
+category: open_weights_model
+event_type: release
+significance: 3
+is_developer_tooling: false
+open_weights: true
+description: 405B open-weight model plus 8B/70B updates and 128K context.
+tags:
+  - open-source
+source_url: https://ai.meta.com/blog/meta-llama-3-1/
+source_type: primary
+verification: verified

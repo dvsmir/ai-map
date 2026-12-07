@@ -1,0 +1,15 @@
+date: 2023-11-22
+date_precision: day
+title: Altman returns as OpenAI CEO with a new board
+organization: OpenAI
+category: industry
+event_type: leadership
+significance: 2
+is_developer_tooling: false
+description: Agreement reached late on Nov 21 (PT) to reinstate Altman.
+tags:
+  - governance
+source_url: https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI
+source_type: reference
+verification: verified
+notes: Agreement announced late Nov 21 PT; Wikipedia dates the reinstatement Nov 22.

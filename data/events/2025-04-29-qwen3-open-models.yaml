@@ -1,0 +1,17 @@
+date: 2025-04-29
+date_precision: day
+title: Qwen3 open models
+organization: Alibaba
+product:
+  - Qwen3
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+open_weights: true
+description: Hybrid thinking/non-thinking open models from 0.6B to 235B.
+tags:
+  - open-source
+  - china
+source_type: none
+verification: knowledge

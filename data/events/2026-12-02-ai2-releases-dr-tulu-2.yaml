@@ -1,0 +1,20 @@
+date: 2026-12-02
+date_precision: day
+title: Ai2 releases DR Tulu 2
+organization: Ai2
+product:
+  - DR Tulu 2
+  - DR-Anything
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: An open deep-research agent on a 4B model that Ai2 reports as best among open research agents on 9 of 10 benchmarks; ships with the DR-Anything training framework.
+tags:
+  - agents
+  - research
+source_url: https://huggingface.co/blog/allenai/dr-tulu2
+source_type: primary
+verification: secondary
+notes: Day approximate (Dec 2 digest); benchmark results are Ai2's own.

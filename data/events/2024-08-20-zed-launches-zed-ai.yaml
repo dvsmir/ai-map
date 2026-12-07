@@ -1,0 +1,15 @@
+date: 2024-08-20
+date_precision: day
+title: Zed launches Zed AI
+organization: Zed Industries
+product:
+  - Zed
+category: ai_ide
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: AI assistant built into the Rust-based Zed editor (with Anthropic).
+tags:
+  - coding
+source_type: none
+verification: knowledge

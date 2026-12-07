@@ -1,0 +1,17 @@
+date: 2026-11-04
+date_precision: day
+title: Perplexity adds web grounding to its Decisions API
+organization: Perplexity
+product:
+  - Decisions API
+category: decision_model
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Optional live search adds web evidence to the state before the model answers; a URL can also be the state.
+tags:
+  - decision-model
+  - search
+source_url: https://www.perplexity.ai/hub/blog/web-grounding-for-the-decisions-api
+source_type: primary
+verification: verified

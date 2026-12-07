@@ -1,0 +1,15 @@
+date: 2023-08-28
+date_precision: day
+title: ChatGPT Enterprise
+organization: OpenAI
+product:
+  - ChatGPT Enterprise
+category: consumer_ai
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: Enterprise tier with no training on business data.
+tags:
+  - enterprise
+source_type: none
+verification: knowledge

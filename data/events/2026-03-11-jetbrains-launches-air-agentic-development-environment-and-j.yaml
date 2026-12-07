@@ -1,0 +1,22 @@
+date: 2026-03-11
+date_precision: day
+title: JetBrains launches Air (agentic development environment) and Junie CLI
+organization: JetBrains
+product:
+  - JetBrains Air
+  - Junie CLI
+category: agent_dev_env
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: Run Codex, Claude Agent, Gemini CLI and Junie side by side; LLM-agnostic Junie in the terminal.
+tags:
+  - agents
+  - multi-agent
+  - jetbrains
+  - terminal
+source_url: https://devops.com/jetbrains-launches-air-and-junie-cli-to-blend-traditional-ide-with-ai-agents
+source_type: press
+verification: verified
+tools:
+  - junie

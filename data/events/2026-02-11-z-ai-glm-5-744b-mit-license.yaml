@@ -1,0 +1,19 @@
+date: 2026-02-11
+date_precision: day
+title: Z.ai GLM-5 (744B, MIT license)
+organization: Zhipu AI (Z.ai)
+product:
+  - GLM-5
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+open_weights: true
+description: Strongest open coding/agentic model at release; 'from vibe coding to agentic engineering'.
+tags:
+  - coding
+  - open-source
+  - china
+source_url: https://huggingface.co/blog/mlabonne/glm-5
+source_type: press
+verification: verified

@@ -1,0 +1,19 @@
+date: 2025-02-06
+date_precision: day
+title: GitHub Copilot agent mode (preview) and Project Padawan
+organization: GitHub
+product:
+  - Copilot agent mode
+category: ide_assistant
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: Multi-file autonomous edits in VS Code; Padawan previews the future coding agent.
+tags:
+  - agents
+  - coding
+source_url: https://www.taskade.com/blog/ai-coding-history
+source_type: secondary
+verification: partially_verified
+tools:
+  - github-copilot

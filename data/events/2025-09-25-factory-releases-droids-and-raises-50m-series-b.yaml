@@ -1,0 +1,18 @@
+date: 2025-09-25
+date_precision: day
+title: Factory releases Droids and raises $50M Series B
+organization: Factory
+product:
+  - Droids
+category: cloud_coding_agent
+event_type: ga
+significance: 2
+is_developer_tooling: true
+description: "Agent-native development platform; #1 on Terminal-Bench at launch."
+tags:
+  - agents
+  - coding
+  - enterprise
+source_url: https://siliconangle.com/2025/09/25/factory-unleashes-droids-software-agents-50m-fresh-funding/
+source_type: press
+verification: verified

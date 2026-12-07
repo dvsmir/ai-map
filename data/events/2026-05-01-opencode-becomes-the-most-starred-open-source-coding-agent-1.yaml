@@ -1,0 +1,17 @@
+date: 2026-05-01
+date_precision: month
+title: OpenCode becomes the most-starred open-source coding agent (~165k stars)
+organization: Anomaly (OpenCode)
+product:
+  - OpenCode
+category: cli_agent
+event_type: milestone
+significance: 1
+is_developer_tooling: true
+description: Provider-agnostic terminal agent is the de facto open alternative to Claude Code.
+tags:
+  - open-source
+  - terminal
+source_url: https://pinggy.io/amp/blog/best_open_source_cli_coding_agents
+source_type: secondary
+verification: secondary

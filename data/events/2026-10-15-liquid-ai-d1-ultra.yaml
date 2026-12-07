@@ -1,0 +1,18 @@
+date: 2026-10-15
+date_precision: day
+title: Liquid AI d1-ultra
+organization: Liquid AI
+product:
+  - d1-ultra
+category: decision_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Multimodal decision model that topped the Artificial Analysis Decision Index at $0.042 per 1M input tokens, no output charge.
+tags:
+  - decision-model
+  - multimodal
+source_url: https://www.liquid.ai/blog/d1-ultra
+source_type: secondary
+verification: verified
+notes: d1.2 and d1.2-ultra added audio input on 2026-11-16.

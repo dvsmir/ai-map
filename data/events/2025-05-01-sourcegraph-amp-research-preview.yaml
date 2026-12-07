@@ -1,0 +1,18 @@
+date: 2025-05-01
+date_precision: month
+title: Sourcegraph Amp research preview
+organization: Sourcegraph
+product:
+  - Amp
+category: cli_agent
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: Agentic coding tool for VS Code and terminal (spun out Dec 2025).
+tags:
+  - agents
+  - coding
+source_type: none
+verification: knowledge
+tools:
+  - amp

@@ -1,0 +1,14 @@
+date: 2026-06-02
+date_precision: day
+title: US executive order on advanced AI innovation and security
+organization: US Government
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: Creates voluntary industry-government collaboration on frontier-model security.
+tags:
+  - regulation
+source_url: https://www.mayerbrown.com/en/insights/publications/2026/06/commerce-department-extends-export-controls-to-advanced-ai-models-authorizes-release-to-specific-trusted-partners
+source_type: press
+verification: verified

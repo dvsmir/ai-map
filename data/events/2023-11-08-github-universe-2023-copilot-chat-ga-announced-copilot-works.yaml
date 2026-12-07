@@ -1,0 +1,17 @@
+date: 2023-11-08
+date_precision: day
+title: "GitHub Universe 2023: Copilot Chat GA announced, Copilot Workspace previewed"
+organization: GitHub
+product:
+  - Copilot Chat
+category: ide_assistant
+event_type: announcement
+significance: 2
+is_developer_tooling: true
+description: GitHub re-founds itself on Copilot; Copilot Enterprise announced.
+tags:
+  - coding
+source_type: none
+verification: knowledge
+tools:
+  - github-copilot

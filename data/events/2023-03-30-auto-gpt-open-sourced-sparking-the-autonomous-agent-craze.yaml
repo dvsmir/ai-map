@@ -1,0 +1,17 @@
+date: 2023-03-30
+date_precision: day
+title: Auto-GPT open-sourced, sparking the autonomous-agent craze
+organization: Significant Gravitas
+product:
+  - Auto-GPT
+category: agent_platform
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: GPT-4 loop that plans and executes multi-step goals; one of 2023's fastest-growing GitHub repos (BabyAGI followed).
+tags:
+  - agents
+  - open-source
+source_url: https://en.wikipedia.org/wiki/2023_in_artificial_intelligence
+source_type: reference
+verification: verified

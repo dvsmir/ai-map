@@ -1,0 +1,19 @@
+date: 2026-06-02
+date_precision: day
+title: Windsurf becomes Devin Desktop
+organization: Cognition
+product:
+  - Devin Desktop
+category: ai_ide
+event_type: rebrand
+significance: 2
+is_developer_tooling: true
+description: Over-the-air rebrand; Cascade agent replaced by Devin Local (fully removed in September).
+tags:
+  - coding
+  - agents
+source_url: https://cognition.com/blog/introducing-devin-desktop
+source_type: primary
+verification: verified
+tools:
+  - devin-desktop

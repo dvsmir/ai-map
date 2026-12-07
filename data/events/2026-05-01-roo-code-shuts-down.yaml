@@ -1,0 +1,16 @@
+date: 2026-05-01
+date_precision: month
+title: Roo Code shuts down
+organization: Roo Code
+product:
+  - Roo Code
+category: ide_assistant
+event_type: shutdown
+significance: 1
+is_developer_tooling: true
+description: Cline fork archived; team pivots; users pointed to Cline or Kilo Code.
+tags:
+  - open-source
+source_url: https://rywalker.com/research/ai-coding-assistants
+source_type: secondary
+verification: secondary

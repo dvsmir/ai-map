@@ -1,0 +1,16 @@
+date: 2026-11-09
+date_precision: day
+title: Claude Fable 5.2 and Mythos 5.2
+organization: Anthropic
+product:
+  - Claude Fable 5.2
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: 30% faster and 20% cheaper than 5.1; fast mode for Fable 5.2.
+tags:
+  - coding
+source_url: https://www.cnbc.com/2026/11/09/anthropic-claude-fable-5-2-mythos-5-2.html
+source_type: press
+verification: verified

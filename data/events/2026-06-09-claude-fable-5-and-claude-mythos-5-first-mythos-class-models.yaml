@@ -1,0 +1,18 @@
+date: 2026-06-09
+date_precision: day
+title: "Claude Fable 5 and Claude Mythos 5: first 'Mythos-class' models"
+organization: Anthropic
+product:
+  - Claude Fable 5
+  - Claude Mythos 5
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: Fable for general use with safeguards; Mythos with lifted safeguards for vetted partners.
+tags:
+  - coding
+  - cybersecurity
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

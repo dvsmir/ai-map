@@ -1,0 +1,19 @@
+date: 2024-12-11
+date_precision: day
+title: Gemini 2.0 Flash; Jules coding agent and Project Mariner announced
+organization: Google DeepMind
+product:
+  - Gemini 2.0 Flash
+  - Jules
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Google's 'agentic era' launch; Jules is its async GitHub coding agent.
+tags:
+  - agents
+  - coding
+source_type: none
+verification: knowledge
+tools:
+  - jules

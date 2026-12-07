@@ -1,0 +1,18 @@
+date: 2025-02-02
+date_precision: day
+title: OpenAI Deep Research
+organization: OpenAI
+product:
+  - Deep Research
+category: consumer_ai
+event_type: launch
+significance: 2
+is_developer_tooling: false
+description: Agent that browses for 5-30 minutes and writes cited reports (built on o3).
+tags:
+  - agents
+  - research
+source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
+source_type: reference
+verification: partially_verified
+notes: Wikipedia lists Feb 3 (time-zone difference); OpenAI's post is dated Feb 2.

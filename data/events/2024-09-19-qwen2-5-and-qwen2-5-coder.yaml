@@ -1,0 +1,18 @@
+date: 2024-09-19
+date_precision: day
+title: Qwen2.5 and Qwen2.5-Coder
+organization: Alibaba
+product:
+  - Qwen2.5
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+open_weights: true
+description: Strong open models incl. the most popular open coder of late 2024.
+tags:
+  - coding
+  - open-source
+  - china
+source_type: none
+verification: knowledge

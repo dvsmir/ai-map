@@ -1,0 +1,15 @@
+date: 2024-04-09
+date_precision: day
+title: "Google Cloud Next: Gemini Code Assist (Duet AI rebrand) and CodeGemma"
+organization: Google
+product:
+  - Gemini Code Assist
+category: ide_assistant
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: Gemini-powered coding assistant for VS Code and JetBrains.
+tags:
+  - coding
+source_type: none
+verification: knowledge

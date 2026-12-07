@@ -1,0 +1,18 @@
+date: 2025-12-18
+date_precision: day
+title: GPT-5.2-Codex
+organization: OpenAI
+product:
+  - GPT-5.2-Codex
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Agentic coding model; API availability followed on 2026-01-14.
+tags:
+  - coding
+source_url: https://tech-insider.org/ie/openai-codex-5-million-users-2026/
+source_type: secondary
+verification: secondary
+tools:
+  - codex

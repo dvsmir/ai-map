@@ -1,0 +1,14 @@
+date: 2026-02-02
+date_precision: day
+title: SpaceX acquires xAI
+organization: SpaceX / xAI
+category: m_and_a
+event_type: acquisition
+significance: 3
+is_developer_tooling: false
+description: All-stock deal (reported ~$250B valuation); xAI later renamed SpaceXAI.
+tags:
+  - consolidation
+source_url: https://aifundingtracker.com/who-owns-grok/
+source_type: secondary
+verification: secondary

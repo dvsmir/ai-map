@@ -1,0 +1,17 @@
+date: 2023-03-14
+date_precision: day
+title: GPT-4 released
+organization: OpenAI
+product:
+  - GPT-4
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: Multimodal-input frontier model with a large jump in reasoning and coding; ships in ChatGPT Plus and API waitlist.
+tags:
+  - coding
+  - multimodal
+source_url: https://www.axios.com/2023/03/14/openai-gpt-4-release-chatgpt
+source_type: press
+verification: verified

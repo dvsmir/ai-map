@@ -1,0 +1,15 @@
+date: 2023-12-01
+date_precision: month
+title: Sourcegraph Cody generally available
+organization: Sourcegraph
+product:
+  - Cody
+category: ide_assistant
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Codebase-aware assistant using Sourcegraph code search.
+tags:
+  - coding
+source_type: none
+verification: knowledge

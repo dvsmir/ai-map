@@ -1,0 +1,17 @@
+date: 2025-11-01
+date_precision: month
+title: Clawdbot (later OpenClaw) personal agent released
+organization: Peter Steinberger
+product:
+  - OpenClaw
+category: always_on_agent
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Open-source local personal agent; renamed Moltbot then OpenClaw after a trademark dispute.
+tags:
+  - agents
+  - open-source
+source_url: https://jang.com.pk/en/59982-openai-nabs-openclaws-petersteinberger-to-lead-nextgen-personal-agents-news
+source_type: secondary
+verification: secondary

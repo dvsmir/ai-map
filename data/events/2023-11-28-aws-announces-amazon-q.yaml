@@ -1,0 +1,15 @@
+date: 2023-11-28
+date_precision: day
+title: AWS announces Amazon Q
+organization: Amazon
+product:
+  - Amazon Q
+category: ide_assistant
+event_type: announcement
+significance: 1
+is_developer_tooling: true
+description: Work assistant with coding features; the umbrella for later Q Developer.
+tags:
+  - coding
+source_type: none
+verification: knowledge

@@ -1,0 +1,17 @@
+date: 2026-08-19
+date_precision: day
+title: Claude computer use GA; browser use tool; Files and Skills APIs leave beta
+organization: Anthropic
+product:
+  - Claude API
+category: agent_platform
+event_type: ga
+significance: 2
+is_developer_tooling: true
+description: Computer and browser toolsets GA on the Claude API.
+tags:
+  - computer-use
+  - skills
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

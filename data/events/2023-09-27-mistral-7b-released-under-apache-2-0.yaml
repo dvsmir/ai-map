@@ -1,0 +1,17 @@
+date: 2023-09-27
+date_precision: day
+title: Mistral 7B released under Apache 2.0
+organization: Mistral AI
+product:
+  - Mistral 7B
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+open_weights: true
+description: Small model that beat larger Llama 2 variants; established Mistral.
+tags:
+  - open-source
+  - europe
+source_type: none
+verification: knowledge

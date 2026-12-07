@@ -1,0 +1,15 @@
+date: 2026-09-12
+date_precision: day
+title: Amodei calls for a global AI slowdown ('pacing the frontier'); Altman agrees
+organization: Anthropic / OpenAI
+category: safety_security
+event_type: announcement
+significance: 3
+is_developer_tooling: false
+description: Cites recursive self-improvement; Altman also rules out an OpenAI IPO in 2026.
+tags:
+  - safety
+  - governance
+source_url: https://www.opb.org/article/2026/09/12/anthropic-ceo-dario-amodei-says-ai-industry-needs-to-slow-down-for-safety/
+source_type: press
+verification: verified

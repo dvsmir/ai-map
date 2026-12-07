@@ -1,0 +1,16 @@
+date: 2026-09-30
+date_precision: day
+title: Google announces Gemini 4 Argon (cyber defenders first)
+organization: Google DeepMind
+product:
+  - Gemini 4 Argon
+category: frontier_model
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: Replaces the planned Gemini 3.5 Pro; staged release via the Fairwind program.
+tags:
+  - cybersecurity
+source_url: https://betanews.com/article/gemini-4-argon-cyber-defenders-fairwind/
+source_type: press
+verification: verified

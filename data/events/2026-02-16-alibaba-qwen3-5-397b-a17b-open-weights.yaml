@@ -1,0 +1,19 @@
+date: 2026-02-16
+date_precision: day
+title: Alibaba Qwen3.5 (397B-A17B) open weights
+organization: Alibaba
+product:
+  - Qwen3.5
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+open_weights: true
+description: Natively multimodal agent-oriented open model.
+tags:
+  - open-source
+  - china
+  - multimodal
+source_url: https://www.alibabagroup.com/document-1960233590314762240
+source_type: primary
+verification: verified

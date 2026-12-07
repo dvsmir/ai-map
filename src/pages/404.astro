@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/data';
+---
+<Base title="Not found">
+  <header class="page-head">
+    <div class="eyebrow">404</div>
+    <h1>This page is not on the map</h1>
+    <p class="lede">Try the <a href={url('timeline/')}>timeline</a>, the <a href={url('tools/')}>tracked tools</a> or the <a href={url()}>start page</a>.</p>
+  </header>
+</Base>

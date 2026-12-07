@@ -1,0 +1,18 @@
+date: 2024-11-28
+date_precision: day
+title: Qwen QwQ-32B-Preview open reasoning model
+organization: Alibaba
+product:
+  - QwQ
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: First notable open o1-style reasoning model.
+tags:
+  - reasoning
+  - open-source
+  - china
+source_type: none
+verification: knowledge

@@ -1,0 +1,18 @@
+date: 2025-08-27
+date_precision: day
+title: Codex IDE extension; Codex unified across CLI, IDE and cloud
+organization: OpenAI
+product:
+  - Codex
+category: cli_agent
+event_type: update
+significance: 2
+is_developer_tooling: true
+description: GPT-5-powered Codex with handoff between local and cloud; usage surges.
+tags:
+  - agents
+  - coding
+source_type: none
+verification: knowledge
+tools:
+  - codex

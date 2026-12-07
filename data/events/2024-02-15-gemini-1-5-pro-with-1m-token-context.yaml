@@ -1,0 +1,15 @@
+date: 2024-02-15
+date_precision: day
+title: Gemini 1.5 Pro with 1M-token context
+organization: Google DeepMind
+product:
+  - Gemini 1.5 Pro
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+description: First production 1M-token context window.
+tags:
+  - long-context
+source_type: none
+verification: knowledge

@@ -1,0 +1,17 @@
+date: 2025-05-06
+date_precision: day
+title: "Reports: OpenAI agrees to buy Windsurf for ~$3B"
+organization: OpenAI / Windsurf
+product:
+  - Windsurf
+category: m_and_a
+event_type: announcement
+significance: 2
+is_developer_tooling: true
+description: Deal later collapses (July) amid Microsoft IP-rights tension.
+tags:
+  - coding
+source_type: none
+verification: knowledge
+tools:
+  - devin-desktop

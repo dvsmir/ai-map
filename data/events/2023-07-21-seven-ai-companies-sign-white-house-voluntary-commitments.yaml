@@ -1,0 +1,13 @@
+date: 2023-07-21
+date_precision: day
+title: Seven AI companies sign White House voluntary commitments
+organization: US Government
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Commitments on red-teaming, watermarking and information sharing.
+tags:
+  - safety
+source_type: none
+verification: knowledge

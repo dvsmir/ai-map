@@ -1,0 +1,13 @@
+date: 2024-05-14
+date_precision: day
+title: "Google I/O 2024: Gemini 1.5 Flash, Project Astra, Veo"
+organization: Google
+product:
+  - Gemini 1.5 Flash
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+description: Cheap fast Flash tier and agentic assistant vision.
+source_type: none
+verification: knowledge

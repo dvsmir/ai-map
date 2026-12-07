@@ -1,0 +1,18 @@
+date: 2025-09-29
+date_precision: day
+title: DeepSeek-V3.2-Exp (sparse attention)
+organization: DeepSeek
+product:
+  - DeepSeek-V3.2-Exp
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: Cuts long-context cost; API price halved.
+tags:
+  - open-source
+  - china
+source_url: https://api-docs.deepseek.com/news/news260424
+source_type: primary
+verification: verified

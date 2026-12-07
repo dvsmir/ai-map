@@ -1,0 +1,16 @@
+date: 2023-07-01
+date_precision: month
+title: Ollama released for running LLMs locally
+organization: Ollama
+product:
+  - Ollama
+category: infrastructure
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Simple local model runner; later a default backend for local coding agents.
+tags:
+  - local
+  - open-source
+source_type: none
+verification: knowledge

@@ -1,0 +1,16 @@
+date: 2026-11-17
+date_precision: day
+title: GPT-6.2 Astra and GPT-6.2 Sol
+organization: OpenAI
+product:
+  - GPT-6.2
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Becomes default in Codex CLI.
+tags:
+  - coding
+source_url: https://www.gptmap.org/en/posts/openai-models-release-notes
+source_type: secondary
+verification: secondary

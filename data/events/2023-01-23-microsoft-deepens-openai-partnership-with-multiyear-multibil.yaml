@@ -1,0 +1,13 @@
+date: 2023-01-23
+date_precision: day
+title: Microsoft deepens OpenAI partnership with multiyear, multibillion-dollar investment
+organization: Microsoft / OpenAI
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: false
+description: Third phase of the partnership (widely reported at ~$10B); Azure stays OpenAI's exclusive cloud.
+tags:
+  - hyperscaler
+source_type: none
+verification: knowledge

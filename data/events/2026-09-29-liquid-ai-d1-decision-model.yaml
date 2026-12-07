@@ -1,0 +1,18 @@
+date: 2026-09-29
+date_precision: day
+title: Liquid AI d1 decision model
+organization: Liquid AI
+product:
+  - d1
+category: decision_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: First model claimed to beat Jev on Hugging Face's Decision Index; served through the System One API.
+tags:
+  - decision-model
+  - system-one
+source_url: https://openrouter.ai/liquid/d1-20260930
+source_type: secondary
+verification: secondary
+notes: Announced on X on Sep 29; OpenRouter lists Oct 1.

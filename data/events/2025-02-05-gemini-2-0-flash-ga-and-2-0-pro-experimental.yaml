@@ -1,0 +1,13 @@
+date: 2025-02-05
+date_precision: day
+title: Gemini 2.0 Flash GA and 2.0 Pro (experimental)
+organization: Google DeepMind
+product:
+  - Gemini 2.0
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Gemini 2.0 broadly available.
+source_type: none
+verification: knowledge

@@ -1,0 +1,16 @@
+date: 2023-06-01
+date_precision: month
+title: gpt-engineer goes viral on GitHub
+organization: Anton Osika
+product:
+  - gpt-engineer
+category: app_builder
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Prompt-to-codebase CLI; its creator later builds Lovable (first launched as the GPT Engineer app).
+tags:
+  - open-source
+  - vibe-coding-precursor
+source_type: none
+verification: knowledge

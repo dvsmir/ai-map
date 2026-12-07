@@ -1,0 +1,14 @@
+date: 2026-02-19
+date_precision: day
+title: Gemini 3.1 Pro (preview)
+organization: Google DeepMind
+product:
+  - Gemini 3.1 Pro
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+description: Mid-cycle Pro upgrade; the last Pro before Gemini 4.
+source_url: https://tecadmin.net/models/gemini/
+source_type: secondary
+verification: secondary

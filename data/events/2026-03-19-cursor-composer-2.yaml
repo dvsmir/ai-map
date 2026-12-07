@@ -1,0 +1,19 @@
+date: 2026-03-19
+date_precision: day
+title: Cursor Composer 2
+organization: Anysphere
+product:
+  - Composer 2
+category: ai_ide
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: In-house model (continued pretraining on Kimi K2.5) beating Opus 4.6 on Terminal-Bench at a fraction of the price.
+tags:
+  - coding
+  - in-house-model
+source_url: https://cursor.com/en/blog/composer-2
+source_type: primary
+verification: verified
+tools:
+  - grok-build

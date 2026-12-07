@@ -1,0 +1,16 @@
+date: 2025-01-23
+date_precision: day
+title: OpenAI Operator (computer-using agent)
+organization: OpenAI
+product:
+  - Operator
+category: consumer_ai
+event_type: preview
+significance: 2
+is_developer_tooling: false
+description: Browser-operating agent for Pro users.
+tags:
+  - agents
+  - computer-use
+source_type: none
+verification: knowledge

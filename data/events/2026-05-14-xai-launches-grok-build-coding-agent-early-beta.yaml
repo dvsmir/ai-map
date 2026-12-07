@@ -1,0 +1,21 @@
+date: 2026-05-14
+date_precision: day
+title: xAI launches Grok Build coding agent (early beta)
+organization: xAI
+product:
+  - Grok Build
+category: cli_agent
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: Terminal coding agent with plan mode, parallel subagents in git worktrees, MCP, hooks and skills. First for SuperGrok Heavy subscribers.
+tags:
+  - coding
+  - terminal
+  - agents
+source_url: https://www.bloomberg.com/news/articles/2026-05-14/musk-s-xai-unveils-first-coding-agent-in-bid-to-rival-anthropic
+source_type: press
+verification: verified
+notes: Opened to all SuperGrok and X Premium+ subscribers 2026-05-25; grok-build-0.1 model on the API 2026-05-29.
+tools:
+  - grok-build

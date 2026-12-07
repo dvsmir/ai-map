@@ -1,0 +1,18 @@
+date: 2025-12-02
+date_precision: day
+title: "Mistral 3: Mistral Large 3 and Ministral 3 (open weights)"
+organization: Mistral AI
+product:
+  - Mistral Large 3
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+open_weights: true
+description: 675B-parameter MoE flagship plus small models under Apache 2.0.
+tags:
+  - open-source
+  - europe
+source_url: https://docs.mistral.ai/getting-started/changelog
+source_type: primary
+verification: verified

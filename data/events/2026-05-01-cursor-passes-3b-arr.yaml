@@ -1,0 +1,18 @@
+date: 2026-05-01
+date_precision: month
+title: Cursor passes $3B ARR
+organization: Anysphere
+product:
+  - Cursor
+category: industry
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: Up from ~$100M ARR in Jan 2025.
+tags:
+  - adoption
+source_url: https://en.wikipedia.org/wiki/Cursor_(company)
+source_type: reference
+verification: verified
+tools:
+  - grok-build

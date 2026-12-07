@@ -1,0 +1,13 @@
+date: 2025-11-17
+date_precision: day
+title: Grok 4.1
+organization: xAI
+product:
+  - Grok 4.1
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Tops LMArena briefly.
+source_type: none
+verification: knowledge

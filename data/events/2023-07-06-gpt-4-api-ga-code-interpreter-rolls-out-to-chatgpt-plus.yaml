@@ -1,0 +1,16 @@
+date: 2023-07-06
+date_precision: day
+title: GPT-4 API GA; Code Interpreter rolls out to ChatGPT Plus
+organization: OpenAI
+product:
+  - Code Interpreter
+category: consumer_ai
+event_type: ga
+significance: 2
+is_developer_tooling: false
+description: Code Interpreter (later Advanced Data Analysis) lets ChatGPT run Python in a sandbox.
+tags:
+  - coding
+  - sandbox
+source_type: none
+verification: knowledge

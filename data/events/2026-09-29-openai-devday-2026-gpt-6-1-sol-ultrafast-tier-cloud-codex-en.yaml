@@ -1,0 +1,19 @@
+date: 2026-09-29
+date_precision: day
+title: "OpenAI DevDay 2026: GPT-6.1 Sol, Ultrafast tier, cloud Codex environments"
+organization: OpenAI
+product:
+  - GPT-6.1 Sol
+category: agent_platform
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: 20+ launches incl. cloud Codex environments and computer use in the Agents API.
+tags:
+  - agents
+  - coding
+source_url: https://www.axios.com/2026/09/29/openai-dev-day-2026-dots-space-sol
+source_type: press
+verification: verified
+tools:
+  - codex

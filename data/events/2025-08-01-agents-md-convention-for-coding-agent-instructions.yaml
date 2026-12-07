@@ -1,0 +1,16 @@
+date: 2025-08-01
+date_precision: month
+title: AGENTS.md convention for coding-agent instructions
+organization: OpenAI and others
+product:
+  - AGENTS.md
+category: protocol_standard
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: Shared README-for-agents format adopted by Codex, Cursor, Jules, Factory, Amp and others.
+tags:
+  - agents
+  - standards
+source_type: none
+verification: knowledge

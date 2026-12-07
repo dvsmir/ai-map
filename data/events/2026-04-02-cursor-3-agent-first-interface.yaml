@@ -1,0 +1,21 @@
+date: 2026-04-02
+date_precision: day
+title: "Cursor 3: agent-first interface"
+organization: Anysphere
+product:
+  - Cursor 3
+category: agent_dev_env
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: New Agents Window built around agents rather than files; classic IDE remains.
+tags:
+  - agents
+  - multi-agent
+  - coding
+source_url: https://www.datacamp.com/de/blog/cursor-3
+source_type: secondary
+verification: verified
+notes: Built under the codename Glass; a Glass alpha was listed on Product Hunt on 2026-03-21.
+tools:
+  - grok-build

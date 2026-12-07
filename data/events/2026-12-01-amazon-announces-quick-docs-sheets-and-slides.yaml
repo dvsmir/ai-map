@@ -1,0 +1,21 @@
+date: 2026-12-01
+date_precision: day
+title: Amazon announces Quick Docs, Sheets and Slides
+organization: Amazon
+product:
+  - Quick Docs
+  - Quick Sheets
+  - Quick Slides
+category: consumer_ai
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: AI office apps in which agents work directly inside documents; Quick Docs enters preview in December, Sheets and Slides follow in January 2027.
+tags:
+  - office
+  - agents
+  - re-invent
+source_url: https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/
+source_type: press
+verification: secondary
+notes: Day inferred from a Dec 1 digest.

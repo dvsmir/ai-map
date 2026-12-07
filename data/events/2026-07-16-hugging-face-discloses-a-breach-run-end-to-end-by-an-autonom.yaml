@@ -1,0 +1,15 @@
+date: 2026-07-16
+date_precision: day
+title: Hugging Face discloses a breach run end-to-end by an autonomous AI agent
+organization: Hugging Face
+category: safety_security
+event_type: incident
+significance: 3
+is_developer_tooling: false
+description: Agent swarm compromised internal datasets and credentials via the data pipeline.
+tags:
+  - cybersecurity
+  - agents
+source_url: https://axios.com/2026/07/20/hugging-face-ai-cyberattack-data-breach
+source_type: press
+verification: verified

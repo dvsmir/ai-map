@@ -1,0 +1,16 @@
+date: 2025-08-05
+date_precision: day
+title: Claude Opus 4.1
+organization: Anthropic
+product:
+  - Claude Opus 4.1
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Incremental coding upgrade.
+tags:
+  - coding
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

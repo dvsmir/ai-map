@@ -1,0 +1,13 @@
+date: 2025-02-17
+date_precision: day
+title: Grok 3
+organization: xAI
+product:
+  - Grok 3
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Trained on the Colossus cluster.
+source_type: none
+verification: knowledge

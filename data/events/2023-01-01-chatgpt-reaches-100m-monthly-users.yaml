@@ -1,0 +1,16 @@
+date: 2023-01-01
+date_precision: month
+title: ChatGPT reaches ~100M monthly users
+organization: OpenAI
+product:
+  - ChatGPT
+category: industry
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Fastest consumer app to 100M users at the time, about two months after launch.
+tags:
+  - adoption
+source_url: https://en.wikipedia.org/wiki/ChatGPT
+source_type: reference
+verification: partially_verified

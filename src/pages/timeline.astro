@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/timeline.css';
+import { url } from '../lib/data';
+---
+<Base title="Timeline" section="timeline" wide description="Timeline of AI model releases, coding tools, agent platforms, funding and policy since the ChatGPT launch.">
+  <div id="timeline" data-src={url('data/events.json')} data-tools={url('tools/')} style="display:grid;gap:18px">
+    <header class="page-head">
+      <div class="eyebrow" id="eyebrow">ChatGPT launch → today</div>
+      <h1>AI landscape timeline</h1>
+      <p class="lede">Model releases, coding tools, agent platforms, funding and policy, from the ChatGPT launch to today. Each column is one month. Drag across the overview to choose which months to show; hover an event for a summary, click it for the full record.</p>
+    </header>
+
+    <div class="controls" role="group" aria-label="Filters">
+      <div class="lanes" id="laneChips"></div>
+      <div class="seg" id="sigSeg" role="group" aria-label="Significance">
+        <button type="button" data-sig="1" aria-pressed="true">All</button>
+        <button type="button" data-sig="2" aria-pressed="false">Major+</button>
+        <button type="button" data-sig="3" aria-pressed="false">Landmarks</button>
+      </div>
+      <label class="check"><input type="checkbox" id="devOnly"> Developer tooling only</label>
+      <label class="check"><input type="checkbox" id="verOnly"> Source-checked only</label>
+      <input class="search" id="search" type="search" placeholder="Search: Claude, Codex, MCP, funding…" aria-label="Search events">
+    </div>
+
+    <section class="panel overview" aria-label="Overview and time range">
+      <div class="overview-head">
+        <span class="label">Events per month · drag to set the range</span>
+        <div class="presets" id="presets"></div>
+      </div>
+      <svg id="overview" role="img" aria-label="Monthly event counts, stacked by lane"></svg>
+    </section>
+
+    <section class="panel chart-panel" id="chartPanel" aria-label="Timeline">
+      <div class="chart-status">
+        <span id="status">Loading events…</span>
+        <span class="key">
+          <span><svg width="34" height="14" aria-hidden="true"><circle cx="4" cy="7" r="3" style="fill:var(--ink-3)"/><circle cx="15" cy="7" r="4" style="fill:var(--ink-3)"/><circle cx="28" cy="7" r="5" style="fill:var(--ink-3)"/></svg> notable · major · landmark</span>
+          <span><b style="font:500 11px var(--font-mono)">14</b> day of the month</span>
+          <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" style="fill:var(--surface);stroke:var(--s1);stroke-width:2"/></svg> open weights</span>
+        </span>
+      </div>
+      <div class="chart-scroll" id="chartScroll"><div class="mgrid" id="chart" aria-label="Events by month and lane"></div></div>
+      <div class="tip" id="tip" hidden></div>
+    </section>
+
+    <section class="panel detail" id="detail" aria-live="polite"></section>
+
+    <section class="log" aria-label="Event log">
+      <div class="log-head"><h2>Event log</h2><span class="label" id="logCount"></span></div>
+      <div id="log"></div>
+    </section>
+
+    <footer class="tl-foot" id="footer"></footer>
+  </div>
+</Base>
+
+<script>
+  import '../scripts/timeline.js';
+</script>

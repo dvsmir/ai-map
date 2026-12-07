@@ -1,0 +1,16 @@
+date: 2024-12-20
+date_precision: day
+title: OpenAI announces o3 (ARC-AGI breakthrough)
+organization: OpenAI
+product:
+  - o3
+category: frontier_model
+event_type: announcement
+significance: 3
+is_developer_tooling: false
+description: Reasoning model scoring far above prior systems on ARC-AGI and Codeforces.
+tags:
+  - reasoning
+source_url: https://en.wikipedia.org/wiki/OpenAI_o3
+source_type: reference
+verification: verified

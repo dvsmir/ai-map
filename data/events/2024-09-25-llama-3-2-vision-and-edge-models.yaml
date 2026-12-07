@@ -1,0 +1,16 @@
+date: 2024-09-25
+date_precision: day
+title: Llama 3.2 (vision and edge models)
+organization: Meta
+product:
+  - Llama 3.2
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: 1B/3B on-device and 11B/90B vision models.
+tags:
+  - open-source
+source_type: none
+verification: knowledge

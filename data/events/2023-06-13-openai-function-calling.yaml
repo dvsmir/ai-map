@@ -1,0 +1,18 @@
+date: 2023-06-13
+date_precision: day
+title: OpenAI function calling
+organization: OpenAI
+product:
+  - gpt-4-0613
+category: agent_platform
+event_type: launch
+significance: 3
+is_developer_tooling: true
+description: "Structured tool calling in the Chat Completions API: the primitive behind modern agents."
+tags:
+  - tool-use
+  - api
+  - agents
+source_url: https://openai.com/index/function-calling-and-other-api-updates
+source_type: primary
+verification: verified

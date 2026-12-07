@@ -1,0 +1,14 @@
+date: 2023-03-14
+date_precision: day
+title: Anthropic launches Claude
+organization: Anthropic
+product:
+  - Claude 1
+category: frontier_model
+event_type: launch
+significance: 2
+is_developer_tooling: false
+description: Claude and Claude Instant become available via API and partners.
+source_url: https://www.axios.com/2023/03/14/openai-gpt-4-release-chatgpt
+source_type: press
+verification: verified

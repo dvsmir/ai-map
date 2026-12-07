@@ -1,0 +1,14 @@
+date: 2025-02-27
+date_precision: day
+title: GPT-4.5
+organization: OpenAI
+product:
+  - GPT-4.5
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Largest pre-trained GPT; later deprecated as too costly.
+source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
+source_type: reference
+verification: verified

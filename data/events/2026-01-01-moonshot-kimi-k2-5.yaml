@@ -1,0 +1,19 @@
+date: 2026-01-01
+date_precision: month
+title: Moonshot Kimi K2.5
+organization: Moonshot AI
+product:
+  - Kimi K2.5
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+open_weights: true
+description: 1T MoE; later revealed as the base of Cursor's Composer 2.
+tags:
+  - coding
+  - open-source
+  - china
+source_url: https://en.wikipedia.org/wiki/Kimi_(chatbot)
+source_type: reference
+verification: verified

@@ -1,0 +1,19 @@
+date: 2025-01-20
+date_precision: day
+title: DeepSeek-R1 open reasoning model (MIT license)
+organization: DeepSeek
+product:
+  - DeepSeek-R1
+category: open_weights_model
+event_type: release
+significance: 3
+is_developer_tooling: false
+open_weights: true
+description: o1-level reasoning in an open model; triggers the 'DeepSeek moment'.
+tags:
+  - reasoning
+  - open-source
+  - china
+source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
+source_type: reference
+verification: verified

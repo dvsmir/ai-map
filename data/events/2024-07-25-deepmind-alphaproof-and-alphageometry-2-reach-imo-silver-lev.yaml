@@ -1,0 +1,14 @@
+date: 2024-07-25
+date_precision: day
+title: DeepMind AlphaProof and AlphaGeometry 2 reach IMO silver level
+organization: Google DeepMind
+category: research_benchmark
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: AI solves 4 of 6 IMO problems.
+tags:
+  - math
+  - reasoning
+source_type: none
+verification: knowledge

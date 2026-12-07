@@ -1,0 +1,18 @@
+date: 2026-02-12
+date_precision: day
+title: GPT-5.3-Codex-Spark on Cerebras hardware
+organization: OpenAI
+product:
+  - GPT-5.3-Codex-Spark
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Ultra-fast small coding model; first OpenAI model served on Cerebras.
+tags:
+  - coding
+  - inference
+source_type: none
+verification: knowledge
+tools:
+  - codex

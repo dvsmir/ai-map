@@ -1,0 +1,17 @@
+date: 2026-11-01
+date_precision: month
+title: Alibaba Qwen4-Max (preview)
+organization: Alibaba
+product:
+  - Qwen4-Max
+category: frontier_model
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: Next-generation Qwen flagship.
+tags:
+  - china
+source_url: https://www.nocode.mba/ai-release-tracker/2026/11
+source_type: secondary
+verification: secondary
+notes: Trackers disagree on day (Nov 11 preview vs Nov 16).

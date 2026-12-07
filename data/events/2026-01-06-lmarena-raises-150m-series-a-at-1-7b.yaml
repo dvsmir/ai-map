@@ -1,0 +1,14 @@
+date: 2026-01-06
+date_precision: day
+title: LMArena raises $150M Series A at ~$1.7B
+organization: LMArena
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Model-evaluation leaderboard becomes a unicorn.
+tags:
+  - benchmark
+source_url: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
+source_type: reference
+verification: verified

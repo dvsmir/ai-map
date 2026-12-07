@@ -1,0 +1,14 @@
+date: 2026-08-12
+date_precision: day
+title: Grok 4.6
+organization: SpaceXAI
+product:
+  - Grok 4.6
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Incremental Grok update.
+source_url: https://felloai.com/all-we-know-so-far-about-grok-5/
+source_type: secondary
+verification: secondary

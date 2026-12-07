@@ -1,0 +1,14 @@
+date: 2025-03-19
+date_precision: day
+title: "METR: AI task-completion horizon doubling about every 7 months"
+organization: METR
+category: research_benchmark
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Influential measurement of how long a task (in human time) agents can complete.
+tags:
+  - benchmark
+  - agents
+source_type: none
+verification: knowledge

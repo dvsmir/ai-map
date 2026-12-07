@@ -1,0 +1,18 @@
+date: 2025-04-16
+date_precision: day
+title: OpenAI o3 and o4-mini
+organization: OpenAI
+product:
+  - o3
+  - o4-mini
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: false
+description: Reasoning models with full tool use (search, Python, images).
+tags:
+  - reasoning
+  - tool-use
+source_url: https://en.wikipedia.org/wiki/OpenAI_o3
+source_type: reference
+verification: verified

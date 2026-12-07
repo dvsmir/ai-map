@@ -1,0 +1,16 @@
+date: 2026-10-09
+date_precision: day
+title: Microsoft-Decision-1 in Foundry (public preview)
+organization: Microsoft
+product:
+  - Microsoft-Decision-1
+category: decision_model
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: Decision-scoring model post-trained from Qwen3.5-9B at Jev's price. Microsoft plans to rebase later versions on OpenAI and MAI models.
+tags:
+  - decision-model
+source_url: https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-microsoft-decision-1-in-microsoft-foundry-for-decision-and-classific/4562742
+source_type: secondary
+verification: verified

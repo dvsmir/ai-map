@@ -1,0 +1,14 @@
+date: 2023-11-03
+date_precision: day
+title: xAI unveils Grok
+organization: xAI
+product:
+  - Grok
+category: frontier_model
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: First Grok model, integrated into X.
+source_url: https://en.wikipedia.org/wiki/Grok_(chatbot)
+source_type: reference
+verification: verified

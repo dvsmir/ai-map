@@ -1,0 +1,18 @@
+date: 2026-10-01
+date_precision: day
+title: GitHub Copilot CLI and app add computer use (preview)
+organization: GitHub
+product:
+  - Copilot CLI
+category: cli_agent
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: Agent can operate GUIs, not just files and shells.
+tags:
+  - computer-use
+source_url: https://tech-insider.org/github-copilot-cli-computer-use-preview-2026/
+source_type: secondary
+verification: secondary
+tools:
+  - github-copilot

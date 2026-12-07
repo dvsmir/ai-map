@@ -1,0 +1,67 @@
+# AI map
+
+A working map of the AI landscape, published at **dsmirnov.dev/ai-map**:
+
+- **Timeline**: 460+ dated events since the ChatGPT launch (models, coding tools, platforms, funding,
+  policy), with a brushable overview, lanes, filters, search and an event log.
+- **Tracked tools**: an overview of the AI coding tools I follow and a page per tool with screenshots,
+  key features, pricing, sourced numbers and the tool's events from the timeline.
+- **Data**: JSON and CSV downloads generated from the source files.
+
+## How it works
+
+Everything is plain files in git; the site is static (Astro) and served by an assets-only Cloudflare Worker.
+
+```
+data/
+  events/<id>.yaml       one file per event; id = date + slug, never changes once published
+  tools/<id>.yaml        one file per tracked tool: profile, pricing, numbers (with sources), what to monitor
+  taxonomy.yaml          categories, lanes, event types, verification levels
+  screenshots.json       written by `npm run screenshots`
+public/screenshots/      captured images, one folder per tool
+scripts/
+  capture-screenshots.mjs  captures each tool's `screenshots:` pages with the local Chrome
+  migrate-from-json.mjs    one-off import from the original single-file JSON
+src/                     Astro pages, layout, styles and the timeline script (d3)
+```
+
+The build validates every file against the schema in `src/content.config.ts` (enums come from
+`taxonomy.yaml`, tool links must exist, verified events need a source). `npm test` adds cross-file
+checks (duplicates, screenshot files, every tool linked from the timeline).
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Local dev server at http://localhost:4321/ai-map/ |
+| `npm run build` | Build to `dist/` (also validates the data) |
+| `npm test` | Data and build-output tests |
+| `npm run screenshots [-- --tool <id>]` | Re-capture tool screenshots (needs Google Chrome installed) |
+| `npm run deploy:dry-run` | Build and check the Cloudflare deploy without uploading |
+
+## Adding things
+
+- **An event**: add `data/events/YYYY-MM-DD-short-slug.yaml` (copy a neighbour). Set `tools: [<id>]`
+  if it is about a tracked tool. Use `verification: candidate` until it is checked.
+- **A tool**: add `data/tools/<id>.yaml` (copy `claude-code.yaml`), list 1-3 public pages under
+  `screenshots:`, run `npm run screenshots -- --tool <id>`, and tag its events with `tools: [<id>]`.
+  Every number needs `source` and `as_of`.
+
+## Hosting
+
+`wrangler.jsonc` has two environments:
+
+- `path` (default): route `dsmirnov.dev/ai-map*` with `assets.base_path: /ai-map`. Routes run before
+  the main site's custom domain, so the dsmirnov.dev Worker is not touched.
+- `subdomain`: custom domain `ai.dsmirnov.dev`, built with `MOUNT=subdomain`.
+
+Deploys run from `.github/workflows/deploy.yml` on push to `main` once the repo variable
+`DEPLOY_ENABLED` is `true` and `CLOUDFLARE_API_TOKEN` / `CLOUDFLARE_ACCOUNT_ID` secrets exist.
+The repo variable `MOUNT` (`path` or `subdomain`) picks the environment. Routes live in code, so
+edit them here rather than in the Cloudflare dashboard (a deploy overwrites dashboard routes).
+
+## Status
+
+Not deployed yet. Before going public: about 145 events have no source and 146 are unchecked
+(`verification: knowledge`); see the plan in the Ideas repo (`experiments/ai-world-map/PLAN.md`).
+Next phases: source backfill, weekly collection pull requests, metrics snapshots.

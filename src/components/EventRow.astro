@@ -1,0 +1,19 @@
+---
+import type { Event } from '../lib/data';
+import { url } from '../lib/data';
+import { fmtDate } from '../lib/format';
+import { laneOf, verName } from '../lib/taxonomy';
+
+interface Props { e: Event; showDescription?: boolean }
+const { e, showDescription = true } = Astro.props;
+const lane = laneOf(e.category);
+---
+<a class="evrow" href={url(`timeline/#${e.id}`)} style={`--c: var(--${lane.color})`}>
+  <span class="rd">{fmtDate(e.date, e.date_precision)}</span>
+  <span class="dot"></span>
+  <span>
+    <div class="rt">{e.title}</div>
+    {showDescription && e.description && <div class="rx">{e.description}</div>}
+  </span>
+  <span class:list={['ver', e.verification]}>{verName(e.verification)}</span>
+</a>

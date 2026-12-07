@@ -1,0 +1,14 @@
+date: 2024-01-30
+date_precision: day
+title: Codeium raises $65M Series B
+organization: Codeium
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Kleiner Perkins-led round for the free Copilot alternative (later Windsurf).
+source_url: https://latent.space/wiki/codeium-1507deb3/
+source_type: secondary
+verification: verified
+tools:
+  - devin-desktop

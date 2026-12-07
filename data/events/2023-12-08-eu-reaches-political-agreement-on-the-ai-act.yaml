@@ -1,0 +1,14 @@
+date: 2023-12-08
+date_precision: day
+title: EU reaches political agreement on the AI Act
+organization: European Union
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: Risk-based framework including rules for general-purpose AI.
+tags:
+  - regulation
+  - europe
+source_type: none
+verification: knowledge

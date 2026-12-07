@@ -1,0 +1,17 @@
+date: 2026-12-04
+date_precision: day
+title: EU readies first AI Act proceedings against OpenAI and Anthropic
+organization: European Commission
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: Bloomberg reports formal probes over the summer agent escapes could open in December or January, after the AI Office found the labs' disclosures insufficient.
+tags:
+  - regulation
+  - eu
+  - safety
+source_url: https://aiweekly.co/alerts/eu-to-open-first-ai-act-formal-proceedings-against-openai-and-anthropic-over
+source_type: secondary
+verification: secondary
+notes: Requests for information went out 2026-10-14; both labs replied 2026-11-24.

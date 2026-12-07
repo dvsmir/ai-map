@@ -1,0 +1,17 @@
+date: 2026-12-02
+date_precision: day
+title: OpenAI brings dots to ChatGPT Plus worldwide
+organization: OpenAI
+product:
+  - dots
+category: always_on_agent
+event_type: update
+significance: 1
+is_developer_tooling: false
+description: Always-on agents reach the $20 Plus plan and Europe (EEA, UK, Switzerland); Wallet lets US dots buy things. Plus dots run mainly on GPT-6.2 Sol.
+tags:
+  - agents
+  - computer-use
+source_url: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
+source_type: primary
+verification: verified

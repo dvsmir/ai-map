@@ -1,0 +1,20 @@
+date: 2026-07-09
+date_precision: day
+title: ChatGPT Work; Codex merges into the new ChatGPT desktop app; Atlas discontinued
+organization: OpenAI
+product:
+  - ChatGPT Work
+  - Codex
+category: agent_dev_env
+event_type: launch
+significance: 3
+is_developer_tooling: true
+description: Codex-powered agent for knowledge work (Cowork rival); OpenAI's 'super app'.
+tags:
+  - agents
+  - desktop
+source_url: https://openai.com/index/chatgpt-for-your-most-ambitious-work
+source_type: primary
+verification: verified
+tools:
+  - codex

@@ -1,0 +1,17 @@
+date: 2026-12-01
+date_precision: day
+title: Claude Managed Agents for Amazon Bedrock (preview)
+organization: Anthropic / AWS
+product:
+  - Claude Managed Agents
+category: agent_platform
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: Anthropic's agent harness run by AWS in 14 regions; tools and code execute in the customer's own AWS account. No extra agent fee during preview.
+tags:
+  - agents
+  - enterprise
+source_url: https://claude.com/blog/claude-managed-agents-for-amazon-bedrock
+source_type: secondary
+verification: verified

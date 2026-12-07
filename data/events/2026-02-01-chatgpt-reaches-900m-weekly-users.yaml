@@ -1,0 +1,16 @@
+date: 2026-02-01
+date_precision: month
+title: ChatGPT reaches 900M weekly users
+organization: OpenAI
+product:
+  - ChatGPT
+category: industry
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: Up from 100M monthly users in early 2023.
+tags:
+  - adoption
+source_url: https://en.wikipedia.org/wiki/ChatGPT
+source_type: reference
+verification: verified

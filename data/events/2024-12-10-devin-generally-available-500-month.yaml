@@ -1,0 +1,16 @@
+date: 2024-12-10
+date_precision: day
+title: Devin generally available ($500/month)
+organization: Cognition
+product:
+  - Devin
+category: cloud_coding_agent
+event_type: ga
+significance: 2
+is_developer_tooling: true
+description: Team plan with Slack, IDE and API access.
+tags:
+  - agents
+  - coding
+source_type: none
+verification: knowledge

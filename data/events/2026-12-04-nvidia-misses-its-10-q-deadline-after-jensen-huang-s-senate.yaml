@@ -1,0 +1,16 @@
+date: 2026-12-04
+date_precision: day
+title: Nvidia misses its 10-Q deadline after Jensen Huang's Senate testimony
+organization: Nvidia
+category: industry
+event_type: incident
+significance: 1
+is_developer_tooling: false
+description: Cites internal-control weaknesses and the probe into Huang's ties to Alice Huang and chip diversion to China. Shares fell about 8%.
+tags:
+  - chips
+  - governance
+source_url: https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/
+source_type: secondary
+verification: verified
+notes: Huang testified before the Senate Banking Committee on 2026-12-03.

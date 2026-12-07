@@ -1,0 +1,16 @@
+date: 2024-08-13
+date_precision: day
+title: OpenAI releases SWE-bench Verified
+organization: OpenAI
+product:
+  - SWE-bench Verified
+category: research_benchmark
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Human-validated 500-task subset; the headline coding benchmark for 2024-2025.
+tags:
+  - benchmark
+  - coding
+source_type: none
+verification: knowledge

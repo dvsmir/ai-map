@@ -1,0 +1,16 @@
+date: 2024-10-01
+date_precision: day
+title: "OpenAI DevDay 2024: Realtime API, prompt caching, distillation"
+organization: OpenAI
+product:
+  - Realtime API
+category: agent_platform
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Developer platform updates focused on cost and voice.
+tags:
+  - api
+  - voice
+source_type: none
+verification: knowledge

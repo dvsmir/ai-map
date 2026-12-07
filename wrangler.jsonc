@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Assets-only Worker: no server code. Two ways to mount it, chosen at deploy time with --env.
+  "name": "ai-map",
+  "compatibility_date": "2026-12-07",
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" },
+
+  "env": {
+    // dsmirnov.dev/ai-map: a route on the main site's zone. Routes run before the main site's
+    // custom domain, so the dsmirnov.dev Worker is untouched. Build with MOUNT=path (the default).
+    "path": {
+      "name": "ai-map",
+      "assets": { "directory": "./dist", "base_path": "/ai-map", "not_found_handling": "404-page" },
+      "routes": [
+        { "pattern": "dsmirnov.dev/ai-map*", "zone_name": "dsmirnov.dev" },
+        { "pattern": "www.dsmirnov.dev/ai-map*", "zone_name": "dsmirnov.dev" }
+      ]
+    },
+    // ai.dsmirnov.dev: its own hostname. Build with MOUNT=subdomain.
+    "subdomain": {
+      "name": "ai-map",
+      "assets": { "directory": "./dist", "not_found_handling": "404-page" },
+      "routes": [{ "pattern": "ai.dsmirnov.dev", "custom_domain": true }]
+    }
+  },
+
+  "observability": { "enabled": true }
+}

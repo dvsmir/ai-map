@@ -1,0 +1,14 @@
+date: 2026-06-12
+date_precision: day
+title: SpaceX IPO
+organization: SpaceX
+category: industry
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Record IPO (~$75B raised); makes SpaceX/xAI the listed proxy for Grok.
+tags:
+  - ipo
+source_url: https://www.darkroomagency.com/observatory/how-cursor-grew-from-100m-arr-to-60b
+source_type: secondary
+verification: secondary

@@ -1,0 +1,16 @@
+date: 2026-10-22
+date_precision: day
+title: OpenAI Decisions API generally available
+organization: OpenAI
+product:
+  - Decisions API
+category: decision_model
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Decisions API leaves beta.
+tags:
+  - decision-model
+source_url: https://emergent.sh/news/openai-decision-model-launches-compete-jev
+source_type: secondary
+verification: secondary

@@ -1,0 +1,20 @@
+date: 2025-12-03
+date_precision: day
+title: Anthropic acquires Bun; Claude Code hits $1B run-rate
+organization: Anthropic
+product:
+  - Bun
+  - Claude Code
+category: m_and_a
+event_type: acquisition
+significance: 2
+is_developer_tooling: true
+description: JavaScript runtime joins Anthropic six months after Claude Code GA.
+tags:
+  - coding
+  - runtime
+source_url: https://presenc.ai/research/claude-code-usage-statistics-2026
+source_type: secondary
+verification: verified
+tools:
+  - claude-code

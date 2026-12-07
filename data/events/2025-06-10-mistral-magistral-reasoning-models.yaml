@@ -1,0 +1,16 @@
+date: 2025-06-10
+date_precision: day
+title: Mistral Magistral reasoning models
+organization: Mistral AI
+product:
+  - Magistral
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Mistral's first reasoning models (Small is open).
+tags:
+  - reasoning
+  - europe
+source_type: none
+verification: knowledge

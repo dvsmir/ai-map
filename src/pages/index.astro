@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import EventRow from '../components/EventRow.astro';
+import '../styles/tools.css';
+import { getEvents, getTools, url, lastUpdated, screenshotsFor } from '../lib/data';
+import { fmtDate, statusLabel } from '../lib/format';
+import { catName } from '../lib/taxonomy';
+
+const [events, tools] = await Promise.all([getEvents(), getTools()]);
+const recent = events.filter(e => e.date_precision === 'day').slice(-10).reverse();
+const updated = lastUpdated(events);
+const landmarks = events.filter(e => e.significance === 3).length;
+const latestFor = (id: string) => events.filter(e => e.tools.includes(id)).at(-1);
+---
+<Base title="AI map" section="home">
+  <header class="page-head">
+    <div class="eyebrow">Updated {fmtDate(updated)}</div>
+    <h1>AI map</h1>
+    <p class="lede">A working map of the AI landscape: a timeline of model releases, coding tools, platforms, money and policy since ChatGPT, and profiles of the AI coding tools I follow.</p>
+  </header>
+
+  <section class="stats" aria-label="Key figures">
+    <div class="panel stat"><span class="label">Events</span><b>{events.length}</b><span class="muted">since {fmtDate(events[0].date, 'year')}</span></div>
+    <div class="panel stat"><span class="label">Landmarks</span><b>{landmarks}</b><span class="muted">turning points</span></div>
+    <div class="panel stat"><span class="label">Tracked tools</span><b>{tools.length}</b><span class="muted">coding agents and IDEs</span></div>
+    <div class="panel stat"><span class="label">Latest event</span><b style="font-size:1.35rem">{fmtDate(updated)}</b><span class="muted"><a href={url('timeline/')}>open the timeline →</a></span></div>
+  </section>
+
+  <section style="display:grid;gap:8px">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap">
+      <h2 class="sec">Latest events</h2><a href={url('timeline/')}>Full timeline →</a>
+    </div>
+    <div class="evlist">{recent.map(e => <EventRow e={e} />)}</div>
+  </section>
+
+  <section style="display:grid;gap:10px">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap">
+      <h2 class="sec">Tracked tools</h2><a href={url('tools/')}>Overview →</a>
+    </div>
+    <div class="tool-grid">
+      {tools.map(t => {
+        const shot = screenshotsFor(t.id)[0];
+        const last = latestFor(t.id);
+        return (
+          <a class="panel tool-card" href={url(`tools/${t.id}/`)}>
+            <div class="thumb">{shot ? <img src={url(shot.file)} alt={`${t.data.name}: ${shot.caption}`} loading="lazy" width={shot.width} height={shot.height} /> : <span class="ph">{t.data.name}</span>}</div>
+            <div class="body">
+              <h3>{t.data.name} {t.data.status !== 'active' && <span class:list={['status', t.data.status]}>{statusLabel[t.data.status]}</span>}</h3>
+              <div class="org">{t.data.org} · {catName(t.data.category)}</div>
+              {last && <div class="last">Latest: <b>{last.title}</b> · {fmtDate(last.date, last.date_precision)}</div>}
+            </div>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+</Base>

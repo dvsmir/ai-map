@@ -1,0 +1,16 @@
+date: 2023-10-01
+date_precision: month
+title: "Vercel v0 opens: prompt-to-UI generation"
+organization: Vercel
+product:
+  - v0
+category: app_builder
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: Generates React/Tailwind UI from prompts; an early prompt-to-app product.
+tags:
+  - frontend
+  - vibe-coding-precursor
+source_type: none
+verification: knowledge

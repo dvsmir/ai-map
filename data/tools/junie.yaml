@@ -1,0 +1,40 @@
+name: Junie
+org: JetBrains
+category: ide_assistant
+status: active
+status_note: >-
+  Junie now runs in JetBrains Air and as the Junie CLI; the old Junie IDE plugin stopped working on
+  3 December 2026 (2026.2 builds).
+summary: >-
+  JetBrains' coding agent. It plans, edits code and uses IDE tools and inspections to check its
+  work, and runs in Air inside JetBrains IDEs, in a terminal CLI and in GitHub or GitLab CI.
+links:
+  site: https://junie.jetbrains.com/
+  docs: https://junie.jetbrains.com/docs/
+  pricing: https://www.jetbrains.com/store/ai/
+surfaces: [IDE, terminal, web, CI, mobile]
+features:
+  - Coding agent in JetBrains Air, inside JetBrains IDEs
+  - Plan Mode and Eco mode split planning and building across models
+  - Uses IDE tools and runs inspections to catch errors
+  - Parallel sessions, each in its own git worktree
+  - Line-level comments that the agent acts on
+  - CLI for any terminal; GitHub Action and GitLab CI/CD integrations
+  - Junie Local runs a model on your own hardware
+  - Guidelines, skills and plans kept in .junie/ across surfaces
+pricing:
+  - { plan: Junie Lite, price: $0, note: free model on every JetBrains account (offer until 31 Dec 2026) }
+  - { plan: Other models, price: BYOK or AI credits, note: provider rates without markup, or credits from AI Pro / AI Ultimate }
+pricing_source: https://junie.jetbrains.com/
+numbers:
+  - { label: Cost per task vs. baseline, value: up to 35% lower, source: "https://junie.jetbrains.com/", as_of: 2026-12-07 }
+  - { label: JetBrains active users, value: 12.5M+, source: "https://junie.jetbrains.com/", as_of: 2026-12-07 }
+aliases: [Junie, JetBrains Air]
+monitor:
+  tier: core
+  sources:
+    - { type: changelog_page, url: "https://junie.jetbrains.com/" }
+screenshots:
+  - { url: "https://junie.jetbrains.com/", caption: Product page }
+  - { url: "https://www.jetbrains.com/air/", caption: JetBrains Air }
+reviewed: 2026-12-07

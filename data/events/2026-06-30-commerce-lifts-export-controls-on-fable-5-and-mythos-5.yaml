@@ -1,0 +1,14 @@
+date: 2026-06-30
+date_precision: day
+title: Commerce lifts export controls on Fable 5 and Mythos 5
+organization: US Government
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: Anthropic restores access from July 1.
+tags:
+  - export-controls
+source_url: https://thenewstack.io/anthropic-fable-ban-lifted
+source_type: press
+verification: verified

@@ -1,0 +1,16 @@
+date: 2025-10-15
+date_precision: day
+title: Claude Haiku 4.5
+organization: Anthropic
+product:
+  - Claude Haiku 4.5
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Sonnet-4-level coding at small-model cost.
+tags:
+  - coding
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

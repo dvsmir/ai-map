@@ -1,0 +1,16 @@
+date: 2023-01-01
+date_precision: year
+title: "CodeRabbit founded: AI pull-request reviews"
+organization: CodeRabbit
+product:
+  - CodeRabbit
+category: code_review
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: Started in early 2023 by Harjot Gill; one of the first dedicated AI code-review products.
+tags:
+  - code-review
+source_url: https://techcrunch.com/2025/09/16/coderabbit-raises-60m-valuing-the-2-year-old-ai-code-review-startup-at-550m/
+source_type: press
+verification: partially_verified

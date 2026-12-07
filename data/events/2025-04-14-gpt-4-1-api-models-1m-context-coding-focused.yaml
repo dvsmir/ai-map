@@ -1,0 +1,15 @@
+date: 2025-04-14
+date_precision: day
+title: GPT-4.1 API models (1M context, coding-focused)
+organization: OpenAI
+product:
+  - GPT-4.1
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Developer-oriented models tuned for instruction following and code.
+tags:
+  - coding
+source_type: none
+verification: knowledge

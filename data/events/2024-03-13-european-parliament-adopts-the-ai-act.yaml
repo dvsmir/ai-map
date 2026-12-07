@@ -1,0 +1,14 @@
+date: 2024-03-13
+date_precision: day
+title: European Parliament adopts the AI Act
+organization: European Union
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: Final parliamentary vote on the EU AI Act.
+tags:
+  - regulation
+  - europe
+source_type: none
+verification: knowledge

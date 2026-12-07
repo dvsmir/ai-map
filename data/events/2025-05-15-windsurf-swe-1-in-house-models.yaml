@@ -1,0 +1,18 @@
+date: 2025-05-15
+date_precision: day
+title: Windsurf SWE-1 in-house models
+organization: Windsurf
+product:
+  - SWE-1
+category: ai_ide
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: First frontier-ish models from an IDE company.
+tags:
+  - coding
+  - in-house-model
+source_type: none
+verification: knowledge
+tools:
+  - devin-desktop

@@ -1,0 +1,16 @@
+date: 2026-09-22
+date_precision: day
+title: Claude Opus 5.5
+organization: Anthropic
+product:
+  - Claude Opus 5.5
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Long-running agentic coding and knowledge work.
+tags:
+  - coding
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

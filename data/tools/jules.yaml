@@ -1,0 +1,42 @@
+name: Jules
+org: Google
+category: cloud_coding_agent
+status: sunsetting
+status_note: >-
+  Being wound down in favour of Google Antigravity: read-only after 11 Nov 2026, shutting down
+  31 Dec 2026 (per its changelog, 29 Oct 2026).
+summary: >-
+  Google's asynchronous coding agent. It clones a connected GitHub repository into a cloud VM,
+  proposes a plan for approval, then makes the change and opens a pull request.
+links:
+  site: https://jules.google
+  docs: https://jules.google/docs
+  pricing: https://jules.google/docs/usage-limits
+  changelog: https://jules.google/docs/changelog
+surfaces: [web, terminal, GitHub, API]
+features:
+  - Async tasks in a cloud VM that installs the repository's dependencies
+  - Plan first, then code after the user approves it
+  - Opens pull requests; CI Fixer retries failed GitHub Actions checks
+  - Tasks assigned from GitHub issues with a "jules" label
+  - Scheduled tasks for recurring maintenance
+  - Suggested tasks from TODOs and performance issues
+  - MCP connections (Linear, Supabase, Neon and others); reads AGENTS.md
+pricing:
+  - { plan: Free, price: $0, note: 15 tasks/day, 3 concurrent }
+  - { plan: Google AI Pro, price: included, note: 100 tasks/day, 15 concurrent }
+  - { plan: Google AI Ultra, price: included, note: 300 tasks/day, 60 concurrent }
+pricing_source: https://jules.google/docs/usage-limits
+numbers:
+  - { label: Daily tasks (free / Pro / Ultra), value: 15 / 100 / 300, source: "https://jules.google/docs/usage-limits", as_of: 2026-12-07 }
+  - { label: Concurrent tasks (free / Pro / Ultra), value: 3 / 15 / 60, source: "https://jules.google/docs/usage-limits", as_of: 2026-12-07 }
+  - { label: Shutdown date, value: 31 Dec 2026, source: "https://jules.google/docs/changelog", as_of: 2026-12-07 }
+aliases: [Jules]
+monitor:
+  tier: watch
+  sources:
+    - { type: changelog_page, url: "https://jules.google/docs/changelog" }
+screenshots:
+  - { url: "https://jules.google", caption: Homepage }
+  - { url: "https://jules.google/docs", caption: Docs }
+reviewed: 2026-12-07

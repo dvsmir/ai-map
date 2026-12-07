@@ -1,0 +1,18 @@
+date: 2025-07-28
+date_precision: day
+title: Zhipu GLM-4.5
+organization: Zhipu AI (Z.ai)
+product:
+  - GLM-4.5
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+open_weights: true
+description: Open agentic model with a cheap coding plan.
+tags:
+  - coding
+  - open-source
+  - china
+source_type: none
+verification: knowledge

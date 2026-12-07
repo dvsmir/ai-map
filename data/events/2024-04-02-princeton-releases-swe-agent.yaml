@@ -1,0 +1,16 @@
+date: 2024-04-02
+date_precision: day
+title: Princeton releases SWE-agent
+organization: Princeton NLP
+product:
+  - SWE-agent
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Open agent and 'agent-computer interface' research for SWE-bench.
+tags:
+  - agents
+  - open-source
+source_type: none
+verification: knowledge

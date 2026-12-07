@@ -1,0 +1,18 @@
+date: 2024-04-29
+date_precision: day
+title: GitHub Copilot Workspace technical preview
+organization: GitHub
+product:
+  - Copilot Workspace
+category: cloud_coding_agent
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: Issue-to-plan-to-PR environment; precursor of the Copilot coding agent.
+tags:
+  - agents
+  - coding
+source_type: none
+verification: knowledge
+tools:
+  - github-copilot

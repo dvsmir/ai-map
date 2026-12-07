@@ -1,0 +1,16 @@
+date: 2026-10-01
+date_precision: month
+title: Open-source Jev reproductions multiply (OpenJev and others)
+organization: Open-source community
+category: decision_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+open_weights: true
+description: Hundreds of open decision models appear within weeks of Jev (OpenJev, Verdict, Laya and more), mostly Qwen-based with a single-pass logit readout.
+tags:
+  - decision-model
+  - open-source
+source_url: https://arxiv.org/pdf/2610.33775
+source_type: secondary
+verification: secondary

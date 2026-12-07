@@ -1,0 +1,19 @@
+date: 2025-01-01
+date_precision: month
+title: JetBrains Junie coding agent enters early access
+organization: JetBrains
+product:
+  - Junie
+category: ide_assistant
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: JetBrains' own autonomous agent inside IntelliJ-platform IDEs.
+tags:
+  - agents
+  - coding
+  - jetbrains
+source_type: none
+verification: knowledge
+tools:
+  - junie

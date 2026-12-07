@@ -1,0 +1,18 @@
+date: 2024-02-27
+date_precision: day
+title: GitHub Copilot Enterprise generally available
+organization: GitHub
+product:
+  - Copilot Enterprise
+category: ide_assistant
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Org-codebase-aware Copilot for enterprises.
+tags:
+  - coding
+  - enterprise
+source_type: none
+verification: knowledge
+tools:
+  - github-copilot

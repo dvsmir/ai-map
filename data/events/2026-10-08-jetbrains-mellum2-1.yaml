@@ -1,0 +1,19 @@
+date: 2026-10-08
+date_precision: day
+title: JetBrains Mellum2.1
+organization: JetBrains
+product:
+  - Mellum2.1
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+open_weights: true
+description: RL-improved completion model (Apache 2.0).
+tags:
+  - coding
+  - open-source
+  - jetbrains
+source_url: https://hokai.io/hub/companies/jetbrains
+source_type: secondary
+verification: secondary

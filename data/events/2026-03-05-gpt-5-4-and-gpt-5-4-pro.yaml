@@ -1,0 +1,18 @@
+date: 2026-03-05
+date_precision: day
+title: GPT-5.4 and GPT-5.4 Pro
+organization: OpenAI
+product:
+  - GPT-5.4
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: Merges GPT-5.3-Codex coding with native computer use; tops GDPval and OSWorld-Verified.
+tags:
+  - coding
+  - computer-use
+source_url: https://openai.com/ja-JP/index/introducing-gpt-5-4/
+source_type: primary
+verification: verified
+notes: Release date per third-party OpenAI changelog tracker; announcement page confirmed.

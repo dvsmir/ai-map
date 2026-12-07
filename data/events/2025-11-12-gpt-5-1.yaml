@@ -1,0 +1,13 @@
+date: 2025-11-12
+date_precision: day
+title: GPT-5.1
+organization: OpenAI
+product:
+  - GPT-5.1
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Warmer, adaptive-reasoning update.
+source_type: none
+verification: knowledge

@@ -1,0 +1,19 @@
+date: 2026-09-15
+date_precision: day
+title: TypeSafe AI launches Jev, the first 'System One' decision model
+organization: TypeSafe AI
+product:
+  - Jev
+category: decision_model
+event_type: launch
+significance: 3
+is_developer_tooling: true
+description: API model that returns typed answers (choice, score, yes/no) with probabilities instead of text. Pitched as 20-200x faster and 40-400x cheaper than LLMs. $40M seed led by DCVC.
+tags:
+  - decision-model
+  - system-one
+  - agents
+source_url: https://thenewstack.io/typesafe-jev-system-one/
+source_type: press
+verification: verified
+notes: "Record day-one adoption on Vercel AI Gateway; on OpenRouter as typesafe/jev-1.13. Simon Willison (2026-09-21) prefers the name 'decision models'. Funding: https://letsdatascience.com/news/typesafe-ai-launches-jev-decision-model-889a38c0"

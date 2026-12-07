@@ -1,0 +1,14 @@
+date: 2023-10-30
+date_precision: day
+title: US Executive Order 14110 on safe, secure and trustworthy AI
+organization: US Government
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: Reporting requirements for large training runs; later revoked in January 2025.
+tags:
+  - regulation
+source_url: https://en.wikipedia.org/wiki/2023_in_artificial_intelligence
+source_type: reference
+verification: verified

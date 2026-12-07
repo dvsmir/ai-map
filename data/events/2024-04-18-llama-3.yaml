@@ -1,0 +1,17 @@
+date: 2024-04-18
+date_precision: day
+title: Llama 3
+organization: Meta
+product:
+  - Llama 3
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+open_weights: true
+description: 8B and 70B models; big quality jump.
+tags:
+  - open-source
+source_url: https://en.wikipedia.org/wiki/Llama_(language_model)
+source_type: reference
+verification: verified

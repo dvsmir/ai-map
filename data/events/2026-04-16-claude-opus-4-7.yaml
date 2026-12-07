@@ -1,0 +1,16 @@
+date: 2026-04-16
+date_precision: day
+title: Claude Opus 4.7
+organization: Anthropic
+product:
+  - Claude Opus 4.7
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: xhigh effort, task budgets, high-res vision.
+tags:
+  - coding
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

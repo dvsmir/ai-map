@@ -1,0 +1,18 @@
+date: 2026-03-19
+date_precision: day
+title: Windsurf raises Pro to $20/month
+organization: Cognition
+product:
+  - Windsurf
+category: ai_ide
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Pricing aligned with Cursor.
+tags:
+  - pricing
+source_url: https://tech-insider.org/au/windsurf-devin-desktop-vs-cursor-2026/
+source_type: secondary
+verification: secondary
+tools:
+  - devin-desktop

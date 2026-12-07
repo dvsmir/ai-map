@@ -1,0 +1,20 @@
+date: 2025-05-22
+date_precision: day
+title: Claude Code generally available (SDK, VS Code and JetBrains integrations)
+organization: Anthropic
+product:
+  - Claude Code
+category: cli_agent
+event_type: ga
+significance: 3
+is_developer_tooling: true
+description: Claude Code GA; later the fastest product to $1B run-rate.
+tags:
+  - agents
+  - coding
+  - terminal
+source_url: https://www.taskade.com/blog/ai-coding-history
+source_type: secondary
+verification: verified
+tools:
+  - claude-code

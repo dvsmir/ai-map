@@ -1,0 +1,16 @@
+date: 2026-05-28
+date_precision: day
+title: Claude Opus 4.8
+organization: Anthropic
+product:
+  - Claude Opus 4.8
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: 1M context by default; Anthropic says Mythos-class models are coming to all customers.
+tags:
+  - coding
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

@@ -1,0 +1,14 @@
+date: 2025-12-24
+date_precision: day
+title: Nvidia-Groq ~$20B licensing and talent deal
+organization: Nvidia
+category: m_and_a
+event_type: acquisition
+significance: 2
+is_developer_tooling: false
+description: Nvidia licenses Groq inference tech and hires leadership.
+tags:
+  - chips
+  - inference
+source_type: none
+verification: knowledge

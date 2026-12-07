@@ -1,0 +1,14 @@
+date: 2026-10-07
+date_precision: day
+title: Claude Haiku 5.5
+organization: Anthropic
+product:
+  - Claude Haiku 5.5
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Fastest small Claude.
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

@@ -1,0 +1,13 @@
+date: 2025-07-09
+date_precision: day
+title: Grok 4
+organization: xAI
+product:
+  - Grok 4
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+description: xAI's frontier reasoning model.
+source_type: none
+verification: knowledge

@@ -1,0 +1,15 @@
+date: 2023-07-11
+date_precision: day
+title: Claude 2 released
+organization: Anthropic
+product:
+  - Claude 2
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Better coding and 100K context; public claude.ai launch.
+tags:
+  - coding
+source_type: none
+verification: knowledge

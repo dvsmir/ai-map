@@ -1,0 +1,16 @@
+date: 2025-03-12
+date_precision: day
+title: Gemma 3
+organization: Google DeepMind
+product:
+  - Gemma 3
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: Multimodal open models up to 27B.
+tags:
+  - open-source
+source_type: none
+verification: knowledge

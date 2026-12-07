@@ -1,0 +1,20 @@
+date: 2026-12-01
+date_precision: day
+title: Gemini API reroutes 2.5 models and doubles Gemini 4 prices
+organization: Google
+product:
+  - Gemini API
+  - Gemini 4 Carbon
+  - Gemini 4 Argon
+category: agent_platform
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Calls to gemini-2.5-pro now run on Gemini 3.8 Flash and gemini-2.5-flash on 3.5 Flash-Lite; Gemini 4 Carbon and Argon introductory pricing ends, rising to $4/$20 per million tokens.
+tags:
+  - api
+  - pricing
+source_url: https://ai.google.dev/gemini-api/docs/changelog
+source_type: primary
+verification: secondary
+notes: Flash price rise scheduled for Jan 1, 2027. Billing follows the model that answers.

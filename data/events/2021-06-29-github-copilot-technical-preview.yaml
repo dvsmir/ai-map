@@ -1,0 +1,20 @@
+date: 2021-06-29
+date_precision: day
+title: GitHub Copilot technical preview
+organization: GitHub / OpenAI
+product:
+  - GitHub Copilot
+category: ide_assistant
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: "GitHub previews Copilot, an AI pair programmer powered by OpenAI Codex: the first mainstream LLM coding assistant."
+tags:
+  - coding
+  - autocomplete
+  - pre-chatgpt-context
+source_url: https://www.coderabbit.ai/blog/a-very-brief-history-of-ai-coding-from-copilot-to-next-gen-agents
+source_type: secondary
+verification: verified
+tools:
+  - github-copilot

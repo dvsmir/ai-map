@@ -1,0 +1,156 @@
+# Categories, lanes and labels for events. Lane colors refer to the --s1..--s6 CSS variables.
+lanes:
+  - id: models
+    name: Models
+    color: s1
+  - id: devtools
+    name: Coding tools
+    color: s2
+  - id: platform
+    name: Platforms & protocols
+    color: s3
+  - id: consumer
+    name: Assistants & agents
+    color: s4
+  - id: money
+    name: Funding & deals
+    color: s5
+  - id: society
+    name: Industry, policy, research
+    color: s6
+categories:
+  frontier_model:
+    name: Frontier model
+    lane: models
+    description: Proprietary/closed frontier model release (text, multimodal, reasoning)
+  open_weights_model:
+    name: Open-weights model
+    lane: models
+    description: Model released with downloadable weights
+  ai_ide:
+    name: AI IDE
+    lane: devtools
+    description: Standalone AI-native code editor / IDE
+  ide_assistant:
+    name: IDE assistant
+    lane: devtools
+    description: AI assistant or agent embedded in an existing IDE (plugin/extension)
+  cli_agent:
+    name: CLI agent
+    lane: devtools
+    description: Terminal / command-line coding agent
+  cloud_coding_agent:
+    name: Cloud coding agent
+    lane: devtools
+    description: Autonomous or background software-engineering agent (issue -> PR)
+  agent_dev_env:
+    name: Agent dev environment
+    lane: devtools
+    description: Desktop/web workspace for orchestrating multiple coding agents (ADE)
+  code_review:
+    name: Code review
+    lane: devtools
+    description: AI code review, code security and quality tooling
+  app_builder:
+    name: App builder
+    lane: devtools
+    description: Prompt-to-app / 'vibe coding' builders
+  agent_platform:
+    name: Agent platform / API
+    lane: platform
+    description: Developer APIs, SDKs, managed-agent runtimes, agent frameworks
+  always_on_agent:
+    name: Always-on agent
+    lane: consumer
+    description: Persistent personal/work agents with their own computer that keep working in the
+      background (OpenClaw, Muse, dots, Grok Bot...)
+  decision_model:
+    name: Decision model
+    lane: models
+    description: "Decision ('System One') models and APIs: typed choice/score/yes-no answers with
+      probabilities instead of text"
+  consumer_ai:
+    name: Consumer AI
+    lane: consumer
+    description: Assistant apps and end-user AI products
+  protocol_standard:
+    name: Protocol / standard
+    lane: platform
+    description: Open protocols and conventions (MCP, A2A, AGENTS.md, Skills...)
+  funding:
+    name: Funding
+    lane: money
+    description: Funding rounds and valuations
+  m_and_a:
+    name: M&A
+    lane: money
+    description: Acquisitions, acqui-hires, licensing deals
+  policy:
+    name: Policy
+    lane: society
+    description: Government action, regulation, public statements on governance
+  safety_security:
+    name: Safety & security
+    lane: society
+    description: AI safety and security incidents and measures
+  research_benchmark:
+    name: Research / benchmark
+    lane: society
+    description: Research results and benchmarks
+  industry:
+    name: Industry
+    lane: society
+    description: "Corporate events: leadership, IPOs, market milestones, adoption metrics"
+  infrastructure:
+    name: Infrastructure
+    lane: platform
+    description: Compute, chips, data centers, local inference
+event_types:
+  - acquisition
+  - announcement
+  - funding
+  - ga
+  - incident
+  - launch
+  - leadership
+  - milestone
+  - partnership
+  - preview
+  - rebrand
+  - regulation
+  - release
+  - shutdown
+  - update
+significance:
+  "1": Notable
+  "2": Major
+  "3": Landmark
+verification:
+  candidate:
+    name: candidate
+    description: Proposed by the collection pipeline, not reviewed yet
+  verified:
+    name: verified
+    description: Date and fact confirmed against the linked source during this research pass
+  partially_verified:
+    name: partly verified
+    description: Linked source confirms the event (often only to month); exact day from analyst knowledge
+  secondary:
+    name: secondary source
+    description: Confirmed only by a secondary source (tracker, blog, aggregator); treat with some caution
+  knowledge:
+    name: unchecked
+    description: From analyst background knowledge (pre-mid-2026); no source checked in this pass
+source_types:
+  - primary
+  - press
+  - reference
+  - secondary
+  - none
+caveats:
+  - Dates are announcement/launch dates in US time unless noted; GA and API dates may differ.
+  - For date_precision 'month' or 'year' the day (and month) is set to 01 for sorting only.
+  - "Check 'verification' before citing: 'secondary' and 'knowledge' rows should be re-checked for
+    publication."
+  - Funding figures are as reported at the time; valuations are post-money unless stated.
+  - Descriptions are short paraphrases, not quotes.

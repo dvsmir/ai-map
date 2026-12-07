@@ -1,0 +1,16 @@
+date: 2025-10-28
+date_precision: day
+title: "GitHub Universe 2025: Agent HQ"
+organization: GitHub
+product:
+  - Agent HQ
+category: agent_dev_env
+event_type: announcement
+significance: 2
+is_developer_tooling: true
+description: Mission control for third-party coding agents (Claude, Codex, Jules, Devin...) inside GitHub.
+tags:
+  - agents
+  - multi-agent
+source_type: none
+verification: knowledge

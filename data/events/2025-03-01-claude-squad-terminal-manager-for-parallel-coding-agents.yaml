@@ -1,0 +1,20 @@
+date: 2025-03-01
+date_precision: month
+title: "Claude Squad: terminal manager for parallel coding agents"
+organization: smtg-ai
+product:
+  - Claude Squad
+category: agent_dev_env
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Open-source (AGPL) Go TUI on tmux that runs Claude Code, Codex, Aider and others, each in its own git worktree.
+tags:
+  - multi-agent
+  - coding
+  - open-source
+  - terminal
+source_url: https://github.com/smtg-ai/claude-squad
+source_type: secondary
+verification: secondary
+notes: Repo created 2025-03-09.

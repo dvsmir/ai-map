@@ -1,0 +1,14 @@
+date: 2025-11-24
+date_precision: day
+title: US 'Genesis Mission' executive order
+organization: US Government
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: Federal initiative to accelerate AI-driven science.
+tags:
+  - science
+source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
+source_type: reference
+verification: verified

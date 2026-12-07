@@ -1,0 +1,67 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/tools.css';
+import { getEvents, getTools, url, screenshotsFor } from '../../lib/data';
+import { fmtDate, statusLabel } from '../../lib/format';
+import { catName } from '../../lib/taxonomy';
+
+const [events, tools] = await Promise.all([getEvents(), getTools()]);
+const eventsFor = (id: string) => events.filter(e => e.tools.includes(id));
+const hasFree = (t: (typeof tools)[number]) => t.data.pricing.some(p => /^\$?0\b|free/i.test(p.price) || /^free$/i.test(p.plan));
+---
+<Base title="Tracked tools" section="tools" description="Profiles of the AI coding tools tracked on AI map: features, pricing, key numbers, screenshots and their timeline.">
+  <header class="page-head">
+    <div class="eyebrow">{tools.length} tools · profiles reviewed {fmtDate(tools.map(t => t.data.reviewed).sort().at(-1)!)}</div>
+    <h1>Tracked tools</h1>
+    <p class="lede">The AI coding tools I follow closely. Each profile has screenshots, key features, pricing and numbers with their sources, and every timeline event that mentions the tool.</p>
+  </header>
+
+  <div class="tool-grid">
+    {tools.map(t => {
+      const shot = screenshotsFor(t.id)[0];
+      const evs = eventsFor(t.id);
+      const last = evs.at(-1);
+      return (
+        <a class="panel tool-card" href={url(`tools/${t.id}/`)}>
+          <div class="thumb">{shot ? <img src={url(shot.file)} alt={`${t.data.name}: ${shot.caption}`} loading="lazy" width={shot.width} height={shot.height} /> : <span class="ph">{t.data.name}</span>}</div>
+          <div class="body">
+            <h3>{t.data.name} {t.data.formerly.length > 0 && <span class="formerly">formerly {t.data.formerly[0]}</span>} {t.data.status !== 'active' && <span class:list={['status', t.data.status]}>{statusLabel[t.data.status]}</span>}</h3>
+            <div class="org">{t.data.org} · {catName(t.data.category)}</div>
+            <p class="sum">{t.data.summary}</p>
+            {t.data.numbers.length > 0 && (
+              <dl class="nums">{t.data.numbers.slice(0, 2).map(n => <div><dd>{n.value}</dd><dt>{n.label}</dt></div>)}</dl>
+            )}
+            {last && <div class="last">{evs.length} events · latest <b>{last.title}</b> ({fmtDate(last.date, last.date_precision)})</div>}
+          </div>
+        </a>
+      );
+    })}
+  </div>
+
+  <section style="display:grid;gap:8px">
+    <h2 class="sec">Side by side</h2>
+    <div class="panel table-scroll">
+      <table class="cmp">
+        <thead><tr><th>Tool</th><th>Org</th><th>Category</th><th>Runs in</th><th>Free plan</th><th>Plans</th><th>Events</th><th>First seen</th></tr></thead>
+        <tbody>
+          {tools.map(t => {
+            const evs = eventsFor(t.id);
+            return (
+              <tr>
+                <td><a href={url(`tools/${t.id}/`)}>{t.data.name}</a></td>
+                <td>{t.data.org}</td>
+                <td>{catName(t.data.category)}</td>
+                <td>{t.data.surfaces.join(', ')}</td>
+                <td>{hasFree(t) ? 'yes' : '—'}</td>
+                <td>{t.data.pricing.map(p => p.plan).join(' · ')}</td>
+                <td class="n">{evs.length}</td>
+                <td class="n">{evs[0] ? fmtDate(evs[0].date, evs[0].date_precision) : '—'}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+    <p class="small">"First seen" is the earliest timeline event linked to the tool, including its earlier names.</p>
+  </section>
+</Base>

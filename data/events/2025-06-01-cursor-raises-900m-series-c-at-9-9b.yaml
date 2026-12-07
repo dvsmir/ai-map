@@ -1,0 +1,14 @@
+date: 2025-06-01
+date_precision: month
+title: Cursor raises $900M Series C at $9.9B
+organization: Anysphere
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: false
+description: Thrive-led round; Cursor crosses ~$500M ARR.
+source_url: https://valueaddvc.com/company/cursor
+source_type: secondary
+verification: secondary
+tools:
+  - grok-build

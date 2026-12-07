@@ -1,0 +1,17 @@
+date: 2025-08-07
+date_precision: day
+title: GPT-5 launches
+organization: OpenAI
+product:
+  - GPT-5
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: Unified router across fast and thinking models; strong coding; rocky reception.
+tags:
+  - coding
+  - reasoning
+source_url: https://abc7.com/post/gpt-5-openai-releases-latest-model-fueling-chatgpt/17463301/
+source_type: secondary
+verification: verified

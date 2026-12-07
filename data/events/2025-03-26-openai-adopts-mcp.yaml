@@ -1,0 +1,15 @@
+date: 2025-03-26
+date_precision: day
+title: OpenAI adopts MCP
+organization: OpenAI
+product:
+  - MCP
+category: protocol_standard
+event_type: announcement
+significance: 2
+is_developer_tooling: true
+description: Support across Agents SDK and later ChatGPT; MCP becomes an industry standard.
+tags:
+  - mcp
+source_type: none
+verification: knowledge

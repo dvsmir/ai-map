@@ -1,0 +1,18 @@
+date: 2026-09-03
+date_precision: day
+title: "OpenAI GPT-6 Astra: 'Welcome to the AGI era'"
+organization: OpenAI
+product:
+  - GPT-6 Astra
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: Largest training run to date; meets OpenAI's 'Critical' cyber threshold, so rollout starts with vetted orgs.
+tags:
+  - coding
+  - computer-use
+  - cybersecurity
+source_url: https://axios.com/2026/09/03/openai-astra-gpt-6-agi-brockman
+source_type: press
+verification: verified

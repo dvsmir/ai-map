@@ -1,0 +1,13 @@
+date: 2022-11-28
+date_precision: day
+title: OpenAI releases text-davinci-003
+organization: OpenAI
+product:
+  - GPT-3.5
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Improved GPT-3.5 instruction-following model in the API, days before ChatGPT.
+source_type: none
+verification: knowledge

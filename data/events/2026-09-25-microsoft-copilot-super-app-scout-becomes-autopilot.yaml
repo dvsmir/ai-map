@@ -1,0 +1,19 @@
+date: 2026-09-25
+date_precision: day
+title: Microsoft Copilot super app; Scout becomes Autopilot
+organization: Microsoft
+product:
+  - Microsoft Autopilot
+  - Copilot
+category: always_on_agent
+event_type: rebrand
+significance: 1
+is_developer_tooling: false
+description: New Copilot app with Home (chat plus Cowork), Code and Autopilot, the renamed always-on agent with its own identity and workspace.
+tags:
+  - agents
+  - enterprise
+source_url: https://fortune.com/2026/09/25/microsoft-unveils-copilot-super-app-targeting-business-users-with-ai-agents/
+source_type: press
+verification: verified
+notes: Autopilot opened to Frontier customers at Ignite on 2026-11-17.

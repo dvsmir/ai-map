@@ -1,0 +1,19 @@
+date: 2025-05-28
+date_precision: day
+title: DeepSeek-R1-0528
+organization: DeepSeek
+product:
+  - DeepSeek-R1
+category: open_weights_model
+event_type: update
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: Upgraded open reasoning model.
+tags:
+  - reasoning
+  - open-source
+  - china
+source_url: https://api-docs.deepseek.com/news/news260424
+source_type: primary
+verification: verified

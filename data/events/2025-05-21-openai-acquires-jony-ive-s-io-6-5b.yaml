@@ -1,0 +1,13 @@
+date: 2025-05-21
+date_precision: day
+title: OpenAI acquires Jony Ive's io (~$6.5B)
+organization: OpenAI
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: Hardware device ambitions.
+tags:
+  - hardware
+source_type: none
+verification: knowledge

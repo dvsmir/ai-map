@@ -1,0 +1,18 @@
+date: 2026-11-18
+date_precision: day
+title: Google Labs launches Stitch Loop, a 24/7 product agent
+organization: Google
+product:
+  - Stitch Loop
+category: always_on_agent
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: Connects to the codebase and live metrics, finds what to fix and keeps opening PRs until goals are met. Nothing merges without human review. Waitlist only.
+tags:
+  - agents
+  - coding
+source_url: https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/
+source_type: primary
+verification: verified
+notes: Coding agents can pull its product context through the Stitch CLI and MCP.

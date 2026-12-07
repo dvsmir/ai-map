@@ -1,0 +1,20 @@
+date: 2022-06-21
+date_precision: day
+title: GitHub Copilot generally available ($10/month)
+organization: GitHub
+product:
+  - GitHub Copilot
+category: ide_assistant
+event_type: ga
+significance: 2
+is_developer_tooling: true
+description: Copilot becomes a paid product, proving developers will pay for AI code completion.
+tags:
+  - coding
+  - autocomplete
+  - pre-chatgpt-context
+source_url: https://www.taskade.com/blog/ai-coding-history
+source_type: secondary
+verification: secondary
+tools:
+  - github-copilot

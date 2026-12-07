@@ -1,0 +1,17 @@
+date: 2024-12-05
+date_precision: day
+title: OpenAI o1 GA and $200/month ChatGPT Pro
+organization: OpenAI
+product:
+  - o1
+  - ChatGPT Pro
+category: frontier_model
+event_type: ga
+significance: 2
+is_developer_tooling: false
+description: Start of '12 Days of OpenAI'; first $200 consumer tier.
+tags:
+  - reasoning
+  - pricing
+source_type: none
+verification: knowledge

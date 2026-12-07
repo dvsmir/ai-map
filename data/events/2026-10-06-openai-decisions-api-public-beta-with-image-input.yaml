@@ -1,0 +1,17 @@
+date: 2026-10-06
+date_precision: day
+title: OpenAI Decisions API public beta with image input
+organization: OpenAI
+product:
+  - Decisions API
+category: decision_model
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Open to all developers at $0.10 per 1M input tokens, no output charge; adds image input.
+tags:
+  - decision-model
+  - multimodal
+source_url: https://thenewstack.io/openai-decision-models-deployment/
+source_type: press
+verification: verified

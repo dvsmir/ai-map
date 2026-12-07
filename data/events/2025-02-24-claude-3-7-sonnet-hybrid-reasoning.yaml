@@ -1,0 +1,17 @@
+date: 2025-02-24
+date_precision: day
+title: Claude 3.7 Sonnet (hybrid reasoning)
+organization: Anthropic
+product:
+  - Claude 3.7 Sonnet
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: First Claude with extended thinking; strong agentic coding.
+tags:
+  - coding
+  - reasoning
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

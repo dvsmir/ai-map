@@ -1,0 +1,16 @@
+date: 2024-09-12
+date_precision: day
+title: "OpenAI o1-preview and o1-mini: reasoning models"
+organization: OpenAI
+product:
+  - o1
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: false
+description: Test-time-compute reasoning via RL; opens the reasoning-model era.
+tags:
+  - reasoning
+source_url: https://openai.com/index/introducing-openai-o1-preview/
+source_type: primary
+verification: verified

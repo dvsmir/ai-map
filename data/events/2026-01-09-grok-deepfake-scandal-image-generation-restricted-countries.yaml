@@ -1,0 +1,16 @@
+date: 2026-01-09
+date_precision: day
+title: "Grok deepfake scandal: image generation restricted; countries block Grok"
+organization: xAI
+product:
+  - Grok
+category: safety_security
+event_type: incident
+significance: 2
+is_developer_tooling: false
+description: Indonesia, Malaysia and the Philippines block Grok over sexualized deepfakes.
+tags:
+  - deepfakes
+source_url: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
+source_type: reference
+verification: verified

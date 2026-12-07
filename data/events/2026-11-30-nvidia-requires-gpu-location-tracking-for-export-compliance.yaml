@@ -1,0 +1,18 @@
+date: 2026-11-30
+date_precision: day
+title: Nvidia requires GPU location tracking for export compliance
+organization: Nvidia
+product:
+  - Fleet Intelligence
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: New compliance and national-security executive roles; non-US neocloud customers must run Fleet Intelligence software to prove where their GPUs are.
+tags:
+  - export-controls
+  - chips
+source_url: https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
+source_type: press
+verification: secondary
+notes: Ahead of closed-door congressional sessions on Dec 1 and a Senate Banking hearing on Dec 3.

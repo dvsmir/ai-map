@@ -1,0 +1,16 @@
+date: 2023-03-01
+date_precision: day
+title: ChatGPT API (gpt-3.5-turbo) and Whisper API
+organization: OpenAI
+product:
+  - gpt-3.5-turbo
+category: agent_platform
+event_type: launch
+significance: 3
+is_developer_tooling: true
+description: Chat Completions API at a tenth of the previous price; the foundation of the first wave of LLM apps.
+tags:
+  - api
+source_url: https://openai.com/index/function-calling-and-other-api-updates
+source_type: primary
+verification: partially_verified

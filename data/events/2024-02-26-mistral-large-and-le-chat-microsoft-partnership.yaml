@@ -1,0 +1,15 @@
+date: 2024-02-26
+date_precision: day
+title: Mistral Large and Le Chat; Microsoft partnership
+organization: Mistral AI
+product:
+  - Mistral Large
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Mistral's first closed flagship, on Azure.
+tags:
+  - europe
+source_type: none
+verification: knowledge

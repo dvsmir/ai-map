@@ -1,0 +1,18 @@
+date: 2026-12-01
+date_precision: day
+title: Meta confirms Muse Charm at $299
+organization: Meta
+product:
+  - Muse Charm
+category: always_on_agent
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Dedicated hardware for Meta's Muse agent, sold for $299 with a Verizon 5G plan.
+tags:
+  - hardware
+  - agents
+source_url: https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html
+source_type: press
+verification: secondary
+notes: Confirms a price reported in November.

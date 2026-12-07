@@ -1,0 +1,19 @@
+date: 2026-12-01
+date_precision: day
+title: Nvidia and SpaceX unveil Kyber Galaxy orbital compute
+organization: Nvidia / SpaceX
+product:
+  - Kyber Galaxy
+category: infrastructure
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: A space-qualified Vera Rubin NVL72 platform (72 Rubin GPUs, 36 Vera CPUs) for orbital data centers; first launch planned for 2027.
+tags:
+  - data-centers
+  - space
+  - gtc
+source_url: https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex
+source_type: primary
+verification: secondary
+notes: "Press: https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"

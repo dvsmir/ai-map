@@ -1,0 +1,16 @@
+date: 2023-03-23
+date_precision: day
+title: ChatGPT plugins, browsing and Code Interpreter (alpha)
+organization: OpenAI
+product:
+  - ChatGPT plugins
+category: consumer_ai
+event_type: preview
+significance: 2
+is_developer_tooling: false
+description: First tool-use ecosystem inside ChatGPT.
+tags:
+  - tools
+source_url: https://en.wikipedia.org/wiki/ChatGPT
+source_type: reference
+verification: partially_verified

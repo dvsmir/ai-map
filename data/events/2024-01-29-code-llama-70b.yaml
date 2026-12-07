@@ -1,0 +1,18 @@
+date: 2024-01-29
+date_precision: day
+title: Code Llama 70B
+organization: Meta
+product:
+  - Code Llama 70B
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+open_weights: true
+description: Largest Code Llama variant.
+tags:
+  - coding
+  - open-source
+source_url: https://en.wikipedia.org/wiki/Llama_(language_model)
+source_type: reference
+verification: verified

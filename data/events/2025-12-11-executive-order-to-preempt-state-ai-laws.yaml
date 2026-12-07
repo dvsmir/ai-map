@@ -1,0 +1,13 @@
+date: 2025-12-11
+date_precision: day
+title: Executive order to preempt state AI laws
+organization: US Government
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: Federal push against a patchwork of state AI rules.
+tags:
+  - regulation
+source_type: none
+verification: knowledge

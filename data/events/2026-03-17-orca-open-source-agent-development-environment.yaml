@@ -1,0 +1,19 @@
+date: 2026-03-17
+date_precision: day
+title: "Orca: open-source agent development environment"
+organization: Stably AI
+product:
+  - Orca
+category: agent_dev_env
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: MIT-licensed desktop app (plus mobile companion and CLI) that runs any CLI coding agent in its own git worktree, with diff review, PRs and an embedded browser.
+tags:
+  - multi-agent
+  - coding
+  - open-source
+source_url: https://aniketkarneai.com/blog/2026-09-12-orca-ade-parallel-agent-worktrees-orchestration-dag
+source_type: secondary
+verification: secondary
+notes: First commit and release 2026-03-17 (Stably AI, YC W22). ~53k GitHub stars by late Aug 2026 and ~132k by late Nov 2026, with near-daily releases. Popularised the term 'ADE'.

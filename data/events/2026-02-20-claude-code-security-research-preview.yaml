@@ -1,0 +1,19 @@
+date: 2026-02-20
+date_precision: day
+title: Claude Code Security (research preview)
+organization: Anthropic
+product:
+  - Claude Code Security
+category: code_review
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: Agentic vulnerability discovery and patching across codebases.
+tags:
+  - security
+  - agents
+source_url: https://substack.com/@wyndo/note/c-239104312
+source_type: secondary
+verification: secondary
+tools:
+  - claude-code

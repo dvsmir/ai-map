@@ -1,0 +1,16 @@
+date: 2026-11-30
+date_precision: day
+title: OpenAI proposes limits on superintelligence
+organization: OpenAI
+category: policy
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: "'People must remain in control of the future', co-signed by Sam Altman and Greg Brockman, proposes shared safety standards and capability thresholds that need demonstrated safeguards before they are crossed."
+tags:
+  - safety
+  - superintelligence
+source_url: https://openai.com/index/people-must-remain-in-control-of-the-future/
+source_type: primary
+verification: secondary
+notes: Published hours after Amodei's essay; summary from daily digests.

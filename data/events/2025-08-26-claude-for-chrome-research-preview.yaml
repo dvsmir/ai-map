@@ -1,0 +1,17 @@
+date: 2025-08-26
+date_precision: day
+title: Claude for Chrome (research preview)
+organization: Anthropic
+product:
+  - Claude for Chrome
+category: consumer_ai
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: Browser-acting agent extension.
+tags:
+  - agents
+  - browser
+source_url: https://en.wikipedia.org/wiki/Claude_(language_model)
+source_type: reference
+verification: partially_verified

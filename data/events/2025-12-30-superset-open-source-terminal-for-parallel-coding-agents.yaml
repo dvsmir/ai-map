@@ -1,0 +1,19 @@
+date: 2025-12-30
+date_precision: day
+title: "Superset: open-source terminal for parallel coding agents"
+organization: Superset
+product:
+  - Superset
+category: agent_dev_env
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Electron app that runs 10+ CLI agents in git worktrees and notifies when one needs attention.
+tags:
+  - multi-agent
+  - coding
+  - open-source
+source_url: https://hn.svelte.dev/item/46368739
+source_type: secondary
+verification: secondary
+notes: Show HN 2025-12-30. Joined YC Spring 2026 and relaunched as an agent IDE in May 2026. License moved to ELv2.

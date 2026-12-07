@@ -1,0 +1,15 @@
+date: 2026-06-12
+date_precision: day
+title: Commerce Dept export-control directive forces Anthropic to suspend Fable 5 and Mythos 5
+organization: US Government / Anthropic
+category: policy
+event_type: regulation
+significance: 3
+is_developer_tooling: false
+description: First export control applied to model access by foreign nationals; Anthropic disables both models for all users.
+tags:
+  - export-controls
+  - governance
+source_url: https://www.csis.org/analysis/department-commerce-restricted-access-anthropics-latest-models-what-comes-next
+source_type: press
+verification: verified

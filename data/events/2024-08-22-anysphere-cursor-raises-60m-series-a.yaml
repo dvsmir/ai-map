@@ -1,0 +1,15 @@
+date: 2024-08-22
+date_precision: day
+title: Anysphere (Cursor) raises $60M Series A
+organization: Anysphere
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: true
+description: Round lands as Cursor goes viral among developers in summer 2024.
+tags:
+  - coding
+source_type: none
+verification: knowledge
+tools:
+  - grok-build

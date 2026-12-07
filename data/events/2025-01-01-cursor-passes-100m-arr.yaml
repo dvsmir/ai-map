@@ -1,0 +1,19 @@
+date: 2025-01-01
+date_precision: month
+title: Cursor passes $100M ARR
+organization: Anysphere
+product:
+  - Cursor
+category: industry
+event_type: milestone
+significance: 2
+is_developer_tooling: true
+description: Fastest SaaS to $100M ARR at the time.
+tags:
+  - adoption
+  - coding
+source_url: https://www.darkroomagency.com/observatory/how-cursor-grew-from-100m-arr-to-60b
+source_type: secondary
+verification: secondary
+tools:
+  - grok-build

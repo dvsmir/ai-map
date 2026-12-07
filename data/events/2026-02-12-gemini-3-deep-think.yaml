@@ -1,0 +1,16 @@
+date: 2026-02-12
+date_precision: day
+title: Gemini 3 Deep Think
+organization: Google DeepMind
+product:
+  - Gemini 3 Deep Think
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Extended-reasoning Gemini 3 mode.
+tags:
+  - reasoning
+source_url: https://en.wikipedia.org/wiki/Google_Gemini
+source_type: reference
+verification: verified

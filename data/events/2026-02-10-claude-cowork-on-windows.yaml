@@ -1,0 +1,14 @@
+date: 2026-02-10
+date_precision: day
+title: Claude Cowork on Windows
+organization: Anthropic
+product:
+  - Claude Cowork
+category: agent_dev_env
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Cowork expands beyond macOS.
+source_url: https://substack.com/@wyndo/note/c-239104312
+source_type: secondary
+verification: secondary

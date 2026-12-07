@@ -1,0 +1,16 @@
+date: 2024-12-09
+date_precision: day
+title: Sora released publicly
+organization: OpenAI
+product:
+  - Sora
+category: consumer_ai
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: Video generation for paid users.
+tags:
+  - video
+source_url: https://en.wikipedia.org/wiki/2024_in_artificial_intelligence
+source_type: reference
+verification: verified

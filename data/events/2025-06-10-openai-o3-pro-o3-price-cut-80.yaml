@@ -1,0 +1,17 @@
+date: 2025-06-10
+date_precision: day
+title: OpenAI o3-pro; o3 price cut 80%
+organization: OpenAI
+product:
+  - o3-pro
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Highest-compute o3 variant.
+tags:
+  - reasoning
+  - pricing
+source_url: https://en.wikipedia.org/wiki/OpenAI_o3
+source_type: reference
+verification: verified

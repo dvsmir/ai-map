@@ -1,0 +1,17 @@
+date: 2026-11-30
+date_precision: day
+title: FBI launches Countershift against AI-assisted cyberattacks
+organization: US Government
+product:
+  - Countershift
+category: safety_security
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: Government-wide FBI initiative to protect critical infrastructure from AI-assisted cyberattacks.
+tags:
+  - security
+  - cyber
+source_url: https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks
+source_type: press
+verification: secondary

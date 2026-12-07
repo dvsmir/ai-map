@@ -1,0 +1,16 @@
+date: 2025-04-05
+date_precision: day
+title: Llama 4 Scout and Maverick
+organization: Meta
+product:
+  - Llama 4
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+open_weights: true
+description: MoE models; benchmark controversy dents Llama's standing.
+tags:
+  - open-source
+source_type: none
+verification: knowledge

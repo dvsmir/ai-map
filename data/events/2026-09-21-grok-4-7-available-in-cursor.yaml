@@ -1,0 +1,18 @@
+date: 2026-09-21
+date_precision: day
+title: Grok 4.7 (available in Cursor)
+organization: SpaceXAI
+product:
+  - Grok 4.7
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: First Grok shipped through the Cursor integration.
+tags:
+  - coding
+source_url: https://en.wikipedia.org/wiki/Grok_(chatbot)
+source_type: reference
+verification: verified
+tools:
+  - grok-build

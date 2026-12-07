@@ -1,0 +1,18 @@
+date: 2025-06-04
+date_precision: day
+title: Cursor 1.0 (BugBot, background agents, memories)
+organization: Anysphere
+product:
+  - Cursor
+category: ai_ide
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Cursor adds AI PR review and cloud background agents.
+tags:
+  - coding
+  - agents
+source_type: none
+verification: knowledge
+tools:
+  - grok-build

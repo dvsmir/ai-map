@@ -1,0 +1,19 @@
+date: 2026-03-07
+date_precision: day
+title: "T3 Code: open-source GUI for coding agents"
+organization: T3 Tools
+product:
+  - T3 Code
+category: agent_dev_env
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: MIT-licensed desktop, web and mobile control plane for Claude Code, Codex, Cursor, OpenCode and Grok Build that uses your own subscriptions.
+tags:
+  - multi-agent
+  - coding
+  - open-source
+source_url: https://notes.nicolasdeville.com/ai/t3-code/
+source_type: secondary
+verification: secondary
+notes: Theo Browne's team. Repo opened 2026-02-08; generally available around 2026-03-07; 20k GitHub stars by 2026-08-27; reports 200k+ users; agent-driven UI theming in nightly builds from 2026-11-14.

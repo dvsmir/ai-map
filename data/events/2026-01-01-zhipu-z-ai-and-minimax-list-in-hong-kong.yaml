@@ -1,0 +1,15 @@
+date: 2026-01-01
+date_precision: month
+title: Zhipu (Z.ai) and MiniMax list in Hong Kong
+organization: Zhipu AI / MiniMax
+category: industry
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: First publicly traded foundation-model companies.
+tags:
+  - ipo
+  - china
+source_url: https://www.aol.com/articles/chinas-ai-startup-zhipu-releases-132222546.html
+source_type: press
+verification: partially_verified

@@ -1,0 +1,14 @@
+date: 2025-11-13
+date_precision: day
+title: Cursor raises $2.3B Series D at $29.3B
+organization: Anysphere
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: false
+description: Valuation triples in five months.
+source_url: https://en.wikipedia.org/wiki/Cursor_(company)
+source_type: reference
+verification: verified
+tools:
+  - grok-build

@@ -1,0 +1,19 @@
+date: 2026-10-02
+date_precision: day
+title: JetBrains Air in IDEs (EAP)
+organization: JetBrains
+product:
+  - JetBrains Air
+category: ide_assistant
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: Multi-agent orchestration inside IntelliJ IDEA, PyCharm and others, incl. Claude subscriptions.
+tags:
+  - jetbrains
+  - multi-agent
+source_url: https://blog.jetbrains.com/ai/2026/10/air-in-ides-eap/
+source_type: primary
+verification: partially_verified
+tools:
+  - junie

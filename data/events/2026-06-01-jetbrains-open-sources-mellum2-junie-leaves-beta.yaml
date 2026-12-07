@@ -1,0 +1,22 @@
+date: 2026-06-01
+date_precision: month
+title: JetBrains open-sources Mellum2; Junie leaves beta
+organization: JetBrains
+product:
+  - Mellum2
+  - Junie
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+open_weights: true
+description: 12B MoE (2.5B active) completion model under Apache 2.0; Junie GA and folded into Air.
+tags:
+  - coding
+  - open-source
+  - jetbrains
+source_url: https://hokai.io/hub/companies/jetbrains
+source_type: secondary
+verification: secondary
+tools:
+  - junie

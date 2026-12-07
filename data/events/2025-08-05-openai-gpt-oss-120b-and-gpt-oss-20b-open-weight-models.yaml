@@ -1,0 +1,18 @@
+date: 2025-08-05
+date_precision: day
+title: OpenAI gpt-oss-120b and gpt-oss-20b open-weight models
+organization: OpenAI
+product:
+  - gpt-oss
+category: open_weights_model
+event_type: release
+significance: 3
+is_developer_tooling: false
+open_weights: true
+description: OpenAI's first open-weight LLMs since GPT-2 (Apache 2.0).
+tags:
+  - open-source
+  - reasoning
+source_url: https://www.techcrunch.com/2025/08/05/openai-launches-two-open-ai-reasoning-models
+source_type: press
+verification: verified

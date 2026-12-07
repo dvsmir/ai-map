@@ -1,0 +1,19 @@
+date: 2026-02-05
+date_precision: day
+title: GPT-5.3-Codex
+organization: OpenAI
+product:
+  - GPT-5.3-Codex
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Agentic coding model launched the same day as Opus 4.6.
+tags:
+  - coding
+source_url: https://www.gptmap.org/en/posts/openai-models-release-notes
+source_type: secondary
+verification: knowledge
+notes: Third-party API changelog lists gpt-5.3-codex on 2026-02-24 (API availability).
+tools:
+  - codex

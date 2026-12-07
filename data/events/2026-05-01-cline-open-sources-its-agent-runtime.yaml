@@ -1,0 +1,17 @@
+date: 2026-05-01
+date_precision: month
+title: Cline open-sources its agent runtime
+organization: Cline
+product:
+  - Cline
+category: ide_assistant
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Embeddable runtime from the most-installed open-source VS Code agent.
+tags:
+  - open-source
+  - agents
+source_url: https://dev.to/rishi_kora/opencode-vs-aider-vs-cline-vs-continue-oss-claude-code-in-2026-19f9
+source_type: secondary
+verification: secondary

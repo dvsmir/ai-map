@@ -1,0 +1,18 @@
+date: 2025-08-07
+date_precision: day
+title: Cursor CLI (beta)
+organization: Anysphere
+product:
+  - Cursor CLI
+category: cli_agent
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Cursor's agent in the terminal.
+tags:
+  - agents
+  - terminal
+source_type: none
+verification: knowledge
+tools:
+  - grok-build

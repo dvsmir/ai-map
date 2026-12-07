@@ -1,0 +1,20 @@
+date: 2026-12-01
+date_precision: day
+title: Nvidia announces the Nemotron 4 open model family
+organization: Nvidia
+product:
+  - Nemotron 4
+category: open_weights_model
+event_type: announcement
+significance: 1
+is_developer_tooling: true
+open_weights: true
+description: Open models for long-running coding and knowledge-work agents, built with AI labs and security firms; Nemotron 4 Super is expected in early 2027 and Nemotron 3.5 Decision later in December.
+tags:
+  - agents
+  - coding
+  - gtc
+source_url: https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/
+source_type: press
+verification: secondary
+notes: Announced at GTC DC; CNBC places it on Dec 1. Which sizes are downloadable now is unclear.

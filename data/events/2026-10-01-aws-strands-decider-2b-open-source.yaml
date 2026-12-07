@@ -1,0 +1,20 @@
+date: 2026-10-01
+date_precision: day
+title: AWS Strands Decider 2B (open source)
+organization: AWS
+product:
+  - Strands Decider
+category: decision_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+open_weights: true
+description: Apache-2.0 2B decision model built on Qwen3.5 that exposes the System One API.
+tags:
+  - decision-model
+  - system-one
+  - open-source
+  - agents
+source_url: https://siliconangle.com/2026/10/01/aws-debuts-strands-decider-2b-a-first-lightweight-decision-model-for-accelerate-agentic-workflows/
+source_type: press
+verification: verified

@@ -1,0 +1,146 @@
+{
+  "amp": [
+    {
+      "file": "screenshots/amp/1.jpg",
+      "url": "https://ampcode.com",
+      "caption": "Homepage",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "screenshots/amp/2.jpg",
+      "url": "https://ampcode.com/manual",
+      "caption": "Manual",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "claude-code": [
+    {
+      "file": "screenshots/claude-code/1.jpg",
+      "url": "https://www.claude.com/product/claude-code",
+      "caption": "Product page",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "screenshots/claude-code/2.jpg",
+      "url": "https://github.com/anthropics/claude-code",
+      "caption": "GitHub repository",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "codex": [
+    {
+      "file": "screenshots/codex/1.jpg",
+      "url": "https://learn.chatgpt.com/docs",
+      "caption": "Docs",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "screenshots/codex/2.jpg",
+      "url": "https://github.com/openai/codex",
+      "caption": "GitHub repository",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "devin-desktop": [
+    {
+      "file": "screenshots/devin-desktop/1.jpg",
+      "url": "https://devin.ai/desktop",
+      "caption": "Product page",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "screenshots/devin-desktop/2.jpg",
+      "url": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
+      "caption": "Rename announcement",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "github-copilot": [
+    {
+      "file": "screenshots/github-copilot/1.jpg",
+      "url": "https://github.com/features/copilot",
+      "caption": "Product page",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "screenshots/github-copilot/2.jpg",
+      "url": "https://github.com/features/copilot/plans",
+      "caption": "Plans",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "grok-build": [
+    {
+      "file": "screenshots/grok-build/1.jpg",
+      "url": "https://cursor.com",
+      "caption": "Homepage",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "screenshots/grok-build/2.jpg",
+      "url": "https://docs.grok.com/build",
+      "caption": "Docs landing page",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "jules": [
+    {
+      "file": "screenshots/jules/1.jpg",
+      "url": "https://jules.google",
+      "caption": "Homepage",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "screenshots/jules/2.jpg",
+      "url": "https://jules.google/docs",
+      "caption": "Docs",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "junie": [
+    {
+      "file": "screenshots/junie/1.jpg",
+      "url": "https://junie.jetbrains.com/",
+      "caption": "Product page",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "screenshots/junie/2.jpg",
+      "url": "https://www.jetbrains.com/air/",
+      "caption": "JetBrains Air",
+      "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    }
+  ]
+}

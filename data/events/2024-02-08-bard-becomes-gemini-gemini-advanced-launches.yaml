@@ -1,0 +1,14 @@
+date: 2024-02-08
+date_precision: day
+title: Bard becomes Gemini; Gemini Advanced launches
+organization: Google
+product:
+  - Gemini app
+category: consumer_ai
+event_type: rebrand
+significance: 2
+is_developer_tooling: false
+description: Consumer assistant renamed and paid tier on Gemini Ultra introduced.
+source_url: https://en.wikipedia.org/wiki/Gemini_(language_model)
+source_type: reference
+verification: verified

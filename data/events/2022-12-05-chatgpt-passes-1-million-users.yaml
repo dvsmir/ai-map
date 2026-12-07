@@ -1,0 +1,15 @@
+date: 2022-12-05
+date_precision: day
+title: ChatGPT passes 1 million users
+organization: OpenAI
+product:
+  - ChatGPT
+category: industry
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: Sam Altman reports one million users five days after launch.
+tags:
+  - adoption
+source_type: none
+verification: knowledge

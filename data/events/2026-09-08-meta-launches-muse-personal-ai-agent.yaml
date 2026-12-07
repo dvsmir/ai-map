@@ -1,0 +1,18 @@
+date: 2026-09-08
+date_precision: day
+title: Meta launches Muse personal AI agent
+organization: Meta
+product:
+  - Muse
+category: always_on_agent
+event_type: launch
+significance: 3
+is_developer_tooling: false
+description: Free consumer agent on iOS, Android, web and WhatsApp, powered by Muse Spark. Runs in its own secure VM with a separate Sentinel agent gating internet access.
+tags:
+  - agents
+  - consumer
+source_url: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
+source_type: primary
+verification: verified
+notes: "US only at launch. 902k downloads in six days and #1 on the App Store (Bloomberg, 2026-09-21)."

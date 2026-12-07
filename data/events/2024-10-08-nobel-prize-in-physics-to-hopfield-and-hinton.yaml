@@ -1,0 +1,11 @@
+date: 2024-10-08
+date_precision: day
+title: Nobel Prize in Physics to Hopfield and Hinton
+organization: Nobel Committee
+category: research_benchmark
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: Recognizes foundational neural-network work.
+source_type: none
+verification: knowledge

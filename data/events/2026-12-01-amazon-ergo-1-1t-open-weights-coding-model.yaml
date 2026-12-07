@@ -1,0 +1,21 @@
+date: 2026-12-01
+date_precision: day
+title: "Amazon Ergo: 1.1T open-weights coding model"
+organization: Amazon
+product:
+  - Ergo
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+open_weights: true
+description: "Amazon's first in-house open-weights model: MoE with 55B active parameters, built for software engineering and agents. On Bedrock, Kiro and Hugging Face."
+tags:
+  - coding
+  - agents
+  - open-source
+  - re-invent
+source_url: https://thenewstack.io/aws-ergo-model
+source_type: press
+verification: verified
+notes: "74.2% on DeepSWE, second to Kimi K3.1 Pro (77.9%). Announced in the re:Invent keynote. Weights on Hugging Face; Bedrock pricing $1/$3 per million tokens. License: Amazon Ergo Open-Weights License (model-as-a-service providers above $20M annual revenue need a separate agreement). Some outlets date it Dec 2. Also: https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"

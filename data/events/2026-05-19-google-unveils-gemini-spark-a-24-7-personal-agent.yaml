@@ -1,0 +1,17 @@
+date: 2026-05-19
+date_precision: day
+title: Google unveils Gemini Spark, a 24/7 personal agent
+organization: Google
+product:
+  - Gemini Spark
+category: always_on_agent
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: Works in the background across Workspace even when devices are off; built on Antigravity, checks in before major actions.
+tags:
+  - agents
+source_url: https://gizmodo.com/google-comes-for-openclaw-with-gemini-spark-a-personal-ai-agent-2000760778
+source_type: secondary
+verification: verified
+notes: Announced at Google I/O; rolled out to AI Ultra and Pro subscribers over the summer.

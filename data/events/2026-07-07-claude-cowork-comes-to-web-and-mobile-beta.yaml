@@ -1,0 +1,14 @@
+date: 2026-07-07
+date_precision: day
+title: Claude Cowork comes to web and mobile (beta)
+organization: Anthropic
+product:
+  - Claude Cowork
+category: agent_dev_env
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Cowork no longer tied to one desktop.
+source_url: https://tech-insider.org/au/?p=710
+source_type: secondary
+verification: secondary

@@ -1,0 +1,16 @@
+date: 2023-12-01
+date_precision: month
+title: JetBrains AI Assistant generally available in 2023.3 IDEs
+organization: JetBrains
+product:
+  - JetBrains AI Assistant
+category: ide_assistant
+event_type: ga
+significance: 2
+is_developer_tooling: true
+description: Chat, code generation and commit messages inside IntelliJ-platform IDEs.
+tags:
+  - coding
+  - jetbrains
+source_type: none
+verification: knowledge

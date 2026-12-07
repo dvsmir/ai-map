@@ -1,0 +1,19 @@
+date: 2026-04-07
+date_precision: day
+title: Z.ai GLM-5.1
+organization: Zhipu AI (Z.ai)
+product:
+  - GLM-5.1
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+open_weights: true
+description: Stronger agentic-engineering point release (MIT).
+tags:
+  - coding
+  - open-source
+  - china
+source_url: https://inferencex.semianalysis.com/model/glm-5-1
+source_type: secondary
+verification: secondary

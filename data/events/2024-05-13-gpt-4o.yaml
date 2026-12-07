@@ -1,0 +1,17 @@
+date: 2024-05-13
+date_precision: day
+title: GPT-4o
+organization: OpenAI
+product:
+  - GPT-4o
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: false
+description: Natively multimodal 'omni' model; GPT-4-class model made free in ChatGPT.
+tags:
+  - multimodal
+  - voice
+source_url: https://en.wikipedia.org/wiki/2024_in_artificial_intelligence
+source_type: reference
+verification: verified

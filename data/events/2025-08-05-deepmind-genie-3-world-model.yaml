@@ -1,0 +1,15 @@
+date: 2025-08-05
+date_precision: day
+title: DeepMind Genie 3 world model
+organization: Google DeepMind
+product:
+  - Genie 3
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Real-time interactive generated worlds.
+tags:
+  - world-models
+source_type: none
+verification: knowledge

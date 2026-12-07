@@ -1,0 +1,16 @@
+date: 2025-11-20
+date_precision: day
+title: Nano Banana Pro (Gemini 3 Pro Image)
+organization: Google DeepMind
+product:
+  - Nano Banana Pro
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: High-fidelity image generation and editing.
+tags:
+  - image
+source_url: https://en.wikipedia.org/wiki/Gemini_(language_model)
+source_type: reference
+verification: verified

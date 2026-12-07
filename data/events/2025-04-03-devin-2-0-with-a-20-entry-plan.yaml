@@ -1,0 +1,16 @@
+date: 2025-04-03
+date_precision: day
+title: Devin 2.0 with a $20 entry plan
+organization: Cognition
+product:
+  - Devin 2.0
+category: cloud_coding_agent
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Agent-native IDE experience and much lower price point.
+tags:
+  - agents
+  - pricing
+source_type: none
+verification: knowledge

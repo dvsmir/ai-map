@@ -1,0 +1,17 @@
+date: 2025-07-01
+date_precision: month
+title: "Conductor: Mac app for parallel coding agents"
+organization: Melty Labs
+product:
+  - Conductor
+category: agent_dev_env
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Runs Claude Code and Codex agents side by side, each in an isolated copy of the repo.
+tags:
+  - multi-agent
+  - coding
+source_url: https://thenextweb.com/news/meta-acquires-conductor-ai-coding-agents-superintelligence-labs
+source_type: secondary
+verification: partially_verified

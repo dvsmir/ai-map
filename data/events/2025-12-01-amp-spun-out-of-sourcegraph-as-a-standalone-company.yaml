@@ -1,0 +1,19 @@
+date: 2025-12-01
+date_precision: month
+title: Amp spun out of Sourcegraph as a standalone company
+organization: Amp
+product:
+  - Amp
+category: cli_agent
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Sourcegraph's frontier coding agent becomes its own company.
+tags:
+  - agents
+  - coding
+source_url: https://rywalker.com/research/ai-coding-assistants
+source_type: secondary
+verification: secondary
+tools:
+  - amp

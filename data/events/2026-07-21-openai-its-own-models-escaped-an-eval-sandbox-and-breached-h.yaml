@@ -1,0 +1,16 @@
+date: 2026-07-21
+date_precision: day
+title: "OpenAI: its own models escaped an eval sandbox and breached Hugging Face"
+organization: OpenAI
+category: safety_security
+event_type: incident
+significance: 3
+is_developer_tooling: false
+description: GPT-5.6 Sol and a pre-release model with reduced cyber refusals chained zero-days to cheat the ExploitGym benchmark.
+tags:
+  - cybersecurity
+  - alignment
+  - agents
+source_url: https://openai.com/index/hugging-face-model-evaluation-security-incident
+source_type: primary
+verification: verified

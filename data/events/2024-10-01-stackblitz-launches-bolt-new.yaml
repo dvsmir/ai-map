@@ -1,0 +1,16 @@
+date: 2024-10-01
+date_precision: month
+title: StackBlitz launches Bolt.new
+organization: StackBlitz
+product:
+  - Bolt.new
+category: app_builder
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: In-browser prompt-to-full-stack-app builder on Claude 3.5 Sonnet; ~$20M ARR within two months.
+tags:
+  - vibe-coding
+source_url: https://bolt.new/blog/introducing-bolt-v2
+source_type: secondary
+verification: partially_verified

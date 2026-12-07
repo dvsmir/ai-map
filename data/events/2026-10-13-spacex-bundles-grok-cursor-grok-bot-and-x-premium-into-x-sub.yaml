@@ -1,0 +1,19 @@
+date: 2026-10-13
+date_precision: day
+title: SpaceX bundles Grok, Cursor, Grok Bot and X Premium into X Subscription
+organization: SpaceX
+product:
+  - X Subscription
+category: industry
+event_type: announcement
+significance: 1
+is_developer_tooling: true
+description: One subscription in five tiers covering chat, coding tools, always-on agents and X.
+tags:
+  - pricing
+  - coding
+source_url: https://tech-insider.org/?p=36991
+source_type: secondary
+verification: secondary
+tools:
+  - grok-build

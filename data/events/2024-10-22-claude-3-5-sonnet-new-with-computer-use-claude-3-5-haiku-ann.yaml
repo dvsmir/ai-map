@@ -1,0 +1,18 @@
+date: 2024-10-22
+date_precision: day
+title: Claude 3.5 Sonnet (new) with computer use; Claude 3.5 Haiku announced
+organization: Anthropic
+product:
+  - Claude 3.5 Sonnet (new)
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: First frontier model with a public computer-use API; big jump in agentic coding.
+tags:
+  - coding
+  - computer-use
+  - agents
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

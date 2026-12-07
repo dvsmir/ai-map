@@ -1,0 +1,15 @@
+date: 2023-02-01
+date_precision: day
+title: ChatGPT Plus launches at $20/month
+organization: OpenAI
+product:
+  - ChatGPT Plus
+category: consumer_ai
+event_type: launch
+significance: 2
+is_developer_tooling: false
+description: First large-scale paid AI chat subscription.
+tags:
+  - pricing
+source_type: none
+verification: knowledge

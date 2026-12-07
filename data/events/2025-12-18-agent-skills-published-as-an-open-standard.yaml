@@ -1,0 +1,16 @@
+date: 2025-12-18
+date_precision: day
+title: Agent Skills published as an open standard
+organization: Anthropic
+product:
+  - Agent Skills
+category: protocol_standard
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Skills format opened for any agent (adopted by Codex, Copilot, Cursor and others).
+tags:
+  - skills
+  - standards
+source_type: none
+verification: knowledge

@@ -1,0 +1,14 @@
+date: 2026-03-17
+date_precision: day
+title: GPT-5.4 mini and nano
+organization: OpenAI
+product:
+  - GPT-5.4 mini
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Small GPT-5.4 tiers.
+source_url: https://www.gptmap.org/en/posts/openai-models-release-notes
+source_type: secondary
+verification: secondary

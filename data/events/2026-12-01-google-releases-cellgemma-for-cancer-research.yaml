@@ -1,0 +1,19 @@
+date: 2026-12-01
+date_precision: day
+title: Google releases CellGemma for cancer research
+organization: Google DeepMind
+product:
+  - CellGemma
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: An open biology model built on Gemma 4 E4B that predicts how cells respond to drugs and genetic changes; runs on a single workstation GPU.
+tags:
+  - science
+  - biology
+source_url: https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research
+source_type: press
+verification: secondary
+notes: Day from model trackers; lab results are preclinical.

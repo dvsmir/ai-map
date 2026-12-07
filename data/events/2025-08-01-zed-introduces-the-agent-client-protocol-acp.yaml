@@ -1,0 +1,16 @@
+date: 2025-08-01
+date_precision: month
+title: Zed introduces the Agent Client Protocol (ACP)
+organization: Zed Industries
+product:
+  - ACP
+category: protocol_standard
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Open protocol to plug any coding agent into any editor (later adopted by JetBrains).
+tags:
+  - agents
+  - editors
+source_type: none
+verification: knowledge

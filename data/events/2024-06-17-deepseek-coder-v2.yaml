@@ -1,0 +1,18 @@
+date: 2024-06-17
+date_precision: day
+title: DeepSeek-Coder-V2
+organization: DeepSeek
+product:
+  - DeepSeek-Coder-V2
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+open_weights: true
+description: Open MoE code model competitive with GPT-4 Turbo on code.
+tags:
+  - coding
+  - open-source
+  - china
+source_type: none
+verification: knowledge

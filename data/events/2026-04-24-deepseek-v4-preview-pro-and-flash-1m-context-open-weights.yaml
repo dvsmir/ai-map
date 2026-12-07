@@ -1,0 +1,20 @@
+date: 2026-04-24
+date_precision: day
+title: DeepSeek V4 preview (Pro and Flash, 1M context, open weights)
+organization: DeepSeek
+product:
+  - DeepSeek-V4
+category: open_weights_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+open_weights: true
+description: 1.6T MoE; open-source SOTA in agentic coding at release.
+tags:
+  - coding
+  - open-source
+  - china
+  - long-context
+source_url: https://api-docs.deepseek.com/news/news260424
+source_type: primary
+verification: verified

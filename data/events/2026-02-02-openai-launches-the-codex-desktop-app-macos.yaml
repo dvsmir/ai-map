@@ -1,0 +1,20 @@
+date: 2026-02-02
+date_precision: day
+title: OpenAI launches the Codex desktop app (macOS)
+organization: OpenAI
+product:
+  - Codex app
+category: agent_dev_env
+event_type: launch
+significance: 3
+is_developer_tooling: true
+description: Manage many coding agents in parallel with skills and automations.
+tags:
+  - agents
+  - multi-agent
+  - coding
+source_url: https://siliconangle.com/2026/02/02/openai-launches-codex-app-macos-speed-software-projects/
+source_type: press
+verification: verified
+tools:
+  - codex

@@ -1,0 +1,19 @@
+date: 2026-12-01
+date_precision: day
+title: Claude Security for GitHub Actions
+organization: Anthropic
+product:
+  - Claude Security
+category: code_review
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Reviews pull requests for security vulnerabilities, suggests fixes and can block vulnerable merges.
+tags:
+  - security
+  - ci
+  - code-review
+source_url: https://x.com/ClaudeDevs/status/2127487260300079139
+source_type: primary
+verification: secondary
+notes: Day inferred from a Dec 1 digest.

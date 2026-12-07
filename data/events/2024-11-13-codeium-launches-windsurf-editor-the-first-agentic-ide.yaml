@@ -1,0 +1,20 @@
+date: 2024-11-13
+date_precision: day
+title: Codeium launches Windsurf Editor, 'the first agentic IDE'
+organization: Codeium
+product:
+  - Windsurf
+category: ai_ide
+event_type: launch
+significance: 3
+is_developer_tooling: true
+description: VS Code fork with the Cascade agent; Cursor's main IDE rival through 2025.
+tags:
+  - coding
+  - agents
+  - vscode-fork
+source_url: https://www.webwire.com/ViewPressRel.asp?aId=329485
+source_type: primary
+verification: verified
+tools:
+  - devin-desktop

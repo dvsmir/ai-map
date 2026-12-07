@@ -1,0 +1,18 @@
+date: 2023-08-24
+date_precision: day
+title: Code Llama released
+organization: Meta
+product:
+  - Code Llama
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+open_weights: true
+description: Llama 2 fine-tuned for code (7B-34B, later 70B).
+tags:
+  - coding
+  - open-source
+source_url: https://en.wikipedia.org/wiki/Llama_(language_model)
+source_type: reference
+verification: verified

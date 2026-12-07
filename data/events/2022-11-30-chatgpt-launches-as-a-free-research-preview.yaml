@@ -1,0 +1,17 @@
+date: 2022-11-30
+date_precision: day
+title: ChatGPT launches as a free research preview
+organization: OpenAI
+product:
+  - ChatGPT
+category: consumer_ai
+event_type: launch
+significance: 3
+is_developer_tooling: false
+description: Chat interface on a GPT-3.5 model; the starting gun of the generative-AI boom.
+tags:
+  - chat
+  - milestone
+source_url: https://en.wikipedia.org/wiki/ChatGPT
+source_type: reference
+verification: verified

@@ -1,0 +1,47 @@
+name: Grok Build
+formerly: [Cursor]
+org: Anysphere (SpaceX)
+category: ai_ide
+status: active
+status_note: >-
+  Cursor became part of SpaceX in August 2026 and was renamed Grok Build; cursor.com, its pricing
+  and docs now point to grok.com.
+summary: >-
+  The coding agent and editor formerly known as Cursor, now aimed at teams running many agents.
+  It works as a desktop Agents Window, a terminal command and inside editors, with cloud agents that
+  pick up work from Slack, GitHub, Linear and other team tools.
+links:
+  site: https://cursor.com
+  docs: https://docs.grok.com/build
+  pricing: https://grok.com/pricing
+  changelog: https://cursor.com/changelog
+surfaces: [desktop, terminal, IDE, web, mobile, Slack, CI]
+features:
+  - Cloud agents that run on their own machines to build, test and demo features
+  - "Multiplayer agents: mention @Build in Slack, Teams, Linear, GitHub or Jira"
+  - Agent SDK to define agents as code, test them with evals and deploy them
+  - Live apps from a prompt, with hosted database, auth and a shareable link
+  - Voice chat with agents (Grok Voice)
+  - Plan Mode, plugins, skills, MCP servers and rules in one place
+  - Automations and code review
+pricing:
+  - { plan: Free, price: $0, note: limited chat and agent requests }
+  - { plan: Plus, price: $8/month, note: shared usage pool with Grok Chat and API }
+  - { plan: Premium, price: $30/month, note: 4x Plus usage; cloud agents and automations }
+  - { plan: Super, price: $100/month, note: 15x Plus usage }
+  - { plan: Ultra, price: $200/month, note: 50x Plus usage }
+pricing_source: https://grok.com/pricing
+numbers:
+  - { label: Annual recurring revenue, value: $3B, source: "https://en.wikipedia.org/wiki/Cursor_(company)", as_of: 2026-05-01 }
+  - { label: SpaceX acquisition price, value: $60B in stock, source: "https://en.wikipedia.org/wiki/Cursor_(company)", as_of: 2026-06-16 }
+  - { label: Fortune 500 customers, value: over half, source: "https://cursor.com", as_of: 2026-12-07 }
+  - { label: Repositories per cloud agent environment, value: "300", source: "https://cursor.com/changelog", as_of: 2026-12-07 }
+aliases: [Grok Build, Cursor, Anysphere]
+monitor:
+  tier: core
+  sources:
+    - { type: changelog_page, url: "https://cursor.com/changelog" }
+screenshots:
+  - { url: "https://cursor.com", caption: Homepage }
+  - { url: "https://docs.grok.com/build", caption: Docs landing page }
+reviewed: 2026-12-07

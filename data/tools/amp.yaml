@@ -1,0 +1,43 @@
+name: Amp
+org: Amp Frontier Corporation
+category: agent_dev_env
+status: active
+status_note: Spun out of Sourcegraph as its own company in December 2025; rebuilt around cloud "orbs" in 2026.
+summary: >-
+  A coding agent and development environment whose agents run in cloud machines called orbs.
+  It is used from the web, native desktop and mobile apps, and a CLI, with multiplayer threads
+  for teams.
+links:
+  site: https://ampcode.com
+  docs: https://ampcode.com/manual
+  pricing: https://ampcode.com/pricing
+  changelog: https://ampcode.com/news
+surfaces: [web, terminal, desktop, mobile]
+features:
+  - Uses several frontier models, each for what it does best
+  - "Orbs: a cloud machine per thread that keeps working when you close the laptop"
+  - "Puck: a meta-agent that starts agents and checks on tasks by text or call"
+  - "Portals: a live URL for work in an orb, testable from a phone"
+  - "Spaces: one agent coordinates a fleet of threads and teammates"
+  - Automations triggered by schedules, webhooks, CI failures, Linear, GitHub or Slack
+  - Plugins, MCP and skills
+pricing:
+  - { plan: Hobby, price: $0, note: bring your own key; free self-hosted orbs }
+  - { plan: Megawatt, price: $20/month, note: $20 Amp credits; 45,000 orb minutes }
+  - { plan: Gigawatt, price: see pricing page, note: $200 Amp credits }
+  - { plan: Teams, price: no extra charge, note: SSO, shared billing }
+  - { plan: Enterprise, price: Custom, note: SCIM, audit logs }
+pricing_source: https://ampcode.com/pricing
+numbers:
+  - { label: Orb minutes on Megawatt, value: "45,000 / month", source: "https://ampcode.com/pricing", as_of: 2026-12-07 }
+  - { label: Production deploys (company claim), value: ~90 / day, source: "https://ampcode.com", as_of: 2026-12-07 }
+  - { label: Education plan, value: $10/month, source: "https://ampcode.com/pricing", as_of: 2026-12-07 }
+aliases: [Amp]
+monitor:
+  tier: core
+  sources:
+    - { type: changelog_page, url: "https://ampcode.com/news" }
+screenshots:
+  - { url: "https://ampcode.com", caption: Homepage }
+  - { url: "https://ampcode.com/manual", caption: Manual }
+reviewed: 2026-12-07

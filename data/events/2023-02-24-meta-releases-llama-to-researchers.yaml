@@ -1,0 +1,17 @@
+date: 2023-02-24
+date_precision: day
+title: Meta releases LLaMA to researchers
+organization: Meta
+product:
+  - LLaMA
+category: open_weights_model
+event_type: release
+significance: 3
+is_developer_tooling: false
+open_weights: true
+description: 7B-65B models for research; weights leak within days and kick off the open-model ecosystem (Alpaca, llama.cpp).
+tags:
+  - open-source
+source_url: https://ai.meta.com/blog/large-language-model-llama-meta-ai/
+source_type: primary
+verification: verified

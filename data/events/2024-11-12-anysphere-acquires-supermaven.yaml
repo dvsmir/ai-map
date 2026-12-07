@@ -1,0 +1,17 @@
+date: 2024-11-12
+date_precision: day
+title: Anysphere acquires Supermaven
+organization: Anysphere
+product:
+  - Supermaven
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: true
+description: Brings fast long-context autocomplete (Cursor Tab) in-house.
+tags:
+  - coding
+source_type: none
+verification: knowledge
+tools:
+  - grok-build

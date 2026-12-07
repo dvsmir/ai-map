@@ -1,0 +1,18 @@
+date: 2024-11-25
+date_precision: day
+title: Anthropic introduces the Model Context Protocol (MCP)
+organization: Anthropic
+product:
+  - MCP
+category: protocol_standard
+event_type: launch
+significance: 3
+is_developer_tooling: true
+description: Open standard for connecting AI apps to tools and data; becomes the de facto agent-tool protocol.
+tags:
+  - mcp
+  - agents
+  - open-source
+source_url: https://anthropic.com/news/model-context-protocol
+source_type: primary
+verification: verified

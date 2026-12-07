@@ -1,0 +1,14 @@
+date: 2026-09-02
+date_precision: day
+title: Gemini 3.8 Flash
+organization: Google DeepMind
+product:
+  - Gemini 3.8 Flash
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Latest Flash workhorse.
+source_url: https://en.wikipedia.org/wiki/Google_Gemini
+source_type: reference
+verification: verified

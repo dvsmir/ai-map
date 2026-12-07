@@ -1,0 +1,17 @@
+date: 2024-11-01
+date_precision: month
+title: Lovable launches (formerly GPT Engineer app)
+organization: Lovable
+product:
+  - Lovable
+category: app_builder
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: Stockholm prompt-to-app builder; ~$4M ARR four weeks after launch.
+tags:
+  - vibe-coding
+  - europe
+source_url: https://aimagazine.com/news/lovable-europes-vibe-coding-platform-crosses-us-600m-arr
+source_type: secondary
+verification: verified

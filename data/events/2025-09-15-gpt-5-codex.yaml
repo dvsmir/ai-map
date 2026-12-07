@@ -1,0 +1,18 @@
+date: 2025-09-15
+date_precision: day
+title: GPT-5-Codex
+organization: OpenAI
+product:
+  - GPT-5-Codex
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: GPT-5 variant tuned for agentic coding in Codex.
+tags:
+  - coding
+  - agents
+source_type: none
+verification: knowledge
+tools:
+  - codex

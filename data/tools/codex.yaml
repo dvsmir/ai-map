@@ -1,0 +1,47 @@
+name: Codex
+org: OpenAI
+category: cloud_coding_agent
+status: active
+status_note: Codex is part of ChatGPT plans; the desktop app is "Codex in ChatGPT".
+summary: >-
+  OpenAI's coding agent, available as an open-source terminal CLI, an IDE extension, a desktop
+  app and a cloud agent, all tied to a ChatGPT account. Usage is included in ChatGPT plans with
+  plan-dependent limits.
+links:
+  site: https://openai.com/codex/
+  docs: https://developers.openai.com/codex
+  pricing: https://chatgpt.com/codex/pricing/
+  changelog: https://github.com/openai/codex/blob/main/CHANGELOG.md
+  repo: openai/codex
+surfaces: [terminal, IDE, desktop, web, mobile]
+features:
+  - Parallel agents that use computer and browser tools to check their work
+  - Cloud environments per repository; tasks continue with the laptop closed
+  - Automatic pull request reviews and answers about PRs
+  - Plugins for apps such as GitHub, Slack and Figma
+  - Sign in with ChatGPT or use an API key
+  - Open-source CLI (Apache-2.0), installed via npm or Homebrew
+  - Usage dashboard, and /status in the CLI
+pricing:
+  - { plan: Free, price: $0, note: limited Codex access }
+  - { plan: Plus, price: €23/month (EU price shown), note: expanded usage; desktop app }
+  - { plan: Pro, price: $100 or $200/month, note: maximum Codex tasks }
+  - { plan: Business, price: $20/user/month, note: admin controls; 2+ seats }
+  - { plan: Enterprise / Edu, price: Contact sales }
+pricing_source: https://chatgpt.com/codex/pricing/
+pricing_note: OpenAI's pages show prices in the visitor's currency and disagree in places; check before citing.
+numbers:
+  - { label: Weekly users, value: 5M+, source: "https://blog.buildfastwithai.com/openai-site-codex-launch-review-2026", as_of: 2026-06-02 }
+  - { label: GitHub stars, value: 137.5k, source: "https://github.com/openai/codex", as_of: 2026-12-07 }
+  - { label: GitHub forks, value: 21.8k, source: "https://github.com/openai/codex", as_of: 2026-12-07 }
+  - { label: Commits on main, value: "14,794", source: "https://github.com/openai/codex", as_of: 2026-12-07 }
+aliases: [Codex]
+match: ['GPT-[0-9.]+-Codex[A-Za-z0-9-]*']   # model releases built for Codex
+monitor:
+  tier: core
+  sources:
+    - { type: github_releases, repo: openai/codex }
+screenshots:
+  - { url: "https://learn.chatgpt.com/docs", caption: Docs }
+  - { url: "https://github.com/openai/codex", caption: GitHub repository }
+reviewed: 2026-12-07

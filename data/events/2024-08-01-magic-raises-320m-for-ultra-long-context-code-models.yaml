@@ -1,0 +1,13 @@
+date: 2024-08-01
+date_precision: month
+title: Magic raises $320M for ultra-long-context code models
+organization: Magic
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: true
+description: Bet on 100M-token-context models for software engineering.
+tags:
+  - coding
+source_type: none
+verification: knowledge

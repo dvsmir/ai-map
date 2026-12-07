@@ -1,0 +1,16 @@
+date: 2026-11-20
+date_precision: day
+title: Claude-assisted proof of the Riemann Hypothesis
+organization: Anthropic
+category: research_benchmark
+event_type: milestone
+significance: 3
+is_developer_tooling: false
+description: Anthropic mathematician Levent Alpöge publishes a Lean-formalized proof found with Claude. Software checks pass, but no human yet understands the full argument.
+tags:
+  - math
+  - research
+source_url: https://spectrum.ieee.org/riemann-ai-proof
+source_type: secondary
+verification: verified
+notes: Clay Mathematics Institute has not decided on its $1M prize; its rules predate AI (BBC, 2026-12-02).

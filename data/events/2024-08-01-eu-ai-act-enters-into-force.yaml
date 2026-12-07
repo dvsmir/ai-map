@@ -1,0 +1,15 @@
+date: 2024-08-01
+date_precision: day
+title: EU AI Act enters into force
+organization: European Union
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: Staged obligations begin (GPAI rules from Aug 2025).
+tags:
+  - regulation
+  - europe
+source_url: https://en.wikipedia.org/wiki/2024_in_artificial_intelligence
+source_type: reference
+verification: verified

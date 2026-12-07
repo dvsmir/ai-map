@@ -1,0 +1,15 @@
+date: 2024-02-15
+date_precision: day
+title: OpenAI previews Sora
+organization: OpenAI
+product:
+  - Sora
+category: frontier_model
+event_type: preview
+significance: 2
+is_developer_tooling: false
+description: Text-to-video model demo (public release Dec 2024).
+tags:
+  - video
+source_type: none
+verification: knowledge

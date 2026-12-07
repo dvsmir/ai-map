@@ -1,0 +1,19 @@
+date: 2025-09-29
+date_precision: day
+title: Claude Sonnet 4.5, Claude Agent SDK and Claude Code 2.0
+organization: Anthropic
+product:
+  - Claude Sonnet 4.5
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: Best coding model at launch; SDK opens Claude Code's harness to all agent builders.
+tags:
+  - coding
+  - agents
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified
+tools:
+  - claude-code

@@ -1,0 +1,19 @@
+date: 2023-03-22
+date_precision: day
+title: GitHub announces Copilot X
+organization: GitHub
+product:
+  - Copilot X
+category: ide_assistant
+event_type: announcement
+significance: 2
+is_developer_tooling: true
+description: "GPT-4-powered vision: Copilot Chat in the IDE, PR descriptions, docs and CLI assistance."
+tags:
+  - coding
+  - chat
+source_url: https://www.coderabbit.ai/blog/a-very-brief-history-of-ai-coding-from-copilot-to-next-gen-agents
+source_type: secondary
+verification: partially_verified
+tools:
+  - github-copilot

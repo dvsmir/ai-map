@@ -1,0 +1,78 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+import { taxonomy, toolIds } from './lib/taxonomy';
+
+// YAML timestamps may arrive as Date objects; keep plain YYYY-MM-DD strings.
+const day = z.preprocess(
+  v => (v instanceof Date ? v.toISOString().slice(0, 10) : v),
+  z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+);
+const keys = (o: object) => Object.keys(o) as [string, ...string[]];
+const fileId = ({ entry }: { entry: string }) => entry.replace(/\.ya?ml$/, '');
+
+const events = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './data/events', generateId: fileId }),
+  schema: z.object({
+    date: day,
+    date_precision: z.enum(['day', 'month', 'year']),
+    title: z.string().min(3),
+    organization: z.string().optional(),
+    product: z.array(z.string()).default([]),
+    category: z.enum(keys(taxonomy.categories)),
+    event_type: z.enum(taxonomy.event_types as [string, ...string[]]),
+    significance: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+    is_developer_tooling: z.boolean().default(false),
+    open_weights: z.boolean().optional(),
+    description: z.string().optional(),
+    tags: z.array(z.string()).default([]),
+    source_url: z.string().url().optional(),
+    source_type: z.enum(taxonomy.source_types as [string, ...string[]]).default('none'),
+    verification: z.enum(keys(taxonomy.verification)),
+    notes: z.string().optional(),
+    tools: z.array(z.enum(toolIds as [string, ...string[]])).default([]),
+  }).refine(e => e.verification !== 'verified' || !!e.source_url, {
+    message: 'verified events need a source_url',
+  }),
+});
+
+const source = z.object({
+  type: z.enum(['github_releases', 'rss', 'changelog_page']),
+  url: z.string().url().optional(),
+  repo: z.string().optional(),
+});
+
+const tools = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './data/tools', generateId: fileId }),
+  schema: z.object({
+    name: z.string(),
+    formerly: z.array(z.string()).default([]),
+    org: z.string(),
+    category: z.enum(keys(taxonomy.categories)),
+    status: z.enum(['active', 'sunsetting', 'sunset']),
+    status_note: z.string().optional(),
+    summary: z.string(),
+    links: z.object({
+      site: z.string().url(),
+      docs: z.string().url().optional(),
+      pricing: z.string().url().optional(),
+      changelog: z.string().url().optional(),
+      repo: z.string().optional(),
+    }),
+    surfaces: z.array(z.string()).default([]),
+    features: z.array(z.string()).min(1),
+    pricing: z.array(z.object({ plan: z.string(), price: z.string(), note: z.string().optional() })).default([]),
+    pricing_source: z.string().url().optional(),
+    pricing_note: z.string().optional(),
+    numbers: z.array(z.object({
+      label: z.string(), value: z.string(), source: z.string().url(), as_of: day,
+    })).default([]),
+    aliases: z.array(z.string()).default([]),
+    match: z.array(z.string()).default([]),
+    monitor: z.object({ tier: z.enum(['core', 'watch', 'off']), sources: z.array(source).default([]) }),
+    screenshots: z.array(z.object({ url: z.string().url(), caption: z.string() })).default([]),
+    reviewed: day,
+  }),
+});
+
+export const collections = { events, tools };

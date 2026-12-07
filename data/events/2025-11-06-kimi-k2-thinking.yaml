@@ -1,0 +1,18 @@
+date: 2025-11-06
+date_precision: day
+title: Kimi K2 Thinking
+organization: Moonshot AI
+product:
+  - Kimi K2 Thinking
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: Open reasoning agent model.
+tags:
+  - reasoning
+  - open-source
+  - china
+source_type: none
+verification: knowledge

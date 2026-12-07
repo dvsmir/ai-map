@@ -1,0 +1,16 @@
+date: 2025-04-01
+date_precision: month
+title: Codeium renames itself Windsurf
+organization: Windsurf
+product:
+  - Windsurf
+category: ai_ide
+event_type: rebrand
+significance: 1
+is_developer_tooling: true
+description: Company and plugins take the Windsurf name.
+source_url: https://research.contrary.com/company/windsurf
+source_type: secondary
+verification: verified
+tools:
+  - devin-desktop

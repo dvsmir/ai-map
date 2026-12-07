@@ -1,0 +1,17 @@
+date: 2024-05-30
+date_precision: day
+title: Claude tool use generally available
+organization: Anthropic
+product:
+  - Claude API
+category: agent_platform
+event_type: ga
+significance: 2
+is_developer_tooling: true
+description: Tool use GA on the Claude API, Amazon Bedrock and Vertex AI.
+tags:
+  - tool-use
+  - api
+source_url: https://platform.claude.com/docs/en/release-notes/overview
+source_type: primary
+verification: verified

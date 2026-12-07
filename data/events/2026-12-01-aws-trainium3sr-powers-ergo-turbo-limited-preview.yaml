@@ -1,0 +1,20 @@
+date: 2026-12-01
+date_precision: day
+title: AWS Trainium3SR powers Ergo Turbo (limited preview)
+organization: Amazon
+product:
+  - Trainium3SR
+  - Ergo Turbo
+category: infrastructure
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: An SRAM-based chip paired with Trainium3 serves Ergo at up to about 2,200 tokens per second in a limited-preview tier; AWS plans to open it to other Bedrock models.
+tags:
+  - chips
+  - inference
+  - re-invent
+source_url: https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html
+source_type: press
+verification: secondary
+notes: Speed figure from secondary coverage; pricing not announced.

@@ -1,0 +1,13 @@
+date: 2024-12-19
+date_precision: day
+title: Anthropic publishes 'Building effective agents'
+organization: Anthropic
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Influential guidance on agent design patterns (workflows vs agents).
+tags:
+  - agents
+source_type: none
+verification: knowledge

@@ -1,0 +1,15 @@
+date: 2025-02-02
+date_precision: day
+title: Andrej Karpathy coins 'vibe coding'
+organization: Andrej Karpathy
+category: industry
+event_type: milestone
+significance: 3
+is_developer_tooling: true
+description: Name for building software by prompting and accepting AI output without reading the code.
+tags:
+  - vibe-coding
+  - culture
+source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
+source_type: reference
+verification: verified

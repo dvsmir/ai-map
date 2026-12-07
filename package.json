@@ -1,0 +1,29 @@
+{
+  "name": "ai-map",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI landscape: timeline of events and a tracked-tools overview. Published under dsmirnov.dev/ai-map.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "vitest run",
+    "check": "astro build && vitest run",
+    "screenshots": "node scripts/capture-screenshots.mjs",
+    "deploy:dry-run": "astro build && wrangler deploy --env path --dry-run"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "astro": "^7.4.14",
+    "d3": "^7.9.2"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.1",
+    "yaml": "^2.9.1"
+  }
+}

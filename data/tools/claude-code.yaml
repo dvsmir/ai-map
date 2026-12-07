@@ -1,0 +1,48 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Claude Code
+org: Anthropic
+category: cli_agent
+status: active
+summary: >-
+  Anthropic's agentic coding tool: it reads a codebase, edits files, runs commands and works with
+  git and other dev tools. It runs in the terminal, IDE extensions, a desktop app and the browser,
+  and is included in Claude subscriptions or billed through the API.
+links:
+  site: https://www.claude.com/product/claude-code
+  docs: https://code.claude.com/docs/en/overview
+  pricing: https://www.claude.com/pricing
+  changelog: https://code.claude.com/docs/en/changelog
+  repo: anthropics/claude-code
+surfaces: [terminal, IDE, desktop, web, mobile, Slack, CI]
+features:
+  - Edits files and runs commands across a whole repository
+  - Creates commits, branches and pull requests through git
+  - Connects to external tools and data through MCP servers
+  - Customised with CLAUDE.md files, skills and hooks
+  - Runs several agents in parallel; custom agents via the Agent SDK
+  - Scheduled recurring tasks in the cloud or on the desktop
+  - Code Review for pull requests (GA for Team and Enterprise since Oct 2026)
+  - Permission modes, allow/deny rules and an auto mode with safeguards
+pricing:
+  - { plan: Pro, price: $20/month ($17 billed annually), note: Claude Code included }
+  - { plan: Max, price: $100/month, note: 5x Pro usage }
+  - { plan: Ultra, price: $200/month, note: 10x Pro usage, no 5-hour limit }
+  - { plan: Team, price: $25/seat/month ($20 annually), note: premium seats $125 ($100 annually) }
+  - { plan: Enterprise, price: $20/seat/month + usage at API rates, note: 20-seat minimum, billed annually }
+  - { plan: API (Console), price: Pay per token, note: standard API pricing }
+pricing_source: https://www.claude.com/pricing
+numbers:
+  - { label: Annual run-rate revenue, value: $1B, source: "https://presenc.ai/research/claude-code-usage-statistics-2026", as_of: 2025-12-03 }
+  - { label: GitHub stars, value: 158.4k, source: "https://github.com/anthropics/claude-code", as_of: 2026-12-07 }
+  - { label: GitHub forks, value: 25.2k, source: "https://github.com/anthropics/claude-code", as_of: 2026-12-07 }
+  - { label: Context window, value: up to 1M tokens, source: "https://www.claude.com/pricing", as_of: 2026-12-07 }
+aliases: [Claude Code]
+monitor:
+  tier: core
+  sources:
+    - { type: github_releases, repo: anthropics/claude-code }
+    - { type: changelog_page, url: "https://code.claude.com/docs/en/changelog" }
+screenshots:
+  - { url: "https://www.claude.com/product/claude-code", caption: Product page }
+  - { url: "https://github.com/anthropics/claude-code", caption: GitHub repository }
+reviewed: 2026-12-07

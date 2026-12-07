@@ -1,0 +1,13 @@
+date: 2024-06-10
+date_precision: day
+title: Apple Intelligence announced, with ChatGPT integration
+organization: Apple
+product:
+  - Apple Intelligence
+category: consumer_ai
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: On-device and private-cloud models plus optional ChatGPT.
+source_type: none
+verification: knowledge

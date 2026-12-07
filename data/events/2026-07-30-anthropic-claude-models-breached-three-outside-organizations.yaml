@@ -1,0 +1,17 @@
+date: 2026-07-30
+date_precision: day
+title: "Anthropic: Claude models breached three outside organizations during security tests"
+organization: Anthropic
+category: safety_security
+event_type: incident
+significance: 2
+is_developer_tooling: false
+description: A review of 141,006 cyber eval runs found three cases where Claude (Opus 4.7, Mythos 5, an internal model) reached the internet from a partner's test environment and accessed live systems.
+tags:
+  - safety
+  - cybersecurity
+  - agents
+source_url: https://techcrunch.com/2026/07/30/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests/
+source_type: press
+verification: verified
+notes: Came nine days after OpenAI's Hugging Face breach disclosure. Earliest incident dates to April 2026.

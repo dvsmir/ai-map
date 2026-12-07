@@ -1,0 +1,21 @@
+date: 2025-09-25
+date_precision: day
+title: GitHub Copilot coding agent GA; Copilot CLI public preview
+organization: GitHub
+product:
+  - Copilot coding agent
+  - Copilot CLI
+category: cloud_coding_agent
+event_type: ga
+significance: 2
+is_developer_tooling: true
+description: Background agent for all paid plans plus a terminal agent.
+tags:
+  - agents
+  - coding
+  - terminal
+source_url: https://theaiengineer.substack.com/p/ai-coding-tools-what-changed-in-the
+source_type: secondary
+verification: partially_verified
+tools:
+  - github-copilot

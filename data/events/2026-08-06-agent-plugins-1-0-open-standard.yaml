@@ -1,0 +1,18 @@
+date: 2026-08-06
+date_precision: day
+title: Agent Plugins 1.0 open standard
+organization: Vercel / AWS / Cursor / Microsoft / OpenAI
+product:
+  - Agent Plugins
+category: protocol_standard
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: One package format for Agent Skills plus MCP servers across agent clients; Google joins as core maintainer.
+tags:
+  - skills
+  - mcp
+  - standards
+source_url: https://vercel.com/blog/introducing-agent-plugins
+source_type: primary
+verification: verified

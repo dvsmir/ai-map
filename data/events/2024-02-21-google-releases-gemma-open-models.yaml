@@ -1,0 +1,16 @@
+date: 2024-02-21
+date_precision: day
+title: Google releases Gemma open models
+organization: Google DeepMind
+product:
+  - Gemma
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: Small open-weight models from Gemini research.
+tags:
+  - open-source
+source_type: none
+verification: knowledge

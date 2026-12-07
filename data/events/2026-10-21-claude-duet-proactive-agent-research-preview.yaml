@@ -1,0 +1,17 @@
+date: 2026-10-21
+date_precision: day
+title: Claude Duet proactive agent (research preview)
+organization: Anthropic
+product:
+  - Claude Duet
+category: always_on_agent
+event_type: preview
+significance: 2
+is_developer_tooling: false
+description: Always-on agent that surfaces what needs attention and acts with approval.
+tags:
+  - agents
+  - proactive
+source_url: https://betanews.com/article/proactive-ai-agent-claude-duet/
+source_type: press
+verification: verified

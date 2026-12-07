@@ -1,0 +1,16 @@
+date: 2026-04-23
+date_precision: day
+title: GPT-5.5 ('Spud')
+organization: OpenAI
+product:
+  - GPT-5.5
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: More efficient and better at coding; 1M context in the API.
+tags:
+  - coding
+source_url: https://en.wikipedia.org/wiki/GPT-5.5
+source_type: reference
+verification: verified

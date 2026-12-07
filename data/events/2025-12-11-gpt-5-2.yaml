@@ -1,0 +1,13 @@
+date: 2025-12-11
+date_precision: day
+title: GPT-5.2
+organization: OpenAI
+product:
+  - GPT-5.2
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+description: "'Code red' response to Gemini 3; strong at knowledge work."
+source_type: none
+verification: knowledge

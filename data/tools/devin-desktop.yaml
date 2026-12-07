@@ -1,0 +1,43 @@
+name: Devin Desktop
+formerly: [Windsurf, Codeium]
+org: Cognition
+category: ai_ide
+status: active
+status_note: Windsurf was renamed Devin Desktop on 2 June 2026; windsurf.com redirects to devin.ai.
+summary: >-
+  The former Windsurf IDE, now a command centre for local and cloud agents with a Kanban view and
+  Spaces. The classic editor experience is kept, and existing Windsurf users got it as an update.
+links:
+  site: https://devin.ai/desktop
+  docs: https://docs.devin.ai/desktop
+  pricing: https://devin.ai/pricing
+  changelog: https://docs.devin.ai/desktop/releases
+surfaces: [desktop, IDE, web, CLI, Slack, Teams]
+features:
+  - Agent command centre with Kanban view and Spaces, for local and cloud agents
+  - Runs third-party agents (Codex, Claude Agent, OpenCode) over the Agent Client Protocol
+  - Devin Local, the successor of the Cascade agent, rewritten in Rust
+  - Hand-off between local and cloud sessions
+  - Built-in Devin Review and Fast Context
+  - Tab completion (Supercomplete)
+  - Integrations with Slack, Teams, Linear, Jira and GitHub
+pricing:
+  - { plan: Free, price: $0, note: light quota; unlimited inline edits and Tab }
+  - { plan: Pro, price: $20/month, note: cloud agents included }
+  - { plan: Max, price: $200/month, note: much higher quotas }
+  - { plan: Teams, price: $80/month flat, note: up to 100 members; SSO }
+  - { plan: Enterprise, price: Contact sales, note: SCIM, VPC option }
+pricing_source: https://devin.ai/pricing
+numbers:
+  - { label: Users, value: 1M+, source: "https://devin.ai/desktop", as_of: 2026-12-07 }
+  - { label: Enterprise customers, value: "4,000+", source: "https://devin.ai/desktop", as_of: 2026-12-07 }
+  - { label: Teams plan concurrent sessions, value: up to 150, source: "https://devin.ai/pricing", as_of: 2026-12-07 }
+aliases: [Devin Desktop, Windsurf, Codeium]
+monitor:
+  tier: core
+  sources:
+    - { type: changelog_page, url: "https://docs.devin.ai/desktop/releases" }
+screenshots:
+  - { url: "https://devin.ai/desktop", caption: Product page }
+  - { url: "https://devin.ai/blog/windsurf-is-now-devin-desktop", caption: Rename announcement }
+reviewed: 2026-12-07

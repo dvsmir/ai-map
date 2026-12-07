@@ -1,0 +1,19 @@
+date: 2026-12-01
+date_precision: day
+title: Mistral releases Multimodal Embed
+organization: Mistral AI
+product:
+  - Mistral Multimodal Embed
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: A 1.2B open-weight model that embeds images, video and multilingual text in one vector space.
+tags:
+  - embeddings
+  - multimodal
+source_url: https://x.com/MistralAI/status/2127405079850271079
+source_type: primary
+verification: secondary
+notes: Day inferred from a Dec 1 digest; benchmark claims are Mistral's own.

@@ -1,0 +1,20 @@
+date: 2026-11-01
+date_precision: month
+title: JetBrains 2026.3 ships Air in all IDEs
+organization: JetBrains
+product:
+  - JetBrains Air
+category: ide_assistant
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Air works with Junie, Codex, Claude Agent and Copilot via ACP; no JetBrains AI subscription required.
+tags:
+  - jetbrains
+  - multi-agent
+  - acp
+source_url: https://machineherald.io/article/2026-11/26-jetbrains-ships-air-to-all-ides-with-the-20263-release-as-its-own-survey-finds-developers-spending-more-time-reviewing-agent-code/
+source_type: secondary
+verification: secondary
+tools:
+  - junie

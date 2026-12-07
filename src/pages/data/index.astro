@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getEvents, getTools, url, lastUpdated } from '../../lib/data';
+import { fmtDate } from '../../lib/format';
+import { taxonomy } from '../../lib/taxonomy';
+
+const [events, tools] = await Promise.all([getEvents(), getTools()]);
+const byVer = Object.keys(taxonomy.verification).map(k => [k, events.filter(e => e.verification === k).length] as const);
+const files = [
+  { href: url('data/events.json'), name: 'events.json', what: `All ${events.length} events with taxonomy and tool names` },
+  { href: url('data/events.csv'), name: 'events.csv', what: 'The same events as a spreadsheet (lists joined with ;)' },
+  { href: url('data/tools.json'), name: 'tools.json', what: `${tools.length} tool profiles with sources and screenshots` },
+];
+---
+<Base title="Data" section="data" description="Download the AI map dataset: events and tool profiles as JSON and CSV.">
+  <header class="page-head">
+    <div class="eyebrow">Last event {fmtDate(lastUpdated(events))}</div>
+    <h1>Data</h1>
+    <p class="lede">Everything on this site is built from plain files in the repository: one YAML file per event and per tool. These downloads are generated from them on every build.</p>
+  </header>
+
+  <section class="panel" style="padding:6px 16px">
+    {files.map(f => (
+      <div style="display:flex;gap:6px 16px;flex-wrap:wrap;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--band)">
+        <a href={f.href} style="font-family:var(--font-mono);min-width:120px">{f.name}</a><span class="muted">{f.what}</span>
+      </div>
+    ))}
+  </section>
+
+  <section style="display:grid;gap:8px">
+    <h2 class="sec">How sure is each entry?</h2>
+    <div class="panel" style="padding:6px 16px">
+      {byVer.map(([k, n]) => (
+        <div style="display:grid;grid-template-columns:150px 60px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--band);align-items:baseline">
+          <span class:list={['ver', k]} style="justify-self:start">{taxonomy.verification[k].name}</span>
+          <span style="font-variant-numeric:tabular-nums">{n}</span>
+          <span class="muted">{taxonomy.verification[k].description}</span>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section style="display:grid;gap:8px">
+    <h2 class="sec">Caveats</h2>
+    <ul style="margin:0;padding-left:18px;display:grid;gap:4px;max-width:80ch">{taxonomy.caveats.map(c => <li>{c}</li>)}</ul>
+    <p class="small">License: not decided yet. Ask before reusing the data.</p>
+  </section>
+</Base>

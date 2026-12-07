@@ -1,0 +1,16 @@
+date: 2025-01-21
+date_precision: day
+title: Stargate Project announced ($500B AI infrastructure)
+organization: OpenAI / SoftBank / Oracle / MGX
+product:
+  - Stargate
+category: infrastructure
+event_type: announcement
+significance: 3
+is_developer_tooling: false
+description: JV for US AI data centers, announced at the White House.
+tags:
+  - compute
+source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
+source_type: reference
+verification: verified

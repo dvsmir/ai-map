@@ -1,0 +1,16 @@
+date: 2025-01-23
+date_precision: day
+title: Humanity's Last Exam benchmark published
+organization: CAIS / Scale AI
+product:
+  - HLE
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: 3,000 expert-level questions across 100+ subjects.
+tags:
+  - benchmark
+source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
+source_type: reference
+verification: verified

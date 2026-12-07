@@ -1,0 +1,17 @@
+date: 2026-11-04
+date_precision: day
+title: Meta acquires Conductor
+organization: Meta
+product:
+  - Conductor
+category: m_and_a
+event_type: acquisition
+significance: 2
+is_developer_tooling: true
+description: Team joins Meta Superintelligence Labs. Conductor Cloud shut down on Nov 20; the local app winds down in early 2027.
+tags:
+  - multi-agent
+  - coding
+source_url: https://thenextweb.com/news/meta-acquires-conductor-ai-coding-agents-superintelligence-labs
+source_type: secondary
+verification: verified

@@ -1,0 +1,21 @@
+date: 2025-12-09
+date_precision: day
+title: Devstral 2 and Mistral Vibe CLI
+organization: Mistral AI
+product:
+  - Devstral 2
+  - Mistral Vibe
+category: cli_agent
+event_type: launch
+significance: 2
+is_developer_tooling: true
+open_weights: true
+description: Open agentic coding models plus Mistral's terminal agent.
+tags:
+  - coding
+  - terminal
+  - open-source
+  - europe
+source_url: https://docs.mistral.ai/getting-started/changelog
+source_type: primary
+verification: verified

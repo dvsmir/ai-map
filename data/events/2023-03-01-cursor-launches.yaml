@@ -1,0 +1,19 @@
+date: 2023-03-01
+date_precision: month
+title: Cursor launches
+organization: Anysphere
+product:
+  - Cursor
+category: ai_ide
+event_type: launch
+significance: 3
+is_developer_tooling: true
+description: AI-first code editor built as a VS Code fork, treating AI as a first-class citizen rather than a plugin.
+tags:
+  - coding
+  - vscode-fork
+source_url: https://www.taskade.com/blog/ai-coding-history
+source_type: secondary
+verification: secondary
+tools:
+  - grok-build

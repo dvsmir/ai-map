@@ -1,0 +1,17 @@
+date: 2025-03-25
+date_precision: day
+title: Gemini 2.5 Pro
+organization: Google DeepMind
+product:
+  - Gemini 2.5 Pro
+category: frontier_model
+event_type: release
+significance: 3
+is_developer_tooling: true
+description: Tops leaderboards; Google's return to the frontier, strong at coding.
+tags:
+  - coding
+  - reasoning
+source_url: https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/
+source_type: primary
+verification: verified

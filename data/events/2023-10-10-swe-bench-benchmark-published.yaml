@@ -1,0 +1,16 @@
+date: 2023-10-10
+date_precision: day
+title: SWE-bench benchmark published
+organization: Princeton NLP
+product:
+  - SWE-bench
+category: research_benchmark
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Real GitHub issues as an eval for code agents; became the standard coding-agent benchmark.
+tags:
+  - benchmark
+  - coding
+source_type: none
+verification: knowledge

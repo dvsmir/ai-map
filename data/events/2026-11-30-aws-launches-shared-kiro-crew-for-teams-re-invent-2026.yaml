@@ -1,0 +1,18 @@
+date: 2026-11-30
+date_precision: day
+title: AWS launches Shared Kiro Crew for teams (re:Invent 2026)
+organization: AWS
+product:
+  - Kiro Crew
+category: agent_dev_env
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: One agent crew per team with shared memory, skills and schedules, its own identity and inference budget. Claude Code and Codex supported as experimental backends.
+tags:
+  - multi-agent
+  - coding
+  - enterprise
+source_url: https://thenewstack.io/?p=22844929
+source_type: press
+verification: verified

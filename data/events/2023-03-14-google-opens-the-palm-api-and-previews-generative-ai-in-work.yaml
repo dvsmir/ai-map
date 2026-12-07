@@ -1,0 +1,15 @@
+date: 2023-03-14
+date_precision: day
+title: Google opens the PaLM API and previews generative AI in Workspace
+organization: Google
+product:
+  - PaLM API
+category: agent_platform
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Google's first public LLM API.
+tags:
+  - api
+source_type: none
+verification: knowledge
