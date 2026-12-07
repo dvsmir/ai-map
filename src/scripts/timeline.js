@@ -269,10 +269,12 @@ function renderOverview() {
 }
 
 // ---------- plot: time on x, one band per lane, a dot and a short label per event ----------
-// Within a lane, events are packed into rows so that no two labels overlap; landmarks get the top rows.
+// Events are packed into rows so that no two labels overlap. Rows start at the time axis at the bottom
+// and build upward; landmarks get the rows closest to the axis.
 const ZOOM = { fit: 0, normal: 150, wide: 320 }; // minimum pixels per month
-const R = { 1: 3.5, 2: 5, 3: 7 };
-const ROW = 22, PAD = 10, AXIS = 52, FOOT = 26, LEFT = 14, RIGHT = 150, LABEL_GAP = 6;
+const R = { 1: 4, 2: 6.5, 3: 10 }; // diameters 8, 13, 20 px: area roughly 1 : 2.6 : 6
+const FONT = { 1: 12, 2: 12, 3: 13 };
+const ROW = 24, PAD = 10, AXIS = 40, FOOT = 46, LEFT = 14, RIGHT = 150, LABEL_GAP = 6;
 let lastPlotKey = '';
 let tipFor = null, hideTimer = null;
 const monthsIn = r => d3.timeMonth.range(r[0], r[1]);
@@ -284,7 +286,7 @@ const textWidth = (() => {
   const fn = (text, sig) => {
     const k = sig + '|' + text;
     if (!cache.has(k)) {
-      ctx.font = `${WEIGHT[sig]} 12px ${getComputedStyle(document.body).fontFamily}`;
+      ctx.font = `${WEIGHT[sig]} ${FONT[sig]}px ${getComputedStyle(document.body).fontFamily}`;
       cache.set(k, ctx.measureText(text).width);
     }
     return cache.get(k);
@@ -361,7 +363,7 @@ function renderChart() {
     if (g.i % 2 === 0) bands.append('rect').attr('x', 0).attr('width', W).attr('y', g.y0).attr('height', g.h).attr('class', 'band');
     bands.append('line').attr('x1', 0).attr('x2', W).attr('y1', g.y0 + .5).attr('y2', g.y0 + .5).attr('class', 'lane-rule');
   });
-  bands.append('line').attr('x1', 0).attr('x2', W).attr('y1', y + .5).attr('y2', y + .5).attr('class', 'lane-rule');
+  bands.append('line').attr('x1', 0).attr('x2', W).attr('y1', y + .5).attr('y2', y + .5).attr('class', 'baseline');
 
   // month and year grid + axes (top and bottom)
   const grid = svg.append('g').attr('class', 'grid');
@@ -369,24 +371,24 @@ function renderChart() {
   const monthFmt = pxm >= 44 ? d3.timeFormat('%b') : pxm >= 16 ? (d => d3.timeFormat('%b')(d)[0]) : null;
   ticks.forEach((m, i) => {
     const xx = Math.round(x(m)) + .5, jan = m.getMonth() === 0;
-    grid.append('line').attr('x1', xx).attr('x2', xx).attr('y1', AXIS - 8).attr('y2', y)
+    grid.append('line').attr('x1', xx).attr('x2', xx).attr('y1', AXIS - 6).attr('y2', jan ? y + 24 : y)
       .attr('class', jan ? 'yr' : 'mo');
     if (i === months.length) return;
     const mid = (x(m) + x(d3.timeMonth.offset(m, 1))) / 2;
     const quarterly = !monthFmt && m.getMonth() % 3 === 0;
     if (monthFmt || quarterly) {
       const t = quarterly ? d3.timeFormat('%b')(m) : monthFmt(m);
-      grid.append('text').attr('x', quarterly ? x(m) + 3 : mid).attr('y', AXIS - 12).attr('class', 'ax-m' + (quarterly ? ' start' : '')).text(t);
-      grid.append('text').attr('x', quarterly ? x(m) + 3 : mid).attr('y', y + 17).attr('class', 'ax-m' + (quarterly ? ' start' : '')).text(t);
+      grid.append('text').attr('x', quarterly ? x(m) + 3 : mid).attr('y', AXIS - 10).attr('class', 'ax-m' + (quarterly ? ' start' : '')).text(t);
+      grid.append('text').attr('x', quarterly ? x(m) + 3 : mid).attr('y', y + 16).attr('class', 'ax-m' + (quarterly ? ' start' : '')).text(t);
     }
     // the first month gets a year label only if the next January is not right next to it
     const nextJan = d3.timeYear.ceil(d3.timeDay.offset(m, 1));
-    if (jan || (i === 0 && (nextJan >= state.range[1] || x(nextJan) - x(m) > 44))) grid.append('text').attr('x', x(m) + 4).attr('y', 14).attr('class', 'ax-y').text(fmtYear(m));
+    if (jan || (i === 0 && (nextJan >= state.range[1] || x(nextJan) - x(m) > 44))) grid.append('text').attr('x', x(m) + 4).attr('y', y + 36).attr('class', 'ax-y').text(fmtYear(m));
   });
   if (CHATGPT >= state.range[0] && CHATGPT < state.range[1]) {
     const cx = Math.round(x(CHATGPT)) + .5;
-    grid.append('line').attr('x1', cx).attr('x2', cx).attr('y1', AXIS - 8).attr('y2', y).attr('class', 'marker');
-    grid.append('text').attr('x', cx + 4).attr('y', 30).attr('class', 'ax-note').text('ChatGPT launch');
+    grid.append('line').attr('x1', cx).attr('x2', cx).attr('y1', AXIS - 26).attr('y2', y).attr('class', 'marker');
+    grid.append('text').attr('x', cx + 4).attr('y', 12).attr('class', 'ax-note').text('ChatGPT launch');
   }
 
   // lane names, in the sticky column on the left
@@ -404,7 +406,8 @@ function renderChart() {
   // events
   const pts = svg.append('g').attr('class', 'pts');
   geo.forEach(g => g.list.forEach(e => {
-    const cy = g.y0 + PAD + e._row * ROW + ROW / 2;
+    // rows build upward from the bottom of the area, so busy periods rise like columns
+    const cy = g.y0 + g.h - PAD - e._row * ROW - ROW / 2;
     const r = R[e.significance];
     const ow = e.category === 'open_weights_model' || e.open_weights === true;
     const p = pts.append('g').attr('class', `pt s${e.significance}`).attr('id', 'p-' + e.id)
@@ -412,7 +415,7 @@ function renderChart() {
       .attr('aria-label', `${e.title}, ${fmtDate(e)}`).style('--c', e.lane.color);
     if (state.selected === e) p.attr('aria-current', 'true');
     p.append('rect').attr('class', 'hit').attr('x', e._x0).attr('y', -ROW / 2).attr('width', e._w).attr('height', ROW).attr('rx', 4);
-    p.append('circle').attr('class', 'ring').attr('r', r + 3.5);
+    p.append('circle').attr('class', 'ring').attr('r', r + 3);
     p.append('circle').attr('class', 'mk' + (ow ? ' ow' : '')).attr('r', ow ? r - 1 : r);
     p.append('text').attr('x', r + LABEL_GAP).attr('dy', '.35em').text(e.label);
     const node = p.node();

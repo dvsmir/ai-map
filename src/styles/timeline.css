@@ -70,6 +70,7 @@
 #plot { display: block; font-size: 12px; }
 #plot .band { fill: var(--band); }
 #plot .lane-rule { stroke: var(--rule); }
+#plot .baseline { stroke: var(--ink-3); }
 #plot .grid .mo { stroke: var(--rule); stroke-opacity: .7; }
 #plot .grid .yr { stroke: var(--ink-3); stroke-opacity: .6; }
 #plot .grid .marker { stroke: var(--ink-2); stroke-dasharray: 2 3; }
@@ -85,7 +86,7 @@
 #plot .pt .ring { fill: none; stroke: none; stroke-width: 1.5; }
 #plot .pt text { fill: var(--ink-2); font-weight: 400; }
 #plot .pt.s2 text { fill: var(--ink); font-weight: 500; }
-#plot .pt.s3 text { fill: var(--ink); font-weight: 600; }
+#plot .pt.s3 text { fill: var(--ink); font-weight: 600; font-size: 13px; }
 #plot .pt:hover .hit, #plot .pt.on .hit, #plot .pt:focus-visible .hit { fill: var(--surface); stroke: var(--rule); }
 #plot .pt:focus-visible .hit { stroke: var(--focus); stroke-width: 1.5; }
 #plot .pt.on .ring, #plot .pt:hover .ring { stroke: var(--c); }
