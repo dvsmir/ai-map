@@ -8,7 +8,7 @@ import { url } from '../lib/data';
     <header class="page-head">
       <div class="eyebrow" id="eyebrow">ChatGPT launch → today</div>
       <h1>AI landscape timeline</h1>
-      <p class="lede">Model releases, coding tools, agent platforms, funding and policy, from the ChatGPT launch to today. Each column is one month. Drag across the overview to choose which months to show; hover an event for a summary, click it for the full record.</p>
+      <p class="lede">Model releases, coding tools, agent platforms, funding and policy, from the ChatGPT launch to today. Each dot is one event, placed on its date; bigger dots matter more. Hover a dot for the details and source, click it to pin the full record below. Drag across the overview to choose the period.</p>
     </header>
 
     <div class="controls" role="group" aria-label="Filters">
@@ -35,13 +35,19 @@ import { url } from '../lib/data';
       <div class="chart-status">
         <span id="status">Loading events…</span>
         <span class="key">
-          <span><svg width="34" height="14" aria-hidden="true"><circle cx="4" cy="7" r="3" style="fill:var(--ink-3)"/><circle cx="15" cy="7" r="4" style="fill:var(--ink-3)"/><circle cx="28" cy="7" r="5" style="fill:var(--ink-3)"/></svg> notable · major · landmark</span>
-          <span><b style="font:500 11px var(--font-mono)">14</b> day of the month</span>
-          <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" style="fill:var(--surface);stroke:var(--s1);stroke-width:2"/></svg> open weights</span>
+          <span><svg width="40" height="16" aria-hidden="true"><circle cx="5" cy="8" r="3.5" style="fill:var(--ink-3)"/><circle cx="17" cy="8" r="5" style="fill:var(--ink-3)"/><circle cx="32" cy="8" r="7" style="fill:var(--ink-3)"/></svg> notable · major · landmark</span>
+          <span><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="4" style="fill:var(--surface);stroke:var(--ink-3);stroke-width:2"/></svg> open weights</span>
+          <span class="seg zoom" id="zoomSeg" role="group" aria-label="Zoom">
+            <button type="button" data-zoom="fit" aria-pressed="false">Fit</button>
+            <button type="button" data-zoom="normal" aria-pressed="true">Zoom 1×</button>
+            <button type="button" data-zoom="wide" aria-pressed="false">2×</button>
+          </span>
         </span>
       </div>
-      <div class="chart-scroll" id="chartScroll"><div class="mgrid" id="chart" aria-label="Events by month and lane"></div></div>
-      <div class="tip" id="tip" hidden></div>
+      <div class="plot-wrap">
+        <div class="plot-lanes" id="plotLanes" aria-hidden="true"></div>
+        <div class="chart-scroll" id="chartScroll"><svg id="plot" role="group" aria-label="Events plotted by date and lane"></svg></div>
+      </div>
     </section>
 
     <section class="panel detail" id="detail" aria-live="polite"></section>
@@ -52,6 +58,7 @@ import { url } from '../lib/data';
     </section>
 
     <footer class="tl-foot" id="footer"></footer>
+    <div class="tip" id="tip" role="dialog" aria-label="Event details" hidden></div>
   </div>
 </Base>
 

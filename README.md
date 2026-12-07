@@ -3,7 +3,8 @@
 A working map of the AI landscape, published at **dsmirnov.dev/ai-map**:
 
 - **Timeline**: 460+ dated events since the ChatGPT launch (models, coding tools, platforms, funding,
-  policy), with a brushable overview, lanes, filters, search and an event log.
+  policy), plotted as dots on a time axis with short labels and a hover card for each event, plus a
+  brushable overview, lanes, filters, search and an event log.
 - **Tracked tools**: an overview of the AI coding tools I follow and a page per tool with screenshots,
   key features, pricing, sourced numbers and the tool's events from the timeline.
 - **Data**: JSON and CSV downloads generated from the source files.
@@ -43,7 +44,9 @@ checks (duplicates, screenshot files, every tool linked from the timeline).
 ## Adding things
 
 - **An event**: add `data/events/YYYY-MM-DD-short-slug.yaml` (copy a neighbour). Set `tools: [<id>]`
-  if it is about a tracked tool. Use `verification: candidate` until it is checked.
+  if it is about a tracked tool. Use `verification: candidate` until it is checked. The plot labels each
+  dot with its product names when they are short; otherwise add `label:` (2-4 words, max 30 characters),
+  e.g. `label: "Cursor $900M"` for a funding round.
 - **A tool**: add `data/tools/<id>.yaml` (copy `claude-code.yaml`), list 1-3 public pages under
   `screenshots:`, run `npm run screenshots -- --tool <id>`, and tag its events with `tools: [<id>]`.
   Every number needs `source` and `as_of`.

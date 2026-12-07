@@ -1,4 +1,4 @@
-// Timeline page: filters, brushable monthly overview, month-by-lane grid, detail panel and event log.
+// Timeline page: filters, brushable monthly overview, time plot (a dot and short label per event), detail panel and event log.
 // Ported from the original single-file page; lanes and labels now come from data/taxonomy.yaml via events.json.
 import * as d3 from 'd3';
 
@@ -36,7 +36,7 @@ let FULL, DEFAULT_RANGE, PRESETS;
 let ALL = [], META = {};
 const state = {
   lanes: new Set(), minSig: 1, dev: false, verOnly: false, q: '',
-  range: null, selected: null, hover: null,
+  range: null, selected: null, zoom: 'normal',
 };
 
 const $ = id => document.getElementById(id);
@@ -47,10 +47,13 @@ function fmtDate(e) {
   return e.date_precision === 'day' ? fmtDay(e.d) : e.date_precision === 'month' ? fmtMon(e.d) : fmtYear(e.d);
 }
 function shortLabel(e) {
+  if (e.label) return e.label;
+  const all = e.product.join(', ');
+  if (all && all.length <= 24) return all;
   const p = (e.product[0] || '').trim();
-  if (p && p.length <= 28) return p;
+  if (p && p.length <= 24) return p;
   const t = e.title || '';
-  return t.length > 30 ? t.slice(0, 29).trimEnd() + '…' : t;
+  return t.length > 26 ? t.slice(0, 25).trimEnd() + '…' : t;
 }
 
 // ---------- load ----------
@@ -75,7 +78,7 @@ function init(data) {
     ...e, product: e.product || [], tools: e.tools || [], d: parse(e.date), significance: +e.significance,
     lane: CAT_LANE[e.category] || LANES[LANES.length - 1],
   })).filter(e => e.d);
-  ALL.forEach(e => { e.label = shortLabel(e); e.search = [e.title, e.organization, e.product.join(' '), e.description, (e.tags || []).join(' '), CAT_NAME[e.category], e.tools.map(t => TOOL_NAME[t]).join(' ')].join(' ').toLowerCase(); });
+  ALL.forEach(e => { e.label = shortLabel(e); e.search = [e.title, e.label, e.organization, e.product.join(' '), e.description, (e.tags || []).join(' '), CAT_NAME[e.category], e.tools.map(t => TOOL_NAME[t]).join(' ')].join(' ').toLowerCase(); });
   ALL.sort((a, b) => a.d - b.d || b.significance - a.significance);
 
   const first = d3.timeMonth.floor(ALL[0].d), last = d3.timeMonth.offset(d3.timeMonth.floor(ALL[ALL.length - 1].d), 1);
@@ -90,7 +93,7 @@ function init(data) {
     { label: 'All', range: FULL },
     ...years.map(y => ({ label: String(y), range: [new Date(y, 0, 1), d3.min([new Date(y + 1, 0, 1), FULL[1]])] })),
   ];
-  state.range = PRESETS[0].range.slice();
+  state.range = PRESETS[1].range.slice();
   // A deep link (#event-id) opens that event; otherwise the most significant, most recent event in view.
   const linked = ALL.find(e => e.id === decodeURIComponent(location.hash.slice(1)));
   const inView = ALL.filter(inRange);
@@ -106,7 +109,8 @@ function init(data) {
   buildFooter();
   renderAll();
   new ResizeObserver(() => { renderOverview(); renderChart(); }).observe($('chartScroll'));
-  if (document.fonts) document.fonts.ready.then(() => renderChart());
+  if (document.fonts) document.fonts.ready.then(() => { textWidth.reset(); renderChart(); });
+  initTip();
   if (linked) requestAnimationFrame(() => select(linked, true));
   addEventListener('hashchange', () => {
     const e = ALL.find(x => x.id === decodeURIComponent(location.hash.slice(1)));
@@ -161,6 +165,11 @@ function buildControls() {
   let t; $('search').addEventListener('input', e => {
     clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); renderAll(); }, 120);
   });
+  $('zoomSeg').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    state.zoom = b.dataset.zoom;
+    $('zoomSeg').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    renderChart();
+  }));
   const pr = $('presets');
   PRESETS.forEach(p => {
     const b = el('button', null, p.label); b.type = 'button';
@@ -254,21 +263,54 @@ function renderOverview() {
   updatePresets();
 }
 
-// ---------- month grid: one column per month, one row per lane ----------
-const MIN_COL = 136;
-const DOT = { 1: 6, 2: 8, 3: 10 };
-let lastGridKey = '';
-let tipFor = null;
+// ---------- plot: time on x, one band per lane, a dot and a short label per event ----------
+// Within a lane, events are packed into rows so that no two labels overlap; landmarks get the top rows.
+const ZOOM = { fit: 0, normal: 150, wide: 320 }; // minimum pixels per month
+const R = { 1: 3.5, 2: 5, 3: 7 };
+const ROW = 22, PAD = 10, AXIS = 52, FOOT = 26, LEFT = 14, RIGHT = 150, LABEL_GAP = 6;
+let lastPlotKey = '';
+let tipFor = null, hideTimer = null;
 const monthsIn = r => d3.timeMonth.range(r[0], r[1]);
+const WEIGHT = { 1: 400, 2: 500, 3: 600 };
+
+const textWidth = (() => {
+  const ctx = document.createElement('canvas').getContext('2d');
+  const cache = new Map();
+  const fn = (text, sig) => {
+    const k = sig + '|' + text;
+    if (!cache.has(k)) {
+      ctx.font = `${WEIGHT[sig]} 12px ${getComputedStyle(document.body).fontFamily}`;
+      cache.set(k, ctx.measureText(text).width);
+    }
+    return cache.get(k);
+  };
+  fn.reset = () => cache.clear();
+  return fn;
+})();
+
+function pack(evts, x) {
+  const rows = [];
+  evts.slice().sort((a, b) => b.significance - a.significance || a.d - b.d).forEach(e => {
+    const cx = x(e.d), r = R[e.significance];
+    const x0 = cx - r - 4, x1 = cx + r + LABEL_GAP + textWidth(e.label, e.significance) + 10;
+    let j = 0;
+    while (rows[j] && rows[j].some(([a, b]) => x0 < b && x1 > a)) j++;
+    (rows[j] ||= []).push([x0, x1]);
+    e._x = cx; e._row = j; e._x0 = x0 - cx; e._w = x1 - x0;
+  });
+  return Math.max(1, rows.length);
+}
 
 function renderChart() {
   if (!state.range) return;
   const scroll = $('chartScroll');
   const avail = scroll.clientWidth || 1000;
   const months = monthsIn(state.range);
-  const labelW = avail < 640 ? 104 : 168;
-  const colW = Math.max(MIN_COL, Math.floor((avail - labelW) / Math.max(1, months.length)));
-  const useTitle = colW >= 240;
+  const fit = (avail - LEFT - RIGHT) / months.length;
+  const pxm = Math.max(fit, ZOOM[state.zoom]);
+  const plotW = Math.round(pxm * months.length);
+  const W = LEFT + plotW + RIGHT;
+  const x = d3.scaleTime().domain(state.range).range([LEFT, LEFT + plotW]);
   const evts = filtered().filter(inRange);
   const lanes = LANES.filter(l => state.lanes.has(l.id));
 
@@ -276,114 +318,205 @@ function renderChart() {
   s.append(el('strong', null, evts.length),
     ` of ${ALL.length} events · ${fmtShort(months[0])} – ${fmtShort(months[months.length - 1])} · ${months.length} month${months.length === 1 ? '' : 's'}`);
 
-  const key = `${+state.range[0]}|${+state.range[1]}`;
-  const first = lastGridKey === '';
-  const keepScroll = key === lastGridKey ? scroll.scrollLeft : null;
-  lastGridKey = key;
+  const key = `${+state.range[0]}|${+state.range[1]}|${state.zoom}`;
+  const first = lastPlotKey === '';
+  const keepScroll = key === lastPlotKey ? scroll.scrollLeft : null;
+  lastPlotKey = key;
 
-  const grid = $('chart'); grid.replaceChildren();
-  hideTip();
+  hideTip(true);
+  const svg = d3.select('#plot'), side = $('plotLanes');
+  svg.selectAll('*').remove(); side.replaceChildren();
   if (!lanes.length) {
-    grid.style.gridTemplateColumns = '1fr';
-    grid.append(el('div', 'empty', 'All lanes are hidden. Turn one on in the filters above.'));
+    svg.attr('width', 0).attr('height', 0);
+    side.append(el('div', 'empty', 'All lanes are hidden. Turn one on in the filters above.'));
     return;
   }
-  grid.style.gridTemplateColumns = `${labelW}px repeat(${months.length}, ${colW}px)`;
 
-  const byCell = d3.group(evts, e => e.lane.id, e => +d3.timeMonth.floor(e.d));
-  const perMonth = d3.rollup(evts, v => v.length, e => +d3.timeMonth.floor(e.d));
-  const frag = document.createDocumentFragment();
-
-  const corner = el('div', 'corner'); corner.append(el('span', 'label', 'Month')); frag.append(corner);
-  months.forEach((m, i) => {
-    const y0 = m.getMonth() === 0;
-    const h = el('div', 'mh' + (y0 ? ' y0' : ''));
-    const name = el('span');
-    name.append(el('b', null, d3.timeFormat('%b')(m)));
-    if (y0 || i === 0) name.append(' ' + fmtYear(m));
-    const c = perMonth.get(+m) || 0;
-    h.append(name, el('span', 'mc', c ? String(c) : ''));
-    if (c) h.title = `${c} event${c === 1 ? '' : 's'} in ${fmtMon(m)}`;
-    frag.append(h);
+  // lane geometry
+  const byLane = d3.group(evts, e => e.lane.id);
+  let y = AXIS;
+  const geo = lanes.map((l, i) => {
+    const list = byLane.get(l.id) || [];
+    const rows = pack(list, x);
+    const g = { l, i, list, y0: y, h: PAD * 2 + rows * ROW };
+    y += g.h;
+    return g;
   });
+  const H = y + FOOT;
+  svg.attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`);
+  side.style.height = H + 'px';
 
-  lanes.forEach((l, li) => {
-    const alt = li % 2 === 0 ? ' alt' : '';
-    const lm = byCell.get(l.id) || new Map();
-    const n = d3.sum([...lm.values()], v => v.length);
-    const ln = el('div', 'ln' + alt); ln.style.setProperty('--c', l.color);
-    const nm = el('div', 'nm'); nm.append(el('i'), el('span', null, l.name));
-    ln.append(nm, el('div', 'ct', `${n} event${n === 1 ? '' : 's'}`));
-    frag.append(ln);
-    months.forEach(m => {
-      const cell = el('div', 'cell' + alt + (m.getMonth() === 0 ? ' y0' : ''));
-      (lm.get(+m) || []).forEach(e => cell.append(eventItem(e, useTitle)));
-      frag.append(cell);
-    });
+  // bands
+  const bands = svg.append('g').attr('class', 'bands');
+  geo.forEach(g => {
+    if (g.i % 2 === 0) bands.append('rect').attr('x', 0).attr('width', W).attr('y', g.y0).attr('height', g.h).attr('class', 'band');
+    bands.append('line').attr('x1', 0).attr('x2', W).attr('y1', g.y0 + .5).attr('y2', g.y0 + .5).attr('class', 'lane-rule');
   });
-  grid.append(frag);
-  if (keepScroll != null) scroll.scrollLeft = keepScroll;
-  else scroll.scrollLeft = first ? scroll.scrollWidth : 0;
-}
+  bands.append('line').attr('x1', 0).attr('x2', W).attr('y1', y + .5).attr('y2', y + .5).attr('class', 'lane-rule');
 
-function eventItem(e, useTitle) {
-  const b = el('button', 'ev s' + e.significance); b.type = 'button'; b.id = 'm-' + e.id;
-  b.style.setProperty('--c', e.lane.color); b.style.setProperty('--r', DOT[e.significance] + 'px');
-  if (state.selected === e) b.setAttribute('aria-current', 'true');
-  const ow = e.category === 'open_weights_model' || e.open_weights === true;
-  b.append(
-    el('span', 'dd', e.date_precision === 'day' ? String(e.d.getDate()) : '–'),
-    el('span', 'mk' + (ow ? ' ow' : '')),
-    el('span', 'lb', useTitle ? e.title : e.label),
-  );
-  b.setAttribute('aria-label', `${e.title}, ${fmtDate(e)}`);
-  b.addEventListener('pointerenter', ev => showTip(e, ev));
-  b.addEventListener('pointermove', ev => showTip(e, ev));
-  b.addEventListener('pointerleave', hideTip);
-  b.addEventListener('focus', () => { const r = b.getBoundingClientRect(); showTip(e, { clientX: r.right, clientY: r.top }); });
-  b.addEventListener('blur', hideTip);
-  b.addEventListener('click', () => select(e, false));
-  return b;
-}
-
-function showTip(e, ev) {
-  const tip = $('tip'), panel = $('chartPanel');
-  if (tipFor !== e) {
-    tipFor = e;
-    tip.replaceChildren();
-    tip.style.setProperty('--c', e.lane.color);
-    const m = el('div', 'm'); m.append(el('i'), `${fmtDate(e)} · ${SIG_NAME[e.significance]}`);
-    tip.append(m, el('div', 't', e.title));
-    tip.append(el('div', 'm', `${e.organization || '—'} · ${CAT_NAME[e.category]}`));
-    if (e.description) tip.append(el('div', 'd', e.description));
+  // month and year grid + axes (top and bottom)
+  const grid = svg.append('g').attr('class', 'grid');
+  const ticks = [...months, state.range[1]];
+  const monthFmt = pxm >= 44 ? d3.timeFormat('%b') : pxm >= 16 ? (d => d3.timeFormat('%b')(d)[0]) : null;
+  ticks.forEach((m, i) => {
+    const xx = Math.round(x(m)) + .5, jan = m.getMonth() === 0;
+    grid.append('line').attr('x1', xx).attr('x2', xx).attr('y1', AXIS - 8).attr('y2', y)
+      .attr('class', jan ? 'yr' : 'mo');
+    if (i === months.length) return;
+    const mid = (x(m) + x(d3.timeMonth.offset(m, 1))) / 2;
+    const quarterly = !monthFmt && m.getMonth() % 3 === 0;
+    if (monthFmt || quarterly) {
+      const t = quarterly ? d3.timeFormat('%b')(m) : monthFmt(m);
+      grid.append('text').attr('x', quarterly ? x(m) + 3 : mid).attr('y', AXIS - 12).attr('class', 'ax-m' + (quarterly ? ' start' : '')).text(t);
+      grid.append('text').attr('x', quarterly ? x(m) + 3 : mid).attr('y', y + 17).attr('class', 'ax-m' + (quarterly ? ' start' : '')).text(t);
+    }
+    // the first month gets a year label only if the next January is not right next to it
+    const nextJan = d3.timeYear.ceil(d3.timeDay.offset(m, 1));
+    if (jan || (i === 0 && (nextJan >= state.range[1] || x(nextJan) - x(m) > 44))) grid.append('text').attr('x', x(m) + 4).attr('y', 14).attr('class', 'ax-y').text(fmtYear(m));
+  });
+  if (CHATGPT >= state.range[0] && CHATGPT < state.range[1]) {
+    const cx = Math.round(x(CHATGPT)) + .5;
+    grid.append('line').attr('x1', cx).attr('x2', cx).attr('y1', AXIS - 8).attr('y2', y).attr('class', 'marker');
+    grid.append('text').attr('x', cx + 4).attr('y', 30).attr('class', 'ax-note').text('ChatGPT launch');
   }
-  tip.hidden = false;
-  const pr = panel.getBoundingClientRect();
-  const tw = tip.offsetWidth, th = tip.offsetHeight;
-  let left = ev.clientX - pr.left + 14, top = ev.clientY - pr.top + 14;
-  if (left + tw > pr.width - 8) left = ev.clientX - pr.left - tw - 14;
-  if (left < 8) left = 8;
-  if (top + th > pr.height - 4) top = ev.clientY - pr.top - th - 14;
-  tip.style.left = left + 'px'; tip.style.top = Math.max(4, top) + 'px';
+
+  // lane names, in the sticky column on the left
+  const corner = el('div', 'pl-corner label', 'Lane'); corner.style.height = AXIS + 'px'; side.append(corner);
+  geo.forEach(g => {
+    const n = el('div', 'pl-lane' + (g.i % 2 === 0 ? ' alt' : ''));
+    n.style.top = g.y0 + 'px'; n.style.height = g.h + 'px'; n.style.setProperty('--c', g.l.color);
+    const nm = el('div', 'nm'); nm.append(el('i'), el('span', null, g.l.name));
+    n.append(nm, el('div', 'ct', `${g.list.length} event${g.list.length === 1 ? '' : 's'}`));
+    side.append(n);
+  });
+
+  // events
+  const pts = svg.append('g').attr('class', 'pts');
+  geo.forEach(g => g.list.forEach(e => {
+    const cy = g.y0 + PAD + e._row * ROW + ROW / 2;
+    const r = R[e.significance];
+    const ow = e.category === 'open_weights_model' || e.open_weights === true;
+    const p = pts.append('g').attr('class', `pt s${e.significance}`).attr('id', 'p-' + e.id)
+      .attr('transform', `translate(${e._x},${cy})`).attr('tabindex', 0).attr('role', 'button')
+      .attr('aria-label', `${e.title}, ${fmtDate(e)}`).style('--c', e.lane.color);
+    if (state.selected === e) p.attr('aria-current', 'true');
+    p.append('rect').attr('class', 'hit').attr('x', e._x0).attr('y', -ROW / 2).attr('width', e._w).attr('height', ROW).attr('rx', 4);
+    p.append('circle').attr('class', 'ring').attr('r', r + 3.5);
+    p.append('circle').attr('class', 'mk' + (ow ? ' ow' : '')).attr('r', ow ? r - 1 : r);
+    p.append('text').attr('x', r + LABEL_GAP).attr('dy', '.35em').text(e.label);
+    const node = p.node();
+    node.addEventListener('pointerenter', () => showTip(e, node));
+    node.addEventListener('pointerleave', () => hideTip());
+    node.addEventListener('focus', () => showTip(e, node));
+    node.addEventListener('blur', () => hideTip());
+    node.addEventListener('click', () => { select(e, false); showTip(e, node); });
+    node.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); node.click(); } });
+  }));
+
+  if (keepScroll != null) scroll.scrollLeft = keepScroll;
+  else if (first || +state.range[1] === +FULL[1]) scroll.scrollLeft = scroll.scrollWidth;
+  else scroll.scrollLeft = 0;
 }
-function hideTip() { $('tip').hidden = true; tipFor = null; }
+
+// ---------- hover card ----------
+function fmtDateLong(e) {
+  if (e.date_precision === 'day') return d3.timeFormat('%A, %B %-d, %Y')(e.d);
+  if (e.date_precision === 'month') return `${d3.timeFormat('%B %Y')(e.d)} (day not known)`;
+  return `${fmtYear(e.d)} (month not known)`;
+}
+function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } }
+
+function buildCard(e) {
+  const tip = $('tip');
+  tip.replaceChildren();
+  tip.style.setProperty('--c', e.lane.color);
+  const head = el('div', 'tc-head');
+  head.append(el('i'), el('span', null, CAT_NAME[e.category]), el('span', 'tc-sig', SIG_NAME[e.significance]));
+  tip.append(head, el('div', 'tc-title', e.title), el('div', 'tc-date', fmtDateLong(e)));
+  if (e.description) tip.append(el('p', 'tc-desc', e.description));
+
+  const dl = el('dl', 'tc-facts');
+  const row = (k, v) => { if (v == null || v === '') return; dl.append(el('dt', null, k)); const dd = el('dd'); typeof v === 'string' ? dd.textContent = v : dd.append(v); dl.append(dd); };
+  row('Organization', e.organization);
+  row('Product', e.product.join(', '));
+  row('Type', e.event_type ? e.event_type.replace(/_/g, ' ') : '');
+  if (e.tools.length) {
+    const s = el('span');
+    e.tools.forEach((t, i) => { if (i) s.append(', '); const a = el('a', null, TOOL_NAME[t] || t); a.href = TOOL_URL + t + '/'; s.append(a); });
+    row('Tracked tool', s);
+  }
+  const src = el('span', 'tc-src');
+  if (e.source_url) {
+    const a = el('a', null, hostOf(e.source_url) + ' ↗'); a.href = e.source_url; a.target = '_blank'; a.rel = 'noopener';
+    src.append(a, ' ');
+  } else src.append(el('span', 'muted', 'none yet '));
+  src.append(el('span', 'ver ' + e.verification, VER_NAME[e.verification] || e.verification));
+  row('Source', src);
+  tip.append(dl);
+  if (e.tags && e.tags.length) { const t = el('div', 'tags'); e.tags.forEach(x => t.append(el('span', 'tag', x))); tip.append(t); }
+
+  const foot = el('div', 'tc-foot');
+  const more = el('button', null, 'Full record ↓'); more.type = 'button';
+  more.addEventListener('click', () => { select(e, false); hideTip(true); $('detail').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+  const link = el('a', null, 'Link to this event'); link.href = '#' + encodeURIComponent(e.id);
+  foot.append(more, link);
+  tip.append(foot);
+}
+
+function showTip(e, node) {
+  clearTimeout(hideTimer);
+  const tip = $('tip');
+  if (tipFor !== e) { tipFor = e; buildCard(e); }
+  tip.hidden = false;
+  document.querySelectorAll('.pt.on').forEach(n => n.classList.remove('on'));
+  node.classList.add('on');
+  $('plot').classList.add('hovering');
+  // place beside the dot, inside the viewport
+  const dot = node.querySelector('.mk').getBoundingClientRect();
+  const tw = tip.offsetWidth, th = tip.offsetHeight, vw = innerWidth, vh = innerHeight;
+  let left = dot.right + 14;
+  if (left + tw > vw - 8) left = dot.left - tw - 14;
+  if (left < 8) left = Math.max(8, Math.min(vw - tw - 8, dot.left - tw / 2));
+  let top = dot.top - 18;
+  if (top + th > vh - 8) top = vh - th - 8;
+  tip.style.left = left + 'px'; tip.style.top = Math.max(8, top) + 'px';
+}
+function hideTip(now) {
+  clearTimeout(hideTimer);
+  const go = () => {
+    $('tip').hidden = true; tipFor = null;
+    document.querySelectorAll('.pt.on').forEach(n => n.classList.remove('on'));
+    const p = $('plot'); if (p) p.classList.remove('hovering');
+  };
+  now ? go() : (hideTimer = setTimeout(go, 220));
+}
+function initTip() {
+  const tip = $('tip');
+  tip.addEventListener('pointerenter', () => clearTimeout(hideTimer));
+  tip.addEventListener('pointerleave', () => hideTip());
+  addEventListener('keydown', ev => { if (ev.key === 'Escape') hideTip(true); });
+  addEventListener('pointerdown', ev => { if (!tip.hidden && !tip.contains(ev.target) && !ev.target.closest('.pt')) hideTip(true); });
+  addEventListener('scroll', () => hideTip(true), { passive: true });
+  $('chartScroll').addEventListener('scroll', () => hideTip(true), { passive: true });
+}
 
 function markSelected() {
   document.querySelectorAll('[aria-current="true"]').forEach(r => r.removeAttribute('aria-current'));
   const e = state.selected; if (!e) return;
-  ['ev-', 'm-'].forEach(p => { const n = document.getElementById(p + e.id); if (n) n.setAttribute('aria-current', 'true'); });
+  ['ev-', 'p-'].forEach(p => { const n = document.getElementById(p + e.id); if (n) n.setAttribute('aria-current', 'true'); });
 }
 
 function select(e, fromList) {
   state.selected = e;
   history.replaceState(null, '', '#' + encodeURIComponent(e.id));
-  hideTip(); renderDetail(); markSelected();
+  renderDetail(); markSelected();
   if (!fromList) return;
+  hideTip(true);
   if (!inRange(e)) {
     setRange(centredRange(e, d3.timeMonth.count(state.range[0], state.range[1])), true);
     markSelected();
   }
-  const it = document.getElementById('m-' + e.id), sc = $('chartScroll');
+  const it = document.getElementById('p-' + e.id), sc = $('chartScroll');
   if (it) sc.scrollLeft += it.getBoundingClientRect().left - sc.getBoundingClientRect().left - sc.clientWidth / 2;
   $('chartPanel').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
 }
