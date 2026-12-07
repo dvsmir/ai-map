@@ -15,9 +15,15 @@ lanes:
   - id: money
     name: Funding & deals
     color: s5
-  - id: society
-    name: Industry, policy, research
+  - id: industry
+    name: Industry
     color: s6
+  - id: policy
+    name: Policy & safety
+    color: s7
+  - id: research
+    name: Research
+    color: s8
 categories:
   frontier_model:
     name: Frontier model
@@ -87,19 +93,19 @@ categories:
     description: Acquisitions, acqui-hires, licensing deals
   policy:
     name: Policy
-    lane: society
+    lane: policy
     description: Government action, regulation, public statements on governance
   safety_security:
     name: Safety & security
-    lane: society
+    lane: policy
     description: AI safety and security incidents and measures
   research_benchmark:
     name: Research / benchmark
-    lane: society
+    lane: research
     description: Research results and benchmarks
   industry:
     name: Industry
-    lane: society
+    lane: industry
     description: "Corporate events: leadership, IPOs, market milestones, adoption metrics"
   infrastructure:
     name: Infrastructure
