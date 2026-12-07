@@ -1,0 +1,15 @@
+date: 2026-06-19
+date_precision: day
+title: "John Jumper leaves Google DeepMind for Anthropic"
+label: "Jumper → Anthropic"
+organization: "Google DeepMind / Anthropic"
+category: people
+event_type: leadership
+significance: 2
+is_developer_tooling: false
+description: "The AlphaFold co-creator and 2024 Nobel laureate leaves after almost nine years; Anthropic confirms he will join."
+tags:
+  - people
+source_url: https://www.cnbc.com/2026/06/19/john-jumper-to-leave-google-deepmind-for-anthropic.html
+source_type: press
+verification: verified

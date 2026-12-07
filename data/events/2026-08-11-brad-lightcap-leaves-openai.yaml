@@ -1,0 +1,16 @@
+date: 2026-08-11
+date_precision: day
+title: "Longtime OpenAI executive Brad Lightcap leaves"
+label: "Lightcap leaves OpenAI"
+organization: "OpenAI"
+category: people
+event_type: leadership
+significance: 1
+is_developer_tooling: false
+description: "The former COO leaves after about eight years to start a venture, part of a wave of executive departures before the IPO."
+tags:
+  - people
+source_url: https://www.cnbc.com/2026/08/11/longtime-openai-executive-brad-lightcap-leaves-as-shakeup-at-ai-lab-continues.html
+source_type: press
+verification: verified
+notes: "Earlier in 2026: Kevin Weil and Bill Peebles left in April and Fidji Simo stepped down in July for health reasons (https://finance.yahoo.com/technology/ai/articles/12-executives-left-openai-2026-022816160.html)."

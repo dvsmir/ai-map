@@ -1,0 +1,15 @@
+date: 2025-11-19
+date_precision: day
+title: "Yann LeCun leaves Meta to start a world-model company"
+label: "LeCun leaves Meta"
+organization: "Meta"
+category: people
+event_type: leadership
+significance: 2
+is_developer_tooling: false
+description: "Meta's chief AI scientist of 12 years leaves at year end to pursue Advanced Machine Intelligence (world models) in a startup that will partner with Meta."
+tags:
+  - people
+source_url: https://www.bloomberg.com/news/articles/2025-11-19/meta-ai-s-lecun-to-announce-exit-startup-as-soon-as-this-week
+source_type: press
+verification: verified

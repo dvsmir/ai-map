@@ -1,0 +1,16 @@
+date: 2026-02-10
+date_precision: day
+title: "xAI co-founders start leaving after the SpaceX merger"
+label: "xAI co-founders exit"
+organization: "xAI / SpaceX"
+category: people
+event_type: leadership
+significance: 2
+is_developer_tooling: false
+description: "Tony Wu resigns, the start of an exodus that by late March leaves Elon Musk as the only remaining of the 11 founders."
+tags:
+  - people
+source_url: https://www.cnbc.com/2026/02/10/elon-musk-xai-co-founder-tony-wu.html
+source_type: press
+verification: secondary
+notes: "Last co-founder Ross Nordeen left on 2026-03-28: https://mlq.ai/news/xais-final-co-founder-ross-nordeen-departs-completing-founding-team-exodus/; also https://techcrunch.com/2026/02/11/senior-engineers-including-co-founders-exit-xai-amid-controversy"

@@ -1,0 +1,15 @@
+date: 2024-08-05
+date_precision: day
+title: "John Schulman leaves OpenAI for Anthropic; Greg Brockman takes leave"
+label: "Schulman → Anthropic"
+organization: "OpenAI / Anthropic"
+category: people
+event_type: leadership
+significance: 2
+is_developer_tooling: false
+description: "Co-founder Schulman moves to Anthropic to focus on alignment; president Brockman starts an extended sabbatical. Three of 11 founders remain."
+tags:
+  - people
+source_url: https://techcrunch.com/2024/08/05/openai-co-founder-leaves-for-anthropic
+source_type: press
+verification: verified

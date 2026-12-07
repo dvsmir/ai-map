@@ -1,0 +1,16 @@
+date: 2026-06-17
+date_precision: day
+title: "Gemini co-lead Noam Shazeer leaves Google for OpenAI"
+label: "Shazeer → OpenAI"
+organization: "Google / OpenAI"
+category: people
+event_type: leadership
+significance: 2
+is_developer_tooling: false
+description: "Two years after the Character.AI deal brought him back, the Transformer co-author leaves Google again; Sam Altman welcomes him."
+tags:
+  - people
+source_url: https://9to5google.com/2026/06/17/geminis-co-lead-is-leaving-google-to-join-openai/
+source_type: press
+verification: secondary
+notes: "Some outlets date the announcement June 18. One report says he will lead AI architecture research."

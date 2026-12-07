@@ -1,0 +1,15 @@
+date: 2024-02-13
+date_precision: day
+title: "Andrej Karpathy leaves OpenAI again"
+label: "Karpathy leaves OpenAI"
+organization: "OpenAI"
+category: people
+event_type: leadership
+significance: 1
+is_developer_tooling: false
+description: "Second exit, about a year after returning; he later starts the education company Eureka Labs."
+tags:
+  - people
+source_url: https://techcrunch.com/2024/02/13/andrej-karpathy-is-leaving-openai-again-but-he-says-there-was-no-drama
+source_type: press
+verification: verified

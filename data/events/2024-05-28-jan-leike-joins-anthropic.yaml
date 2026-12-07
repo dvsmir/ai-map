@@ -1,0 +1,15 @@
+date: 2024-05-28
+date_precision: day
+title: "Jan Leike joins Anthropic after quitting OpenAI"
+label: "Leike → Anthropic"
+organization: "Anthropic / OpenAI"
+category: people
+event_type: leadership
+significance: 2
+is_developer_tooling: false
+description: "OpenAI's superalignment co-lead resigned on May 17, saying safety had taken a back seat to products, and joins Anthropic to lead alignment research."
+tags:
+  - people
+source_url: https://techcrunch.com/2024/05/28/anthropic-hires-former-openai-safety-lead-to-head-up-new-team
+source_type: press
+verification: verified

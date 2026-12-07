@@ -1,0 +1,16 @@
+date: 2026-05-19
+date_precision: day
+title: "Andrej Karpathy joins Anthropic's pre-training team"
+label: "Karpathy → Anthropic"
+organization: "Anthropic"
+category: people
+event_type: leadership
+significance: 2
+is_developer_tooling: false
+description: "The OpenAI founding member leaves Eureka Labs for Anthropic, where he also starts a team using Claude to speed up pre-training research."
+tags:
+  - people
+source_url: https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/
+source_type: press
+verification: verified
+notes: "Also: https://www.cnbc.com/2026/05/19/anthropic-hires-openai-cofounder-andrej-karpathy-former-tesla-ai-leader.html"

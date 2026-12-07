@@ -1,0 +1,16 @@
+date: 2026-01-01
+date_precision: month
+title: "Barret Zoph and two colleagues return to OpenAI from Thinking Machines"
+label: "Zoph back to OpenAI"
+organization: "OpenAI / Thinking Machines Lab"
+category: people
+event_type: leadership
+significance: 1
+is_developer_tooling: false
+description: "Thinking Machines parts ways with its CTO; Zoph, Luke Metz and Sam Schoenholz rejoin OpenAI under Fidji Simo. Soumith Chintala becomes CTO."
+tags:
+  - people
+source_url: https://the-decoder.com/openai-brings-back-three-top-researchers-from-mira-muratis-startup-thinking-machines/
+source_type: press
+verification: secondary
+notes: "Mid-January 2026. Accounts of why he left conflict; he left OpenAI again about five months later."

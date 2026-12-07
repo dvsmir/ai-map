@@ -1,0 +1,16 @@
+date: 2026-08-05
+date_precision: day
+title: "Google AI shake-up: Hassabis steps back to chair DeepMind, Jeff Dean leaves"
+label: "DeepMind shake-up"
+organization: "Google DeepMind"
+category: people
+event_type: leadership
+significance: 3
+is_developer_tooling: false
+description: "Demis Hassabis becomes DeepMind chair and Alphabet chief scientist, Koray Kavukcuoglu runs DeepMind, and Jeff Dean leaves after 27 years to found Discovery Loop."
+tags:
+  - people
+source_url: https://www.techrepublic.com/article/news-google-ai-leadership-hassabis-jeff-dean/
+source_type: press
+verification: secondary
+notes: "Dean leaves with Sanjay Ghemawat, Oriol Vinyals and Quoc Le. Some outlets date it August 6."

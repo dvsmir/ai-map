@@ -1,0 +1,15 @@
+date: 2025-05-07
+date_precision: day
+title: "Instacart CEO Fidji Simo named OpenAI CEO of Applications"
+label: "Simo joins OpenAI"
+organization: "OpenAI"
+category: people
+event_type: leadership
+significance: 2
+is_developer_tooling: false
+description: "A new role reporting to Sam Altman, running product, operations and business so Altman can focus on research, compute and safety."
+tags:
+  - people
+source_url: https://openai.com/index/leadership-expansion-with-fidji-simo
+source_type: primary
+verification: verified

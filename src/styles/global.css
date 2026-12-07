@@ -2,7 +2,7 @@
 :root {
   --bg: #f4f5f8; --surface: #ffffff; --ink: #15171c; --ink-2: #555c6b; --ink-3: #868d9a;
   --rule: #dfe2e8; --band: #f0f2f6; --focus: #2563d9;
-  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647; --s9: #007fa3;
   --warn: #b45309;
   --font-display: "Bricolage Grotesque Variable", "Segoe UI", system-ui, sans-serif;
   --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
@@ -13,7 +13,7 @@
   :root {
     --bg: #101216; --surface: #171a20; --ink: #eceef2; --ink-2: #a5abb7; --ink-3: #6e7584;
     --rule: #2a2f39; --band: #1c2027; --focus: #6aa2ff;
-    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263; --s9: #29a3c2;
     --warn: #f59e0b;
     color-scheme: dark;
   }

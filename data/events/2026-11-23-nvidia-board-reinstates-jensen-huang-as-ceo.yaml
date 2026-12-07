@@ -1,0 +1,18 @@
+date: 2026-11-23
+date_precision: day
+title: Nvidia board reinstates Jensen Huang as CEO
+label: "Huang reinstated"
+organization: Nvidia
+category: people
+event_type: leadership
+significance: 3
+is_developer_tooling: false
+description: The board voted unanimously to bring Huang back as president, CEO and director, 11 days after
+  his resignation; Colette Kress returns to CFO. Shares rose more than 30% that day.
+tags:
+  - chips
+source_url: https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director
+source_type: primary
+verification: verified
+notes: "The board cited input from senior levels of the US government; its independent committee's
+  investigation continues. Press: https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"

@@ -3,8 +3,8 @@ date_precision: day
 title: Ilya Sutskever founds Safe Superintelligence (SSI)
 label: "SSI founded"
 organization: SSI
-category: industry
-event_type: announcement
+category: people
+event_type: leadership
 significance: 1
 is_developer_tooling: false
 description: New lab focused solely on safe superintelligence.

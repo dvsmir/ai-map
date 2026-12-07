@@ -18,6 +18,9 @@ lanes:
   - id: industry
     name: Industry
     color: s6
+  - id: people
+    name: People
+    color: s9
   - id: policy
     name: Policy & safety
     color: s7
@@ -107,6 +110,11 @@ categories:
     name: Industry
     lane: industry
     description: "Corporate events: leadership, IPOs, market milestones, adoption metrics"
+  people:
+    name: People
+    lane: people
+    description: "People moves at frontier labs and major AI companies: hires, departures, CEO and chief
+      scientist changes, founders leaving to start labs"
   infrastructure:
     name: Infrastructure
     lane: platform
