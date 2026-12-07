@@ -52,6 +52,12 @@
 
 /* Plot: sticky lane names on the left, scrollable time plot on the right */
 .plot-wrap { display: grid; grid-template-columns: 158px minmax(0, 1fr); margin-top: 8px; border-top: 1px solid var(--rule); }
+.plot-wrap.single { grid-template-columns: minmax(0, 1fr); }
+.plot-wrap.single .plot-lanes { display: none; }
+.lane-key { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 8px 16px 0; font-size: 12.5px; color: var(--ink-2); }
+.lane-key[hidden] { display: none; }
+.lane-key .lk { display: inline-flex; align-items: center; gap: 6px; }
+.lane-key .lk i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); flex: none; }
 .plot-lanes { position: relative; border-right: 1px solid var(--rule); background: var(--surface); }
 .pl-corner { display: flex; align-items: flex-end; padding: 0 0 10px 16px; box-sizing: border-box; }
 .pl-lane { position: absolute; left: 0; right: 0; padding: 10px 10px 0 16px; box-sizing: border-box; border-top: 1px solid var(--rule); }

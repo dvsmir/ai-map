@@ -8,7 +8,7 @@ import { url } from '../lib/data';
     <header class="page-head">
       <div class="eyebrow" id="eyebrow">ChatGPT launch → today</div>
       <h1>AI landscape timeline</h1>
-      <p class="lede">Model releases, coding tools, agent platforms, funding and policy, from the ChatGPT launch to today. Each dot is one event, placed on its date; bigger dots matter more. Hover a dot for the details and source, click it to pin the full record below. Drag across the overview to choose the period.</p>
+      <p class="lede">Model releases, coding tools, agent platforms, funding and policy, from the ChatGPT launch to today. Each dot is one event, placed on its date; colour shows the kind of event and bigger dots matter more. Hover a dot for the details and source, click it to pin the full record below. Drag across the overview to choose the period.</p>
     </header>
 
     <div class="controls" role="group" aria-label="Filters">
@@ -37,6 +37,10 @@ import { url } from '../lib/data';
         <span class="key">
           <span><svg width="40" height="16" aria-hidden="true"><circle cx="5" cy="8" r="3.5" style="fill:var(--ink-3)"/><circle cx="17" cy="8" r="5" style="fill:var(--ink-3)"/><circle cx="32" cy="8" r="7" style="fill:var(--ink-3)"/></svg> notable · major · landmark</span>
           <span><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="4" style="fill:var(--surface);stroke:var(--ink-3);stroke-width:2"/></svg> open weights</span>
+          <span class="seg zoom" id="layoutSeg" role="group" aria-label="Layout">
+            <button type="button" data-layout="single" aria-pressed="true">One plot</button>
+            <button type="button" data-layout="lanes" aria-pressed="false">By lane</button>
+          </span>
           <span class="seg zoom" id="zoomSeg" role="group" aria-label="Zoom">
             <button type="button" data-zoom="fit" aria-pressed="false">Fit</button>
             <button type="button" data-zoom="normal" aria-pressed="true">Zoom 1×</button>
@@ -44,7 +48,8 @@ import { url } from '../lib/data';
           </span>
         </span>
       </div>
-      <div class="plot-wrap">
+      <div class="lane-key" id="laneKey" hidden></div>
+      <div class="plot-wrap" id="plotWrap">
         <div class="plot-lanes" id="plotLanes" aria-hidden="true"></div>
         <div class="chart-scroll" id="chartScroll"><svg id="plot" role="group" aria-label="Events plotted by date and lane"></svg></div>
       </div>

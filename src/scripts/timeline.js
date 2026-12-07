@@ -36,7 +36,7 @@ let FULL, DEFAULT_RANGE, PRESETS;
 let ALL = [], META = {};
 const state = {
   lanes: new Set(), minSig: 1, dev: false, verOnly: false, q: '',
-  range: null, selected: null, zoom: 'normal',
+  range: null, selected: null, zoom: 'normal', layout: 'single',
 };
 
 const $ = id => document.getElementById(id);
@@ -165,6 +165,11 @@ function buildControls() {
   let t; $('search').addEventListener('input', e => {
     clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); renderAll(); }, 120);
   });
+  $('layoutSeg').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    state.layout = b.dataset.layout;
+    $('layoutSeg').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    renderChart();
+  }));
   $('zoomSeg').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
     state.zoom = b.dataset.zoom;
     $('zoomSeg').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
@@ -332,16 +337,20 @@ function renderChart() {
     return;
   }
 
-  // lane geometry
+  // geometry: one shared area (single), or one band per lane
+  const single = state.layout === 'single';
+  $('plotWrap').classList.toggle('single', single);
+  renderLaneKey(single ? lanes : []);
   const byLane = d3.group(evts, e => e.lane.id);
   let y = AXIS;
-  const geo = lanes.map((l, i) => {
+  const geo = single ? [{ l: null, i: 1, list: evts, y0: y, h: PAD * 2 + pack(evts, x) * ROW }] : lanes.map((l, i) => {
     const list = byLane.get(l.id) || [];
     const rows = pack(list, x);
     const g = { l, i, list, y0: y, h: PAD * 2 + rows * ROW };
     y += g.h;
     return g;
   });
+  if (single) y += geo[0].h;
   const H = y + FOOT;
   svg.attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`);
   side.style.height = H + 'px';
@@ -381,6 +390,7 @@ function renderChart() {
   }
 
   // lane names, in the sticky column on the left
+  if (!single) {
   const corner = el('div', 'pl-corner label', 'Lane'); corner.style.height = AXIS + 'px'; side.append(corner);
   geo.forEach(g => {
     const n = el('div', 'pl-lane' + (g.i % 2 === 0 ? ' alt' : ''));
@@ -389,6 +399,7 @@ function renderChart() {
     n.append(nm, el('div', 'ct', `${g.list.length} event${g.list.length === 1 ? '' : 's'}`));
     side.append(n);
   });
+  }
 
   // events
   const pts = svg.append('g').attr('class', 'pts');
@@ -416,6 +427,12 @@ function renderChart() {
   if (keepScroll != null) scroll.scrollLeft = keepScroll;
   else if (first || +state.range[1] === +FULL[1]) scroll.scrollLeft = scroll.scrollWidth;
   else scroll.scrollLeft = 0;
+}
+
+// Colour legend for the single plot: the lanes currently shown.
+function renderLaneKey(lanes) {
+  const k = $('laneKey'); k.replaceChildren(); k.hidden = !lanes.length;
+  lanes.forEach(l => { const s = el('span', 'lk'); s.style.setProperty('--c', l.color); s.append(el('i'), l.name); k.append(s); });
 }
 
 // ---------- hover card ----------
