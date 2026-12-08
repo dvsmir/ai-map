@@ -1,0 +1,23 @@
+date: 2026-06-18
+date_precision: day
+title: Viktor comes to Microsoft Teams
+organization: Viktor
+product:
+  - Viktor
+category: always_on_agent
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: The same agent, with admin approval and IT governance, moves into Teams. One licence covers a whole channel. Viktor says 30,000+ companies use it in Slack.
+tags:
+  - agents
+  - microsoft-teams
+  - enterprise
+source_url: https://www.producthunt.com/p/viktor/viktor-for-microsoft-teams
+source_type: secondary
+secondary_sources:
+  - https://www.testingcatalog.com/zeta-labs-brings-ai-employee-viktor-to-microsoft-teams/
+  - https://windowsforum.com/windows-news.4/viktor-for-microsoft-teams-the-ai-employee-turning-team-channels-into-work-execution.427744/
+verification: verified
+tools: [viktor]
+notes: Date from Product Hunt's launch list and CEO Fryd Wiatrowski's post on X (2026-06-18).

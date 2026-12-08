@@ -1,0 +1,24 @@
+date: 2026-05-19
+date_precision: day
+title: Viktor raises $75M Series A led by Accel
+label: "Viktor $75M"
+organization: Viktor
+product:
+  - Viktor
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Largest Series A for a Polish-founded company. Viktor reports a $15M revenue run rate within 10 weeks of launch and 12,000+ teams on Slack and Teams.
+tags:
+  - agents
+  - enterprise
+source_url: https://fortune.com/2026/05/19/viktor-ai-startup-raises-75-million-for-virtual-coworker-exclusive/
+source_type: press
+secondary_sources:
+  - https://viktor.com/blog/viktor-series-a
+  - https://accel.com/news/welcome-viktor-the-ai-coworker-for-the-modern-workplace
+  - https://thenextweb.com/news/viktor-75-million-series-a-accel-ai-coworker-slack-teams
+verification: verified
+tools: [viktor]
+notes: Bek Ventures, Kaya VC, Inovo VC and Tenacity Capital also invested. Viktor's own post is listed in its sitemap but was not read in this pass, so Fortune stays the main source.

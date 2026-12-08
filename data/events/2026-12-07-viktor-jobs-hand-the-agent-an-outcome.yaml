@@ -1,0 +1,19 @@
+date: 2026-12-07
+date_precision: day
+title: "Viktor Jobs: hand the agent an outcome, not a task"
+organization: Viktor
+product:
+  - Viktor Jobs
+category: always_on_agent
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: Viktor plans the work, does it, pulls in teammates when needed and asks before irreversible steps such as sending outside the company or spending money.
+tags:
+  - agents
+  - enterprise
+source_url: https://viktor.com/blog/viktor-series-b
+source_type: primary
+verification: verified
+tools: [viktor]
+notes: Announced in the Series B post.

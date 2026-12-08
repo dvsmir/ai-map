@@ -1,0 +1,19 @@
+date: 2026-12-07
+date_precision: day
+title: Viktor raises $100M Series B at a $2B valuation
+label: "Viktor $100M"
+organization: Viktor
+product:
+  - Viktor
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: false
+description: DST Global leads, with Accel, Balderton, Bek Ventures and QuantumLight. More than 80,000 teams have signed up, nine months after launch.
+tags:
+  - agents
+  - enterprise
+source_url: https://viktor.com/blog/viktor-series-b
+source_type: primary
+verification: verified
+tools: [viktor]

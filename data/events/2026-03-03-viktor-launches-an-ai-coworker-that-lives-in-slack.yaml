@@ -1,0 +1,22 @@
+date: 2026-03-03
+date_precision: day
+title: Viktor launches an AI coworker that lives in Slack
+organization: Viktor
+product:
+  - Viktor
+category: always_on_agent
+event_type: launch
+significance: 2
+is_developer_tooling: false
+description: Zeta Labs (Warsaw/Munich) launches Viktor, an agent with its own cloud computer that works in Slack channels across 3,000+ tools and runs jobs for weeks.
+tags:
+  - agents
+  - slack
+  - enterprise
+source_url: https://www.producthunt.com/p/viktor/viktor-com
+source_type: secondary
+secondary_sources:
+  - https://www.producthunt.com/products/viktor/launches/viktor-for-microsoft-teams
+verification: secondary
+tools: [viktor]
+notes: Launch date from Product Hunt's launch list for the product. Founded in 2023 by former Meta engineers Fryd Wiatrowski and Peter Albert, who earlier built the Jace email assistant.

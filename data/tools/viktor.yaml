@@ -1,0 +1,42 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Viktor
+org: Zeta Labs
+group: agent
+category: always_on_agent
+status: active
+summary: >-
+  An "AI employee" that lives in Slack and Microsoft Teams rather than an editor. It has its own
+  computer in the cloud where it writes and runs code, connects to thousands of business tools, runs
+  scheduled jobs for weeks and asks before irreversible actions. One workspace shares one Viktor.
+links:
+  site: https://viktor.com
+  pricing: https://viktor.com/pricing
+  changelog: https://viktor.com/changelog
+surfaces: [Slack, Microsoft Teams, email]
+features:
+  - Works in Slack channels and Microsoft Teams; one instance for the whole team, not per person
+  - Own cloud computer where it writes and runs code to finish tasks
+  - Connects to 9,800+ tools and can build a missing integration itself
+  - Recurring and scheduled jobs that run for weeks with memory of the company
+  - Asks for approval before irreversible actions; admins choose integrations and gate actions
+  - Skills that a team writes once and shares, plus a skills marketplace
+  - "Viktor Jobs: give an outcome; Viktor plans, does the work and pulls in teammates"
+pricing:
+  - { plan: Free, price: $0, note: "up to $100 in credits that never expire; every feature and integration" }
+  - { plan: Team, price: $100/month, note: "per workspace, not per seat; 40,000 credits a month, unused credits roll over" }
+  - { plan: Enterprise, price: Custom, note: "volume credit pricing, invoicing, DPA, per-user spend caps" }
+pricing_source: https://viktor.com/pricing
+pricing_note: From the pricing page as cached on 2026-10-27; a 2026-11-10 changelog entry mentions new AI tiers.
+numbers:
+  - { label: Teams signed up (vendor claim), value: "80,000+", source: "https://viktor.com/blog/viktor-series-b", as_of: 2026-12-07 }
+  - { label: Integrations, value: "9,800+", source: "https://viktor.com/blog/viktor-series-b", as_of: 2026-12-07 }
+  - { label: Valuation (Series B), value: "$2B", source: "https://viktor.com/blog/viktor-series-b", as_of: 2026-12-07 }
+  - { label: Revenue run rate, value: "$15M (10 weeks after launch)", source: "https://fortune.com/2026/05/19/viktor-ai-startup-raises-75-million-for-virtual-coworker-exclusive/", as_of: 2026-05-19 }
+aliases: [Viktor, viktor.com, getviktor.com]
+monitor:
+  tier: watch
+  sources:
+    - { type: changelog_page, url: "https://viktor.com/changelog" }
+screenshots:
+  - { url: "https://viktor.com", caption: Homepage }
+reviewed: 2026-12-08
