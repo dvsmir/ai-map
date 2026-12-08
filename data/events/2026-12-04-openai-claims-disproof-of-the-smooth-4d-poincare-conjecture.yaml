@@ -1,0 +1,21 @@
+date: 2026-12-04
+date_precision: day
+title: OpenAI claims a disproof of the smooth 4D Poincaré conjecture
+label: "OpenAI 4D Poincaré"
+organization: OpenAI
+category: research_benchmark
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Six manuscripts produced by an unreleased internal model construct exotic four-spheres. Not yet peer reviewed or confirmed by topologists; the Lean files cover only part of the argument.
+tags:
+  - math
+  - research
+source_url: https://github.com/openai/math
+source_type: primary
+secondary_sources:
+  - https://www.nature.com/articles/d41586-026-03994-0
+  - https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/
+  - https://magica.com/news/openai-khovanov-exotic-four-spheres-claim
+verification: verified
+notes: Dated 2026-12-04 in the repository's release history; the files were added on 2026-12-05 (UTC). Lead paper "Exotic four-spheres detected by Khovanov homology", 177 pages.

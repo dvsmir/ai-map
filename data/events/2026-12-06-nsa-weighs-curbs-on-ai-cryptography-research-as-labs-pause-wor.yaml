@@ -1,0 +1,21 @@
+date: 2026-12-06
+date_precision: day
+title: NSA weighs curbs on AI cryptography research; Google, OpenAI and Anthropic pause work
+label: "NSA crypto curbs"
+organization: NSA
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: Reuters reports options such as security clearances for lab staff and a first look at major code-breaking findings. All three labs paused AI cryptography research at the agency's request.
+tags:
+  - cybersecurity
+  - cryptography
+  - policy
+source_url: https://theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823
+source_type: press
+secondary_sources:
+  - https://letsdatascience.com/news/axios-reports-trump-administration-asked-ai-labs-to-pause-en-0b31b2c1
+  - https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research
+verification: verified
+notes: Follows the NYT report (2026-12-03) that the NSA asked OpenAI and Anthropic to pause, and an OpenAI-Anthropic statement on 2026-12-05 that the weaknesses they found do not affect the new NIST post-quantum standards. Fears about AI and encryption also hit bitcoin that week.

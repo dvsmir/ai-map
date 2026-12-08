@@ -1,0 +1,23 @@
+date: 2026-12-07
+date_precision: day
+title: Meta launches Muse in the EU
+label: "Muse in the EU"
+organization: Meta
+product:
+  - Muse
+category: always_on_agent
+event_type: update
+significance: 1
+is_developer_tooling: false
+description: Meta's personal agent opens to adults across the EU on iOS, Android, muse.ai and WhatsApp, with local partners per country. It follows the US (Sep), Canada, Japan and the UK (Nov).
+tags:
+  - agents
+  - consumer
+  - eu
+source_url: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
+source_type: primary
+secondary_sources:
+  - https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/
+  - https://theoutpost.ai/news-story/meta-s-muse-ai-agent-is-now-live-in-the-eu-minus-the-hardware-partners-and-pricing-details-34720/
+verification: verified
+notes: The European Commission confirmed on 2026-11-30 that Meta had told it about the EU launch; Muse is not designated under the DMA. Reuters says it also covers Switzerland.
