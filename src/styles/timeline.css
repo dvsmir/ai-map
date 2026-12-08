@@ -131,7 +131,8 @@
 .ver.secondary, .ver.knowledge { border-style: dashed; color: var(--ink-3); }
 
 /* Event log */
-.log { display: grid; gap: 4px; }
+/* the event log keeps the normal page width (--maxw) even though the timeline page is full-width */
+.log { display: grid; gap: 4px; width: 100%; max-width: var(--maxw); }
 .log-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; padding: 6px 2px; }
 .log-head h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; margin: 0; }
 .q-head {
