@@ -13,8 +13,10 @@ tags:
   - agents
   - coding
   - terminal
-source_url: https://www.taskade.com/blog/ai-coding-history
-source_type: secondary
+source_url: https://www.anthropic.com/news/claude-3-7-sonnet
+source_type: primary
+secondary_sources:
+  - https://www.taskade.com/blog/ai-coding-history
 verification: verified
 tools:
   - claude-code

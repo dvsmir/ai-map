@@ -13,5 +13,8 @@ description: Start of '12 Days of OpenAI'; first $200 consumer tier.
 tags:
   - reasoning
   - pricing
-source_type: none
-verification: knowledge
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/openai-o1-system-card/
+verification: verified
+source_url: https://openai.com/index/introducing-chatgpt-pro/

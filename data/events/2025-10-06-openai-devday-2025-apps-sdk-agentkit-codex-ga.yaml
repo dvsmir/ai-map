@@ -14,8 +14,12 @@ description: Apps in ChatGPT built on MCP; agent builder tooling; Codex SDK and 
 tags:
   - agents
   - mcp
-source_url: https://en.wikipedia.org/wiki/GPT_Image
-source_type: reference
-verification: partially_verified
+source_url: https://openai.com/index/introducing-apps-in-chatgpt/
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/introducing-agentkit/
+  - https://openai.com/index/codex-now-generally-available/
+  - https://en.wikipedia.org/wiki/GPT_Image
+verification: verified
 tools:
   - codex

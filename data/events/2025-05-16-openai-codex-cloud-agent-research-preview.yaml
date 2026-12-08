@@ -12,8 +12,10 @@ description: Parallel tasks in cloud sandboxes that open PRs, powered by codex-1
 tags:
   - agents
   - coding
-source_url: https://medium.com/@authority_94905/the-assisted-coding-revolution-1952-present-from-autocode-to-vibe-coding-timeline-f83c33581887
-source_type: secondary
+source_url: https://openai.com/index/introducing-codex/
+source_type: primary
+secondary_sources:
+  - https://medium.com/@authority_94905/the-assisted-coding-revolution-1952-present-from-autocode-to-vibe-coding-timeline-f83c33581887
 verification: verified
 tools:
   - codex

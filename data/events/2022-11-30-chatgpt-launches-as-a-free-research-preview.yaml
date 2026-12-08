@@ -12,6 +12,8 @@ description: Chat interface on a GPT-3.5 model; the starting gun of the generati
 tags:
   - chat
   - milestone
-source_url: https://en.wikipedia.org/wiki/ChatGPT
-source_type: reference
+source_url: https://openai.com/index/chatgpt/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/ChatGPT
 verification: verified

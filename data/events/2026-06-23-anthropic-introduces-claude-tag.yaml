@@ -12,6 +12,9 @@ description: Persistent team agent inside shared Slack channels.
 tags:
   - agents
   - collaboration
-source_url: https://www.scriptbyai.com/anthropic-claude-timeline/
-source_type: secondary
-verification: secondary
+source_url: https://www.anthropic.com/news/introducing-claude-tag
+source_type: primary
+secondary_sources:
+  - https://claude.com/changelog/claude-tag-beta
+  - https://www.scriptbyai.com/anthropic-claude-timeline/
+verification: verified

@@ -12,7 +12,8 @@ description: Long-running agentic coding with compaction.
 tags:
   - coding
   - agents
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
 tools:
   - codex
+source_url: https://openai.com/index/gpt-5-1-codex-max/

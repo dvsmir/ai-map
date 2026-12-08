@@ -13,6 +13,8 @@ description: Reasoning models with full tool use (search, Python, images).
 tags:
   - reasoning
   - tool-use
-source_url: https://en.wikipedia.org/wiki/OpenAI_o3
-source_type: reference
+source_url: https://openai.com/index/introducing-o3-and-o4-mini/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/OpenAI_o3
 verification: verified

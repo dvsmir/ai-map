@@ -12,8 +12,10 @@ description: Air in IDEs, Air Teams and Air Governance (formerly JetBrains Centr
 tags:
   - jetbrains
   - agents
-source_url: https://theaiagentindex.com/agents/jetbrains-ai-assistant
-source_type: secondary
-verification: secondary
+source_url: https://blog.jetbrains.com/blog/2026/09/22/introducing-jetbrains-air/
+source_type: primary
+secondary_sources:
+  - https://theaiagentindex.com/agents/jetbrains-ai-assistant
+verification: verified
 tools:
   - junie

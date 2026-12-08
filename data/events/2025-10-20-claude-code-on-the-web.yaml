@@ -12,8 +12,10 @@ description: Run Claude Code tasks in cloud sandboxes from the browser and mobil
 tags:
   - agents
   - coding
-source_url: https://en.wikipedia.org/wiki/Claude_(language_model)
-source_type: reference
+source_url: https://www.anthropic.com/news/claude-code-on-the-web
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/Claude_(language_model)
 verification: verified
 tools:
   - claude-code

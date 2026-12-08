@@ -12,5 +12,6 @@ description: Skills format opened for any agent (adopted by Codex, Copilot, Curs
 tags:
   - skills
   - standards
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://claude.com/resources/articles/organization-skills-and-directory

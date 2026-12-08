@@ -10,6 +10,8 @@ is_developer_tooling: false
 description: Five-day governance crisis; most staff threaten to leave for Microsoft.
 tags:
   - governance
-source_url: https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI
-source_type: reference
+source_url: https://openai.com/index/openai-announces-leadership-transition/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI
 verification: verified

@@ -12,5 +12,8 @@ description: Browser-operating agent for Pro users.
 tags:
   - agents
   - computer-use
-source_type: none
-verification: knowledge
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/computer-using-agent/
+verification: verified
+source_url: https://openai.com/index/introducing-operator/

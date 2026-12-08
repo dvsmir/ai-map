@@ -12,6 +12,8 @@ description: Always-on agent that surfaces what needs attention and acts with ap
 tags:
   - agents
   - proactive
-source_url: https://betanews.com/article/proactive-ai-agent-claude-duet/
-source_type: press
+source_url: https://claude.com/changelog/claude-duet-research-preview
+source_type: primary
+secondary_sources:
+  - https://betanews.com/article/proactive-ai-agent-claude-duet/
 verification: verified

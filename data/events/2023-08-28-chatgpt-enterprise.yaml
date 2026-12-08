@@ -11,5 +11,6 @@ is_developer_tooling: false
 description: Enterprise tier with no training on business data.
 tags:
   - enterprise
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/introducing-chatgpt-enterprise/

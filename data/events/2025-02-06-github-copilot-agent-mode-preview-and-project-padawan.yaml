@@ -12,8 +12,10 @@ description: Multi-file autonomous edits in VS Code; Padawan previews the future
 tags:
   - agents
   - coding
-source_url: https://www.taskade.com/blog/ai-coding-history
-source_type: secondary
-verification: partially_verified
+source_url: https://blog.github.com/news-insights/product-news/github-copilot-the-agent-awakens/
+source_type: primary
+secondary_sources:
+  - https://www.taskade.com/blog/ai-coding-history
+verification: verified
 tools:
   - github-copilot

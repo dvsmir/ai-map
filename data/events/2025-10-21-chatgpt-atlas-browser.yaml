@@ -12,5 +12,6 @@ description: Agentic web browser (discontinued July 2026, folded into ChatGPT Wo
 tags:
   - browser
   - agents
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/introducing-chatgpt-atlas/

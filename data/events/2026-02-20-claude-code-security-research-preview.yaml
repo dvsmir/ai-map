@@ -12,8 +12,10 @@ description: Agentic vulnerability discovery and patching across codebases.
 tags:
   - security
   - agents
-source_url: https://substack.com/@wyndo/note/c-239104312
-source_type: secondary
-verification: secondary
+source_url: https://www.anthropic.com/news/claude-code-security
+source_type: primary
+secondary_sources:
+  - https://substack.com/@wyndo/note/c-239104312
+verification: verified
 tools:
   - claude-code

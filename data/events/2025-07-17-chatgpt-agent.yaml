@@ -12,5 +12,6 @@ description: Operator and Deep Research merged into one agent with its own compu
 tags:
   - agents
   - computer-use
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/introducing-chatgpt-agent/

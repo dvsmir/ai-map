@@ -12,7 +12,10 @@ description: GPT-5 variant tuned for agentic coding in Codex.
 tags:
   - coding
   - agents
-source_type: none
-verification: knowledge
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex/
+verification: verified
 tools:
   - codex
+source_url: https://openai.com/index/introducing-upgrades-to-codex/

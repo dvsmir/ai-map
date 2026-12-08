@@ -11,6 +11,8 @@ is_developer_tooling: true
 description: Decisions API leaves beta.
 tags:
   - decision-model
-source_url: https://emergent.sh/news/openai-decision-model-launches-compete-jev
-source_type: secondary
-verification: secondary
+source_url: https://openai.com/index/decisions-api/
+source_type: primary
+secondary_sources:
+  - https://emergent.sh/news/openai-decision-model-launches-compete-jev
+verification: verified

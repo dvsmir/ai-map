@@ -8,5 +8,6 @@ event_type: funding
 significance: 2
 is_developer_tooling: false
 description: Then-largest VC round.
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/scale-the-benefits-of-ai/

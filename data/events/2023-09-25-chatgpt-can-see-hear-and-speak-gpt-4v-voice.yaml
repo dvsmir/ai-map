@@ -11,5 +11,8 @@ is_developer_tooling: false
 description: Image input and voice conversations roll out to ChatGPT.
 tags:
   - multimodal
-source_type: none
-verification: knowledge
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/gpt-4v-system-card/
+verification: verified
+source_url: https://openai.com/index/chatgpt-can-now-see-hear-and-speak/

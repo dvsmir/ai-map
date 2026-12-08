@@ -11,5 +11,6 @@ is_developer_tooling: true
 description: Guaranteed JSON-schema conformance in the API.
 tags:
   - api
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/introducing-structured-outputs-in-the-api/

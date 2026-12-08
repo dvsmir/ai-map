@@ -1,4 +1,4 @@
-date: 2026-03-11
+date: 2026-03-09
 date_precision: day
 title: JetBrains launches Air (agentic development environment) and Junie CLI
 organization: JetBrains
@@ -15,8 +15,12 @@ tags:
   - multi-agent
   - jetbrains
   - terminal
-source_url: https://devops.com/jetbrains-launches-air-and-junie-cli-to-blend-traditional-ide-with-ai-agents
-source_type: press
+source_url: https://blog.jetbrains.com/air/2026/03/air-launches-as-public-preview-a-new-wave-of-dev-tooling-built-on-26-years-of-experience/
+source_type: primary
+secondary_sources:
+  - https://blog.jetbrains.com/junie/2026/03/junie-cli-the-llm-agnostic-coding-agent-is-now-in-beta/
+  - https://devops.com/jetbrains-launches-air-and-junie-cli-to-blend-traditional-ide-with-ai-agents
 verification: verified
 tools:
   - junie
+notes: Air public preview on 2026-03-09; Junie CLI beta followed on 2026-03-11.

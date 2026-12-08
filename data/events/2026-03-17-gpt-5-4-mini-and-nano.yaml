@@ -9,6 +9,8 @@ event_type: release
 significance: 1
 is_developer_tooling: false
 description: Small GPT-5.4 tiers.
-source_url: https://www.gptmap.org/en/posts/openai-models-release-notes
-source_type: secondary
-verification: secondary
+source_url: https://openai.com/index/introducing-gpt-5-4-mini-and-nano/
+source_type: primary
+secondary_sources:
+  - https://www.gptmap.org/en/posts/openai-models-release-notes
+verification: verified

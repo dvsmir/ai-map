@@ -12,5 +12,9 @@ description: Developer platform updates focused on cost and voice.
 tags:
   - api
   - voice
-source_type: none
-verification: knowledge
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/api-prompt-caching/
+  - https://openai.com/index/api-model-distillation/
+verification: verified
+source_url: https://openai.com/index/introducing-the-realtime-api/

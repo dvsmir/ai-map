@@ -11,6 +11,8 @@ is_developer_tooling: false
 description: Image generation with built-in reasoning.
 tags:
   - image
-source_url: https://en.wikipedia.org/wiki/GPT_Image
-source_type: reference
-verification: partially_verified
+source_url: https://openai.com/index/introducing-chatgpt-images-2-0/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/GPT_Image
+verification: verified

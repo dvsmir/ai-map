@@ -10,6 +10,8 @@ is_developer_tooling: false
 description: Announced hours after the Anthropic designation.
 tags:
   - defense
-source_url: https://www.aol.com/articles/pentagon-officially-informs-anthropic-supply-002618932.html
-source_type: press
+source_url: https://openai.com/index/our-agreement-with-the-department-of-war/
+source_type: primary
+secondary_sources:
+  - https://www.aol.com/articles/pentagon-officially-informs-anthropic-supply-002618932.html
 verification: verified

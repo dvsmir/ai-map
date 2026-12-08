@@ -11,6 +11,8 @@ is_developer_tooling: true
 description: 30% faster and 20% cheaper than 5.1; fast mode for Fable 5.2.
 tags:
   - coding
-source_url: https://www.cnbc.com/2026/11/09/anthropic-claude-fable-5-2-mythos-5-2.html
-source_type: press
+source_url: https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2
+source_type: primary
+secondary_sources:
+  - https://www.cnbc.com/2026/11/09/anthropic-claude-fable-5-2-mythos-5-2.html
 verification: verified

@@ -9,6 +9,8 @@ event_type: launch
 significance: 2
 is_developer_tooling: false
 description: Claude and Claude Instant become available via API and partners.
-source_url: https://www.axios.com/2023/03/14/openai-gpt-4-release-chatgpt
-source_type: press
+source_url: https://www.anthropic.com/news/introducing-claude
+source_type: primary
+secondary_sources:
+  - https://www.axios.com/2023/03/14/openai-gpt-4-release-chatgpt
 verification: verified

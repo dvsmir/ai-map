@@ -1,5 +1,5 @@
-date: 2026-03-01
-date_precision: month
+date: 2026-03-06
+date_precision: day
 title: OpenAI Codex Security agent
 organization: OpenAI
 product:
@@ -11,8 +11,10 @@ is_developer_tooling: true
 description: Application-security agent that finds and fixes vulnerabilities.
 tags:
   - security
-source_url: https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)
-source_type: reference
+source_url: https://openai.com/index/codex-security-now-in-research-preview/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)
 verification: verified
 tools:
   - codex

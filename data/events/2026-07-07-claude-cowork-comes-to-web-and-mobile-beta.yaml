@@ -9,6 +9,8 @@ event_type: update
 significance: 1
 is_developer_tooling: true
 description: Cowork no longer tied to one desktop.
-source_url: https://tech-insider.org/au/?p=710
-source_type: secondary
-verification: secondary
+source_url: https://claude.com/changelog/cowork-on-web-and-mobile
+source_type: primary
+secondary_sources:
+  - https://tech-insider.org/au/?p=710
+verification: verified

@@ -12,6 +12,8 @@ description: Unified router across fast and thinking models; strong coding; rock
 tags:
   - coding
   - reasoning
-source_url: https://abc7.com/post/gpt-5-openai-releases-latest-model-fueling-chatgpt/17463301/
-source_type: secondary
+source_url: https://openai.com/index/introducing-gpt-5/
+source_type: primary
+secondary_sources:
+  - https://abc7.com/post/gpt-5-openai-releases-latest-model-fueling-chatgpt/17463301/
 verification: verified

@@ -12,6 +12,8 @@ description: Browser-acting agent extension.
 tags:
   - agents
   - browser
-source_url: https://en.wikipedia.org/wiki/Claude_(language_model)
-source_type: reference
-verification: partially_verified
+source_url: https://www.anthropic.com/news/claude-for-chrome
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/Claude_(language_model)
+verification: verified

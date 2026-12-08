@@ -12,8 +12,10 @@ description: Codex grows beyond developers (~20% non-developers).
 tags:
   - adoption
   - agents
-source_url: https://blog.buildfastwithai.com/openai-site-codex-launch-review-2026
-source_type: secondary
-verification: secondary
+source_url: https://openai.com/index/codex-for-knowledge-work/
+source_type: primary
+secondary_sources:
+  - https://blog.buildfastwithai.com/openai-site-codex-launch-review-2026
+verification: verified
 tools:
   - codex

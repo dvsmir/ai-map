@@ -12,5 +12,6 @@ description: Human-validated 500-task subset; the headline coding benchmark for 
 tags:
   - benchmark
   - coding
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/introducing-swe-bench-verified/

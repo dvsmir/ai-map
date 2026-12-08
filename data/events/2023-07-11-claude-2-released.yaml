@@ -11,5 +11,6 @@ is_developer_tooling: true
 description: Better coding and 100K context; public claude.ai launch.
 tags:
   - coding
-source_type: none
-verification: knowledge
+source_url: https://www.anthropic.com/news/claude-2
+source_type: primary
+verification: verified

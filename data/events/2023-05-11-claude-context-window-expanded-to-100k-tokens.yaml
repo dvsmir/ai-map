@@ -11,5 +11,6 @@ is_developer_tooling: false
 description: First commercially available 100K-token context.
 tags:
   - long-context
-source_type: none
-verification: knowledge
+source_url: https://www.anthropic.com/news/100k-context-windows
+source_type: primary
+verification: verified

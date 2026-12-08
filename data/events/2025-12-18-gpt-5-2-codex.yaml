@@ -11,8 +11,10 @@ is_developer_tooling: true
 description: Agentic coding model; API availability followed on 2026-01-14.
 tags:
   - coding
-source_url: https://tech-insider.org/ie/openai-codex-5-million-users-2026/
-source_type: secondary
-verification: secondary
+source_url: https://openai.com/index/introducing-gpt-5-2-codex/
+source_type: primary
+secondary_sources:
+  - https://tech-insider.org/ie/openai-codex-5-million-users-2026/
+verification: verified
 tools:
   - codex

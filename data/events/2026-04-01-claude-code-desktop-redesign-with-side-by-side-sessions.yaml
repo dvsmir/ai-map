@@ -1,5 +1,5 @@
-date: 2026-04-01
-date_precision: month
+date: 2026-04-14
+date_precision: day
 title: Claude Code desktop redesign with side-by-side sessions
 organization: Anthropic
 product:
@@ -12,8 +12,10 @@ description: Claude Code's desktop app moves toward managing parallel agent sess
 tags:
   - agents
   - multi-agent
-source_url: https://www.scriptbyai.com/anthropic-claude-timeline/
-source_type: secondary
-verification: secondary
+source_url: https://claude.com/resources/articles/claude-code-desktop-redesign
+source_type: primary
+secondary_sources:
+  - https://www.scriptbyai.com/anthropic-claude-timeline/
+verification: verified
 tools:
   - claude-code

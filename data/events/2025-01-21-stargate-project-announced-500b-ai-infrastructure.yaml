@@ -11,6 +11,8 @@ is_developer_tooling: false
 description: JV for US AI data centers, announced at the White House.
 tags:
   - compute
-source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
-source_type: reference
+source_url: https://openai.com/index/announcing-the-stargate-project/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
 verification: verified

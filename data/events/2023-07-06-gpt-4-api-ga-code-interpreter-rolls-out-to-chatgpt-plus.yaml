@@ -12,5 +12,6 @@ description: Code Interpreter (later Advanced Data Analysis) lets ChatGPT run Py
 tags:
   - coding
   - sandbox
-source_type: none
+source_type: primary
 verification: knowledge
+source_url: https://openai.com/index/gpt-4-api-general-availability/

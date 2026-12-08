@@ -12,7 +12,8 @@ description: Org-codebase-aware Copilot for enterprises.
 tags:
   - coding
   - enterprise
-source_type: none
-verification: knowledge
+source_url: https://blog.github.com/changelog/2024-02-27-copilot-enterprise-is-now-generally-available/
+source_type: primary
+verification: verified
 tools:
   - github-copilot

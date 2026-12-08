@@ -9,6 +9,8 @@ event_type: release
 significance: 1
 is_developer_tooling: false
 description: Largest pre-trained GPT; later deprecated as too costly.
-source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
-source_type: reference
+source_url: https://openai.com/index/introducing-gpt-4-5/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
 verification: verified

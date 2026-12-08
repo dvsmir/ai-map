@@ -12,5 +12,6 @@ description: Chat in Bing, later confirmed to run on GPT-4; the line that became
 tags:
   - chat
   - search
-source_type: none
-verification: knowledge
+source_url: https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/
+source_type: primary
+verification: verified

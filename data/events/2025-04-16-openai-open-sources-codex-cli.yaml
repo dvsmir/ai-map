@@ -14,7 +14,10 @@ tags:
   - coding
   - terminal
   - open-source
-source_type: none
-verification: knowledge
+source_type: primary
+secondary_sources:
+  - https://github.com/openai/codex
+verification: verified
 tools:
   - codex
+source_url: https://openai.com/index/introducing-o3-and-o4-mini/

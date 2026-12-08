@@ -12,6 +12,8 @@ description: "OpenAI's answer to Jev: typed decisions with probabilities, served
 tags:
   - decision-model
   - agents
-source_url: https://thenewstack.io/openai-decision-api-luna/
-source_type: press
+source_url: https://openai.com/index/devday-2026-recap/
+source_type: primary
+secondary_sources:
+  - https://thenewstack.io/openai-decision-api-luna/
 verification: verified

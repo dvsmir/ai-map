@@ -13,8 +13,10 @@ tags:
   - coding
   - autocomplete
   - pre-chatgpt-context
-source_url: https://www.coderabbit.ai/blog/a-very-brief-history-of-ai-coding-from-copilot-to-next-gen-agents
-source_type: secondary
+source_url: https://blog.github.com/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/
+source_type: primary
+secondary_sources:
+  - https://www.coderabbit.ai/blog/a-very-brief-history-of-ai-coding-from-copilot-to-next-gen-agents
 verification: verified
 tools:
   - github-copilot

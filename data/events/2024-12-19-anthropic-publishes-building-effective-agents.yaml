@@ -10,5 +10,6 @@ is_developer_tooling: true
 description: Influential guidance on agent design patterns (workflows vs agents).
 tags:
   - agents
-source_type: none
-verification: knowledge
+source_url: https://www.anthropic.com/research/building-effective-agents
+source_type: primary
+verification: verified

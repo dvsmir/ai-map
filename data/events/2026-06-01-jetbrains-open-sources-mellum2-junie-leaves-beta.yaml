@@ -1,5 +1,5 @@
 date: 2026-06-01
-date_precision: month
+date_precision: day
 title: JetBrains open-sources Mellum2; Junie leaves beta
 organization: JetBrains
 product:
@@ -15,8 +15,11 @@ tags:
   - coding
   - open-source
   - jetbrains
-source_url: https://hokai.io/hub/companies/jetbrains
-source_type: secondary
-verification: secondary
+source_url: https://blog.jetbrains.com/ai/2026/06/mellum2-goes-open-source-a-fast-model-for-ai-workflows/
+source_type: primary
+secondary_sources:
+  - https://blog.jetbrains.com/junie/2026/06/junie-coding-agent-out-of-beta/
+  - https://hokai.io/hub/companies/jetbrains
+verification: verified
 tools:
   - junie

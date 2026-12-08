@@ -12,7 +12,9 @@ description: Agent that browses for 5-30 minutes and writes cited reports (built
 tags:
   - agents
   - research
-source_url: https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
-source_type: reference
-verification: partially_verified
+source_url: https://openai.com/index/introducing-deep-research/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/2025_in_artificial_intelligence
+verification: verified
 notes: Wikipedia lists Feb 3 (time-zone difference); OpenAI's post is dated Feb 2.

@@ -13,5 +13,6 @@ description: New agent-oriented API primitive with built-in tools, plus an open-
 tags:
   - api
   - agents
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/new-tools-for-building-agents/

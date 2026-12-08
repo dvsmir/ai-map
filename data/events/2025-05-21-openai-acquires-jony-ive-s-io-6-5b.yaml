@@ -10,5 +10,6 @@ is_developer_tooling: false
 description: Hardware device ambitions.
 tags:
   - hardware
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/sam-and-jony/

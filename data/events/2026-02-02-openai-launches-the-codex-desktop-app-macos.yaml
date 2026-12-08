@@ -13,8 +13,10 @@ tags:
   - agents
   - multi-agent
   - coding
-source_url: https://siliconangle.com/2026/02/02/openai-launches-codex-app-macos-speed-software-projects/
-source_type: press
+source_url: https://openai.com/index/introducing-the-codex-app/
+source_type: primary
+secondary_sources:
+  - https://siliconangle.com/2026/02/02/openai-launches-codex-app-macos-speed-software-projects/
 verification: verified
 tools:
   - codex

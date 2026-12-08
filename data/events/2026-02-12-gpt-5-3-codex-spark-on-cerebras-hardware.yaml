@@ -12,7 +12,8 @@ description: Ultra-fast small coding model; first OpenAI model served on Cerebra
 tags:
   - coding
   - inference
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
 tools:
   - codex
+source_url: https://openai.com/index/introducing-gpt-5-3-codex-spark/

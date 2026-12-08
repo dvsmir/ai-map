@@ -8,6 +8,8 @@ event_type: funding
 significance: 2
 is_developer_tooling: false
 description: SoftBank-led; largest private round to date.
-source_url: https://news.crunchbase.com/ai/anthropic-raises-30b-second-largest-deal-all-time/
-source_type: secondary
-verification: partially_verified
+source_url: https://openai.com/index/march-funding-updates/
+source_type: primary
+secondary_sources:
+  - https://news.crunchbase.com/ai/anthropic-raises-30b-second-largest-deal-all-time/
+verification: verified

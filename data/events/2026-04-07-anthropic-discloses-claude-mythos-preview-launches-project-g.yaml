@@ -12,6 +12,8 @@ description: Model withheld from the public over its vulnerability-finding abili
 tags:
   - cybersecurity
   - safety
-source_url: https://en.wikipedia.org/wiki/Claude_Mythos
-source_type: reference
+source_url: https://www.anthropic.com/research/mythos-preview
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/Claude_Mythos
 verification: verified

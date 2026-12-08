@@ -10,8 +10,10 @@ is_developer_tooling: true
 description: Claude Code usage up 10x in three months.
 tags:
   - coding
-source_url: https://presenc.ai/research/claude-code-usage-statistics-2026
-source_type: secondary
+source_url: https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation
+source_type: primary
+secondary_sources:
+  - https://presenc.ai/research/claude-code-usage-statistics-2026
 verification: verified
 tools:
   - claude-code

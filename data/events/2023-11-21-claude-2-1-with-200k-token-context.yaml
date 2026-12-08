@@ -11,5 +11,6 @@ is_developer_tooling: false
 description: Doubles context and reduces hallucinations.
 tags:
   - long-context
-source_type: none
-verification: knowledge
+source_url: https://www.anthropic.com/news/claude-2-1
+source_type: primary
+verification: verified

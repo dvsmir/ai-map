@@ -12,6 +12,9 @@ description: Natively multimodal 'omni' model; GPT-4-class model made free in Ch
 tags:
   - multimodal
   - voice
-source_url: https://en.wikipedia.org/wiki/2024_in_artificial_intelligence
-source_type: reference
+source_url: https://openai.com/index/hello-gpt-4o/
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/
+  - https://en.wikipedia.org/wiki/2024_in_artificial_intelligence
 verification: verified

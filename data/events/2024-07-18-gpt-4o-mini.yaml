@@ -9,5 +9,6 @@ event_type: release
 significance: 1
 is_developer_tooling: false
 description: Cheap small model replacing GPT-3.5 Turbo.
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/

@@ -11,5 +11,6 @@ is_developer_tooling: false
 description: First large-scale paid AI chat subscription.
 tags:
   - pricing
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/chatgpt-plus/

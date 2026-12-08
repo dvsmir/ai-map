@@ -11,8 +11,10 @@ is_developer_tooling: true
 description: Agent can operate GUIs, not just files and shells.
 tags:
   - computer-use
-source_url: https://tech-insider.org/github-copilot-cli-computer-use-preview-2026/
-source_type: secondary
-verification: secondary
+source_url: https://blog.github.com/changelog/2026-10-01-github-copilot-can-now-interact-with-desktop-apps/
+source_type: primary
+secondary_sources:
+  - https://tech-insider.org/github-copilot-cli-computer-use-preview-2026/
+verification: verified
 tools:
   - github-copilot

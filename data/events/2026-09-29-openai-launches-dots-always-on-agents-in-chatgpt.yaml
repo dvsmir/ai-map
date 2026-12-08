@@ -12,7 +12,9 @@ description: Persistent GPT-6 Astra agents with their own cloud computer and bro
 tags:
   - agents
   - computer-use
-source_url: https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/
-source_type: press
+source_url: https://openai.com/index/introducing-dots/
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/
 verification: verified
 notes: Announced at DevDay 2026. Can be launched from Codex or ChatGPT; specialist dots for Microsoft Agent 365.

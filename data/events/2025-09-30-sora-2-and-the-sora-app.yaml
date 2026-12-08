@@ -11,5 +11,6 @@ is_developer_tooling: false
 description: Video model with audio plus a social app.
 tags:
   - video
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/sora-2/

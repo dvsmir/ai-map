@@ -9,5 +9,6 @@ event_type: release
 significance: 2
 is_developer_tooling: false
 description: "'Code red' response to Gemini 3; strong at knowledge work."
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/introducing-gpt-5-2/

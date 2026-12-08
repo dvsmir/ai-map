@@ -11,6 +11,8 @@ is_developer_tooling: false
 description: Web search built into ChatGPT.
 tags:
   - search
-source_url: https://en.wikipedia.org/wiki/ChatGPT
-source_type: reference
-verification: partially_verified
+source_url: https://openai.com/index/introducing-chatgpt-search/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/ChatGPT
+verification: verified

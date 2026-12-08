@@ -11,7 +11,8 @@ is_developer_tooling: true
 description: GitHub re-founds itself on Copilot; Copilot Enterprise announced.
 tags:
   - coding
-source_type: none
-verification: knowledge
+source_url: https://blog.github.com/news-insights/product-news/universe-2023-copilot-transforms-github-into-the-ai-powered-developer-platform/
+source_type: primary
+verification: verified
 tools:
   - github-copilot

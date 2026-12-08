@@ -11,6 +11,8 @@ is_developer_tooling: true
 description: More efficient and better at coding; 1M context in the API.
 tags:
   - coding
-source_url: https://en.wikipedia.org/wiki/GPT-5.5
-source_type: reference
+source_url: https://openai.com/index/introducing-gpt-5-5/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/GPT-5.5
 verification: verified

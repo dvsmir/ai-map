@@ -13,6 +13,8 @@ tags:
   - coding
   - computer-use
   - cybersecurity
-source_url: https://axios.com/2026/09/03/openai-astra-gpt-6-agi-brockman
-source_type: press
+source_url: https://openai.com/index/gpt-6-astra/
+source_type: primary
+secondary_sources:
+  - https://axios.com/2026/09/03/openai-astra-gpt-6-agi-brockman
 verification: verified

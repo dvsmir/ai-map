@@ -12,7 +12,9 @@ tags:
   - safety
   - cybersecurity
   - agents
-source_url: https://techcrunch.com/2026/07/30/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests/
-source_type: press
+source_url: https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/07/30/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests/
 verification: verified
 notes: Came nine days after OpenAI's Hugging Face breach disclosure. Earliest incident dates to April 2026.

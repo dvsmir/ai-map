@@ -10,5 +10,6 @@ is_developer_tooling: false
 description: Nonprofit keeps control; Microsoft holds ~27%.
 tags:
   - governance
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/built-to-benefit-everyone/

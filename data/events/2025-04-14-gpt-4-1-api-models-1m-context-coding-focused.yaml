@@ -11,5 +11,6 @@ is_developer_tooling: true
 description: Developer-oriented models tuned for instruction following and code.
 tags:
   - coding
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/gpt-4-1/

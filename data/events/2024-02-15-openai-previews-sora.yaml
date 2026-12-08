@@ -11,5 +11,6 @@ is_developer_tooling: false
 description: Text-to-video model demo (public release Dec 2024).
 tags:
   - video
-source_type: none
-verification: knowledge
+source_type: primary
+verification: verified
+source_url: https://openai.com/index/video-generation-models-as-world-simulators/

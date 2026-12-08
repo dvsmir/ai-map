@@ -9,5 +9,8 @@ event_type: release
 significance: 1
 is_developer_tooling: false
 description: Warmer, adaptive-reasoning update.
-source_type: none
-verification: knowledge
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/gpt-5-1-for-developers/
+verification: verified
+source_url: https://openai.com/index/gpt-5-1/

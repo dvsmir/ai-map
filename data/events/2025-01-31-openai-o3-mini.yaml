@@ -12,6 +12,8 @@ description: Cheap reasoning model, strong at coding.
 tags:
   - reasoning
   - coding
-source_url: https://en.wikipedia.org/wiki/OpenAI_o3
-source_type: reference
+source_url: https://openai.com/index/openai-o3-mini/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/OpenAI_o3
 verification: verified

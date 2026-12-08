@@ -12,6 +12,9 @@ description: Multimodal-input frontier model with a large jump in reasoning and 
 tags:
   - coding
   - multimodal
-source_url: https://www.axios.com/2023/03/14/openai-gpt-4-release-chatgpt
-source_type: press
+source_url: https://openai.com/index/gpt-4/
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/gpt-4-research/
+  - https://www.axios.com/2023/03/14/openai-gpt-4-release-chatgpt
 verification: verified

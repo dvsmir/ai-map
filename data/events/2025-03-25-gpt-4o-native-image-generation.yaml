@@ -11,6 +11,8 @@ is_developer_tooling: false
 description: Viral 'Ghibli' moment; became GPT Image.
 tags:
   - image
-source_url: https://en.wikipedia.org/wiki/GPT_Image
-source_type: reference
+source_url: https://openai.com/index/introducing-4o-image-generation/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/GPT_Image
 verification: verified

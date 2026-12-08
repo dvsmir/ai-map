@@ -14,8 +14,11 @@ tags:
   - agents
   - coding
   - terminal
-source_url: https://theaiengineer.substack.com/p/ai-coding-tools-what-changed-in-the
-source_type: secondary
-verification: partially_verified
+source_url: https://blog.github.com/changelog/2025-09-25-copilot-coding-agent-is-now-generally-available/
+source_type: primary
+secondary_sources:
+  - https://blog.github.com/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview/
+  - https://theaiengineer.substack.com/p/ai-coding-tools-what-changed-in-the
+verification: verified
 tools:
   - github-copilot

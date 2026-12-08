@@ -10,7 +10,9 @@ is_developer_tooling: false
 description: Agreement reached late on Nov 21 (PT) to reinstate Altman.
 tags:
   - governance
-source_url: https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI
-source_type: reference
+source_url: https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI
 verification: verified
-notes: Agreement announced late Nov 21 PT; Wikipedia dates the reinstatement Nov 22.
+notes: Agreement announced late Nov 21 PT; Wikipedia dates the reinstatement Nov 22. OpenAI's own post confirming the return is dated 2023-11-29.

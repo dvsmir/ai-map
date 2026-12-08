@@ -10,6 +10,9 @@ is_developer_tooling: false
 description: Priced at $83 (raising ~$81.3B), opened at $111.50 on Nasdaq as ANT; closed day one at $97.17.
 tags:
   - ipo
-source_url: https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo
-source_type: press
+source_url: https://www.anthropic.com/news/anthropic-prices-initial-public-offering
+source_type: primary
+secondary_sources:
+  - https://www.anthropic.com/news/ipo-close
+  - https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo
 verification: verified

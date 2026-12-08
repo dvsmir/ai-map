@@ -14,8 +14,10 @@ description: JavaScript runtime joins Anthropic six months after Claude Code GA.
 tags:
   - coding
   - runtime
-source_url: https://presenc.ai/research/claude-code-usage-statistics-2026
-source_type: secondary
+source_url: https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone
+source_type: primary
+secondary_sources:
+  - https://presenc.ai/research/claude-code-usage-statistics-2026
 verification: verified
 tools:
   - claude-code

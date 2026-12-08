@@ -12,8 +12,10 @@ description: 20+ launches incl. cloud Codex environments and computer use in the
 tags:
   - agents
   - coding
-source_url: https://www.axios.com/2026/09/29/openai-dev-day-2026-dots-space-sol
-source_type: press
+source_url: https://openai.com/index/devday-2026-recap/
+source_type: primary
+secondary_sources:
+  - https://www.axios.com/2026/09/29/openai-dev-day-2026-dots-space-sol
 verification: verified
 tools:
   - codex

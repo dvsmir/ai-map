@@ -13,6 +13,9 @@ description: OpenAI's first open-weight LLMs since GPT-2 (Apache 2.0).
 tags:
   - open-source
   - reasoning
-source_url: https://www.techcrunch.com/2025/08/05/openai-launches-two-open-ai-reasoning-models
-source_type: press
+source_url: https://openai.com/index/introducing-gpt-oss/
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/gpt-oss-model-card/
+  - https://www.techcrunch.com/2025/08/05/openai-launches-two-open-ai-reasoning-models
 verification: verified

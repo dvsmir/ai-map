@@ -8,5 +8,6 @@ event_type: announcement
 significance: 1
 is_developer_tooling: false
 description: Calls for licensing of powerful models; start of mainstream AI policy debate.
-source_type: none
+source_type: primary
 verification: knowledge
+source_url: https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate/

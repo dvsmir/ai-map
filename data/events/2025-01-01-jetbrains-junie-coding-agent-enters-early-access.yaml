@@ -1,5 +1,5 @@
-date: 2025-01-01
-date_precision: month
+date: 2025-01-23
+date_precision: day
 title: JetBrains Junie coding agent enters early access
 organization: JetBrains
 product:
@@ -13,7 +13,8 @@ tags:
   - agents
   - coding
   - jetbrains
-source_type: none
-verification: knowledge
+source_url: https://blog.jetbrains.com/junie/2025/01/meet-junie-your-coding-agent-by-jetbrains/
+source_type: primary
+verification: verified
 tools:
   - junie

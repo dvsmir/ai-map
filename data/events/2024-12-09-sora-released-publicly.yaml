@@ -11,6 +11,8 @@ is_developer_tooling: false
 description: Video generation for paid users.
 tags:
   - video
-source_url: https://en.wikipedia.org/wiki/2024_in_artificial_intelligence
-source_type: reference
+source_url: https://openai.com/index/sora-is-here/
+source_type: primary
+secondary_sources:
+  - https://en.wikipedia.org/wiki/2024_in_artificial_intelligence
 verification: verified

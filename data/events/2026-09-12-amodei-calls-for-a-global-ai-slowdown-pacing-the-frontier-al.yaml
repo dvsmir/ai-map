@@ -11,6 +11,8 @@ description: Cites recursive self-improvement; Altman also rules out an OpenAI I
 tags:
   - safety
   - governance
-source_url: https://www.opb.org/article/2026/09/12/anthropic-ceo-dario-amodei-says-ai-industry-needs-to-slow-down-for-safety/
-source_type: press
+source_url: https://darioamodei.com/post/we-must-pace-the-frontier
+source_type: primary
+secondary_sources:
+  - https://www.opb.org/article/2026/09/12/anthropic-ceo-dario-amodei-says-ai-industry-needs-to-slow-down-for-safety/
 verification: verified

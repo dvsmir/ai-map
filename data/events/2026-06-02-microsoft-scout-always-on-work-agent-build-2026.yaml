@@ -12,6 +12,9 @@ description: Always-on personal agent for Microsoft 365, built on OpenClaw; live
 tags:
   - agents
   - enterprise
-source_url: https://rcpmag.com/articles/2026/06/02/microsoft-puts-scout-at-the-center.aspx
-source_type: secondary
+source_url: https://news.microsoft.com/build-2026-live-blog/microsoft-build-2026-live/
+source_type: primary
+secondary_sources:
+  - https://techcommunity.microsoft.com/discussions/microsoft365copilot/microsoft-introduces-scout-the-always-on-personal-ai-agent/4525534
+  - https://rcpmag.com/articles/2026/06/02/microsoft-puts-scout-at-the-center.aspx
 verification: verified

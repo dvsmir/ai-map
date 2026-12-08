@@ -13,7 +13,9 @@ description: New Copilot app with Home (chat plus Cowork), Code and Autopilot, t
 tags:
   - agents
   - enterprise
-source_url: https://fortune.com/2026/09/25/microsoft-unveils-copilot-super-app-targeting-business-users-with-ai-agents/
-source_type: press
+source_url: https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/
+source_type: primary
+secondary_sources:
+  - https://fortune.com/2026/09/25/microsoft-unveils-copilot-super-app-targeting-business-users-with-ai-agents/
 verification: verified
 notes: Autopilot opened to Frontier customers at Ignite on 2026-11-17.
