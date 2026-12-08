@@ -12,5 +12,5 @@ description: Decision-scoring model post-trained from Qwen3.5-9B at Jev's price.
 tags:
   - decision-model
 source_url: https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-microsoft-decision-1-in-microsoft-foundry-for-decision-and-classific/4562742
-source_type: secondary
+source_type: primary
 verification: verified

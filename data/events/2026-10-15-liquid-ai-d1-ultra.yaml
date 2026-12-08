@@ -13,6 +13,6 @@ tags:
   - decision-model
   - multimodal
 source_url: https://www.liquid.ai/blog/d1-ultra
-source_type: secondary
+source_type: primary
 verification: verified
 notes: d1.2 and d1.2-ultra added audio input on 2026-11-16.

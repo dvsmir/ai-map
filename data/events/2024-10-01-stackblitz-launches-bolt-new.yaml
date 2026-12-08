@@ -12,5 +12,5 @@ description: In-browser prompt-to-full-stack-app builder on Claude 3.5 Sonnet; ~
 tags:
   - vibe-coding
 source_url: https://bolt.new/blog/introducing-bolt-v2
-source_type: secondary
+source_type: primary
 verification: partially_verified

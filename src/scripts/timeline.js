@@ -444,6 +444,14 @@ function fmtDateLong(e) {
   if (e.date_precision === 'month') return `${d3.timeFormat('%B %Y')(e.d)} (day not known)`;
   return `${fmtYear(e.d)} (month not known)`;
 }
+function linkList(urls) {
+  const s = el('span', 'links');
+  urls.forEach((u, i) => {
+    if (i) s.append(', ');
+    const a = el('a', null, hostOf(u)); a.href = u; a.target = '_blank'; a.rel = 'noopener'; s.append(a);
+  });
+  return s;
+}
 function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } }
 
 function buildCard(e) {
@@ -470,8 +478,10 @@ function buildCard(e) {
     const a = el('a', null, hostOf(e.source_url) + ' ↗'); a.href = e.source_url; a.target = '_blank'; a.rel = 'noopener';
     src.append(a, ' ');
   } else src.append(el('span', 'muted', 'none yet '));
+  if (e.source_url && e.source_type === 'primary') src.append(el('span', 'official', 'official'), ' ');
   src.append(el('span', 'ver ' + e.verification, VER_NAME[e.verification] || e.verification));
   row('Source', src);
+  if (e.secondary_sources && e.secondary_sources.length) row('Also', linkList(e.secondary_sources));
   tip.append(dl);
   if (e.tags && e.tags.length) { const t = el('div', 'tags'); e.tags.forEach(x => t.append(el('span', 'tag', x))); tip.append(t); }
 
@@ -575,6 +585,7 @@ function renderDetail() {
     try { a.textContent = new URL(e.source_url).hostname.replace(/^www\./, ''); } catch { a.textContent = e.source_url; }
     fact('Source', a);
   }
+  if (e.secondary_sources && e.secondary_sources.length) fact('Also', linkList(e.secondary_sources));
   fact('Developer tooling', e.is_developer_tooling ? 'Yes' : '');
   box.append(dl);
   if (e.tags && e.tags.length) {

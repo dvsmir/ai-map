@@ -28,6 +28,7 @@ const events = defineCollection({
     description: z.string().optional(),
     tags: z.array(z.string()).default([]),
     source_url: z.string().url().optional(),
+    secondary_sources: z.array(z.string().url()).default([]),
     source_type: z.enum(taxonomy.source_types as [string, ...string[]]).default('none'),
     verification: z.enum(keys(taxonomy.verification)),
     notes: z.string().optional(),

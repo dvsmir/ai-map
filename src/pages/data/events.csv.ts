@@ -1,10 +1,10 @@
 import type { APIRoute } from 'astro';
 import { getEvents } from '../../lib/data';
 
-// Same columns as the original CSV, plus `tools` and `label`. Lists are joined with ';'.
+// Same columns as the original CSV, plus `tools`, `label` and `secondary_sources`. Lists are joined with ';'.
 const COLS = ['id', 'date', 'date_precision', 'year', 'quarter', 'in_window', 'title', 'organization', 'product', 'category',
   'event_type', 'significance', 'is_developer_tooling', 'open_weights', 'description', 'tags', 'source_url', 'source_type',
-  'verification', 'notes', 'tools', 'label'] as const;
+  'verification', 'notes', 'tools', 'label', 'secondary_sources'] as const;
 
 const cell = (v: unknown) => {
   if (v === null || v === undefined) return '';
