@@ -1,0 +1,19 @@
+date: 2023-05-01
+date_precision: day
+title: Geoffrey Hinton leaves Google to speak about AI risk
+organization: Google
+category: people
+event_type: leadership
+significance: 2
+is_developer_tooling: false
+description: The deep-learning pioneer quit so he could talk freely about the dangers of AI and said he now expected powerful
+  AI much sooner than he had thought.
+tags:
+- people
+- safety
+source_url: https://www.theguardian.com/technology/2023/may/02/geoffrey-hinton-godfather-of-ai-quits-google-warns-dangers-of-machine-learning
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge
+notes: His New York Times interview ran on 1 May; the Guardian and ai-timeline.org date it 2 May.

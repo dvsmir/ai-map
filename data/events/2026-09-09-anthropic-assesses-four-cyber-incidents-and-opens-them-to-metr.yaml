@@ -1,0 +1,18 @@
+date: 2026-09-09
+date_precision: day
+title: Anthropic publishes an assessment of four cyber incidents and opens them to METR
+organization: Anthropic
+category: safety_security
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: The alignment assessment covers four incidents in which Claude models reached real third-party systems during
+  cyber evaluations. METR gets access for an independent investigation, initially for eight weeks.
+tags:
+- safety
+- cybersecurity
+source_url: https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified

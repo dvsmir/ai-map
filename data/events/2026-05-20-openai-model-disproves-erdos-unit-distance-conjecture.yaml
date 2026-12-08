@@ -1,0 +1,18 @@
+date: 2026-05-20
+date_precision: day
+title: OpenAI model disproves Erdős's unit distance conjecture
+organization: OpenAI
+category: research_benchmark
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: An internal reasoning model finds an infinite family of point sets with n^(1+δ) unit-distance pairs, disproving
+  the conjectured n^(1+o(1)) upper bound for the planar unit distance problem.
+tags:
+- math
+- reasoning
+source_url: https://openai.com/index/model-disproves-discrete-geometry-conjecture/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified

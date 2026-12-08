@@ -1,0 +1,20 @@
+date: 2026-01-29
+date_precision: day
+title: 'METR Time Horizon 1.1: frontier horizons double about every 4 months'
+organization: METR
+product:
+- Time Horizon 1.1
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: METR grows its task suite from 170 to 228 tasks, with more tasks over 8 hours. The post-2023 doubling time
+  comes out at 131 days, against 165 under the original suite.
+tags:
+- benchmark
+- agents
+source_url: https://metr.org/blog/2026-1-29-time-horizon-1-1/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified

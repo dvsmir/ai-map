@@ -1,0 +1,18 @@
+date: 2026-04-06
+date_precision: day
+title: Anthropic passes a $30B revenue run-rate
+organization: Anthropic
+category: industry
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Anthropic reports annualized revenue above $30B, up from about $9B at the end of 2025 and ahead of OpenAI's
+  roughly $24B.
+tags:
+- adoption
+source_url: https://venturebeat.com/technology/anthropic-says-it-hit-a-30-billion-revenue-run-rate-after-crazy-80x-growth
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

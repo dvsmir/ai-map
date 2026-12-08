@@ -1,0 +1,21 @@
+date: 2025-11-13
+date_precision: day
+title: Anthropic disrupts a largely AI-run cyber-espionage campaign
+organization: Anthropic
+category: safety_security
+event_type: incident
+significance: 2
+is_developer_tooling: false
+description: A group Anthropic assessed as Chinese state-sponsored used Claude Code to carry out most of an espionage campaign
+  against about 30 targets, with people stepping in only at a few decision points.
+tags:
+- cybersecurity
+- agents
+- china
+source_url: https://www.anthropic.com/news/disrupting-AI-espionage
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge
+tools:
+- claude-code

@@ -1,0 +1,19 @@
+date: 2023-07-27
+date_precision: day
+title: Automated jailbreaks transfer across aligned chatbots
+organization: Carnegie Mellon University
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: CMU researchers find adversarial suffixes by gradient search that make aligned models answer harmful requests.
+  Suffixes found on open models also worked on ChatGPT, Bard and Claude.
+tags:
+- safety
+- security
+- research
+source_url: https://arxiv.org/abs/2307.15043
+source_type: reference
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

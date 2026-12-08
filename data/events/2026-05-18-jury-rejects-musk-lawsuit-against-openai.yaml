@@ -1,0 +1,16 @@
+date: 2026-05-18
+date_precision: day
+title: Jury rejects Musk's lawsuit against OpenAI and Altman
+organization: OpenAI
+category: industry
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: A California jury unanimously finds that Musk's claims against OpenAI, Sam Altman and Greg Brockman were filed
+  too late. Musk said he would appeal.
+source_url: https://www.cnbc.com/2026/05/18/musk-altman-openai-trial-verdict.html
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

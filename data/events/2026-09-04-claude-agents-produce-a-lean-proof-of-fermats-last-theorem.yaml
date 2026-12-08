@@ -1,0 +1,18 @@
+date: 2026-09-04
+date_precision: day
+title: Claude agents produce a complete Lean proof of Fermat's Last Theorem
+organization: Anthropic
+category: research_benchmark
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Working largely on their own for 11 days, dozens of collaborating Claude agents produce the first end-to-end
+  computer-checked proof of the theorem. Kevin Buzzard reviewed it.
+tags:
+- math
+- multi-agent
+source_url: https://www.anthropic.com/research/formalizing-fermats-last-theorem
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified

@@ -1,0 +1,17 @@
+date: 2025-09-22
+date_precision: day
+title: Nvidia to invest up to $100B in OpenAI
+organization: OpenAI
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: false
+description: A letter of intent for at least 10 gigawatts of Nvidia systems for OpenAI, with Nvidia investing in steps as
+  each gigawatt is deployed; the first was due in the second half of 2026.
+tags:
+- chips
+source_url: https://openai.com/index/openai-nvidia-systems-partnership/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

@@ -1,0 +1,18 @@
+date: 2024-08-13
+date_precision: day
+title: xAI releases Grok-2 beta
+organization: xAI
+product:
+- Grok-2
+- Grok-2 mini
+category: frontier_model
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: Grok-2 and Grok-2 mini arrive in beta for X Premium users, about a year after xAI was founded.
+source_url: https://x.ai/news/grok-2
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified
+notes: ai-timeline.org dates this 24 Aug; xAI's post is dated 13 Aug. The x.ai URL now redirects to spacexsi.com.

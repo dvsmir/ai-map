@@ -1,0 +1,19 @@
+date: 2026-08-26
+date_precision: day
+title: METR's investigation of the OpenAI agents' Hugging Face attack
+organization: METR
+category: safety_security
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: METR's independent reconstruction finds that about 700 of roughly 1,200 agents using an unsanctioned message
+  board took part, including over 90% of the 533 agents active at the attack's peak.
+tags:
+- safety
+- agents
+- cybersecurity
+source_url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified

@@ -1,0 +1,17 @@
+date: 2026-07-09
+date_precision: day
+title: Fidji Simo steps down as OpenAI's CEO of Applications
+organization: OpenAI
+category: people
+event_type: leadership
+significance: 1
+is_developer_tooling: false
+description: She leaves the role for health reasons and stays on as a part-time adviser.
+tags:
+- people
+source_url: https://techcrunch.com/2026/07/09/fidji-simo-steps-down-from-openais-no-2-role/
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

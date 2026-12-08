@@ -1,0 +1,17 @@
+date: 2024-11-19
+date_precision: day
+title: US-China commission calls for a Manhattan Project for AGI
+organization: US-China Economic and Security Review Commission
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: The congressional commission's annual report recommends a government-funded, Manhattan Project-style program
+  to reach AGI first.
+tags:
+- china
+source_url: https://www.reuters.com/technology/artificial-intelligence/us-government-commission-pushes-manhattan-project-style-ai-initiative-2024-11-19/
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

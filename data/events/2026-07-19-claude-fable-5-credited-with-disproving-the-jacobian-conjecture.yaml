@@ -1,0 +1,20 @@
+date: 2026-07-19
+date_precision: day
+title: Claude Fable 5 credited with disproving the Jacobian conjecture above two dimensions
+organization: Anthropic
+category: research_benchmark
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Anthropic mathematician Levent Alpöge posts a counterexample, credited to Claude Fable 5, that disproves the
+  conjecture in every dimension above two. The two-dimensional case stays open.
+tags:
+- math
+source_url: https://www.sciencedaily.com/releases/2026/08/260804034634.htm
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+tools:
+- claude-fable
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

@@ -1,0 +1,20 @@
+date: 2023-04-07
+date_precision: day
+title: 'Generative Agents: 25 LLM-driven characters simulate a small town'
+organization: Stanford
+product:
+- Generative Agents
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: A Stanford and Google paper gives 25 agents memory, reflection and planning in a Sims-like town; they organize
+  a Valentine's Day party on their own. An early reference design for agent architectures.
+tags:
+- agents
+- research
+source_url: https://arxiv.org/abs/2304.03442
+source_type: reference
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

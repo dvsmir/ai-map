@@ -1,0 +1,18 @@
+date: 2023-05-30
+date_precision: day
+title: Nvidia becomes a $1 trillion company
+organization: Nvidia
+category: industry
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Demand for AI training chips after ChatGPT lifts Nvidia past a $1 trillion market value, the first chipmaker
+  to get there.
+tags:
+- chips
+- markets
+source_url: https://www.reuters.com/technology/nvidia-sets-eye-1-trillion-market-value-2023-05-30/
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

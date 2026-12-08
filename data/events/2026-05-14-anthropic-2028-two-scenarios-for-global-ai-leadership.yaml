@@ -1,0 +1,19 @@
+date: 2026-05-14
+date_precision: day
+title: 'Anthropic: "2028: Two scenarios for global AI leadership"'
+organization: Anthropic
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Anthropic argues that the US and its allies must tighten chip export controls and stop distillation attacks
+  by Chinese labs, or risk authoritarian countries leading AI by 2028.
+tags:
+- export-controls
+- china
+- essay
+source_url: https://www.anthropic.com/research/2028-ai-leadership
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified

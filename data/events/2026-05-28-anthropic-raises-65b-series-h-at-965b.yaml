@@ -1,0 +1,15 @@
+date: 2026-05-28
+date_precision: day
+title: Anthropic raises $65B Series H at a $965B valuation
+organization: Anthropic
+category: funding
+event_type: funding
+significance: 3
+is_developer_tooling: false
+description: Nearly triple its February valuation, which makes Anthropic the most valuable AI startup.
+source_url: https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

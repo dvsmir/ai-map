@@ -1,0 +1,19 @@
+date: 2026-09-08
+date_precision: day
+title: OpenAI claims a Lean-checked Navier-Stokes blow-up proof
+organization: OpenAI
+category: research_benchmark
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: About 10,000 coordinated agents produce a 166-page Lean-checked proof that smooth Navier-Stokes flows can blow
+  up in finite time, the first AI claim on a Millennium Prize Problem.
+tags:
+- math
+- multi-agent
+source_url: https://www.cnbc.com/2026/09/09/openai-navier-stokes-math-problem-solved.html
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

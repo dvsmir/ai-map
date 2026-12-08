@@ -1,0 +1,21 @@
+date: 2023-04-19
+date_precision: day
+title: AI-generated "Drake" song goes viral and is pulled
+organization: Ghostwriter
+product:
+- Heart on My Sleeve
+category: industry
+event_type: incident
+significance: 1
+is_developer_tooling: false
+description: A song with AI-cloned voices of Drake and The Weeknd, posted by an anonymous creator, spread across streaming
+  services before Universal Music had it removed on copyright grounds.
+tags:
+- music
+- copyright
+source_url: https://www.nytimes.com/2023/04/19/arts/music/ai-drake-the-weeknd-fake.html
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge
+notes: ai-timeline.org dates this 23 Apr; the date here is the cited NYT story's.

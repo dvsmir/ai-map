@@ -1,0 +1,20 @@
+date: 2024-06-04
+date_precision: day
+title: Leopold Aschenbrenner publishes "Situational Awareness"
+organization: Leopold Aschenbrenner
+product:
+- Situational Awareness
+category: policy
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: An essay series by a former OpenAI researcher arguing that AGI is likely around 2027, that labs need far stronger
+  security, and that the US government will end up running an AGI project.
+tags:
+- essay
+- safety
+source_url: https://situational-awareness.ai/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

@@ -1,0 +1,19 @@
+date: 2024-09-02
+date_precision: day
+title: xAI brings its 100,000-GPU Colossus cluster online
+organization: xAI
+product:
+- Colossus
+category: infrastructure
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Musk says the Memphis training cluster of 100,000 H100 GPUs came online 122 days after work started, making
+  it the largest single AI training cluster at the time.
+tags:
+- chips
+source_url: https://x.com/elonmusk/status/1830650370336473253
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

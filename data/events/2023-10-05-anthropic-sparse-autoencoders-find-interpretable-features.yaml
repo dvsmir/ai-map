@@ -1,0 +1,21 @@
+date: 2023-10-05
+date_precision: day
+title: Anthropic uses sparse autoencoders to find interpretable features in a model
+organization: Anthropic
+product:
+- Towards Monosemanticity
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Dictionary learning splits a small transformer's neurons into thousands of features that each match one concept,
+  a practical way around superposition for interpretability work.
+tags:
+- research
+- safety
+- interpretability
+source_url: https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

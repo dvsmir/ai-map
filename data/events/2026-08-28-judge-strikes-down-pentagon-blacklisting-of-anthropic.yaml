@@ -1,0 +1,18 @@
+date: 2026-08-28
+date_precision: day
+title: Judge strikes down the Pentagon's blacklisting of Anthropic
+organization: Anthropic
+category: policy
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Judge Rita Lin rules that the Pentagon violated the First Amendment when it designated Anthropic a supply-chain
+  risk in February, voiding the designation.
+tags:
+- regulation
+source_url: https://www.cnbc.com/2026/08/28/judge-blocks-pentagon-blacklist--anthropic-.html
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

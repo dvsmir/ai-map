@@ -1,0 +1,21 @@
+date: 2023-11-22
+date_precision: day
+title: 'Reuters: a "Q*" breakthrough preceded Altman''s firing'
+organization: OpenAI
+product:
+- Q*
+category: research_benchmark
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Reuters reports that researchers warned OpenAI's board about a project called Q* that could solve grade-school
+  math, shortly before Sam Altman was fired. Later reporting tied it to the work behind o1.
+tags:
+- reasoning
+- research
+source_url: https://www.reuters.com/technology/sam-altmans-ouster-openai-was-precipitated-by-letter-board-about-ai-breakthrough-2023-11-22/
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge
+notes: ai-timeline.org dates this 23 Nov; the Reuters story is from 22 Nov.

@@ -1,0 +1,17 @@
+date: 2026-06-01
+date_precision: day
+title: Anthropic confidentially files a draft S-1
+organization: Anthropic
+category: industry
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: Anthropic submits a draft registration statement to the SEC for a proposed IPO, four days after its Series
+  H. Share count and price were not yet set.
+tags:
+- markets
+source_url: https://www.anthropic.com/news/confidential-draft-s1-sec
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified

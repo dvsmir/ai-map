@@ -1,0 +1,21 @@
+date: 2026-09-23
+date_precision: day
+title: Sanders and Casar introduce a bill to ban superintelligence
+organization: US Congress
+product:
+- Ban Superintelligence Act
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: The bill would ban artificial superintelligence and pause advanced AI development until a cabinet-level Department
+  of AI exists.
+tags:
+- regulation
+- safety
+source_url: https://www.sanders.senate.gov/press-releases/news-sanders-casar-introduce-legislation-to-ban-artificial-superintelligence-and-temporarily-pause-advanced-ai-development/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

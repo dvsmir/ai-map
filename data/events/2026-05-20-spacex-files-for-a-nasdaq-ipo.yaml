@@ -1,0 +1,18 @@
+date: 2026-05-20
+date_precision: day
+title: SpaceX files for a Nasdaq IPO that includes xAI
+organization: SpaceX
+category: industry
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: SpaceX files to list on Nasdaq as SPCX at a target of about $1.75T, with Starlink and the merged xAI inside
+  the company.
+tags:
+- markets
+source_url: https://www.bloomberg.com/graphics/2026-spacex-ipo-stock-market-nasdaq-listings/
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

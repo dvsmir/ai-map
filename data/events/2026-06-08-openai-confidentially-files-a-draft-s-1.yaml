@@ -1,0 +1,17 @@
+date: 2026-06-08
+date_precision: day
+title: OpenAI confidentially files a draft S-1
+organization: OpenAI
+category: industry
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: OpenAI confirms a confidential IPO filing at an $852B valuation and says the timing of a listing is undecided.
+tags:
+- markets
+source_url: https://www.cnbc.com/2026/06/08/openai-confidentially-files-for-ipo-prepping-wall-street-for-ai-debut.html
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

@@ -1,0 +1,21 @@
+date: 2026-03-24
+date_precision: day
+title: OpenAI announces it will shut down the Sora app
+organization: OpenAI
+product:
+- Sora app
+category: consumer_ai
+event_type: shutdown
+significance: 1
+is_developer_tooling: false
+description: Less than six months after launch, OpenAI says it will close the Sora app, citing GPU costs and falling usage.
+  The app was to close in April 2026 and the API in September.
+tags:
+- video
+- retirement
+source_url: https://the-decoder.com/openai-sets-two-stage-sora-shutdown-with-app-closing-april-2026-and-api-following-in-september/
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

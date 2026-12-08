@@ -1,0 +1,20 @@
+date: 2024-12-16
+date_precision: day
+title: Google DeepMind unveils Veo 2
+organization: Google DeepMind
+product:
+- Veo 2
+category: frontier_model
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: A text-to-video model producing clips up to 4K with better physics and camera control. Google reported that
+  people preferred it over Sora Turbo in side-by-side tests.
+tags:
+- video
+- multimodal
+source_url: https://deepmind.google/technologies/veo/veo-2/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

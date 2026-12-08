@@ -1,0 +1,18 @@
+date: 2026-05-06
+date_precision: day
+title: Anthropic takes all of the compute at SpaceX's Colossus 1
+organization: Anthropic
+category: infrastructure
+event_type: partnership
+significance: 2
+is_developer_tooling: false
+description: Anthropic agrees to use the full capacity of the Colossus 1 data center that SpaceX took over with xAI, reportedly
+  for $1.25B a month through 2029.
+tags:
+- chips
+source_url: https://www.cnbc.com/2026/05/06/anthropic-spacex-data-center-capacity.html
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

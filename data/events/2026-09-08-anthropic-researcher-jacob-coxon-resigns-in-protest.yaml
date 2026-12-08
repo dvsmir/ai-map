@@ -1,0 +1,18 @@
+date: 2026-09-08
+date_precision: day
+title: Anthropic researcher Jacob Coxon resigns in protest
+organization: Anthropic
+category: people
+event_type: leadership
+significance: 1
+is_developer_tooling: false
+description: A pretraining researcher quits publicly, accusing Anthropic and OpenAI of racing toward self-improving superintelligence.
+tags:
+- people
+- safety
+source_url: https://fortune.com/2026/09/10/anthropic-jacob-coxon-gambling-with-lives-destroy-humanity/
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

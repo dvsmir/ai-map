@@ -1,0 +1,20 @@
+date: 2025-09-29
+date_precision: day
+title: California signs SB 53, a frontier AI transparency law
+organization: State of California
+product:
+- SB 53
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: The first US law requiring developers of the largest models to publish safety frameworks, report critical safety
+  incidents and protect whistleblowers.
+tags:
+- regulation
+- safety
+source_url: https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

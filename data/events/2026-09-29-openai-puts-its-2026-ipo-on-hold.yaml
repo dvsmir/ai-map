@@ -1,0 +1,18 @@
+date: 2026-09-29
+date_precision: day
+title: OpenAI puts its 2026 IPO on hold
+organization: OpenAI
+category: industry
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: OpenAI shelves a 2026 listing and seeks at least $30B at a $1.4T valuation instead, citing a new stage of safety
+  requirements.
+tags:
+- markets
+source_url: https://www.coindesk.com/markets/2026/09/30/openai-targets-usd1-4-trillion-valuation-and-unveils-dots-ai-agent
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

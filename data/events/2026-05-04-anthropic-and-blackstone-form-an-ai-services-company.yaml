@@ -1,0 +1,17 @@
+date: 2026-05-04
+date_precision: day
+title: Anthropic, Blackstone, Hellman & Friedman and Goldman Sachs form an AI services company
+organization: Anthropic
+category: industry
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: A new company that embeds engineers with mid-sized and private-equity-owned firms to deploy Claude. Press reports
+  put it at about $1.5B; Anthropic's post gives no figure.
+tags:
+- enterprise
+source_url: https://www.anthropic.com/news/enterprise-ai-services-company
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified

@@ -1,0 +1,17 @@
+date: 2023-05-30
+date_precision: day
+title: 'Statement on AI risk: extinction risk should be a global priority'
+organization: Center for AI Safety
+category: safety_security
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: A one-sentence statement putting the risk of extinction from AI alongside pandemics and nuclear war, signed
+  by Hinton, Bengio and the CEOs of OpenAI, Google DeepMind and Anthropic.
+tags:
+- safety
+source_url: https://www.safe.ai/work/statement-on-ai-risk
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

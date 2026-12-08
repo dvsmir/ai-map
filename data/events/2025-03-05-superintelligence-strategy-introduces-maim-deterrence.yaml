@@ -1,0 +1,21 @@
+date: 2025-03-05
+date_precision: day
+title: '"Superintelligence Strategy" introduces MAIM deterrence'
+organization: Center for AI Safety
+product:
+- Superintelligence Strategy
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Dan Hendrycks, Eric Schmidt and Alexandr Wang argue that states will deter each other's bids for superintelligence
+  through the threat of sabotage, which they call Mutual Assured AI Malfunction (MAIM).
+tags:
+- essay
+- safety
+- international
+source_url: https://www.nationalsecurity.ai/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

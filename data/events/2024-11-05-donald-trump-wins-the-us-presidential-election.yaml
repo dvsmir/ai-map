@@ -1,0 +1,18 @@
+date: 2024-11-05
+date_precision: day
+title: Donald Trump wins the US presidential election
+organization: US Government
+category: policy
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Trump wins with Elon Musk among his most visible backers. On taking office he revoked Biden's AI executive
+  order and moved federal AI policy toward deregulation and competition with China.
+tags:
+- regulation
+source_url: https://en.wikipedia.org/wiki/2024_United_States_presidential_election
+source_type: reference
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge
+notes: ai-timeline.org dates this 1 Nov; election day was 5 Nov.

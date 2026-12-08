@@ -1,0 +1,20 @@
+date: 2024-09-29
+date_precision: day
+title: Newsom vetoes California's SB 1047 frontier AI bill
+organization: State of California
+product:
+- SB 1047
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: The bill would have required safety testing and a shutdown capability for the largest models. Newsom said it
+  targeted model size instead of actual risk; it had split AI labs and researchers.
+tags:
+- regulation
+- safety
+source_url: https://www.gov.ca.gov/wp-content/uploads/2024/09/SB-1047-Veto-Message.pdf
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

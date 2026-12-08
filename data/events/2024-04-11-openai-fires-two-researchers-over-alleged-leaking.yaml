@@ -1,0 +1,18 @@
+date: 2024-04-11
+date_precision: day
+title: OpenAI fires two researchers over alleged leaking
+organization: OpenAI
+category: people
+event_type: leadership
+significance: 1
+is_developer_tooling: false
+description: Leopold Aschenbrenner and Pavel Izmailov of the superalignment team are dismissed over an alleged information
+  leak. Aschenbrenner published "Situational Awareness" two months later.
+tags:
+- people
+- safety
+source_url: https://cybernews.com/news/openai-researchers-leaking-information/
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

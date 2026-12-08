@@ -1,0 +1,18 @@
+date: 2026-09-06
+date_precision: day
+title: OpenAI's chief scientist calls for shared safety rules in "An Alien Mind"
+organization: OpenAI
+category: safety_security
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: Jakub Pachocki argues that AI is starting to drive its own development faster than alignment and monitoring
+  tools improve, and calls for shared safety standards, voluntary slowdowns and international coordination.
+tags:
+- safety
+- essay
+source_url: https://openai.com/index/an-alien-mind/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified

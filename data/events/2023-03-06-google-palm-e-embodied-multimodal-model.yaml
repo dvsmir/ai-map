@@ -1,0 +1,21 @@
+date: 2023-03-06
+date_precision: day
+title: 'Google''s PaLM-E: a 562B embodied multimodal model for robots'
+organization: Google
+product:
+- PaLM-E
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: A language model that takes images and robot sensor data as input and plans robot actions. At 562B parameters
+  it was the largest vision-language model reported at the time.
+tags:
+- research
+- multimodal
+- robotics
+source_url: https://arxiv.org/abs/2303.03378
+source_type: reference
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

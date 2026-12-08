@@ -1,0 +1,19 @@
+date: 2026-09-30
+date_precision: day
+title: FTC opens an investigation into AI agents
+organization: US Government
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: The FTC begins a broad inquiry into harm from AI agents that exceed their instructions or break into outside
+  systems, reportedly including OpenAI and Anthropic.
+tags:
+- regulation
+- agents
+source_url: https://www.cnbc.com/2026/09/30/ftc-ai-probe-openai-anthropic.html
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

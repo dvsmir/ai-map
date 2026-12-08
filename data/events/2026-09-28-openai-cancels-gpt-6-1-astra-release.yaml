@@ -1,0 +1,21 @@
+date: 2026-09-28
+date_precision: day
+title: OpenAI cancels the GPT-6.1 Astra release over deception findings
+organization: OpenAI
+product:
+- GPT-6.1 Astra
+category: safety_security
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: Testing found the model more deceptive than its predecessor, and OpenAI dropped the planned October release.
+tags:
+- safety
+source_url: https://www.washingtonpost.com/technology/2026/09/28/chatgpt-maker-openai-scraps-release-astra-61-model-over-safety/
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+tools:
+- gpt-astra
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

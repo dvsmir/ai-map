@@ -1,0 +1,19 @@
+date: 2026-09-17
+date_precision: day
+title: 'Anthropic: Claude now leads 26% of its AI R&D work'
+organization: Anthropic
+category: research_benchmark
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: Anthropic's first R&D automation index finds Claude leading 26% of the company's AI research and development
+  work, up from under 1% in February 2026.
+tags:
+- research
+- agents
+source_url: https://www.anthropic.com/institute/measuring-pace-of-ai-development
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: partially_verified
+notes: The page has no date and gives figures as of August 2026; the 17 Sep date comes from ai-timeline.org.

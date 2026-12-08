@@ -1,0 +1,20 @@
+date: 2023-05-29
+date_precision: day
+title: Direct Preference Optimization simplifies RLHF
+organization: Stanford
+product:
+- DPO
+category: research_benchmark
+event_type: release
+significance: 2
+is_developer_tooling: false
+description: Stanford researchers tune a model on human preference pairs directly, without a separate reward model or reinforcement
+  learning. DPO became a standard step in open-model post-training.
+tags:
+- research
+- open-source
+source_url: https://arxiv.org/abs/2305.18290
+source_type: reference
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

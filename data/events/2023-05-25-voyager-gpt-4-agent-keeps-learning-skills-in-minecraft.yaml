@@ -1,0 +1,21 @@
+date: 2023-05-25
+date_precision: day
+title: 'Voyager: a GPT-4 agent that keeps learning skills in Minecraft'
+organization: Nvidia
+product:
+- Voyager
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Nvidia-led researchers show an agent that writes its own skills as code, stores them in a library and reuses
+  them to explore Minecraft without retraining the model.
+tags:
+- agents
+- research
+- coding
+source_url: https://arxiv.org/abs/2305.16291
+source_type: reference
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

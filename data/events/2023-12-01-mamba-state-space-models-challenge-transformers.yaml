@@ -1,0 +1,20 @@
+date: 2023-12-01
+date_precision: day
+title: 'Mamba: state-space models challenge transformers'
+organization: Carnegie Mellon University / Princeton
+product:
+- Mamba
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Albert Gu and Tri Dao introduce a selective state-space architecture that scales linearly with sequence length
+  and matches transformers of similar size on language modeling.
+tags:
+- research
+- long-context
+source_url: https://arxiv.org/abs/2312.00752
+source_type: reference
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

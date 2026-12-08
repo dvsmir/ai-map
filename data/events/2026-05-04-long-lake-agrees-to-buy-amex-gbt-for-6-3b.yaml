@@ -1,0 +1,18 @@
+date: 2026-05-04
+date_precision: day
+title: AI holding company Long Lake agrees to buy Amex GBT for $6.3B
+organization: Long Lake
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: A two-year-old AI holding company agrees to take American Express Global Business Travel private, with support
+  from General Catalyst and Alpha Wave.
+tags:
+- enterprise
+source_url: https://www.morningstar.com/news/business-wire/20260504231235/long-lake-agrees-to-acquire-american-express-global-business-travel-the-worlds-largest-corporate-travel-platform-for-63-billion-with-support-from-general-catalyst-and-alpha-wave
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: candidate
+notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.

@@ -1,0 +1,19 @@
+date: 2024-10-11
+date_precision: day
+title: Dario Amodei publishes "Machines of Loving Grace"
+organization: Anthropic
+product:
+- Machines of Loving Grace
+category: industry
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: An essay on how powerful AI could compress decades of progress in biology, neuroscience, economic development
+  and governance into a few years.
+tags:
+- essay
+source_url: https://darioamodei.com/machines-of-loving-grace
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

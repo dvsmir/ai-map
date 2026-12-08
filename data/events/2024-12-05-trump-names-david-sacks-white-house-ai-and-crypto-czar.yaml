@@ -1,0 +1,20 @@
+date: 2024-12-05
+date_precision: day
+title: Trump names David Sacks White House AI and crypto czar
+organization: US Government
+category: people
+event_type: leadership
+significance: 1
+is_developer_tooling: false
+description: The venture investor and former PayPal COO is put in charge of AI and crypto policy and of the President's
+  Council of Advisors on Science and Technology.
+tags:
+- people
+- regulation
+source_url: https://www.presidency.ucsb.edu/documents/statement-president-elect-donald-j-trump-announcing-the-appointment-david-o-sacks-white
+source_type: reference
+secondary_sources:
+- https://thehill.com/policy/technology/5026959-venture-capitalist-david-sacks-white-house/
+- https://ai-timeline.org/
+verification: verified
+notes: ai-timeline.org dates this 4 Dec; the announcement came on 5 Dec.

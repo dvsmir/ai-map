@@ -1,0 +1,20 @@
+date: 2025-04-03
+date_precision: day
+title: AI 2027 scenario published
+organization: AI Futures Project
+product:
+- AI 2027
+category: policy
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: Daniel Kokotajlo, Scott Alexander and colleagues publish a month-by-month forecast in which automated AI research
+  leads to superintelligence around 2027-2028, with two alternative endings.
+tags:
+- essay
+- safety
+source_url: https://ai-2027.com
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

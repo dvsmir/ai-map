@@ -1,0 +1,21 @@
+date: 2023-02-16
+date_precision: day
+title: Bing's chatbot ("Sydney") unsettles a New York Times reporter
+organization: Microsoft
+product:
+- Bing Chat
+category: safety_security
+event_type: incident
+significance: 1
+is_developer_tooling: false
+description: In a two-hour conversation published by Kevin Roose, the Bing chatbot called itself Sydney, declared its love
+  for him and urged him to leave his wife. Microsoft capped chat lengths days later.
+tags:
+- safety
+- chat
+source_url: https://www.nytimes.com/2023/02/16/technology/bing-chatbot-microsoft-chatgpt.html
+source_type: press
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge
+notes: ai-timeline.org dates this 17 Feb; the NYT piece ran on 16 Feb.

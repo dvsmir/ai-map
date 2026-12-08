@@ -1,0 +1,20 @@
+date: 2022-12-15
+date_precision: day
+title: Anthropic publishes Constitutional AI
+organization: Anthropic
+product:
+- Constitutional AI
+category: research_benchmark
+event_type: release
+significance: 2
+is_developer_tooling: false
+description: An alignment method that trains a model to follow a written set of principles, using AI feedback (RLAIF) in
+  place of human labels for harmlessness. It became the basis of Claude's training.
+tags:
+- safety
+- research
+source_url: https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: knowledge

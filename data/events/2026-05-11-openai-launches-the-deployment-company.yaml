@@ -1,0 +1,19 @@
+date: 2026-05-11
+date_precision: day
+title: OpenAI launches the Deployment Company
+organization: OpenAI
+product:
+- OpenAI Deployment Company
+category: industry
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: A majority-owned subsidiary backed by more than $4B from 19 partner firms that places forward-deployed engineers
+  in enterprises. OpenAI also agreed to buy the consultancy Tomoro.
+tags:
+- enterprise
+source_url: https://openai.com/index/openai-launches-the-deployment-company/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified

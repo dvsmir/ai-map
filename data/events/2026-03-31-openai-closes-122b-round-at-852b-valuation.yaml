@@ -1,0 +1,15 @@
+date: 2026-03-31
+date_precision: day
+title: OpenAI closes a $122B round at an $852B valuation
+organization: OpenAI
+category: funding
+event_type: funding
+significance: 3
+is_developer_tooling: false
+description: Committed capital from Amazon, Nvidia, SoftBank and Microsoft among others, with SoftBank co-leading alongside
+  a16z, D. E. Shaw Ventures, MGX, TPG and T. Rowe Price-advised accounts.
+source_url: https://openai.com/index/accelerating-the-next-phase-ai/
+source_type: primary
+secondary_sources:
+- https://ai-timeline.org/
+verification: verified
