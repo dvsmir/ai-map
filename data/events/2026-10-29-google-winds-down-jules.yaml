@@ -1,0 +1,21 @@
+date: 2026-10-29
+date_precision: day
+title: Google winds down Jules
+label: Jules wound down
+organization: Google
+product:
+  - Jules
+category: cloud_coding_agent
+event_type: shutdown
+significance: 2
+is_developer_tooling: true
+description: Part of unifying Google's agentic coding work around Antigravity. Jules turns read-only after November 11 and closes on December 31, 2026.
+tags:
+  - google
+  - agents
+  - retirement
+source_url: https://jules.google/docs/changelog/2026-10-29/
+source_type: primary
+verification: verified
+tools:
+  - jules

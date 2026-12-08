@@ -1,0 +1,18 @@
+date: 2026-08-04
+date_precision: day
+title: GitHub deprecates GitHub Spark on github.com
+label: GitHub Spark retired
+organization: GitHub
+product:
+  - GitHub Spark
+category: app_builder
+event_type: shutdown
+significance: 1
+is_developer_tooling: true
+description: No new users or apps from August 4, 2026; existing users can export their apps until August 31, 2026.
+tags:
+  - github
+  - retirement
+source_url: https://blog.github.com/changelog/2026-08-04-upcoming-deprecation-of-github-spark-on-github-com/
+source_type: primary
+verification: verified

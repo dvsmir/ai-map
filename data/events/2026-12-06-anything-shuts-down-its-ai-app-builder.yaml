@@ -1,0 +1,21 @@
+date: 2026-12-06
+date_precision: day
+title: Anything shuts down its AI app builder
+label: Anything shuts down
+organization: Anything
+product:
+  - Anything
+category: app_builder
+event_type: shutdown
+significance: 1
+is_developer_tooling: true
+description: A year after its $100M valuation. Sign-ups are closed, the editor stops on December 11, hosting ends on January 4, 2027, and unexported projects are deleted after March 4; users can move to Replit.
+tags:
+  - vibe-coding
+  - startups
+source_url: https://www.anything.com/docs/closure
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+verification: verified
+notes: The closure page carries no publish date; the event date is the first press report. The Skydive agent platform from the same company also winds down on January 4.

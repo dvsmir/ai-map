@@ -1,0 +1,20 @@
+date: 2026-01-29
+date_precision: day
+title: OpenAI retires GPT-4o, GPT-4.1 and o4-mini in ChatGPT
+label: GPT-4o retired
+organization: OpenAI
+product:
+  - GPT-4o
+  - GPT-4.1
+  - o4-mini
+category: frontier_model
+event_type: shutdown
+significance: 2
+is_developer_tooling: false
+description: Removed from ChatGPT on February 13, 2026, alongside the GPT-5 Instant and Thinking models, as usage had moved to newer models.
+tags:
+  - chatgpt
+  - retirement
+source_url: https://openai.com/index/retiring-gpt-4o-and-older-models/
+source_type: primary
+verification: verified

@@ -1,0 +1,21 @@
+date: 2026-11-29
+date_precision: day
+title: Rocket, the Indian AI app builder, shuts down
+label: Rocket shuts down
+organization: Rocket
+product:
+  - Rocket
+category: app_builder
+event_type: shutdown
+significance: 1
+is_developer_tooling: true
+description: The platform (formerly DhiWise) closes on December 31, 2026 after investors cancelled a planned $40–50M round; users were told by email to export their code and data.
+tags:
+  - vibe-coding
+  - startups
+source_url: https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
+source_type: press
+secondary_sources:
+  - https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31
+verification: verified
+notes: Rocket published no notice on its own site; the shutdown was announced to users by email. Moneycontrol reported due-diligence discrepancies, which Rocket disputes.

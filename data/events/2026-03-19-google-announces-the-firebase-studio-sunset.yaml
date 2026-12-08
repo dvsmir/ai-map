@@ -1,0 +1,20 @@
+date: 2026-03-19
+date_precision: day
+title: Google announces the Firebase Studio sunset
+label: Firebase Studio sunset
+organization: Google
+product:
+  - Firebase Studio
+category: app_builder
+event_type: shutdown
+significance: 1
+is_developer_tooling: true
+description: New workspaces and sign-ups stop on June 22, 2026; Firebase Studio closes on March 22, 2027. Users are pointed to Google AI Studio and Antigravity; deployed apps and core Firebase products are unaffected.
+tags:
+  - google
+  - retirement
+source_url: https://firebase.google.com/support/release-notes/firebase-studio
+source_type: primary
+secondary_sources:
+  - https://firebase.google.com/docs/studio/migrating-project
+verification: verified

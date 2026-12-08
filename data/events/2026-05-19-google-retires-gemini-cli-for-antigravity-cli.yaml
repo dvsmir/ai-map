@@ -1,0 +1,20 @@
+date: 2026-05-19
+date_precision: day
+title: Google retires Gemini CLI in favor of Antigravity CLI
+label: Gemini CLI retired
+organization: Google
+product:
+  - Gemini CLI
+  - Antigravity CLI
+category: cli_agent
+event_type: shutdown
+significance: 2
+is_developer_tooling: true
+description: The open-source terminal agent folds into Antigravity CLI; Gemini CLI stops serving individual and free users on June 18, 2026.
+tags:
+  - google
+  - terminal
+  - retirement
+source_url: https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/
+source_type: primary
+verification: verified
