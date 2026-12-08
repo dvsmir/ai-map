@@ -1,0 +1,65 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: DeepSeek
+org: DeepSeek
+group: model
+category: open_weights_model
+status: active
+summary: "DeepSeek's current model in the app and API: V4.1 Flash, the smallest of its new architecture family, natively
+  multimodal and MIT-licensed. V4 Pro remains available as deepseek-v4-pro."
+links:
+  site: https://api-docs.deepseek.com/updates/
+  docs: https://api-docs.deepseek.com/quick_start/pricing
+  pricing: https://api-docs.deepseek.com/quick_start/pricing
+  repo: deepseek-ai
+license: MIT
+surfaces:
+  - DeepSeek app
+  - API
+  - self-hosted
+features:
+  - Thinking and non-thinking modes
+  - OpenAI- and Anthropic-format APIs
+  - Off-peak prices at half the peak rate
+  - Up to 384K output tokens
+model:
+  name: DeepSeek-V4.1-Flash-1017
+  version: V4.1 Flash-1017
+  released: 2026-10-17
+  announcement: https://api-docs.deepseek.com/updates/
+  open_weights: true
+  context: 1M tokens
+  api_price: $0.30 / $1.20 (peak)
+benchmarks:
+  - name: DeepSWE v1.1
+    value: 77.0%
+    note: Mini-SWE-V2 harness
+    source: https://api-docs.deepseek.com/updates/
+    as_of: 2026-10-17
+  - name: Terminal-Bench 4.0
+    value: 42.3%
+    note: Claude Code harness
+    source: https://api-docs.deepseek.com/updates/
+    as_of: 2026-10-17
+  - name: AutomationBench
+    value: 60.5%
+    note: v1.0.6
+    source: https://api-docs.deepseek.com/updates/
+    as_of: 2026-10-17
+  - name: Chartography (with tools)
+    value: 83.0%
+    source: https://api-docs.deepseek.com/updates/
+    as_of: 2026-10-17
+  - name: HLE (no tools)
+    value: 42.6%
+    source: https://api-docs.deepseek.com/updates/
+    as_of: 2026-10-17
+  - name: ProgramBench
+    value: 29.1%
+    source: https://api-docs.deepseek.com/updates/
+    as_of: 2026-10-17
+aliases:
+  - DeepSeek
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-08

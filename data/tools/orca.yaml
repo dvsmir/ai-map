@@ -1,0 +1,63 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Orca
+org: Stably AI
+group: ui
+category: agent_dev_env
+status: active
+summary: Open-source desktop app (with a mobile companion and remote server) for running a fleet of coding agents on
+  your own subscriptions, each in its own git worktree, with diff review and pull requests.
+links:
+  site: https://orca.dev
+  docs: https://orca.dev/docs
+  repo: stablyai/orca
+license: MIT
+agents:
+  - Claude Code
+  - Codex
+  - Grok Build
+  - Antigravity
+  - any CLI agent
+surfaces:
+  - macOS
+  - Windows
+  - Linux
+  - iOS
+  - Android
+features:
+  - "Parallel worktrees: each agent works in an isolated copy of the repo"
+  - "Orchestration: a coordinator agent splits a task among worker agents"
+  - "Orca Bots: ask from Slack, Linear or GitHub and get a tested pull request"
+  - Chat UI or raw terminal for any agent, switchable mid-conversation
+  - Line-level notes on AI diffs, sent back to the agent
+  - Runs on SSH hosts, a remote Orca server or per-worktree cloud VMs
+pricing:
+  - plan: Open source
+    price: $0
+    note: uses your own agent subscriptions
+numbers:
+  - label: GitHub stars
+    value: 163.3k
+    source: https://github.com/stablyai/orca
+    as_of: 2026-12-08
+  - label: GitHub forks
+    value: 10.5k
+    source: https://github.com/stablyai/orca
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v1.4.296 (2026-12-07)
+    source: https://github.com/stablyai/orca/releases
+    as_of: 2026-12-08
+aliases:
+  - Orca
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: stablyai/orca
+screenshots:
+  - url: https://github.com/stablyai/orca
+    caption: Desktop app with a coordinator and worker agents, and the mobile app
+    selector: article img[alt^="Orca desktop app"]
+  - url: https://orca.dev
+    caption: Homepage
+reviewed: 2026-12-08

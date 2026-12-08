@@ -4,7 +4,8 @@
 //   npm run screenshots                 # all tools
 //   npm run screenshots -- --tool amp   # one tool
 //
-// Images go to public/screenshots/<tool>/<n>.jpg (viewport 1440x900, the top of the page).
+// Images go to public/screenshots/<tool>/<n>.jpg: the top of the page (viewport 1440x900), or only the element
+// matching the entry's `selector` (a product image on the vendor's page, the first image of a README).
 // Cookie and consent banners are hidden with CSS, never accepted. A page that fails keeps its previous image.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -65,8 +66,20 @@ for (const tool of tools) {
         }
       });
       await page.waitForTimeout(300);
-      await page.screenshot({ path: path.join(root, 'public', rel), type: 'jpeg', quality: 82 });
-      result.push({ file: rel, url: shot.url, caption: shot.caption, captured: today, ...VIEWPORT });
+      let size = VIEWPORT;
+      if (shot.selector) {
+        // Only the given element, e.g. the product screenshot on a landing page or the first image of a README.
+        const target = page.locator(shot.selector).first();
+        await target.scrollIntoViewIfNeeded({ timeout: 15000 });
+        await page.waitForTimeout(800);
+        const box = await target.boundingBox();
+        if (!box || box.width < 200 || box.height < 120) throw new Error(`element too small or hidden: ${shot.selector}`);
+        await target.screenshot({ path: path.join(root, 'public', rel), type: 'jpeg', quality: 85 });
+        size = { width: Math.round(box.width), height: Math.round(box.height) };
+      } else {
+        await page.screenshot({ path: path.join(root, 'public', rel), type: 'jpeg', quality: 82 });
+      }
+      result.push({ file: rel, url: shot.url, caption: shot.caption, captured: today, ...size });
       console.log(`ok    ${tool.id} ${i + 1} ${shot.url}`);
     } catch (err) {
       failures.push(`${tool.id}: ${shot.url} (${err.message.split('\n')[0]})`);

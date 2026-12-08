@@ -1,0 +1,73 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Claude Opus
+org: Anthropic
+group: model
+category: frontier_model
+status: active
+summary: "Anthropic's default model for most workloads: long-running agentic coding and knowledge work."
+links:
+  site: https://www.anthropic.com/news/claude-opus-5-5
+  docs: https://platform.claude.com/docs/en/about-claude/models/overview
+  pricing: https://platform.claude.com/docs/en/about-claude/pricing
+surfaces:
+  - Claude apps
+  - Claude Code
+  - API
+features:
+  - Adaptive thinking with effort levels up to Max
+  - Text and image input, 128K output tokens
+model:
+  name: Claude Opus 5.5
+  version: "5.5"
+  released: 2026-09-22
+  announcement: https://www.anthropic.com/news/claude-opus-5-5
+  context: 1M tokens
+  api_price: $4 / $20
+benchmarks:
+  - name: Terminal-Bench 4.0
+    value: 66.4%
+    note: Xhigh effort
+    source: https://www.anthropic.com/news/claude-opus-5-5
+    as_of: 2026-09-22
+  - name: FrontierCode 2.0
+    value: 45.5%
+    note: from the Fable 5.2 announcement
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+  - name: Terminal-Bench-Science 0.1
+    value: 58.7%
+    source: https://www.anthropic.com/news/claude-opus-5-5
+    as_of: 2026-09-22
+  - name: AutomationBench
+    value: 40.0%
+    note: run by Zapier without fallback models
+    source: https://www.anthropic.com/news/claude-opus-5-5
+    as_of: 2026-09-22
+  - name: OSWorld 2.1 (offline subset)
+    value: 87.2%
+    note: from the Fable 5.2 announcement
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+  - name: HLE (with tools)
+    value: 67.7%
+    source: https://www.anthropic.com/news/claude-opus-5-5
+    as_of: 2026-09-22
+  - name: Chartography (no tools)
+    value: 64.4%
+    note: from the Sonnet 5.5 announcement
+    source: https://www.anthropic.com/news/claude-sonnet-5-5
+    as_of: 2026-09-28
+  - name: CursorBench 4.0
+    value: 57.8%
+    source: https://www.anthropic.com/news/claude-opus-5-5
+    as_of: 2026-09-22
+  - name: GDPval-AA v2.1
+    value: 1846 Elo
+    source: https://www.anthropic.com/news/claude-opus-5-5
+    as_of: 2026-09-22
+aliases:
+  - Claude Opus
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-08

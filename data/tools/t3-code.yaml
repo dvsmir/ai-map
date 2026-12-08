@@ -1,0 +1,68 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: T3 Code
+org: T3 Tools
+group: ui
+category: agent_dev_env
+status: active
+summary: "Open-source control plane for coding agents: one fast desktop, web and phone interface for the agents on your
+  machine, using the subscriptions you already have."
+links:
+  site: https://t3.codes
+  docs: https://github.com/pingdotgg/t3code/blob/main/docs/README.md
+  repo: pingdotgg/t3code
+license: MIT
+agents:
+  - Claude Code
+  - Codex
+  - OpenCode
+  - Grok Build
+  - Antigravity
+  - Kiro
+  - Pi
+  - Muse Code
+  - ACP agents
+surfaces:
+  - macOS
+  - Windows
+  - Linux
+  - web
+  - iOS
+  - Android
+features:
+  - Change models mid-thread; one agent can hand a task to another
+  - Approve the next step from your phone
+  - Worktree per thread; commit, push and open a PR with one button
+  - Remote machines over LAN, Tailscale or T3 Connect
+  - Does not resell tokens
+pricing:
+  - plan: Open source
+    price: $0
+    note: uses your own agent subscriptions
+numbers:
+  - label: GitHub stars
+    value: 92.4k
+    source: https://github.com/pingdotgg/t3code
+    as_of: 2026-12-08
+  - label: GitHub forks
+    value: 15.8k
+    source: https://github.com/pingdotgg/t3code
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v0.1.14 (2026-12-05)
+    source: https://github.com/pingdotgg/t3code/releases
+    as_of: 2026-12-08
+aliases:
+  - T3 Code
+  - t3code
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: pingdotgg/t3code
+screenshots:
+  - url: https://github.com/pingdotgg/t3code
+    caption: Desktop thread with the phone app approving a Codex command
+    selector: article img[alt^="T3 Code on desktop"]
+  - url: https://t3.codes
+    caption: Homepage
+reviewed: 2026-12-08

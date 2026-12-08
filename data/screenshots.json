@@ -17,6 +17,34 @@
       "height": 900
     }
   ],
+  "antigravity": [
+    {
+      "file": "screenshots/antigravity/1.jpg",
+      "url": "https://antigravity.google",
+      "caption": "Homepage",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "bb": [
+    {
+      "file": "screenshots/bb/1.jpg",
+      "url": "https://github.com/get-bb/bb",
+      "caption": "Desktop app: code review thread, dispatch panel and task board",
+      "captured": "2026-12-08",
+      "width": 800,
+      "height": 625
+    },
+    {
+      "file": "screenshots/bb/2.jpg",
+      "url": "https://getbb.app",
+      "caption": "Homepage",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
   "claude-code": [
     {
       "file": "screenshots/claude-code/1.jpg",
@@ -35,6 +63,26 @@
       "height": 900
     }
   ],
+  "claude-desktop": [
+    {
+      "file": "screenshots/claude-desktop/1.jpg",
+      "url": "https://claude.com/download",
+      "caption": "Download page",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "cline": [
+    {
+      "file": "screenshots/cline/1.jpg",
+      "url": "https://cline.bot",
+      "caption": "Homepage",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
   "codex": [
     {
       "file": "screenshots/codex/1.jpg",
@@ -49,6 +97,26 @@
       "url": "https://github.com/openai/codex",
       "caption": "GitHub repository",
       "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "conductor": [
+    {
+      "file": "screenshots/conductor/1.jpg",
+      "url": "https://conductor.build",
+      "caption": "Homepage",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "devin": [
+    {
+      "file": "screenshots/devin/1.jpg",
+      "url": "https://devin.ai",
+      "caption": "Homepage",
+      "captured": "2026-12-08",
       "width": 1440,
       "height": 900
     }
@@ -107,6 +175,26 @@
       "height": 900
     }
   ],
+  "herdr": [
+    {
+      "file": "screenshots/herdr/1.jpg",
+      "url": "https://herdr.dev",
+      "caption": "Homepage with the app gallery",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "jetbrains-air": [
+    {
+      "file": "screenshots/jetbrains-air/1.jpg",
+      "url": "https://www.jetbrains.com/air/",
+      "caption": "Product page",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
   "jules": [
     {
       "file": "screenshots/jules/1.jpg",
@@ -139,6 +227,72 @@
       "url": "https://www.jetbrains.com/air/",
       "caption": "JetBrains Air",
       "captured": "2026-12-07",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "kiro": [
+    {
+      "file": "screenshots/kiro/1.jpg",
+      "url": "https://kiro.dev",
+      "caption": "Homepage",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "opencode": [
+    {
+      "file": "screenshots/opencode/1.jpg",
+      "url": "https://opencode.ai",
+      "caption": "Homepage",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "orca": [
+    {
+      "file": "screenshots/orca/1.jpg",
+      "url": "https://github.com/stablyai/orca",
+      "caption": "Desktop app with a coordinator and worker agents, and the mobile app",
+      "captured": "2026-12-08",
+      "width": 838,
+      "height": 524
+    },
+    {
+      "file": "screenshots/orca/2.jpg",
+      "url": "https://orca.dev",
+      "caption": "Homepage",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "pi": [
+    {
+      "file": "screenshots/pi/1.jpg",
+      "url": "https://pi.dev",
+      "caption": "Homepage",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "t3-code": [
+    {
+      "file": "screenshots/t3-code/1.jpg",
+      "url": "https://github.com/pingdotgg/t3code",
+      "caption": "Desktop thread with the phone app approving a Codex command",
+      "captured": "2026-12-08",
+      "width": 838,
+      "height": 573
+    },
+    {
+      "file": "screenshots/t3-code/2.jpg",
+      "url": "https://t3.codes",
+      "caption": "Homepage",
+      "captured": "2026-12-08",
       "width": 1440,
       "height": 900
     }

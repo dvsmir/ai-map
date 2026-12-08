@@ -1,0 +1,74 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Claude Fable
+org: Anthropic
+group: model
+category: frontier_model
+status: active
+summary: Anthropic's top model tier, for demanding reasoning and long-horizon agentic work. Fable 5.2 shipped with
+  Mythos 5.2, a restricted variant for cybersecurity work.
+links:
+  site: https://www.anthropic.com/claude-fable-and-mythos-5-2
+  docs: https://platform.claude.com/docs/en/about-claude/models/overview
+  pricing: https://platform.claude.com/docs/en/about-claude/pricing
+surfaces:
+  - Claude apps
+  - Claude Code
+  - API
+features:
+  - Five effort levels, from Low to Max
+  - Text and image input, 128K output tokens
+  - Fast mode at a higher price ($16 / $80 per million tokens)
+model:
+  name: Claude Fable 5.2
+  version: "5.2"
+  released: 2026-11-09
+  announcement: https://www.anthropic.com/claude-fable-and-mythos-5-2
+  context: 1M tokens
+  api_price: $8 / $40
+benchmarks:
+  - name: FrontierCode 2.0
+    value: 49.1%
+    note: Xhigh effort
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+  - name: FrontierSWE v2
+    value: 69.9%
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+  - name: Terminal-Bench-Science 0.1
+    value: 74.6%
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+  - name: AutomationBench
+    value: 51.4%
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+  - name: OSWorld 2.1 (offline subset)
+    value: 89.3%
+    note: offline set, partial credit
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+  - name: HLE (with tools)
+    value: 74.2%
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+  - name: Chartography (no tools)
+    value: 73.4%
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+  - name: WANDR
+    value: 82.1%
+    note: relaxed score
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+  - name: Remote Labor Index
+    value: 41.3%
+    note: High effort
+    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+    as_of: 2026-11-09
+aliases:
+  - Claude Fable
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-08

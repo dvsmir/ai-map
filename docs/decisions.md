@@ -93,6 +93,22 @@ Chrome (`playwright-core`, no browser download).
 - Sites that block headless browsers (openai.com, chatgpt.com) are skipped, not worked around.
 - Each image records its source URL and capture date, shown under it on the tool page.
 
+## 2026-12-08: Tools are grouped as models, agents and UIs
+
+**Decision.** Every tool profile has a `group`: `model`, `agent` or `ui`. The tools page has one
+section and one comparison table per group. Models are tracked per line (Claude Opus, GPT Sol), with
+the current version in a `model` block, not one profile per release; releases stay on the timeline.
+
+**Why.** The three kinds answer different questions: how good and how expensive (models), what does
+the work and on what terms (agents), what it looks like to run and review agents (UIs). One flat list
+mixed them, and a single table had no columns that fit all three.
+
+**Rules.**
+- Benchmarks only as the vendor published them for its own model, with `source` and `as_of`;
+  names are kept identical across profiles (see `tools.md`).
+- UI screenshots can capture one element (`selector`), so a product image can be used instead of
+  the whole homepage.
+
 ## 2026-12-07: Semi-automated collection (planned)
 
 **Decision.** A weekly GitHub Action fetches tool sources (guaranteed) and broad discovery feeds,

@@ -14,3 +14,4 @@ source_type: primary
 secondary_sources:
   - https://tech-insider.org/au/?p=710
 verification: verified
+tools: [claude-desktop]

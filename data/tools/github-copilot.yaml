@@ -1,5 +1,6 @@
 name: GitHub Copilot
 org: GitHub (Microsoft)
+group: agent
 category: ide_assistant
 status: active
 summary: >-

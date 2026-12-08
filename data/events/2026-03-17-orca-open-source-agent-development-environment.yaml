@@ -16,4 +16,5 @@ tags:
 source_url: https://aniketkarneai.com/blog/2026-09-12-orca-ade-parallel-agent-worktrees-orchestration-dag
 source_type: secondary
 verification: secondary
+tools: [orca]
 notes: First commit and release 2026-03-17 (Stably AI, YC W22). ~53k GitHub stars by late Aug 2026 and ~132k by late Nov 2026, with near-daily releases. Popularised the term 'ADE'.

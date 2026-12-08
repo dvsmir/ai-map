@@ -1,0 +1,57 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Qwen
+org: Alibaba
+group: model
+category: open_weights_model
+status: active
+summary: Alibaba's model family. Qwen4-Max is the API-only flagship; Qwen4-35B-A3B is the first Qwen4 model with open weights.
+links:
+  site: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  docs: https://qwen.ai/blog?id=qwen4-max
+  repo: Qwen
+license: Apache 2.0
+surfaces:
+  - API (Qwen4-Max)
+  - self-hosted
+features:
+  - Hybrid linear and sparse attention
+  - Native 1M-token context
+  - Runs in llama.cpp, Ollama and Unsloth
+model:
+  name: Qwen4-35B-A3B
+  version: 4 (35B-A3B)
+  released: 2026-12-03
+  announcement: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  open_weights: true
+  context: 1M tokens
+  params: 35B total, 3B active
+benchmarks:
+  - name: DeepSWE v1.1
+    value: 61.8%
+    source: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    as_of: 2026-12-03
+  - name: Terminal-Bench 4.1
+    value: 21.2%
+    note: cited from Artificial Analysis
+    source: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    as_of: 2026-12-03
+  - name: AutomationBench (AA)
+    value: 57.9%
+    note: cited from Artificial Analysis
+    source: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    as_of: 2026-12-03
+  - name: GPQA Diamond
+    value: 86.9%
+    source: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    as_of: 2026-12-03
+  - name: FrontierCode-AA 2.0
+    value: 16.1%
+    note: cited from Artificial Analysis
+    source: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    as_of: 2026-12-03
+aliases:
+  - Qwen
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-08

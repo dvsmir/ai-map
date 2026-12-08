@@ -1,0 +1,43 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Conductor
+org: Meta
+group: ui
+category: agent_dev_env
+status: sunsetting
+status_note: Meta acquired Conductor in November 2026; the team now builds it at Meta. See the timeline for the wind-down.
+summary: Mac app, later with cloud sandboxes, for running a team of coding agents in parallel workspaces; multiplayer
+  workspaces and an API.
+links:
+  site: https://conductor.build
+agents:
+  - Claude Code
+  - Codex
+  - Cursor
+  - OpenCode
+  - Muse Code
+  - Antigravity
+surfaces:
+  - macOS
+  - cloud
+  - mobile
+  - API
+features:
+  - Cloud sandboxes on Firecracker microVMs with repos pre-installed
+  - "Multiplayer: share a workspace link and prompt agents together"
+  - Runs the first-party agents with your own subscriptions and keys
+  - Conductor API to create sessions from other tools
+pricing: []
+numbers:
+  - label: Builders
+    value: 100k+ (vendor claim)
+    source: https://conductor.build
+    as_of: 2026-12-08
+aliases:
+  - Conductor
+monitor:
+  tier: watch
+  sources: []
+screenshots:
+  - url: https://conductor.build
+    caption: Homepage
+reviewed: 2026-12-08

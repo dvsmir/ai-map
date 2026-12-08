@@ -1,0 +1,20 @@
+date: 2026-10-01
+date_precision: day
+title: Pi coding agent reaches 1.0
+label: Pi 1.0
+organization: Earendil
+product:
+  - Pi
+category: cli_agent
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: The minimal, extensible terminal agent (formerly pi-mono) turns 1.0 with a fullscreen TUI and about 40% fewer prompt tokens in codemode.
+tags:
+  - coding
+  - open-source
+  - terminal
+source_url: https://github.com/earendil-works/pi/releases/tag/v1.0.0
+source_type: primary
+verification: verified
+tools: [pi]

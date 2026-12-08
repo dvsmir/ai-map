@@ -1,0 +1,44 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: JetBrains Air
+org: JetBrains
+group: ui
+category: agent_dev_env
+status: active
+summary: "JetBrains' system for building software with agents: Air in IDEs for running and reviewing any agent, plus Air
+  Teams with cloud environments and automations. Since JetBrains 2026.3 it ships in all JetBrains IDEs."
+links:
+  site: https://www.jetbrains.com/air/
+agents:
+  - Claude Agent
+  - Codex
+  - Junie
+  - GitHub Copilot
+  - OpenCode
+  - ACP agents
+surfaces:
+  - JetBrains IDEs
+  - web
+  - CLI
+  - mobile
+features:
+  - Finds agents installed on the machine; more from the agent registry
+  - Diffs open from the session; line comments go back to the agent
+  - Bring a provider subscription, API keys or base URL, or JetBrains AI credits at API rates
+  - "Air Teams: shared projects in dedicated cloud environments"
+  - Automations for code review, release notes and fixes
+pricing:
+  - plan: Air in IDEs
+    price: Your own subscription or keys
+    note: or JetBrains AI credits billed at public API rates
+pricing_source: https://www.jetbrains.com/air/
+numbers: []
+aliases:
+  - JetBrains Air
+  - Air
+monitor:
+  tier: watch
+  sources: []
+screenshots:
+  - url: https://www.jetbrains.com/air/
+    caption: Product page
+reviewed: 2026-12-08

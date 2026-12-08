@@ -1,6 +1,7 @@
 # One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
 name: Claude Code
 org: Anthropic
+group: agent
 category: cli_agent
 status: active
 summary: >-

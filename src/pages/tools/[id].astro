@@ -19,16 +19,23 @@ const links = [
   ['Website', t.links.site], ['Docs', t.links.docs], ['Pricing', t.links.pricing], ['Changelog', t.links.changelog],
   ['GitHub', t.links.repo ? `https://github.com/${t.links.repo}` : undefined],
 ].filter((l): l is [string, string] => !!l[1]);
+const groupName = { model: 'Model', agent: 'Agent', ui: 'UI' } as const;
+const modelFacts = t.model ? [
+  ['Model', t.model.name], ['Released', fmtDate(t.model.released)], ['Weights', t.model.open_weights ? 'open' : 'closed'],
+  ['Context', t.model.context], ['Parameters', t.model.params], ['API price', t.model.api_price && `${t.model.api_price} per M tokens`],
+].filter((f): f is [string, string] => !!f[1]) : [];
 const monitorLabel = { core: 'core: checked every run, silence is flagged', watch: 'watch: checked every run', off: 'not monitored' }[t.monitor.tier];
 ---
 <Base title={t.name} section="tools" description={`${t.name} by ${t.org}: ${t.summary}`}>
   <div class="crumbs"><a href={url('tools/')}>Tools</a> / {t.name}</div>
 
   <header class="tool-head">
-    <h1>{t.name}</h1>
+    <h1>{t.name}{t.model && <span class="ver"> {t.model.version}</span>}</h1>
     <div class="meta">
       <span>{t.org}</span>
+      <span class="pill">{groupName[t.group]}</span>
       <span class="pill">{catName(t.category)}</span>
+      {t.license && <span class="muted">{t.license}</span>}
       <span class:list={['status', t.status]}>{statusLabel[t.status]}</span>
       {t.formerly.length > 0 && <span class="muted">formerly {t.formerly.join(', ')}</span>}
     </div>
@@ -37,7 +44,31 @@ const monitorLabel = { core: 'core: checked every run, silence is flagged', watc
     <nav class="linkrow" aria-label={`${t.name} links`}>{links.map(([label, href]) => <a href={href} rel="noopener" target="_blank">{label} ↗</a>)}</nav>
   </header>
 
-  <section style="display:grid;gap:8px" aria-label="Screenshots">
+  {t.model && (
+    <section class="panel card" aria-label="Model">
+      <h2 class="sec">Current version</h2>
+      <dl class="facts">{modelFacts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+      <p class="small">From the <a href={t.model.announcement} rel="noopener" target="_blank">announcement</a> ({host(t.model.announcement)}).</p>
+    </section>
+  )}
+
+  {t.benchmarks.length > 0 && (
+    <section style="display:grid;gap:8px" aria-label="Benchmarks">
+      <h2 class="sec">Benchmarks</h2>
+      <div class="panel table-scroll">
+        <table class="cmp">
+          <thead><tr><th>Benchmark</th><th class="n">Score</th><th>Notes</th><th>Source</th></tr></thead>
+          <tbody>{t.benchmarks.map(b => (
+            <tr><td>{b.name}</td><td class="n"><b>{b.value}</b></td><td>{b.note ?? ''}</td>
+              <td><a href={b.source} rel="noopener" target="_blank">{host(b.source)}</a> · {fmtDate(b.as_of)}</td></tr>
+          ))}</tbody>
+        </table>
+      </div>
+      <p class="small">Scores as published by {t.org} for this version; settings such as reasoning effort, tools and number of attempts are the vendor's.</p>
+    </section>
+  )}
+
+  {(shots.length > 0 || t.group !== 'model') && <section style="display:grid;gap:8px" aria-label="Screenshots">
     <h2 class="sec">Screenshots</h2>
     {shots.length > 0 ? (
       <div class="gallery">
@@ -51,18 +82,21 @@ const monitorLabel = { core: 'core: checked every run, silence is flagged', watc
     ) : (
       <div class="panel gallery-empty">No screenshots yet. Run <code>npm run screenshots -- --tool {tool.id}</code>.</div>
     )}
-  </section>
+  </section>}
 
-  <div class="cols">
+  <div class:list={['cols', { single: t.group === 'model' && t.numbers.length === 0 }]}>
     <section class="panel card" aria-label="Key features">
       <h2 class="sec">Key features</h2>
       <ul class="features">{t.features.map(f => <li>{f}</li>)}</ul>
+      {t.agents.length > 0 && (
+        <div style="display:grid;gap:6px;margin-top:6px"><span class="label">Runs these agents</span><div class="chips">{t.agents.map(a => <span class="pill">{a}</span>)}</div></div>
+      )}
       {t.surfaces.length > 0 && (
         <div style="display:grid;gap:6px;margin-top:6px"><span class="label">Runs in</span><div class="chips">{t.surfaces.map(s => <span class="pill">{s}</span>)}</div></div>
       )}
     </section>
 
-    <section class="panel card" aria-label="Key numbers">
+    {!(t.group === 'model' && t.numbers.length === 0) && <section class="panel card" aria-label="Key numbers">
       <h2 class="sec">Key numbers</h2>
       {t.numbers.length > 0 ? (
         <dl class="numbers">
@@ -75,7 +109,7 @@ const monitorLabel = { core: 'core: checked every run, silence is flagged', watc
           ))}
         </dl>
       ) : <p class="muted">No sourced numbers yet.</p>}
-    </section>
+    </section>}
   </div>
 
   {t.pricing.length > 0 && (

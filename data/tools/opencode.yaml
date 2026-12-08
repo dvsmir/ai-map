@@ -1,0 +1,60 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: OpenCode
+org: Anomaly
+group: agent
+category: cli_agent
+status: active
+summary: "The most-starred open-source coding agent: a terminal UI, desktop app, mobile app and SDK that work with free
+  models or any of 200+ providers."
+links:
+  site: https://opencode.ai
+  docs: https://opencode.ai/docs
+  repo: anomalyco/opencode
+license: MIT
+surfaces:
+  - terminal
+  - desktop
+  - mobile
+  - SDK
+features:
+  - Terminal UI for any shell, editor or remote server
+  - Desktop app with sessions, tabs, diffs, built-in browser and extensions
+  - Mobile app to start, steer and approve sessions
+  - Free models, or bring any of 200+ providers
+pricing:
+  - plan: Open source
+    price: $0
+    note: free models or your own provider
+pricing_note: OpenCode also sells model subscriptions (see opencode.ai); prices not recorded here.
+numbers:
+  - label: GitHub stars
+    value: 231.6k
+    source: https://github.com/anomalyco/opencode
+    as_of: 2026-12-08
+  - label: GitHub forks
+    value: 31.7k
+    source: https://github.com/anomalyco/opencode
+    as_of: 2026-12-08
+  - label: Developers
+    value: 22M+ (vendor claim)
+    source: https://opencode.ai
+    as_of: 2026-12-08
+  - label: Model providers
+    value: 200+
+    source: https://opencode.ai
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v2.4.5 (2026-12-04)
+    source: https://github.com/anomalyco/opencode/releases
+    as_of: 2026-12-08
+aliases:
+  - OpenCode
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: anomalyco/opencode
+screenshots:
+  - url: https://opencode.ai
+    caption: Homepage
+reviewed: 2026-12-08

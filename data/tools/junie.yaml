@@ -1,5 +1,6 @@
 name: Junie
 org: JetBrains
+group: agent
 category: ide_assistant
 status: active
 status_note: >-

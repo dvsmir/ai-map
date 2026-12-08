@@ -1,0 +1,39 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: ChatGPT desktop app
+org: OpenAI
+group: ui
+category: agent_dev_env
+status: active
+summary: OpenAI's desktop app, which since July 2026 combines Chat, Work (an agent for apps and files) and Codex in one
+  window on Mac and Windows.
+links:
+  site: https://openai.com/index/chatgpt-for-your-most-ambitious-work
+  docs: https://developers.openai.com/codex/app
+agents:
+  - Codex
+  - ChatGPT Work
+surfaces:
+  - macOS
+  - Windows
+features:
+  - Chat, Work and Codex side by side
+  - Work acts across connected apps and files and can stay on a project for hours
+  - Codex tasks run locally or in the cloud
+pricing:
+  - plan: All ChatGPT plans
+    price: from $0
+    note: Chat, Work and Codex on every plan, including Free
+pricing_source: https://openai.com/index/chatgpt-for-your-most-ambitious-work
+numbers:
+  - label: Weekly Codex users
+    value: 5M+
+    source: https://openai.com/index/chatgpt-for-your-most-ambitious-work
+    as_of: 2026-07-09
+aliases:
+  - ChatGPT desktop
+  - Codex app
+monitor:
+  tier: watch
+  sources: []
+screenshots: []
+reviewed: 2026-12-08

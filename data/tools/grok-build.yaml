@@ -1,6 +1,7 @@
 name: Grok Build
 formerly: [Cursor]
 org: Anysphere (SpaceX)
+group: ui
 category: ai_ide
 status: active
 status_note: >-

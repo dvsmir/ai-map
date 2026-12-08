@@ -1,0 +1,39 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Claude app
+org: Anthropic
+group: ui
+category: agent_dev_env
+status: active
+summary: "Anthropic's desktop and mobile app: chat, Cowork for tasks across files and apps, and Claude Code, with
+  sessions that continue across devices."
+links:
+  site: https://claude.com/download
+agents:
+  - Claude Code
+  - Cowork
+surfaces:
+  - macOS
+  - Windows
+  - iOS
+  - Android
+features:
+  - Claude Code and Cowork alongside chat
+  - "Remote Control: send tasks from the phone to the Claude Code CLI"
+  - Desktop extensions connect Claude to local tools and files
+  - Cowork local sessions stay on the device
+pricing:
+  - plan: All Claude plans
+    price: from $0
+    note: Free, Pro, Max, Ultra, Team, Enterprise; some features paid only
+pricing_source: https://claude.com/download
+numbers: []
+aliases:
+  - Claude desktop
+  - Claude Desktop
+monitor:
+  tier: watch
+  sources: []
+screenshots:
+  - url: https://claude.com/download
+    caption: Download page
+reviewed: 2026-12-08

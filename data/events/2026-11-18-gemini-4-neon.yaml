@@ -12,3 +12,4 @@ description: Rounds out the Gemini 4 lineup.
 source_url: https://en.wikipedia.org/wiki/Gemini_(language_model)
 source_type: reference
 verification: verified
+tools: [gemini-neon]

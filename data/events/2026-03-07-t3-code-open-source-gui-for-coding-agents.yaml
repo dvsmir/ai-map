@@ -16,4 +16,5 @@ tags:
 source_url: https://notes.nicolasdeville.com/ai/t3-code/
 source_type: secondary
 verification: secondary
+tools: [t3-code]
 notes: Theo Browne's team. Repo opened 2026-02-08; generally available around 2026-03-07; 20k GitHub stars by 2026-08-27; reports 200k+ users; agent-driven UI theming in nightly builds from 2026-11-14.

@@ -21,3 +21,4 @@ secondary_sources:
 verification: verified
 tools:
   - junie
+  - jetbrains-air

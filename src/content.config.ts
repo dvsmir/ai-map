@@ -50,6 +50,9 @@ const tools = defineCollection({
     name: z.string(),
     formerly: z.array(z.string()).default([]),
     org: z.string(),
+    // model: a model line (current version below); agent: the thing that does the coding work;
+    // ui: an app or workspace for running and reviewing agents
+    group: z.enum(['model', 'agent', 'ui']),
     category: z.enum(keys(taxonomy.categories)),
     status: z.enum(['active', 'sunsetting', 'sunset']),
     status_note: z.string().optional(),
@@ -69,10 +72,29 @@ const tools = defineCollection({
     numbers: z.array(z.object({
       label: z.string(), value: z.string(), source: z.string().url(), as_of: day,
     })).default([]),
+    license: z.string().optional(),
+    // models: the current version and its facts from the announcement
+    model: z.object({
+      name: z.string(), // full name of the current model, e.g. Gemini 4 Carbon
+      version: z.string(),
+      released: day,
+      announcement: z.string().url(),
+      open_weights: z.boolean().default(false),
+      context: z.string().optional(),
+      api_price: z.string().optional(), // USD per million input / output tokens
+      params: z.string().optional(),
+    }).optional(),
+    // benchmark results as published by the vendor for the current version
+    benchmarks: z.array(z.object({
+      name: z.string(), value: z.string(), note: z.string().optional(), source: z.string().url(), as_of: day,
+    })).default([]),
+    // UIs: the agents they run
+    agents: z.array(z.string()).default([]),
     aliases: z.array(z.string()).default([]),
     match: z.array(z.string()).default([]),
     monitor: z.object({ tier: z.enum(['core', 'watch', 'off']), sources: z.array(source).default([]) }),
-    screenshots: z.array(z.object({ url: z.string().url(), caption: z.string() })).default([]),
+    // selector: capture only that element (e.g. the product image), scrolled into view
+    screenshots: z.array(z.object({ url: z.string().url(), caption: z.string(), selector: z.string().optional() })).default([]),
     reviewed: day,
   }),
 });

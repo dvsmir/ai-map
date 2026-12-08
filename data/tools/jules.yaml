@@ -1,5 +1,6 @@
 name: Jules
 org: Google
+group: agent
 category: cloud_coding_agent
 status: sunsetting
 status_note: >-

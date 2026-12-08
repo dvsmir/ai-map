@@ -1,0 +1,59 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: GLM
+org: Z.ai
+group: model
+category: open_weights_model
+status: active
+summary: Z.ai's open-weight model line. GLM-5.3 is the latest with published weights; GLM-5.4, a looped-transformer
+  model, is on Z.ai's API.
+links:
+  site: https://docs.z.ai/release-notes/new-released
+  docs: https://docs.z.ai/guides/llm/glm-5.4
+  repo: zai-org
+license: GLM-5.3 license
+surfaces:
+  - API
+  - self-hosted
+features:
+  - 1M-token context since GLM-5.2
+  - Vendor reports a 50% gain over GLM-5.2 on Z.ai Code Bench
+model:
+  name: GLM-5.3
+  version: "5.3"
+  released: 2026-08-18
+  announcement: https://docs.z.ai/release-notes/new-released
+  open_weights: true
+  context: 1M tokens
+benchmarks:
+  - name: DeepSWE v1.1
+    value: 66.9%
+    note: mini-swe-agent harness
+    source: https://huggingface.co/zai-org/GLM-5.3
+    as_of: 2026-08-18
+  - name: AutomationBench
+    value: 48.2%
+    note: v1.0.6
+    source: https://huggingface.co/zai-org/GLM-5.3
+    as_of: 2026-08-18
+  - name: HLE (with tools)
+    value: 62.5%
+    source: https://huggingface.co/zai-org/GLM-5.3
+    as_of: 2026-08-18
+  - name: FrontierSWE
+    value: 78.1%
+    source: https://huggingface.co/zai-org/GLM-5.3
+    as_of: 2026-08-18
+  - name: Terminal-Bench 3.0
+    value: 28.3%
+    source: https://huggingface.co/zai-org/GLM-5.3
+    as_of: 2026-08-18
+  - name: SWE Marathon v1.1
+    value: 42.5%
+    source: https://huggingface.co/zai-org/GLM-5.3
+    as_of: 2026-08-18
+aliases:
+  - GLM
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-08

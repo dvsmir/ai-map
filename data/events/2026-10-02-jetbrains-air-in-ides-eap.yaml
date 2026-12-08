@@ -17,3 +17,4 @@ source_type: primary
 verification: partially_verified
 tools:
   - junie
+  - jetbrains-air

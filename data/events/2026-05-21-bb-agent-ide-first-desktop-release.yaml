@@ -1,0 +1,21 @@
+date: 2026-05-21
+date_precision: day
+title: "bb: open-source agent IDE ships its first desktop release"
+label: bb desktop
+organization: bb
+product:
+  - bb
+category: agent_dev_env
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: MIT-licensed workspace for running many coding agents in threads; it can be changed with plugins or by asking an agent.
+tags:
+  - multi-agent
+  - coding
+  - open-source
+source_url: https://github.com/get-bb/bb/releases/tag/desktop-v0.0.1
+source_type: primary
+verification: verified
+tools: [bb]
+notes: Repo created 2026-02-24; first tagged desktop release 0.0.1 on 2026-05-21.

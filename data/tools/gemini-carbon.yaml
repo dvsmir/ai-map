@@ -1,0 +1,73 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Gemini Carbon
+org: Google DeepMind
+group: model
+category: frontier_model
+status: active
+summary: "Google's strongest reasoning model: complex software engineering, science, long decodes and cybersecurity
+  defence. It replaced Gemini 4 Argon, whose API calls now route to Carbon."
+links:
+  site: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
+  docs: https://ai.google.dev/gemini-api/docs/models
+  pricing: https://ai.google.dev/gemini-api/docs/pricing
+surfaces:
+  - Gemini API
+  - Google AI Studio
+features:
+  - Long-decode generation up to 1M tokens
+  - Not on the Gemini API free tier
+model:
+  name: Gemini 4 Carbon
+  version: 4 Carbon
+  released: 2026-11-10
+  announcement: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
+  context: 1M tokens
+  api_price: $4 / $20
+benchmarks:
+  - name: Terminal-Bench 4.0
+    value: 65.2%
+    note: run by Artificial Analysis
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-10
+  - name: FrontierSWE v2
+    value: 61.2%
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-10
+  - name: Agents' Last Exam v1.1
+    value: 77.4%
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-10
+  - name: OSWorld 2.1 (offline subset)
+    value: 81.5%
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-10
+  - name: AutomationBench
+    value: 53.9%
+    note: Zapier
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-10
+  - name: Chartography (no tools)
+    value: 72.5%
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-10
+  - name: Terminal-Bench-Science 0.1
+    value: 64.8%
+    note: run by Artificial Analysis
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-10
+  - name: AA Intelligence Index v5
+    value: "59"
+    note: v5.0
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-10
+  - name: Vending-Bench 2
+    value: $16,484
+    note: bank balance
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-10
+aliases:
+  - Gemini Carbon
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-08

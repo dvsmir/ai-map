@@ -16,4 +16,5 @@ tags:
 source_url: https://aws.amazon.com/jp/blogs/news/introducing-kiro-crew/
 source_type: primary
 verification: verified
+tools: [kiro]
 notes: Started as MeshClaw, an internal Amazon side project inspired by OpenClaw.

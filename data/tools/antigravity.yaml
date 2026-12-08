@@ -1,0 +1,46 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Google Antigravity
+org: Google
+group: agent
+category: agent_dev_env
+status: active
+summary: "Google's agent platform: a desktop app, a CLI (which replaced Gemini CLI in May 2026), IDE extensions and a
+  Python SDK, running parallel background agents on Gemini and Claude models."
+links:
+  site: https://antigravity.google
+  pricing: https://antigravity.google/pricing
+surfaces:
+  - desktop app
+  - CLI
+  - IDE extensions
+  - web
+  - SDK
+features:
+  - Parallel background agents, subagents, browser use and scheduled tasks
+  - Orchestrator for multi-agent work (paid plans)
+  - Deep reasoning with /boost and Remote Control (paid plans)
+  - "Models: Gemini 4 Neon, Carbon and Hydrogen, Claude Sonnet 5.5 and Opus 5.5"
+pricing:
+  - plan: Individual
+    price: $0
+    note: Gemini 4 Hydrogen; baseline quota refreshed weekly
+  - plan: Google AI Pro
+    price: Google AI Pro subscription
+    note: quota refreshed every 5 hours; Claude models
+  - plan: Google AI Ultra
+    price: Google AI Ultra subscription
+    note: highest quotas; Gemini 4 Neon and Carbon
+  - plan: Business
+    price: via Google Cloud
+pricing_source: https://antigravity.google/pricing
+numbers: []
+aliases:
+  - Antigravity
+  - Antigravity CLI
+monitor:
+  tier: watch
+  sources: []
+screenshots:
+  - url: https://antigravity.google
+    caption: Homepage
+reviewed: 2026-12-08

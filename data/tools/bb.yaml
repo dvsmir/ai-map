@@ -1,0 +1,67 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: bb
+org: bb
+group: ui
+category: agent_dev_env
+status: active
+summary: 'Open-source agent IDE that "builds itself": one programmable workspace for all your coding agents, changed
+  with plugins or by asking an agent. Free and self-hostable.'
+links:
+  site: https://getbb.app
+  repo: get-bb/bb
+license: MIT
+agents:
+  - Claude Code
+  - Codex
+  - Gemini
+  - Cursor
+  - GitHub Copilot
+  - Pi
+  - OpenCode
+  - Grok Build
+  - Hermes Agent
+  - ACP agents
+surfaces:
+  - macOS
+  - Windows
+  - Linux
+  - npx
+features:
+  - Threads per agent; agents spawn and wait on each other through the bb CLI
+  - "Mix agents in one task: one plans, another builds, a third reviews"
+  - 500+ community plugins, or ask an agent to change bb itself
+  - Warm worktrees and multi-folder projects
+  - Scheduled agents, browser automation and remote dev servers
+pricing:
+  - plan: Open source
+    price: $0
+    note: free and self-hostable; bring your own subscription
+numbers:
+  - label: GitHub stars
+    value: 6.5k
+    source: https://github.com/get-bb/bb
+    as_of: 2026-12-08
+  - label: Community plugins
+    value: 500+
+    source: https://getbb.app
+    as_of: 2026-12-08
+  - label: Latest release
+    value: desktop v0.51.0 (2026-12-02)
+    source: https://github.com/get-bb/bb/releases
+    as_of: 2026-12-08
+aliases:
+  - bb
+match:
+  - getbb
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: get-bb/bb
+screenshots:
+  - url: https://github.com/get-bb/bb
+    caption: "Desktop app: code review thread, dispatch panel and task board"
+    selector: article img[alt^="bb desktop app"]
+  - url: https://getbb.app
+    caption: Homepage
+reviewed: 2026-12-08

@@ -1,0 +1,63 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Mistral Large
+org: Mistral AI
+group: model
+category: open_weights_model
+status: active
+summary: "Mistral's flagship, nicknamed Le Chonk: a 1-trillion-parameter multimodal model for agentic coding and
+  cybersecurity, released as a preview and then with open weights."
+links:
+  site: https://mistral.ai/news/mistral-large-4/
+  docs: https://docs.mistral.ai/models/mistral-large-4-0
+license: Mistral Ecosystem Open Weight License
+surfaces:
+  - API
+  - self-hosted
+features:
+  - Three reasoning modes
+  - Weights published on 2026-10-29 with RL improvements over the preview
+  - European-trained, for self-hosted deployment
+model:
+  name: Mistral Large 4
+  version: "4"
+  released: 2026-10-06
+  announcement: https://mistral.ai/news/mistral-large-4/
+  open_weights: true
+  context: 1M tokens
+  api_price: $0.70 / $2.10
+  params: 1.05T total, 52B active
+benchmarks:
+  - name: AutomationBench
+    value: 59.9%
+    note: public preview
+    source: https://mistral.ai/news/mistral-large-4/
+    as_of: 2026-10-06
+  - name: DeepSWE v1.1
+    value: 61.7%
+    note: public preview
+    source: https://mistral.ai/news/mistral-large-4/
+    as_of: 2026-10-06
+  - name: Terminal-Bench 4.0
+    value: 41%
+    note: open-weight release; 28.3% for the preview
+    source: https://mistral.ai/news/mistral-large-4-oss/
+    as_of: 2026-10-29
+  - name: Cybench
+    value: 93%
+    source: https://mistral.ai/news/mistral-large-4/
+    as_of: 2026-10-06
+  - name: AA Coding Agent Index
+    value: 48%
+    source: https://mistral.ai/news/mistral-large-4-oss/
+    as_of: 2026-10-29
+  - name: FrontierCode 2.0 (Cognition)
+    value: 19.7%
+    note: Cognition's private run
+    source: https://mistral.ai/news/mistral-large-4-oss/
+    as_of: 2026-10-29
+aliases:
+  - Mistral Large
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-08

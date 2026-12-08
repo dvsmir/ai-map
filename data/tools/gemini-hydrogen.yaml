@@ -1,0 +1,58 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Gemini Hydrogen
+org: Google DeepMind
+group: model
+category: frontier_model
+status: active
+summary: Google's fast, low-cost Gemini 4 model for everyday coding and agent workflows; the only Gemini 4 text model
+  with a free API tier.
+links:
+  site: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
+  docs: https://ai.google.dev/gemini-api/docs/models
+  pricing: https://ai.google.dev/gemini-api/docs/pricing
+surfaces:
+  - Gemini API
+  - Google AI Studio
+features:
+  - Up to 1M output tokens
+  - Free tier in the Gemini API
+model:
+  name: Gemini 4 Hydrogen
+  version: 4 Hydrogen
+  released: 2026-11-12
+  announcement: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
+  context: 1M tokens
+  api_price: $1.50 / $7.50
+benchmarks:
+  - name: Terminal-Bench 4.1
+    value: 57.0%
+    note: cheating-adjusted
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-12
+  - name: Agents' Last Exam v1.1
+    value: 71.6%
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-12
+  - name: OSWorld 2.1 (offline subset)
+    value: 77.6%
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-12
+  - name: Chartography (no tools)
+    value: 66.6%
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-12
+  - name: Terminal-Bench-Science 0.1
+    value: 51.4%
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-12
+  - name: Vending-Bench 2
+    value: $14,549
+    note: bank balance
+    source: https://deepmind.google/models/gemini/
+    as_of: 2026-11-12
+aliases:
+  - Gemini Hydrogen
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-08

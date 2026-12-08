@@ -20,3 +20,4 @@ secondary_sources:
 verification: verified
 tools:
   - codex
+  - chatgpt-desktop

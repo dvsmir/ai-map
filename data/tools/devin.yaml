@@ -1,0 +1,49 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Devin
+org: Cognition
+group: agent
+category: cloud_coding_agent
+status: active
+summary: "Cognition's autonomous software engineer: it runs in the cloud or on your machine, tests its work in its own
+  browser and works until a pull request is ready to merge."
+links:
+  site: https://devin.ai
+  pricing: https://devin.ai/pricing
+surfaces:
+  - web
+  - desktop
+  - Slack
+  - API
+features:
+  - Cloud agents (Devin Cloud) from the Pro plan
+  - Tests changes in its own browser and records the run
+  - Devin Bots and multiplayer sessions for teams
+  - Security scans that find, validate and fix issues
+  - Models from OpenAI, Anthropic, Google and SpaceXAI, plus a free SWE model
+pricing:
+  - plan: Free
+    price: $0
+    note: light quota, limited models
+  - plan: Pro
+    price: $20/month
+    note: all models, cloud agents
+  - plan: Max
+    price: $200/month
+    note: much higher quotas, Devin Bots
+  - plan: Teams
+    price: $80/month
+    note: shared credits for up to 100 members
+  - plan: Enterprise
+    price: custom
+pricing_source: https://devin.ai/pricing
+pricing_note: Plans are shared with Devin Desktop. Paid plans can also use a ChatGPT plan.
+numbers: []
+aliases:
+  - Devin
+monitor:
+  tier: watch
+  sources: []
+screenshots:
+  - url: https://devin.ai
+    caption: Homepage
+reviewed: 2026-12-08

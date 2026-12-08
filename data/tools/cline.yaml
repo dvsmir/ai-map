@@ -1,0 +1,48 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Cline
+org: Cline Bot Inc.
+group: agent
+category: ide_assistant
+status: active
+summary: Open-source coding agent with Plan and Act modes, available as an editor extension, a CLI, a desktop app and an
+  SDK. Free for individuals, who pay only for model inference.
+links:
+  site: https://cline.bot
+  pricing: https://cline.bot/pricing
+  repo: cline/cline
+license: Apache-2.0
+surfaces:
+  - IDE
+  - terminal
+  - desktop
+  - SDK
+features:
+  - Plan mode to agree a strategy, Act mode to execute; approve each step or auto-approve
+  - Multi-file changes with diffs, checkpoints and one-click undo
+  - "Any model: Claude, GPT, Gemini, local Ollama or LM Studio, or an OpenAI-compatible endpoint"
+  - .clinerules files carry project conventions
+pricing:
+  - plan: Individual
+    price: $0
+    note: pay only for AI inference
+pricing_source: https://cline.bot/pricing
+numbers:
+  - label: GitHub stars
+    value: 72.1k
+    source: https://github.com/cline/cline
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v4.1.28 (2026-11-26)
+    source: https://github.com/cline/cline/releases
+    as_of: 2026-12-08
+aliases:
+  - Cline
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: cline/cline
+screenshots:
+  - url: https://cline.bot
+    caption: Homepage
+reviewed: 2026-12-08

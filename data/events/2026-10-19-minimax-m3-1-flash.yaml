@@ -1,0 +1,22 @@
+date: 2026-10-19
+date_precision: day
+title: MiniMax M3.1 Flash
+organization: MiniMax
+product:
+  - MiniMax M3.1 Flash
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+open_weights: true
+description: Natively multimodal open-weight MoE (about 428B total, 23B active, 1M context) for coding, agents, computer use and cybersecurity.
+tags:
+  - open-weights
+  - coding
+  - agents
+source_url: https://www.minimax.io/blog/minimax-m31f
+source_type: primary
+secondary_sources:
+  - https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash
+verification: verified
+tools: [minimax]

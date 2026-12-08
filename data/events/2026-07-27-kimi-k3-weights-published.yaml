@@ -16,3 +16,4 @@ tags:
 source_url: https://rits.shanghai.nyu.edu/ai/kimi-k3-open-weights-ship-2-8t-parameters-1-4-tb-to-run/
 source_type: secondary
 verification: verified
+tools: [kimi]

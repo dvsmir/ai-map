@@ -16,3 +16,4 @@ source_type: primary
 secondary_sources:
   - https://www.cnbc.com/2026/11/09/anthropic-claude-fable-5-2-mythos-5-2.html
 verification: verified
+tools: [claude-fable]

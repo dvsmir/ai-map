@@ -1,5 +1,6 @@
 name: Amp
 org: Amp Frontier Corporation
+group: agent
 category: agent_dev_env
 status: active
 status_note: Spun out of Sourcegraph as its own company in December 2025; rebuilt around cloud "orbs" in 2026.

@@ -23,4 +23,5 @@ secondary_sources:
 verification: verified
 tools:
   - junie
+  - jetbrains-air
 notes: Air public preview on 2026-03-09; Junie CLI beta followed on 2026-03-11.

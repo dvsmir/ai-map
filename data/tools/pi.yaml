@@ -1,0 +1,56 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Pi
+org: Earendil
+group: agent
+category: cli_agent
+status: active
+summary: "A minimal, open-source terminal coding agent that you extend rather than configure: ask it to build the
+  command, tool or workflow you need, or install a Pi package. It works with 15+ model providers."
+links:
+  site: https://pi.dev
+  docs: https://pi.dev
+  repo: earendil-works/pi
+license: MIT
+surfaces:
+  - terminal
+  - SDK
+  - RPC
+features:
+  - Extensions, skills, prompt templates and themes, shared as Pi packages
+  - Minimal system prompt; no built-in sub-agents or plan mode
+  - Rewind to any message, branch, and share whole sessions
+  - "Four modes: interactive, print/JSON, RPC and SDK"
+  - Switch models mid-session across 15+ providers
+pricing:
+  - plan: Open source
+    price: $0
+    note: bring your own API keys or subscriptions
+numbers:
+  - label: GitHub stars
+    value: 126.1k
+    source: https://github.com/earendil-works/pi
+    as_of: 2026-12-08
+  - label: GitHub forks
+    value: 16.3k
+    source: https://github.com/earendil-works/pi
+    as_of: 2026-12-08
+  - label: Model providers
+    value: 15+
+    source: https://pi.dev
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v1.8.0 (2026-12-03)
+    source: https://github.com/earendil-works/pi/releases
+    as_of: 2026-12-08
+aliases:
+  - Pi
+  - pi coding agent
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: earendil-works/pi
+screenshots:
+  - url: https://pi.dev
+    caption: Homepage
+reviewed: 2026-12-08

@@ -1,0 +1,65 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Kimi
+org: Moonshot AI
+group: model
+category: open_weights_model
+status: active
+summary: "Moonshot's open-weight flagship: K3.1 Pro, a 2.8T-parameter multimodal agentic model post-trained from Kimi K3."
+links:
+  site: https://www.kimi.com/en/blog/kimi-k3-1-pro
+  docs: https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart
+  repo: moonshotai
+license: Kimi K3.1 Pro License
+surfaces:
+  - API
+  - self-hosted
+features:
+  - "Mixture of experts: 896 experts, 16 per token"
+  - MXFP4 weights from quantization-aware training
+  - Gated DeepSeek Sparse Attention for long context
+model:
+  name: Kimi K3.1 Pro
+  version: K3.1 Pro
+  released: 2026-11-04
+  announcement: https://www.kimi.com/en/blog/kimi-k3-1-pro
+  open_weights: true
+  context: 1M tokens
+  params: 2.8T total, 104B active
+benchmarks:
+  - name: Terminal-Bench 4.0
+    value: 65.7%
+    note: Claude Code harness
+    source: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+    as_of: 2026-11-04
+  - name: DeepSWE v1.1
+    value: 75.5%
+    source: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+    as_of: 2026-11-04
+  - name: Terminal-Bench-Science 0.1
+    value: 38.1%
+    source: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+    as_of: 2026-11-04
+  - name: HLE (with tools)
+    value: 70.0%
+    note: HLE-Full
+    source: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+    as_of: 2026-11-04
+  - name: BrowseComp
+    value: 92.1%
+    source: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+    as_of: 2026-11-04
+  - name: Chartography (with tools)
+    value: 90.2%
+    note: with Python
+    source: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+    as_of: 2026-11-04
+  - name: SWE Marathon v1.1
+    value: 51.7%
+    source: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+    as_of: 2026-11-04
+aliases:
+  - Kimi
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-08

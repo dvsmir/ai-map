@@ -1,0 +1,60 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: GPT Sol
+org: OpenAI
+group: model
+category: frontier_model
+status: active
+summary: "OpenAI's everyday model line: coding and agents at scale, at a quarter of Astra's price."
+links:
+  site: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+  docs: https://developers.openai.com/api/docs/models/gpt-6.2-sol
+  pricing: https://developers.openai.com/api/docs/pricing
+surfaces:
+  - ChatGPT
+  - API
+features:
+  - Web search and computer use tools in the Responses API
+  - Multi-agent beta
+  - Text and image input
+model:
+  name: GPT-6.2 Sol
+  version: "6.2"
+  released: 2026-11-17
+  announcement: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+  context: 1.05M tokens
+  api_price: $2 / $10
+benchmarks:
+  - name: Agents' Last Exam v1.1
+    value: 73.0%
+    note: Max effort
+    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+    as_of: 2026-11-17
+  - name: Terminal-Bench-Science 0.1
+    value: 68.0%
+    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+    as_of: 2026-11-17
+  - name: AutomationBench
+    value: 41.2%
+    note: v1.0.6
+    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+    as_of: 2026-11-17
+  - name: FrontierCode 2.0
+    value: 43.8%
+    note: Max effort
+    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+    as_of: 2026-11-17
+  - name: AA Intelligence Index v5
+    value: "57.3"
+    note: v5.0.1
+    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+    as_of: 2026-11-17
+  - name: BenchCAD 2.1 Core
+    value: "73"
+    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+    as_of: 2026-11-17
+aliases:
+  - GPT Sol
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-08

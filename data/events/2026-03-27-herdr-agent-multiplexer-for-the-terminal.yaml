@@ -15,6 +15,7 @@ tags:
   - open-source
   - terminal
 source_url: https://github.com/ogulcancelik/herdr
-source_type: secondary
+source_type: primary
 verification: secondary
+tools: [herdr]
 notes: "Repo created 2026-03-27 by Ogulcan Celik. #1 on GitHub Trending on 2026-06-30. ThoughtWorks Radar 'Assess' in Nov 2026. Now AGPL-3.0 with a commercial licence."

@@ -1,0 +1,63 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Herdr
+org: herdr
+group: ui
+category: agent_dev_env
+status: active
+summary: "Open-source runtime and app for coding agents: agents live in herdr-core, a small background server, so they
+  keep running when the window closes. Started as a Rust terminal multiplexer; the desktop and phone apps are reshaped
+  by asking an agent."
+links:
+  site: https://herdr.dev
+  docs: https://herdr.dev/docs/
+  repo: herdrdev/herdr
+license: Apache-2.0
+agents:
+  - Claude Code
+  - Codex
+  - Cursor
+  - OpenCode
+  - Grok
+  - any terminal agent
+surfaces:
+  - macOS
+  - Windows
+  - Linux
+  - terminal (TUI)
+  - phone
+features:
+  - Each pane shows whether its agent is working, blocked or idle
+  - Agents keep running after the client closes, crashes or loses SSH
+  - Several machines (SSH, VMs, cloud sandboxes) in one sidebar
+  - Agents start, steer and hear back from helper agents (hc run / hc send)
+  - Layouts and mods shared in a public gallery
+  - Single Rust binary for the TUI; no account, terminals never pass through herdr
+pricing:
+  - plan: Open source
+    price: $0
+    note: app, herdr-core and TUI are Apache 2.0
+numbers:
+  - label: GitHub stars
+    value: 54.7k
+    source: https://github.com/herdrdev/herdr
+    as_of: 2026-12-08
+  - label: Shared layouts / mods
+    value: 782 / 1,538
+    source: https://herdr.dev
+    as_of: 2026-12-08
+  - label: Latest TUI release
+    value: v0.9.5 (2026-10-14)
+    source: https://github.com/herdrdev/herdr/releases
+    as_of: 2026-12-08
+aliases:
+  - Herdr
+  - herdr
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: herdrdev/herdr
+screenshots:
+  - url: https://herdr.dev
+    caption: Homepage with the app gallery
+reviewed: 2026-12-08

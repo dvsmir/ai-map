@@ -18,3 +18,4 @@ source_type: primary
 verification: verified
 tools:
   - codex
+  - chatgpt-desktop

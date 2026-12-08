@@ -1,5 +1,6 @@
 name: Codex
 org: OpenAI
+group: agent
 category: cloud_coding_agent
 status: active
 status_note: Codex is part of ChatGPT plans; the desktop app is "Codex in ChatGPT".
