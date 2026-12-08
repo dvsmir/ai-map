@@ -1,0 +1,11 @@
+date: 2026-06-26
+title: "Anthropic Economic Index report: Cadences"
+publisher: Anthropic
+url: https://www.anthropic.com/research/economic-index-june-2026-report
+kind: usage
+basis: Claude chat, Cowork and Claude Code conversations sampled Apr 10 to Jun 10, 2026, linked to a survey of about 9,700 users.
+findings:
+  - text: Personal conversations rise from about 35% of the total on weekdays to just under 50% on weekends.
+  - text: Claude Code sessions show more AI autonomy than chat and Cowork, by about 0.37 points on a 1-5 scale.
+  - text: Over a third of surveyed users expect AI to do most or nearly all of their work tasks next year.
+notes: Covers Claude only.

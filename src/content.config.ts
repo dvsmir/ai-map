@@ -116,6 +116,7 @@ const reports = defineCollection({
   loader: glob({ pattern: '*.yaml', base: './data/reports', generateId: fileId }),
   schema: z.object({
     date: day,
+    date_precision: z.enum(['day', 'month']).default('day'), // month: the 1st of the month stands in for an unknown day
     date_note: z.string().optional(),
     title: z.string().min(3),
     publisher: z.string(),

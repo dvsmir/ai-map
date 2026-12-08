@@ -1,0 +1,16 @@
+date: 2026-10-22
+date_note: Date of Techzine's same-day coverage.
+title: State of Developer Experience Report 2026
+publisher: Atlassian
+url: https://www.atlassian.com/teams/software-development/state-of-developer-experience-2026
+kind: survey
+basis: 1,155 developers and 405 engineering leaders.
+findings:
+  - text: 87% say AI helps them ship work faster, but 72% have the same or more friction than before AI.
+  - text: Developers saving 10+ hours a week with AI fell from 68% in 2025 to 25% in 2026.
+    source: https://www.atlassian.com/blog/development/developer-experience-report-2026
+  - text: 49% spend four or more hours a week reviewing AI output and correcting prompts.
+  - text: 41% use AI more than necessary because they feel it is expected of them.
+secondary_sources:
+  - https://www.techzine.eu/news/devops/145185/atlassian-ai-speeds-up-coding-but-friction-remains-an-issue/
+  - https://infoq.com/news/2026/10/atlassian-devex-2026

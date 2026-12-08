@@ -1,0 +1,16 @@
+date: 2026-07-01
+date_precision: month
+date_note: ICONIQ calls it the July 2026 edition; the exact day was not found.
+title: "2026 State of AI: The Builder's Economy"
+publisher: ICONIQ
+url: https://www.iconiq.com/growth/reports/state-of-ai-2026
+kind: survey
+basis: About 305 executives at software companies that build AI products, surveyed in Q2 2026; the third edition.
+findings:
+  - text: The average company uses 3.3 model providers. Licensed frontier APIs are used by 80%, down from 85%.
+    source: https://logicity.in/en/blog/iconiq-s-2026-ai-report-10-metrics-saas-builders-need-now
+  - text: Respondents expect AI to go from about a third of their business to more than half within two years.
+    source: https://logicity.in/en/blog/iconiq-s-2026-ai-report-10-metrics-saas-builders-need-now
+  - text: 78% say AI has made them rethink workforce planning. 45% expect a different mix of roles and 33% smaller teams.
+    source: https://www.gend.co/blog/iconiq-ai-report-enterprise-adoption
+notes: ICONIQ is a growth investor. Respondents build AI products; they are not typical AI buyers.

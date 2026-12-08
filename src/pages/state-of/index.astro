@@ -18,7 +18,7 @@ const oldest = reports.at(-1)?.data.date ?? '';
     {reports.map(({ id, data: r }) => (
       <li class="panel report" id={id}>
         <div class="meta">
-          <time datetime={r.date} title={r.date_note}>{fmtDate(r.date)}{r.date_note && '*'}</time>
+          <time datetime={r.date} title={r.date_note}>{fmtDate(r.date, r.date_precision)}{r.date_note && '*'}</time>
           <span>{r.publisher}</span>
           <span class="kind">{kinds[r.kind]}</span>
         </div>

@@ -1,0 +1,11 @@
+date: 2026-08-25
+title: The State of Development Report 2026
+publisher: Temporal
+url: https://temporal.io/reports/state-of-development-2026
+kind: survey
+basis: 554 engineers and technical leaders in the US and UK who use AI agents, surveyed in spring 2026.
+findings:
+  - text: 49.1% say agents are in production or core to how they ship.
+  - text: Only 4.0% say agents had no effect on their productivity, and 1.8% say it got worse.
+  - text: Manual review still decides what reaches production.
+    source: https://www.developer-tech.com/news/developers-trust-ai-agents-still-verify-code-manually/

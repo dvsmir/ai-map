@@ -54,7 +54,7 @@ checks (duplicates, screenshot files, every tool linked from the timeline).
   `screenshots:`, run `npm run screenshots -- --tool <id>`, and tag its events with `tools: [<id>]`.
   Every number needs `source` and `as_of`.
 - **A report**: add `data/reports/YYYY-MM-DD-publisher-slug.yaml` (copy a neighbour) with the publication
-  date, the report's own page as `url`, `kind` (survey, usage or analysis), `basis` (sample or data) and
+  date (when only the month is known, use the 1st with `date_precision: month`), the report's own page as `url`, `kind` (survey, usage or analysis), `basis` (sample or data) and
   2-4 findings. Findings come from the report; give a finding its own `source` when it was taken from
   press coverage or the publisher's announcement instead. Note when the publisher invests in the
   companies it covers.

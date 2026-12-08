@@ -1,0 +1,14 @@
+date: 2026-07-02
+date_note: Amplify's blog dates it 07-02-2026, read here as July 2. The results were first shown at the AI Engineer World's Fair.
+title: The 2026 AI Engineering Report
+publisher: Amplify Partners (with Notion and Vercel)
+url: https://www.amplifypartners.com/blog-posts/the-2026-ai-engineering-report
+kind: survey
+basis: 1,048 engineers building with AI. About two thirds work at companies under 100 people.
+findings:
+  - text: Among teams using agents, 89% let them write data, up from 52% a year earlier.
+  - text: 87% use more than one model. 45% use open-weight models, and over 90% of those also use closed ones.
+  - text: 61% say hallucinations are where agents frustrate them most, and most teams keep a human in the loop.
+  - text: The share using image generation that works well doubled, from 18% to 36%.
+    source: https://ai.engineer/talks/the-2026-state-of-ai-engineering-barr-yaron-amplify-partners
+notes: Amplify Partners is a venture firm that invests in AI companies.
