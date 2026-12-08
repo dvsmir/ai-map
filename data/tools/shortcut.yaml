@@ -1,0 +1,53 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Shortcut
+formerly:
+  - Clubhouse
+org: Shortcut
+group: tracker
+category: agent_work_hub
+status: active
+summary: Issue tracker for software teams that now presents itself as project management "for software teams and
+  their agents". Its agent Korey writes stories, breaks specs into tasks and hands them to coding agents or people;
+  agents can own stories and open pull requests.
+links:
+  site: https://www.shortcut.com
+  pricing: https://www.shortcut.com/pricing/
+  docs: https://www.shortcut.com/agents
+agents:
+  - Korey
+  - Devin
+  - Cursor
+  - Jules
+surfaces:
+  - Web
+  - Slack
+features:
+  - "Korey: turns a Slack message or a request in standup into a story with repro steps, acceptance criteria and tasks"
+  - Specs break down into tasks that go to coding agents or back to people
+  - "Agents as story owners: scope work with AI, create pull requests from assigned stories, review code with AI"
+  - Korey answers status questions and drafts release notes and updates, showing the reasoning behind suggestions
+  - Shortcut MCP server for outside agents
+  - Korey also works with GitHub Issues
+pricing:
+  - plan: Free
+    price: $0
+    note: up to 10 users
+  - plan: Team
+    price: $8.50 per user/month
+    note: billed yearly; $10 monthly
+  - plan: Business
+    price: $12 per user/month
+    note: billed yearly; $16 monthly
+  - plan: Enterprise
+    price: Custom
+pricing_source: https://shortcut.com/faq
+pricing_note: From Shortcut's FAQ and llms.txt on 2026-12-08. Korey is sold separately.
+aliases:
+  - Shortcut
+  - Korey
+monitor:
+  tier: off
+screenshots:
+  - url: https://www.shortcut.com/agents
+    caption: Shortcut for Agents
+reviewed: 2026-12-08

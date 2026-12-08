@@ -1,0 +1,27 @@
+date: 2025-12-23
+date_precision: day
+title: ClickUp acquires Codegen to put coding agents inside tasks
+label: ClickUp buys Codegen
+organization: ClickUp
+product:
+  - ClickUp
+  - Codegen
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: true
+description: Codegen built a ticket-to-pull-request agent and was one of Linear's launch agents. Its CEO becomes
+  ClickUp's Head of AI and the standalone Codegen service closed on 16 Jan 2026. ClickUp now offers cloud agents that
+  take an assigned task and return a pull request for a person to approve.
+tags:
+  - agents
+  - trackers
+  - coding
+source_url: https://clickup.com/blog/clickup-codegen-acquisition/
+source_type: primary
+secondary_sources:
+  - https://www.businesswire.com/news/home/20251223327889/en/ClickUp-Acquires-Cursor-Competitor-Codegen-to-Supercharge-AI-Super-Agents
+  - https://clickup.com/agents/codegen
+verification: verified
+tools: [clickup]
+notes: Terms were not disclosed. ClickUp's post points Codegen users to GitHub Copilot, Cursor, Claude Code, Codex or Devin.

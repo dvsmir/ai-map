@@ -1,0 +1,26 @@
+date: 2025-09-25
+date_precision: day
+title: Asana announces AI Teammates, agents that take assigned work with checkpoints
+label: Asana AI Teammates
+organization: Asana
+product:
+  - AI Teammates
+category: agent_work_hub
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: Agents with a profile and a role that work from Asana's Work Graph. They show their step-by-step approach,
+  take feedback and stay inside admin limits on data access and credits. Examples include a Bug Investigator and a
+  Sprint Accelerator for product teams. Released in beta, with general availability planned for Q1 FY27.
+tags:
+  - agents
+  - trackers
+  - enterprise
+source_url: https://asana.com/press/releases/pr/asana-announces-new-ai-teammates-collaborative-agents-that-deliver-results
+source_type: primary
+secondary_sources:
+  - https://investors.asana.com/node/11441/pdf
+  - https://www.computerworld.com/article/4063082/asana-puts-ai-teammate-agents-to-work.html
+verification: verified
+tools: [asana]
+notes: Announced in London; the investor-relations copy carries the 25 Sep 2025 date.

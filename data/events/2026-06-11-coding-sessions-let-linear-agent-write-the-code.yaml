@@ -1,0 +1,26 @@
+date: 2026-06-11
+date_precision: day
+title: "Coding sessions: Linear Agent writes the code for an issue"
+label: Linear coding sessions
+organization: Linear
+product:
+  - Linear Agent
+category: agent_work_hub
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Linear Agent can take an issue and write the code in a cloud session, using Claude Code or Codex.
+  Environments and browser use followed on 20 Aug 2026 and bring-your-own-key on 12 Nov 2026.
+tags:
+  - agents
+  - trackers
+  - coding
+source_url: https://linear.app/changelog/2026-06-11-coding-sessions
+source_type: primary
+secondary_sources:
+  - https://linear.app/changelog/2026-08-20-coding-environments
+  - https://linear.app/changelog/2026-11-12-bring-your-own-key
+verification: partially_verified
+tools: [linear]
+notes: Date and title read on Linear's changelog index; the entry itself was not opened, so the Claude Code and Codex
+  detail comes from the index summary.

@@ -1,0 +1,23 @@
+date: 2026-10-22
+date_precision: day
+title: Asana ships 30+ prebuilt AI Teammates and Asana Dash
+label: Asana 30+ AI Teammates
+organization: Asana
+product:
+  - AI Teammates
+  - Asana Dash
+category: agent_work_hub
+event_type: update
+significance: 1
+is_developer_tooling: false
+description: Ready-made teammates for marketing, operations and IT; Asana Dash, an "AI chief of staff" that
+  recommends next actions and brings in teammates; and teammate integrations with Slack, Teams, Google and Microsoft
+  mail and calendars, Canva and HubSpot.
+tags:
+  - agents
+  - trackers
+  - enterprise
+source_url: https://asana.com/inside-asana/asana-q3-2026-release-ai-teammates
+source_type: primary
+verification: verified
+tools: [asana]

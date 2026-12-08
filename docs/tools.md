@@ -1,6 +1,6 @@
 # Tools section
 
-The tools page (`/tools/`) has four groups. Each profile is one file in `data/tools/` with a `group`.
+The tools page (`/tools/`) has five groups. Each profile is one file in `data/tools/` with a `group`.
 
 | Group | What it is | What the page shows |
 |---|---|---|
@@ -8,6 +8,7 @@ The tools page (`/tools/`) has four groups. Each profile is one file in `data/to
 | `agent` | The harness that does the coding work: reads the repo, edits files, runs commands (Claude Code, Codex, Pi, OpenCode, Devin, ...). | Features, surfaces, licence, pricing, numbers from official materials (users, stars, releases). |
 | `sdd` | A spec-driven development framework: the agent writes a spec, plan and tasks before code (OpenSpec, Spec Kit, BMad Method, ...). | Approach, workflow steps, the files it keeps, the agents it works with, licence, stars. |
 | `ui` | An app or workspace for running, watching and reviewing agents (Orca, T3 Code, bb, Herdr, JetBrains Air, Kiro, the Claude and ChatGPT desktop apps, ...). | Screenshots of the UI, the agents it runs (`agents`), platforms, licence, features, pricing. |
+| `tracker` | An issue tracker or work platform that now assigns work to agents and reviews what comes back (Linear, Jira, Shortcut, ClickUp, Asana, Notion, monday.com). | The agents work can be assigned to (`agents`), features, pricing, numbers from official materials. |
 
 A product that is both (Antigravity is an agent and an app) goes in the group the user named or the
 one its vendor leads with; the other side shows up in `surfaces`.
@@ -55,6 +56,18 @@ one its vendor leads with; the other side shows up in `surfaces`.
   the capture script then photographs only that element (for example the hero image in a GitHub
   README: `article img[alt^="Orca desktop app"]`). Pages that block headless browsers (openai.com)
   are skipped, so the ChatGPT desktop app has no screenshot.
+
+## Trackers
+
+- A tracker is listed when its vendor ships a way to assign work to an agent (an agent in the
+  assignee field, an @mention, a workflow status that starts one) and to see or review what the
+  agent did. An integration that only syncs issues does not count.
+- `agents`: the agents work can be assigned to, as the vendor names them: its own agent first, then
+  outside ones. Leave out agents that only read the tracker through MCP.
+- Events go in the `agent_work_hub` category (Platforms lane). Funding and deals stay in their own
+  categories and link the tool through `tools`.
+- GitHub Issues is not a separate profile: assigning issues to Copilot and Agent HQ are covered by the
+  GitHub Copilot events.
 
 ## Every tool needs an event
 

@@ -1,0 +1,22 @@
+date: 2026-07-01
+date_precision: day
+title: "Notion 3.6: Claude and Cursor take tasks from a shared Notion board"
+label: Notion External Agents
+organization: Notion
+product:
+  - Notion External Agents
+category: agent_work_hub
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: External Agents bring agents that live in CLIs, IDEs and other apps into Notion. Teams assign them tasks
+  from a shared board, @mention them like teammates and watch them run. Claude and Cursor came first, with more
+  promised.
+tags:
+  - agents
+  - trackers
+  - multi-agent
+source_url: https://www.notion.com/releases/2026-07-01
+source_type: primary
+verification: verified
+tools: [notion]

@@ -13,6 +13,7 @@ const GROUPS = [
   { id: 'models', group: 'model', name: 'Models', lede: 'Frontier and open-weight models: the current version of each line, with benchmark results and numbers from the vendor’s announcement.' },
   { id: 'agents', group: 'agent', name: 'Agents', lede: 'Coding agents: the harness that reads a codebase, edits files and runs commands. Numbers from official materials.' },
   { id: 'uis', group: 'ui', name: 'UIs', lede: 'Apps and workspaces for running, watching and reviewing agents: editors, desktop apps and multi-agent orchestrators.' },
+  { id: 'trackers', group: 'tracker', name: 'Trackers', lede: 'Issue trackers and work platforms that now hand work to agents and review what comes back: an agent is an assignee, the board is the control plane. Numbers from official materials.' },
   { id: 'sdd', group: 'sdd', name: 'Spec-driven development', lede: 'Frameworks that have the agent write a spec, a plan and tasks before code, and keep those files in the repo. Approach uses Birgitta Böckeler’s levels: spec-first (a spec per task), spec-anchored (specs kept and updated as the feature changes), spec-as-source (people edit only the spec).' },
 ] as const;
 // The spec-driven section also lists tools from other groups that have a spec workflow (Kiro).
@@ -32,7 +33,7 @@ const highlights = (t: Tool) => t.data.group === 'sdd'
   ? t.data.benchmarks.slice(0, 2).map(b => ({ value: b.value, label: b.name }))
   : t.data.numbers.slice(0, 2).map(n => ({ value: n.value, label: n.label }));
 ---
-<Base title="Tracked tools" section="tools" description="AI models, coding agents and agent UIs tracked on AI map: benchmarks, features, pricing, numbers with sources, screenshots and their timeline.">
+<Base title="Tracked tools" section="tools" description="AI models, coding agents, agent UIs and agent-ready trackers on AI map: benchmarks, features, pricing, numbers with sources, screenshots and their timeline.">
   <header class="page-head">
     <div class="eyebrow">{tools.length} profiles · reviewed {fmtDate(tools.map(t => t.data.reviewed).sort().at(-1)!)}</div>
     <h1>Tracked tools</h1>
@@ -129,6 +130,23 @@ const highlights = (t: Tool) => t.data.group === 'sdd'
                       <td>{t.data.spec?.artifacts.join(', ') || '—'}</td>
                       <td>{t.data.license ?? 'proprietary'}</td>
                       <td class="n">{stars(t) ?? '—'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+            {g.group === 'tracker' && (
+              <table class="cmp">
+                <thead><tr><th>Tracker</th><th>Org</th><th>Assigns work to</th><th>Free plan</th><th>Plans</th><th class="n">Events</th></tr></thead>
+                <tbody>
+                  {list.map(t => (
+                    <tr>
+                      <td><a href={url(`tools/${t.id}/`)}>{t.data.name}</a></td>
+                      <td>{t.data.org}</td>
+                      <td>{t.data.agents.join(', ') || '—'}</td>
+                      <td>{hasFree(t) ? 'yes' : '—'}</td>
+                      <td>{t.data.pricing.map(p => p.plan).join(' · ') || '—'}</td>
+                      <td class="n">{eventsFor(t.id).length}</td>
                     </tr>
                   ))}
                 </tbody>

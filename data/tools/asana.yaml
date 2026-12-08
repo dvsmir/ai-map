@@ -1,0 +1,56 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Asana
+org: Asana
+group: tracker
+category: agent_work_hub
+status: active
+summary: Work management platform whose AI Teammates are agents with a role and memory. You assign them tasks like a
+  colleague; they show their steps, take feedback and stay within admin limits. Paid plans include 30+ prebuilt
+  teammates since October 2026.
+links:
+  site: https://asana.com
+  docs: https://asana.com/product/ai/ai-teammates
+  pricing: https://asana.com/pricing
+agents:
+  - AI Teammates
+  - Asana Dash
+surfaces:
+  - Web
+  - Mobile
+  - Slack
+  - Microsoft Teams
+features:
+  - "AI Teammates: agents with a profile and role that take assigned tasks and work from the Work Graph's context"
+  - "Checkpoints: teammates show their step-by-step approach, take feedback and iterate; admins see where they act"
+  - 30+ prebuilt teammates for marketing, operations and IT, including Bug Investigator and Sprint Accelerator roles
+  - "Asana Dash: an \"AI chief of staff\" that recommends next actions and brings in AI Teammates"
+  - "AI Studio: a no-code builder for AI workflows"
+  - Teammate integrations with Slack, Teams, Google Drive, Gmail, Outlook, Canva and HubSpot
+pricing:
+  - plan: Personal
+    price: $0
+  - plan: Starter
+    price: $10.99 per user/month
+    note: billed yearly; $13.49 monthly
+  - plan: Advanced
+    price: $24.99 per user/month
+    note: billed yearly; $30.49 monthly
+  - plan: Enterprise
+    price: Custom
+pricing_source: https://asana.com/pricing
+pricing_note: AI Teammates and Asana Dash come with paid plans at 5 requests per user per month, with a cap per account
+  that rises with the plan. From the pricing page on 2026-12-08.
+numbers:
+  - label: Prebuilt AI Teammates
+    value: 30+
+    source: https://asana.com/inside-asana/asana-q3-2026-release-ai-teammates
+    as_of: 2026-10-22
+aliases:
+  - Asana
+  - AI Teammates
+monitor:
+  tier: off
+screenshots:
+  - url: https://asana.com/product/ai/ai-teammates
+    caption: AI Teammates
+reviewed: 2026-12-08

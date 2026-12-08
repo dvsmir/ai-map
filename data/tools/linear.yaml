@@ -1,0 +1,83 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Linear
+org: Linear
+group: tracker
+category: agent_work_hub
+status: active
+summary: Issue tracker for product teams that has turned into a hub for agents. Agents are workspace members you
+  assign issues to and @mention; Linear Agent triages and runs recurring Loops, coding sessions write the code,
+  and Linear Diffs reviews the pull requests. Its CEO declared "issue tracking is dead" in March 2026.
+links:
+  site: https://linear.app
+  pricing: https://linear.app/pricing
+  changelog: https://linear.app/changelog
+agents:
+  - Linear Agent
+  - Codex
+  - Claude Code
+  - Cursor
+  - Devin
+  - ChatPRD
+surfaces:
+  - Web
+  - Desktop
+  - Mobile
+  - Slack
+  - Microsoft Teams
+features:
+  - "Agents as teammates: assign issues to agents, @mention them in comments, add them to teams and projects"
+  - "Linear Agent: chat in the app, in comments, Slack and Teams; saved skills; automations that start when an
+    issue enters triage"
+  - "Coding sessions: Linear Agent writes the code for an issue in a cloud environment, with browser use and
+    bring-your-own-key"
+  - "Linear Diffs: review pull requests inside Linear, with Guided Reviews, a Review Inbox and stacked PRs"
+  - "Loops: recurring agent jobs on a schedule or trigger, such as triaging new issues and dispatching them to
+    coding agents"
+  - "Code Intelligence: controlled agent access to the codebase (Business and Enterprise)"
+  - Agent API and an MCP server for outside agents
+pricing:
+  - plan: Free
+    price: $0
+  - plan: Basic
+    price: $10 per user/month
+    note: billed yearly
+  - plan: Business
+    price: $16 per user/month
+    note: billed yearly; adds Code Intelligence and Triage Intelligence
+  - plan: Enterprise
+    price: Custom
+pricing_source: https://linear.app/pricing
+pricing_note: The cloud coding agent and Automations use AI credits on every plan. From the pricing page on 2026-12-07.
+numbers:
+  - label: Paid workspaces with agents installed
+    value: 95%
+    source: https://linear.app/blog/sharing-growth-with-the-people-building-linear
+    as_of: 2026-08-26
+  - label: Share of work created by agents (3% a year earlier)
+    value: 50%
+    source: https://linear.app/blog/sharing-growth-with-the-people-building-linear
+    as_of: 2026-08-26
+  - label: Annual recurring revenue
+    value: $100M+
+    source: https://linear.app/blog/sharing-growth-with-the-people-building-linear
+    as_of: 2026-08-26
+  - label: Paying companies
+    value: 40,000+
+    source: https://linear.app/blog/sharing-growth-with-the-people-building-linear
+    as_of: 2026-08-26
+  - label: Net revenue retention
+    value: 177%
+    source: https://linear.app/blog/sharing-growth-with-the-people-building-linear
+    as_of: 2026-08-26
+aliases:
+  - Linear
+  - linear.app
+monitor:
+  tier: watch
+  sources:
+    - type: changelog_page
+      url: https://linear.app/changelog
+screenshots:
+  - url: https://linear.app
+    caption: Homepage
+reviewed: 2026-12-08

@@ -1,0 +1,24 @@
+date: 2026-05-06
+date_precision: day
+title: monday.com relaunches as an "AI Work Platform" with built-in agents
+label: monday.com AI Work Platform
+organization: monday.com
+product:
+  - monday.com
+category: agent_work_hub
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: Built-in agents for every customer that plan and carry out work under existing permissions, connectors
+  to Claude, Microsoft 365 Copilot and ChatGPT, and new development tools. The company calls it the biggest change in
+  its history and reports 250,000+ customers.
+tags:
+  - agents
+  - trackers
+  - enterprise
+source_url: https://ir.monday.com/news-and-events/news-releases/news-details/2026/monday-com-Goes-All-In-on-AI-From-Work-Management-Platform-to-AI-Work-Platform/
+source_type: primary
+secondary_sources:
+  - https://siliconangle.com/2026/05/06/monday-com-relaunches-ai-work-platform-native-agents/
+verification: verified
+tools: [monday]

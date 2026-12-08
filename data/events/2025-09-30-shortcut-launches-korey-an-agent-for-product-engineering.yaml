@@ -1,0 +1,24 @@
+date: 2025-09-30
+date_precision: day
+title: Shortcut launches Korey, an agent that turns ideas into dev-ready stories
+label: Shortcut Korey
+organization: Shortcut
+product:
+  - Korey
+category: agent_work_hub
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Korey turns a Slack message or a request in standup into a story with acceptance criteria and tasks,
+  breaks specs into tasks that go to coding agents or back to people, answers status questions and drafts release
+  notes. It works in Shortcut, with GitHub Issues rolling out and Jira and Asana planned.
+tags:
+  - agents
+  - trackers
+  - coding
+source_url: https://www.shortcut.com/blog/introducing-korey-shortcuts-ai-product-manager
+source_type: primary
+secondary_sources:
+  - https://siliconangle.com/2025/09/30/shortcut-debuts-korey-bringing-ai-orchestration-product-management/
+verification: verified
+tools: [shortcut]

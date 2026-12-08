@@ -51,8 +51,9 @@ const tools = defineCollection({
     formerly: z.array(z.string()).default([]),
     org: z.string(),
     // model: a model line (current version below); agent: the thing that does the coding work;
-    // ui: an app or workspace for running and reviewing agents
-    group: z.enum(['model', 'agent', 'ui', 'sdd']),
+    // ui: an app or workspace for running and reviewing agents;
+    // tracker: an issue tracker or work platform that assigns work to agents and reviews the result
+    group: z.enum(['model', 'agent', 'ui', 'sdd', 'tracker']),
     category: z.enum(keys(taxonomy.categories)),
     status: z.enum(['active', 'sunsetting', 'sunset']),
     status_note: z.string().optional(),
@@ -96,7 +97,8 @@ const tools = defineCollection({
       artifacts: z.array(z.string()).default([]),
       note: z.string().optional(),
     }).optional(),
-    // UIs: the agents they run; spec-driven frameworks: the agents they work with
+    // UIs: the agents they run; spec-driven frameworks: the agents they work with;
+    // trackers: the agents work can be assigned to, their own and outside ones
     agents: z.array(z.string()).default([]),
     aliases: z.array(z.string()).default([]),
     match: z.array(z.string()).default([]),

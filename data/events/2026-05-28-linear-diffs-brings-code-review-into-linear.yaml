@@ -1,0 +1,24 @@
+date: 2026-05-28
+date_precision: day
+title: Linear Diffs brings code review into Linear
+label: Linear Diffs
+organization: Linear
+product:
+  - Linear Diffs
+category: agent_work_hub
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Pull requests, including ones written by agents, are reviewed inside Linear, with Guided Reviews (beta)
+  and a Review Inbox. Stacked pull requests followed on 8 Oct 2026 and mobile review in November.
+tags:
+  - trackers
+  - code-review
+  - coding
+source_url: https://linear.app/changelog/2026-05-27-linear-diffs
+source_type: primary
+secondary_sources:
+  - https://linear.app/changelog/2026-10-08-stacked-pull-requests
+verification: verified
+tools: [linear]
+notes: Read on Linear's changelog index. The entry is headed 28 May; its URL says 27 May.

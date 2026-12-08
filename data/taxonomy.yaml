@@ -72,6 +72,11 @@ categories:
     name: Agent platform / API
     lane: platform
     description: Developer APIs, SDKs, managed-agent runtimes, agent frameworks
+  agent_work_hub:
+    name: Tracker as agent hub
+    lane: platform
+    description: Issue trackers and work platforms that assign work to agents and review what comes
+      back (Linear, Jira, Notion, Asana, monday.com...)
   always_on_agent:
     name: Always-on agent
     lane: consumer

@@ -1,0 +1,24 @@
+date: 2026-02-24
+date_precision: day
+title: "Notion 3.3: Custom Agents run team workflows on a schedule or trigger"
+label: Notion Custom Agents
+organization: Notion
+product:
+  - Notion Custom Agents
+category: agent_work_hub
+event_type: launch
+significance: 2
+is_developer_tooling: false
+description: Team agents with their own permissions that route incoming requests into tasks, answer repeat questions
+  and compile updates across Notion, Slack, Mail, Calendar and MCP tools such as Linear and Figma. Early testers built
+  21,000+ agents and Notion runs 2,800 internally. Free until 3 May 2026, then billed in Notion credits.
+tags:
+  - agents
+  - trackers
+  - mcp
+source_url: https://www.notion.com/releases/2026-02-24
+source_type: primary
+secondary_sources:
+  - https://www.notion.com/blog/introducing-custom-agents
+verification: verified
+tools: [notion]

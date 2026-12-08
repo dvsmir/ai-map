@@ -1,0 +1,23 @@
+date: 2026-08-26
+date_precision: day
+title: "Linear: $99M tender at a $2.5B valuation; agents now create half the work"
+label: Linear $2.5B tender
+organization: Linear
+product:
+  - Linear
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: true
+description: Linear passed $100M ARR earlier in 2026, with 40,000+ paying companies and 177% net revenue retention.
+  Agents are installed in 95% of paid workspaces, the share of work they create grew from 3% a year earlier to 50%,
+  and issues with an attached pull request grew sevenfold since January.
+tags:
+  - agents
+  - trackers
+  - adoption
+source_url: https://linear.app/blog/sharing-growth-with-the-people-building-linear
+source_type: primary
+verification: verified
+tools: [linear]
+notes: A tender offer for employee shares, not new capital.

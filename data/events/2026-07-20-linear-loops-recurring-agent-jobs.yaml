@@ -1,0 +1,22 @@
+date: 2026-07-20
+date_precision: day
+title: "Linear Loops: recurring agent jobs that triage work and dispatch it to coding agents"
+label: Linear Loops
+organization: Linear
+product:
+  - Linear Loops
+category: agent_work_hub
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Describe a recurring job in plain language and pick a schedule or an event trigger. Linear Agent then
+  triages incoming issues and hands them to coding agents, turns meeting notes or incident reports into follow-up
+  work and keeps specs current. Anyone with access can inspect each run. Loops use AI credits on all plans.
+tags:
+  - agents
+  - trackers
+  - coding
+source_url: https://linear.app/changelog/2026-07-20-introducing-loops
+source_type: primary
+verification: verified
+tools: [linear]

@@ -1,0 +1,27 @@
+date: 2026-04-27
+date_precision: day
+title: "OpenAI open-sources Symphony: a Linear board as the control plane for Codex"
+label: OpenAI Symphony
+organization: OpenAI
+product:
+  - Symphony
+  - Codex
+category: agent_work_hub
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Symphony is a SPEC.md for an orchestrator that gives every open Linear issue its own agent workspace,
+  keeps a Codex agent working until the task is done and restarts it if it stalls; people review the results. OpenAI
+  reports 6x more merged PRs in some teams over the first three weeks.
+tags:
+  - agents
+  - trackers
+  - multi-agent
+  - open-source
+source_url: https://openai.com/index/open-source-codex-orchestration-symphony
+source_type: primary
+secondary_sources:
+  - https://www.mindstudio.ai/blog/linear-ceo-issue-tracking-dead-openai-symphony-built-on-linear
+verification: verified
+tools: [linear, codex]
+notes: Linear's founder pointed to a spike in new workspaces after the release.

@@ -1,0 +1,61 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: ClickUp
+org: ClickUp
+group: tracker
+category: agent_work_hub
+status: active
+summary: All-in-one work platform that bought the coding-agent startup Codegen in December 2025. A task assigned to
+  its cloud coding agent comes back as a pull request in the task thread, and nothing merges without a person's
+  approval. Super Agents take on other work and draw on pooled AI credits.
+links:
+  site: https://clickup.com
+  docs: https://help.clickup.com/hc/en-us/articles/33877442924183-Codegen-integration
+  pricing: https://clickup.com/plans
+agents:
+  - ClickUp Cloud Agents
+  - Super Agents
+  - Cursor
+surfaces:
+  - Web
+  - Desktop
+  - Mobile
+features:
+  - "Cloud coding agent: assign a task or @mention it; it shows a live plan and changed files in the thread and
+    returns a pull request linked to the task"
+  - "Review before merge: a person checks the diff and the checks, then approves"
+  - "Super Agents: agents with memory that take on work across the workspace, paid from pooled AI credits"
+  - Tasks can also be assigned to Cursor's background agent, by hand or by an automation
+  - Codegen's ticket-to-pull-request agent came with the December 2025 acquisition
+pricing:
+  - plan: Free Forever
+    price: $0
+  - plan: Core
+    price: $9 per user/month
+    note: billed yearly
+  - plan: Business
+    price: $17 per user/month
+    note: billed yearly
+  - plan: Enterprise
+    price: Custom
+  - plan: Max
+    price: $100 per user/month
+    note: billed yearly
+pricing_source: https://clickup.com/plans
+pricing_note: AI credits cost $10 per 10,000 on any paid plan; Super Agents draw on them. From the plans page on 2026-12-08.
+numbers:
+  - label: Annual recurring revenue
+    value: $300M+
+    source: https://www.businesswire.com/news/home/20250909757692/en
+    as_of: 2025-09-09
+  - label: Users (vendor claim)
+    value: 20M+
+    source: https://www.businesswire.com/news/home/20250909757692/en
+    as_of: 2025-09-09
+aliases:
+  - ClickUp
+monitor:
+  tier: off
+screenshots:
+  - url: https://clickup.com/agents/codegen
+    caption: Turn a ClickUp task into a pull request
+reviewed: 2026-12-08

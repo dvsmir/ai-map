@@ -1,0 +1,61 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Jira
+org: Atlassian
+group: tracker
+category: agent_work_hub
+status: active
+summary: Atlassian's issue tracker, now sold as "the place for agentic teamwork". Rovo agents and outside agents sit
+  in the assignee field, answer @mentions and start when a work item reaches a set status. Coding work can go to
+  Claude, Cursor, Codex, GitHub Copilot or Jira's own coding agent, and every agent action is logged for review.
+links:
+  site: https://www.atlassian.com/software/jira
+  docs: https://support.atlassian.com/jira-software-cloud/docs/collaborate-on-work-items-with-ai-agents/
+  pricing: https://www.atlassian.com/software/jira/pricing
+  changelog: https://www.atlassian.com/software/jira/release
+agents:
+  - Rovo agents
+  - Jira Coding Agent
+  - Claude
+  - Cursor
+  - Codex
+  - GitHub Copilot
+surfaces:
+  - Web
+  - Mobile
+  - Slack
+features:
+  - "Agents in the assignee field next to people: Rovo agents, your own agents and partner agents"
+  - "@mention an agent in a comment, or add it to a workflow status or board column so it picks up work on its own"
+  - Coding work can be assigned to Claude, Cursor, Codex, GitHub Copilot or the native Jira Coding Agent
+  - "Review: the session history of what each agent did and decided, to catch drift early"
+  - Partner agents from Amplitude, Canva, Figma, Gamma and others
+  - Rovo MCP server and the Teamwork Graph CLI give coding agents Jira and Confluence context
+  - "Jira for Slack: create a work item in a thread and assign it to a coding agent"
+pricing:
+  - plan: Free
+    price: $0
+    note: up to 10 users; no Rovo
+  - plan: Standard
+    price: $8.48 per user/month
+    note: Rovo agents; 25 credits per user/month
+  - plan: Premium
+    price: $15.56 per user/month
+    note: 70 Rovo credits per user/month
+  - plan: Enterprise
+    price: Custom
+    note: annual billing; 150 Rovo credits per user/month
+pricing_source: https://www.atlassian.com/software/jira/pricing
+pricing_note: From the pricing page on 2026-12-07. Rovo credits are pooled across the organization and reset monthly.
+aliases:
+  - Jira
+  - Jira Software
+  - Agents in Jira
+monitor:
+  tier: watch
+  sources:
+    - type: changelog_page
+      url: https://www.atlassian.com/software/jira/release
+screenshots:
+  - url: https://www.atlassian.com/software/jira/dev
+    caption: Jira for developers, with coding agents as assignees
+reviewed: 2026-12-08

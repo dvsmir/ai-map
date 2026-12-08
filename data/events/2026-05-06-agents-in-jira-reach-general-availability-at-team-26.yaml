@@ -1,0 +1,25 @@
+date: 2026-05-06
+date_precision: day
+title: Agents in Jira reach general availability at Team '26
+label: Agents in Jira GA
+organization: Atlassian
+product:
+  - Jira
+category: agent_work_hub
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Agents take work items when assigned, @mentioned or when work moves into a set status, and every action
+  is logged. Partner agents include Amplitude, Canva, Cursor, Figma, Gamma and GitHub Copilot. Rovo can also turn
+  Confluence docs, meeting notes and emails into work items.
+tags:
+  - agents
+  - trackers
+  - enterprise
+source_url: https://www.atlassian.com/blog/company-news/teamwork-collection-team-26
+source_type: primary
+secondary_sources:
+  - https://community.atlassian.com/forums/discussion/3194583/introducing-agents-in-jira
+verification: verified
+tools: [jira]
+notes: GA covers Jira Cloud Standard, Premium and Enterprise, per Atlassian's community post.

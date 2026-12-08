@@ -1,0 +1,26 @@
+date: 2026-03-24
+date_precision: day
+title: Linear Agent launches as Linear's CEO declares issue tracking dead
+label: Linear Agent
+organization: Linear
+product:
+  - Linear Agent
+category: agent_work_hub
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: An agent built into Linear (desktop, mobile, comments, Slack, Teams) that finds related issues,
+  summarizes context and takes actions, with saved skills and automations that start when an issue enters triage.
+  Karri Saarinen's essay "Issue tracking is dead" recast Linear as the place where people direct agents.
+tags:
+  - agents
+  - trackers
+  - coding
+source_url: https://linear.app/changelog/2026-03-24-introducing-linear-agent
+source_type: primary
+secondary_sources:
+  - https://linear.app/next
+  - https://www.devclass.com/development/2026/03/27/linear-moves-sideways-to-agentic-ai-as-ceo-declares-issue-tracking-dead/5211661
+verification: verified
+tools: [linear]
+notes: Public beta, free during the beta. Code Intelligence was announced as coming soon and entered beta on 14 May 2026.

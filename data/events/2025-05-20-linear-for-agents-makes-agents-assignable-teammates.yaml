@@ -1,0 +1,22 @@
+date: 2025-05-20
+date_precision: day
+title: "Linear for Agents: agents become assignable teammates in Linear"
+label: Linear for Agents
+organization: Linear
+product:
+  - Linear for Agents
+category: agent_work_hub
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: Agents join a workspace as app users. They can be assigned issues, added to teams and projects and
+  @mentioned in comments. Launch partners were Devin (scopes issues and drafts PRs), ChatPRD and Codegen; anyone can
+  build an agent with the Agent API.
+tags:
+  - agents
+  - trackers
+  - coding
+source_url: https://linear.app/changelog/2025-05-20-linear-for-agents
+source_type: primary
+verification: verified
+tools: [linear, devin]

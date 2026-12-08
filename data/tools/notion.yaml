@@ -1,0 +1,66 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Notion
+org: Notion
+group: tracker
+category: agent_work_hub
+status: active
+summary: Docs-and-databases workspace that now runs agents. Custom Agents work on schedules or triggers with their own
+  permissions; since July 2026 outside agents such as Claude and Cursor take tasks from a shared board, answer
+  @mentions and run where the team can watch them.
+links:
+  site: https://www.notion.com
+  docs: https://www.notion.com/product/agents
+  pricing: https://www.notion.com/pricing
+  changelog: https://www.notion.com/releases
+agents:
+  - Notion Agent
+  - Custom Agents
+  - Claude
+  - Cursor
+surfaces:
+  - Web
+  - Desktop
+  - Mobile
+  - Slack
+features:
+  - "Custom Agents: team agents that run on a schedule or trigger, each with its own page-level permissions"
+  - "External Agents: assign tasks to Claude or Cursor from a team board and @mention them like teammates"
+  - "Notion Agent: a personal agent that works on request with the user's own permissions"
+  - Every agent run is logged, and changes can be undone through version history
+  - Agents reach Slack, Notion Mail and Calendar, and MCP servers such as Linear, Figma and HubSpot
+  - Agent skills shared across a team
+pricing:
+  - plan: Free
+    price: $0
+  - plan: Plus
+    price: $10 per seat/month
+  - plan: Business
+    price: $20 per seat/month
+    note: Notion Agent included; Custom Agents use Notion credits
+  - plan: Enterprise
+    price: Custom
+pricing_source: https://www.notion.com/pricing
+pricing_note: Custom Agents run on Notion credits at $10 per 1,000 a month, sold on Business and Enterprise. From the
+  pricing page on 2026-12-08.
+numbers:
+  - label: Custom Agents built by early testers
+    value: 21,000+
+    source: https://www.notion.com/releases/2026-02-24
+    as_of: 2026-02-24
+  - label: Custom Agents running at Notion
+    value: "2,800"
+    source: https://www.notion.com/releases/2026-02-24
+    as_of: 2026-02-24
+aliases:
+  - Notion
+  - Notion Agents
+  - Custom Agents
+monitor:
+  tier: watch
+  sources:
+    - type: changelog_page
+      url: https://www.notion.com/releases
+screenshots:
+  - url: https://www.notion.com/product/agents
+    caption: Notion Agents
+reviewed: 2026-12-08

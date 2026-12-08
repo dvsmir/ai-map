@@ -1,0 +1,26 @@
+date: 2026-02-25
+date_precision: day
+title: "Agents in Jira open beta: assign work items to agents like teammates"
+label: Agents in Jira (beta)
+organization: Atlassian
+product:
+  - Jira
+  - Rovo
+category: agent_work_hub
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: Agents appear in the assignee field next to people, answer @mentions in comments and can be added to a
+  workflow status so they pick up work automatically. Rovo agents and partner agents such as the GitHub Copilot
+  coding agent are available, all under Jira's existing permissions.
+tags:
+  - agents
+  - trackers
+  - enterprise
+source_url: https://www.atlassian.com/blog/announcements/ai-agents-in-jira
+source_type: primary
+secondary_sources:
+  - https://community.atlassian.com/forums/Jira-articles/Introducing-Agents-in-Jira-now-in-open-beta/ba-p/3194583
+verification: verified
+tools: [jira, github-copilot]
+notes: Atlassian's post is dated 25 Feb 2026; the community announcement of the open beta followed in early March.

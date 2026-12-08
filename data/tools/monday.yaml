@@ -1,0 +1,62 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: monday.com
+org: monday.com
+group: tracker
+category: agent_work_hub
+status: active
+summary: Work management platform that relaunched in May 2026 as an "AI Work Platform". Built-in agents take work on
+  boards under the team's permissions, and outside agents can sign up for their own accounts and API keys and work
+  next to the people they act for.
+links:
+  site: https://monday.com
+  pricing: https://monday.com/pricing
+agents:
+  - monday agents
+  - Claude
+  - ChatGPT
+  - Microsoft Copilot
+  - Gemini
+  - Cursor
+  - OpenClaw
+surfaces:
+  - Web
+  - Mobile
+features:
+  - "monday agents: built-in agents that plan, coordinate and carry out work on boards under existing permissions"
+  - "Agent sign-up: outside agents get their own accounts, instant GraphQL API keys and the same permissions as their
+    team, free on all plans"
+  - MCP support and one-click connectors to Claude, Microsoft 365 Copilot and ChatGPT
+  - AI workflow builder that chains agents and AI steps across boards
+  - monday vibe for building apps on monday data
+  - Agentalent.ai, a marketplace for hiring enterprise agents
+pricing:
+  - plan: Free
+    price: $0
+    note: up to 2 seats
+  - plan: Basic
+    price: $9 per seat/month
+    note: billed yearly; 1,000 AI credits a month
+  - plan: Standard
+    price: $12 per seat/month
+    note: billed yearly; 2,000 AI credits a month
+  - plan: Pro
+    price: $19 per seat/month
+    note: billed yearly; 3,000 AI credits a month
+  - plan: Enterprise
+    price: Custom
+pricing_source: https://monday.com/pricing
+pricing_note: Work management plans from the pricing page on 2026-12-08; credit minimums from monday.com support.
+numbers:
+  - label: Customers
+    value: 250,000+
+    source: https://ir.monday.com/news-and-events/news-releases/news-details/2026/monday-com-Goes-All-In-on-AI-From-Work-Management-Platform-to-AI-Work-Platform/
+    as_of: 2026-05-06
+aliases:
+  - monday.com
+  - monday agents
+monitor:
+  tier: off
+screenshots:
+  - url: https://monday.com
+    caption: Homepage
+reviewed: 2026-12-08

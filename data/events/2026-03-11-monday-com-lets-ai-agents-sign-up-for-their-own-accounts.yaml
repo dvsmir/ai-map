@@ -1,0 +1,24 @@
+date: 2026-03-11
+date_precision: day
+title: monday.com lets AI agents sign up and work on its platform
+label: monday.com agent sign-up
+organization: monday.com
+product:
+  - monday.com
+category: agent_work_hub
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: A separate sign-up path for agents acting for people, with an open-source "reverse CAPTCHA", instant
+  GraphQL API keys, MCP support and the same permissions as their human team. Free on all plans. Named platforms
+  include Claude, ChatGPT, Copilot, Gemini, Cursor and OpenClaw.
+tags:
+  - agents
+  - trackers
+  - mcp
+source_url: https://ir.monday.com/news-and-events/news-releases/news-details/2026/monday-com-Welcomes-AI-Agents-to-Its-Platform-Marking-a-Shift-in-How-Work-Gets-Done/
+source_type: primary
+secondary_sources:
+  - https://builtin.com/articles/mondaycom-ai-agent-onboarding-20260313
+verification: verified
+tools: [monday]
