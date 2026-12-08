@@ -6,13 +6,18 @@ category: infrastructure
 event_type: partnership
 significance: 2
 is_developer_tooling: false
-description: Anthropic agrees to use the full capacity of the Colossus 1 data center that SpaceX took over with xAI, reportedly
-  for $1.25B a month through 2029.
+description: Anthropic agrees to use all of Colossus 1 in Memphis, which SpaceX took over with xAI, adding more than 300
+  MW and over 220,000 Nvidia GPUs within the month to lift Claude rate limits. The two also said they would explore orbital
+  AI compute.
 tags:
 - chips
-source_url: https://www.cnbc.com/2026/05/06/anthropic-spacex-data-center-capacity.html
+source_url: https://siliconangle.com/2026/05/06/anthropic-use-spacexs-colossus-1-supercomputer-inference/
 source_type: press
 secondary_sources:
+- https://x.ai/news/anthropic-compute-partnership
+- https://www.morningstar.com/news/marketwatch/20260506224/anthropic-strikes-spacex-deal-to-fuel-claude-code-growth-and-for-data-centers-in-space
+- https://www.cnbc.com/2026/05/06/anthropic-spacex-data-center-capacity.html
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified
+notes: Announced at Anthropic's Code with Claude conference. The reported price of $1.25B a month was not confirmed in the
+  sources checked.

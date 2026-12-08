@@ -6,14 +6,15 @@ category: research_benchmark
 event_type: milestone
 significance: 1
 is_developer_tooling: false
-description: About 950 Claude agents searched DNA databases for 21 hours and identified "ART", a previously unknown phage
-  enzyme system with CRISPR-like repeats.
+description: Claude agents ran 949 sessions over 21.5 hours without human input and found ART (array-associated reverse
+  transcriptases), an undescribed phage enzyme system next to a CRISPR-like repeat array with no cas genes nearby. Its function
+  is unknown, and the preprint is not peer reviewed.
 tags:
 - biology
 - multi-agent
-source_url: https://thenextweb.com/news/anthropic-claude-enzyme-system-crispr-like-repeats
-source_type: press
+source_url: https://www.anthropic.com/news/claude-discovers-novel-enzyme-system
+source_type: primary
 secondary_sources:
+- https://thenextweb.com/news/anthropic-claude-enzyme-system-crispr-like-repeats
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

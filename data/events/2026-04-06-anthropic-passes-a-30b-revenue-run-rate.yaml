@@ -6,13 +6,16 @@ category: industry
 event_type: milestone
 significance: 2
 is_developer_tooling: false
-description: Anthropic reports annualized revenue above $30B, up from about $9B at the end of 2025 and ahead of OpenAI's
-  roughly $24B.
+description: Anthropic says its run-rate passed $30B, up from about $9B at the end of 2025, as it confirms a multi-gigawatt
+  TPU deal with Google and Broadcom. Over 1,000 business customers now spend more than $1M a year; OpenAI had reported about
+  $2B a month the week before.
 tags:
 - adoption
-source_url: https://venturebeat.com/technology/anthropic-says-it-hit-a-30-billion-revenue-run-rate-after-crazy-80x-growth
+source_url: https://www.bloomberg.com/news/articles/2026-04-06/broadcom-confirms-deal-to-ship-google-tpu-chips-to-anthropic
 source_type: press
 secondary_sources:
+- https://www.morningstar.com/news/marketwatch/2026040794/anthropic-appears-to-have-overtaken-openai-on-this-key-financial-metric
+- https://venturebeat.com/technology/anthropic-says-it-hit-a-30-billion-revenue-run-rate-after-crazy-80x-growth
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified
+notes: VentureBeat's 8 May piece covers Amodei's later remarks on the same figure.

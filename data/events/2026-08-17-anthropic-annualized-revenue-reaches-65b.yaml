@@ -6,13 +6,14 @@ category: industry
 event_type: milestone
 significance: 2
 is_developer_tooling: false
-description: Anthropic tells investors its run-rate reached $65B at the end of July, up sevenfold in a year and ahead of
-  about $40B at OpenAI.
+description: Anthropic tells investors its run-rate passed $65B at the end of July, up from $47B in May and about $9B at
+  the end of 2025, with preliminary second-quarter revenue of about $11.5B. OpenAI's run-rate was reported at about $40B.
 tags:
 - adoption
-source_url: https://www.cnbc.com/2026/08/17/anthropic-says-annualized-revenue-climbed-to-65-billion-in-july.html
+source_url: https://axios.com/2026/08/17/anthropic-revenue-run-rate-ipo-openai
 source_type: press
 secondary_sources:
+- https://www.thestar.com.my/tech/tech-news/2026/08/18/anthropic-revenue-run-rate-tops-65-billion-source-says
+- https://www.cnbc.com/2026/08/17/anthropic-says-annualized-revenue-climbed-to-65-billion-in-july.html
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

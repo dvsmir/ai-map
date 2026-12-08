@@ -8,11 +8,11 @@ category: policy
 event_type: announcement
 significance: 1
 is_developer_tooling: false
-description: The encyclical centres on protecting the human person in the age of AI. Anthropic co-founder Chris Olah joined
+description: Magnifica Humanitas, signed on 15 May and presented on 25 May, covers AI's risks to jobs, information and the
+  concentration of power, and calls for stronger regulation and independent oversight. Anthropic co-founder Chris Olah joined
   the presentation.
 source_url: https://time.com/article/2026/05/25/pope-leo-encyclical-ai-magnifica-humanitas/
 source_type: press
 secondary_sources:
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

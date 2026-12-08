@@ -1,18 +1,21 @@
-date: 2026-09-29
+date: 2026-09-12
 date_precision: day
-title: OpenAI puts its 2026 IPO on hold
+title: 'Altman: OpenAI will not go public in 2026'
 organization: OpenAI
 category: industry
 event_type: announcement
 significance: 2
 is_developer_tooling: false
-description: OpenAI shelves a 2026 listing and seeks at least $30B at a $1.4T valuation instead, citing a new stage of safety
-  requirements.
+description: Sam Altman tells Fortune that an IPO now would be ill-advised given AI safety concerns and that it will not
+  happen in 2026. OpenAI had filed confidentially in June; on 29 Sep Bloomberg reported it was raising at least $30B privately
+  at about $1.4T.
 tags:
 - markets
-source_url: https://www.coindesk.com/markets/2026/09/30/openai-targets-usd1-4-trillion-valuation-and-unveils-dots-ai-agent
+source_url: https://fortune.com/2026/09/12/sam-altman-openai-ipo-delay-ill-advised-moment-safety-concerns/
 source_type: press
 secondary_sources:
+- https://www.thestar.com.my/tech/tech-news/2026/09/13/openai-ipo-will-not-happen-in-2026-amid-ai-safety-fears-altman-says
+- https://www.coindesk.com/markets/2026/09/30/openai-targets-usd1-4-trillion-valuation-and-unveils-dots-ai-agent
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified
+notes: ai-timeline.org dates this 29 Sep, the day of the funding report. File name kept.

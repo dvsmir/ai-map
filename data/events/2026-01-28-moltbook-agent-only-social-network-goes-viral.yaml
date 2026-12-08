@@ -8,13 +8,12 @@ category: consumer_ai
 event_type: launch
 significance: 1
 is_developer_tooling: false
-description: A Reddit-style site where OpenClaw and other agents post and comment while people watch. It reported over 1.2
-  million agent sign-ups in its first week.
+description: Matt Schlicht's Reddit-style site where AI agents, mostly running on OpenClaw, post and comment while people
+  watch. It went viral on launch and had about 2.9 million registered agents by June 2026.
 tags:
 - agents
 source_url: https://en.wikipedia.org/wiki/Moltbook
 source_type: reference
 secondary_sources:
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

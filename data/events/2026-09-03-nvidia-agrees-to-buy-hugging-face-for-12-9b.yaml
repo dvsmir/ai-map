@@ -8,7 +8,8 @@ category: m_and_a
 event_type: acquisition
 significance: 2
 is_developer_tooling: true
-description: Nvidia's second-largest deal after Groq brings the main hub for open models and datasets in-house.
+description: Nvidia confirms the $12.93B deal in a blog post by Jensen Huang. Hugging Face, the main hub for open models
+  and datasets, had earlier turned down a $500M offer from Nvidia.
 tags:
 - open-source
 - consolidation
@@ -16,5 +17,4 @@ source_url: https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-huggin
 source_type: press
 secondary_sources:
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

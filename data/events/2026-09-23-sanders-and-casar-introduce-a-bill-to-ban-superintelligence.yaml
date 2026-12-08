@@ -8,14 +8,16 @@ category: policy
 event_type: regulation
 significance: 1
 is_developer_tooling: false
-description: The bill would ban artificial superintelligence and pause advanced AI development until a cabinet-level Department
-  of AI exists.
+description: The bill would permanently ban artificial superintelligence, pause advanced AI development until a new federal
+  regulator sets safety rules, create a Department of AI and seek international agreements; violations could bring up to
+  20 years in prison. The two had announced it on 3 Sep.
 tags:
 - regulation
 - safety
-source_url: https://www.sanders.senate.gov/press-releases/news-sanders-casar-introduce-legislation-to-ban-artificial-superintelligence-and-temporarily-pause-advanced-ai-development/
-source_type: primary
+source_url: https://pbs.org/newshour/politics/sen-bernie-sanders-unveils-bill-to-ban-artificial-superintelligence-and-create-department-of-ai
+source_type: press
 secondary_sources:
+- https://www.sanders.senate.gov/press-releases/news-sanders-casar-introduce-legislation-to-ban-artificial-superintelligence-and-temporarily-pause-advanced-ai-development/
+- https://www.sanders.senate.gov/wp-content/uploads/Ban-Artificial-Superintelligence-Act-Release-Summary.pdf
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

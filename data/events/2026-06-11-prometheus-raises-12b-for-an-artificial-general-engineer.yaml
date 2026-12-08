@@ -6,11 +6,10 @@ category: funding
 event_type: funding
 significance: 1
 is_developer_tooling: false
-description: Co-led by Jeff Bezos and Vik Bajaj, the company raises at a $41B valuation to build AI for physical design
-  and manufacturing.
+description: The company, co-founded by Jeff Bezos and former Verily co-founder Vik Bajaj, raises its second round at a
+  $41B valuation to build AI that designs and manufactures complex physical systems, from jet engines to drug compounds.
 source_url: https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/
 source_type: press
 secondary_sources:
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

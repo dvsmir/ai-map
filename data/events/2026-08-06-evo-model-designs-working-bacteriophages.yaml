@@ -1,21 +1,23 @@
 date: 2026-08-06
 date_precision: day
 title: Evo genome model designs working bacteriophages
-organization: Arc Institute
+organization: Stanford / Arc Institute
 product:
-- Evo
+- Evo 2
 category: research_benchmark
 event_type: milestone
 significance: 2
 is_developer_tooling: false
-description: Stanford and Arc Institute researchers report in Science that genomes designed by the Evo model gave 16 viable
-  bacteriophages, raising biosecurity concerns.
+description: Stanford and Arc Institute researchers report in Science that the Evo 1 and Evo 2 genome models wrote complete
+  phage genomes. Of nearly 300 synthesized, 16 were viable, and a mix of them killed resistant E. coli. Viruses that infect
+  humans were left out of training to limit misuse.
 tags:
 - biology
 - safety
-source_url: https://www.cnn.com/2026/08/06/health/ai-viruses-bacteriophages
+source_url: https://news.stanford.edu/stories/2026/08/evo-2-ai-tool-e-coli-killer-bacteriophages
 source_type: press
 secondary_sources:
+- https://betanews.com/article/ai-designed-viruses-stanford-arc-institute/
+- https://www.cnn.com/2026/08/06/health/ai-viruses-bacteriophages
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

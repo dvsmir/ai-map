@@ -6,13 +6,16 @@ category: m_and_a
 event_type: acquisition
 significance: 1
 is_developer_tooling: false
-description: A two-year-old AI holding company agrees to take American Express Global Business Travel private, with support
-  from General Catalyst and Alpha Wave.
+description: Long Lake, an AI holding company founded in 2023 that buys service businesses and runs them with AI, agrees
+  to take American Express Global Business Travel private for $9.50 a share in cash, backed by General Catalyst and Alpha
+  Wave. The deal closed on 30 September 2026.
 tags:
 - enterprise
-source_url: https://www.morningstar.com/news/business-wire/20260504231235/long-lake-agrees-to-acquire-american-express-global-business-travel-the-worlds-largest-corporate-travel-platform-for-63-billion-with-support-from-general-catalyst-and-alpha-wave
+source_url: https://skift.com/2026/05/04/amex-gbt-acquired-general-catalyst-long-lake-6-3-billion/
 source_type: press
 secondary_sources:
+- https://www.travelweekly.com/Travel-News/Corporate-Travel/Long-Lake-Management-acquire-American-Express-GBT
+- https://www.lw.com/en/news/2026/09/latham-watkins-advises-long-lake-in-completed-acquisition-of-american-express-global-business-travel
+- https://www.morningstar.com/news/business-wire/20260504231235/long-lake-agrees-to-acquire-american-express-global-business-travel-the-worlds-largest-corporate-travel-platform-for-63-billion-with-support-from-general-catalyst-and-alpha-wave
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

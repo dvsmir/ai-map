@@ -6,13 +6,15 @@ category: industry
 event_type: announcement
 significance: 1
 is_developer_tooling: false
-description: SpaceX files to list on Nasdaq as SPCX at a target of about $1.75T, with Starlink and the merged xAI inside
-  the company.
+description: SpaceX makes its S-1 public, planning a Nasdaq listing as SPCX at a target of about $1.75T and a raise of up
+  to $75B. The company includes xAI, merged in February; trading was set for 12 June.
 tags:
 - markets
-source_url: https://www.bloomberg.com/graphics/2026-spacex-ipo-stock-market-nasdaq-listings/
+source_url: https://aljazeera.com/economy/2026/5/20/elon-musks-spacex-unveils-filing-for-blockbuster-ipo
 source_type: press
 secondary_sources:
+- https://finance.yahoo.com/markets/stocks/articles/spacex-files-historic-ipo-215623997.html
+- https://www.bloomberg.com/graphics/2026-spacex-ipo-stock-market-nasdaq-listings/
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified
+notes: The confidential filing came on 1 April (CoinDesk).

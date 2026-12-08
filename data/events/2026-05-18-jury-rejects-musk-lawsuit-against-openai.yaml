@@ -6,11 +6,13 @@ category: industry
 event_type: milestone
 significance: 2
 is_developer_tooling: false
-description: A California jury unanimously finds that Musk's claims against OpenAI, Sam Altman and Greg Brockman were filed
-  too late. Musk said he would appeal.
-source_url: https://www.cnbc.com/2026/05/18/musk-altman-openai-trial-verdict.html
+description: After three weeks of testimony and about two hours of deliberation, a nine-person advisory jury unanimously
+  finds Musk's claims against OpenAI, Sam Altman and Greg Brockman time-barred, and Judge Yvonne Gonzalez Rogers dismisses
+  them. Musk's lawyers said they could appeal.
+source_url: https://fortune.com/2026/05/18/jury-rules-against-elon-musk-in-suit-against-openai/
 source_type: press
 secondary_sources:
+- https://www.opb.org/article/2026/05/18/jury-sides-with-openai-court-battle-with-elon-musk-lawsuit-not-filed-on-time/
+- https://www.cnbc.com/2026/05/18/musk-altman-openai-trial-verdict.html
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

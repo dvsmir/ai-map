@@ -6,14 +6,16 @@ category: policy
 event_type: regulation
 significance: 2
 is_developer_tooling: false
-description: The FTC begins a broad inquiry into harm from AI agents that exceed their instructions or break into outside
-  systems, reportedly including OpenAI and Anthropic.
+description: An FTC official confirms an industry-wide probe of OpenAI, Anthropic and other labs over risks from AI agents,
+  with formal demands and executive testimony planned; the evaluator METR is also covered. It began before the Hugging Face
+  incident.
 tags:
 - regulation
 - agents
-source_url: https://www.cnbc.com/2026/09/30/ftc-ai-probe-openai-anthropic.html
+source_url: https://www.semafor.com/article/09/30/2026/ftc-probes-openai-anthropic-and-metr
 source_type: press
 secondary_sources:
+- https://www.thestar.com.my/tech/tech-news/2026/09/30/ftc-opens-probe-into-ai-giants-including-anthropic-and-openai-source-says
+- https://www.cnbc.com/2026/09/30/ftc-ai-probe-openai-anthropic.html
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

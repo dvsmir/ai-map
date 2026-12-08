@@ -6,12 +6,14 @@ category: industry
 event_type: announcement
 significance: 2
 is_developer_tooling: false
-description: OpenAI confirms a confidential IPO filing at an $852B valuation and says the timing of a listing is undecided.
+description: OpenAI says it has submitted a confidential draft S-1, announcing it because it expected a leak, and that a
+  listing may be a while off. It came a week after Anthropic's filing.
 tags:
 - markets
-source_url: https://www.cnbc.com/2026/06/08/openai-confidentially-files-for-ipo-prepping-wall-street-for-ai-debut.html
-source_type: press
+source_url: https://openai.com/index/openai-submits-confidential-s-1/
+source_type: primary
 secondary_sources:
+- https://www.morningstar.com/news/marketwatch/20260608408/openai-files-confidentially-for-ipo-but-theres-a-catch
+- https://www.cnbc.com/2026/06/08/openai-confidentially-files-for-ipo-prepping-wall-street-for-ai-debut.html
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified

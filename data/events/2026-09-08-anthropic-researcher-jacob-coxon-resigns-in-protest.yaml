@@ -6,7 +6,8 @@ category: people
 event_type: leadership
 significance: 1
 is_developer_tooling: false
-description: A pretraining researcher quits publicly, accusing Anthropic and OpenAI of racing toward self-improving superintelligence.
+description: A researcher who said he had spent three years at Anthropic and OpenAI quits publicly, accusing both of racing
+  toward self-improving superintelligence ahead of safety.
 tags:
 - people
 - safety
@@ -14,5 +15,5 @@ source_url: https://fortune.com/2026/09/10/anthropic-jacob-coxon-gambling-with-l
 source_type: press
 secondary_sources:
 - https://ai-timeline.org/
-verification: candidate
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+verification: verified
+notes: Fortune's 10 Sep story dates the post to Tuesday, 8 Sep.

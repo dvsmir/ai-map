@@ -6,15 +6,18 @@ category: research_benchmark
 event_type: milestone
 significance: 2
 is_developer_tooling: false
-description: Anthropic mathematician Levent Alpöge posts a counterexample, credited to Claude Fable 5, that disproves the
-  conjecture in every dimension above two. The two-dimensional case stays open.
+description: Levent Alpöge, a mathematician at Anthropic, posts an explicit counterexample in three variables that he credits
+  to Claude Fable 5; it disproves the conjecture in every dimension above two. The two-variable case remains open.
 tags:
 - math
-source_url: https://www.sciencedaily.com/releases/2026/08/260804034634.htm
-source_type: press
+source_url: https://en.wikipedia.org/wiki/Jacobian_conjecture
+source_type: reference
 secondary_sources:
+- https://www.sciencedaily.com/releases/2026/08/260804034634.htm
+- https://www.smithsonianmag.com/smart-news/ai-disproves-a-decades-old-mathematical-idea-the-biggest-conjecture-that-the-tech-has-played-a-role-in-yet-180989189/
+- https://arxiv.org/pdf/2608.00222
 - https://ai-timeline.org/
-verification: candidate
+verification: verified
 tools:
 - claude-fable
-notes: Imported from ai-timeline.org on 2026-12-08; the source was not opened.
+notes: Some sources date the post 20 July because of time zones.
