@@ -1,0 +1,63 @@
+# Spec-driven development framework. Facts need a source; numbers carry `source` and `as_of`.
+name: BMad Method
+org: BMad Code
+group: sdd
+category: spec_framework
+status: active
+summary: "Agile AI-driven development method delivered as agent skills: a coordinating bmad agent and specialist agents
+  produce briefs, specs, UX, architecture and stories, scaling from a one-step change to a team initiative."
+links:
+  site: https://docs.bmad-method.org
+  docs: https://docs.bmad-method.org/start/how-bmad-works/
+  repo: bmad-code-org/BMAD-METHOD
+license: MIT
+agents:
+  - Claude Code
+  - Codex
+  - Cursor
+  - tools that support Agent Skills
+surfaces:
+  - CLI
+  - agent commands / skills
+features:
+  - bmad agent coordinates setup, updates and what to run next
+  - Small changes go straight to bmad-build; larger work gets specs, UX, architecture and tickets
+  - Built on the open Agent Skills format
+  - Per-project and per-person customisation without forking
+  - Free, with no paid skill packs
+pricing:
+  - plan: Open source
+    price: $0
+    note: runs in your own coding agent
+spec:
+  approach: spec-first
+  workflow:
+    - brief
+    - spec (PRD)
+    - UX and architecture
+    - stories
+    - build
+  artifacts:
+    - briefs
+    - specifications
+    - architecture
+    - stories
+numbers:
+  - label: GitHub stars
+    value: 56.3k
+    source: https://github.com/bmad-code-org/BMAD-METHOD
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v7.2.1 (2026-12-07)
+    source: https://github.com/bmad-code-org/BMAD-METHOD/releases
+    as_of: 2026-12-08
+aliases:
+  - BMad Method
+  - BMAD-METHOD
+  - BMAD
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: bmad-code-org/BMAD-METHOD
+reviewed: 2026-12-08

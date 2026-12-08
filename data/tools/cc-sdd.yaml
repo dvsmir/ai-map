@@ -1,0 +1,63 @@
+# Spec-driven development framework. Facts need a source; numbers carry `source` and `as_of`.
+name: cc-sdd
+org: gotalab
+group: sdd
+category: spec_framework
+status: active
+summary: "Kiro-style spec-driven workflow installed as Agent Skills: discovery, requirements, design and tasks, then
+  long-running autonomous implementation with a fresh implementer and an independent reviewer per task."
+links:
+  site: https://github.com/gotalab/cc-sdd
+  repo: gotalab/cc-sdd
+license: MIT
+agents:
+  - Claude Code
+  - Codex
+  - Cursor
+  - GitHub Copilot
+  - Devin Local
+  - OpenCode
+  - Gemini CLI
+surfaces:
+  - CLI
+  - agent commands / skills
+features:
+  - 17 skills per install, loaded on demand
+  - "/kiro-impl: TDD per task behind a feature flag, with independent review"
+  - /kiro-spec-batch turns a roadmap into several specs by dependency wave
+  - Existing Kiro specs stay compatible
+  - Treats the spec as a contract between parts of the system; code stays the source of truth
+pricing:
+  - plan: Open source
+    price: $0
+    note: runs in your own coding agent
+spec:
+  approach: spec-anchored
+  workflow:
+    - discovery
+    - requirements
+    - design
+    - tasks
+    - implement
+  artifacts:
+    - requirements.md
+    - design.md
+    - tasks.md
+  note: Humans approve the contract at phase gates; agents write the spec.
+numbers:
+  - label: GitHub stars
+    value: 3.8k
+    source: https://github.com/gotalab/cc-sdd
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v3.1.0 (2026-09-23)
+    source: https://github.com/gotalab/cc-sdd/releases
+    as_of: 2026-12-08
+aliases:
+  - cc-sdd
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: gotalab/cc-sdd
+reviewed: 2026-12-08

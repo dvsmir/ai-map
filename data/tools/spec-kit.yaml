@@ -1,0 +1,68 @@
+# Spec-driven development framework. Facts need a source; numbers carry `source` and `as_of`.
+name: Spec Kit
+org: GitHub
+group: sdd
+category: spec_framework
+status: active
+summary: "GitHub's open-source toolkit that gives coding agents structured processes: Spec-Driven Development in the
+  core, plus bug-fixing and idea-assessment extensions, presets, workflows and catalogs. Driven by the specify CLI and
+  /speckit commands in the agent."
+links:
+  site: https://github.github.com/spec-kit/
+  docs: https://github.github.io/spec-kit/quickstart.html
+  repo: github/spec-kit
+license: MIT
+agents:
+  - GitHub Copilot
+  - other coding agents via integrations
+surfaces:
+  - CLI
+  - agent commands / skills
+features:
+  - A project constitution, then specify → plan → tasks → implement per feature
+  - Converge step repeats until the implementation matches the spec
+  - Extensions, presets and workflows to add gates or adapt the method
+  - Private catalogs and air-gapped installs for organizations
+  - specify CLI (Python 3.11+, uv)
+pricing:
+  - plan: Open source
+    price: $0
+    note: runs in your own coding agent
+spec:
+  approach: spec-first
+  workflow:
+    - constitution
+    - specify
+    - plan
+    - tasks
+    - implement
+    - converge
+  artifacts:
+    - constitution
+    - spec.md
+    - plan.md
+    - tasks.md
+  note: Run in the agent chat, reviewing each result before the next step.
+numbers:
+  - label: GitHub stars
+    value: 154.4k
+    source: https://github.com/github/spec-kit
+    as_of: 2026-12-08
+  - label: GitHub forks
+    value: 13.9k
+    source: https://github.com/github/spec-kit
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v1.4.8 (2026-12-04)
+    source: https://github.com/github/spec-kit/releases
+    as_of: 2026-12-08
+aliases:
+  - Spec Kit
+  - spec-kit
+  - GitHub Spec Kit
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: github/spec-kit
+reviewed: 2026-12-08

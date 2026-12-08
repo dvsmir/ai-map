@@ -1,0 +1,21 @@
+date: 2025-07-29
+date_precision: day
+title: "Agent OS: standards and specs for coding agents"
+organization: Builder Methods
+product:
+  - Agent OS
+category: spec_framework
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Brian Casel's open-source system for documenting a codebase's standards and shaping specs before agents build.
+tags:
+  - coding
+  - open-source
+  - spec-driven
+source_url: https://github.com/buildermethods/agent-os/releases/tag/v1.1
+source_type: primary
+verification: verified
+tools:
+  - agent-os
+notes: Repo created 2025-07-16; earliest tagged release v1.1 on 2025-07-29.

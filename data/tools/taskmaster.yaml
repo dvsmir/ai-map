@@ -1,0 +1,63 @@
+# Spec-driven development framework. Facts need a source; numbers carry `source` and `as_of`.
+name: Taskmaster
+org: Hamster
+group: sdd
+category: spec_framework
+status: active
+summary: "Task-management system for AI-driven development: it turns a product requirements document into dependent
+  tasks that a coding agent works through, via CLI or MCP, in Cursor, Windsurf, Roo and other editors."
+links:
+  site: https://tryhamster.com/docs/taskmaster
+  docs: https://tryhamster.com/docs/taskmaster/getting-started/quick-start/quick-start
+  repo: eyaltoledano/claude-task-master
+license: MIT with Commons Clause
+agents:
+  - Cursor
+  - Windsurf
+  - Roo
+  - Lovable
+  - Claude Code
+  - MCP clients
+surfaces:
+  - CLI
+  - agent commands / skills
+features:
+  - Tasks with dependencies, tags and workstreams
+  - Research command for up-to-date context
+  - Loop command to work through tasks automatically
+  - CLI and MCP server; many AI providers
+  - Team collaboration through Hamster
+pricing:
+  - plan: Open source
+    price: $0
+    note: runs in your own coding agent
+spec:
+  approach: spec-first
+  workflow:
+    - PRD
+    - parse into tasks
+    - next task
+    - implement
+    - update
+  artifacts:
+    - PRD
+    - tasks
+numbers:
+  - label: GitHub stars
+    value: 28.6k
+    source: https://github.com/eyaltoledano/claude-task-master
+    as_of: 2026-12-08
+  - label: Latest release
+    value: task-master-ai 0.43.1 (2026-03-31)
+    source: https://github.com/eyaltoledano/claude-task-master/releases
+    as_of: 2026-12-08
+aliases:
+  - Taskmaster
+  - Task Master
+  - task-master-ai
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: eyaltoledano/claude-task-master
+reviewed: 2026-12-08

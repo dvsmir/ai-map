@@ -1,11 +1,12 @@
 # Tools section
 
-The tools page (`/tools/`) has three groups. Each profile is one file in `data/tools/` with a `group`.
+The tools page (`/tools/`) has four groups. Each profile is one file in `data/tools/` with a `group`.
 
 | Group | What it is | What the page shows |
 |---|---|---|
 | `model` | A model line (Claude Opus, GPT Sol, Gemini Carbon, Kimi, ...). One profile per line; the `model` block holds the **current** version. | Version, release date, open or closed weights, context, API price, parameters, and the vendor's benchmark results. |
 | `agent` | The harness that does the coding work: reads the repo, edits files, runs commands (Claude Code, Codex, Pi, OpenCode, Devin, ...). | Features, surfaces, licence, pricing, numbers from official materials (users, stars, releases). |
+| `sdd` | A spec-driven development framework: the agent writes a spec, plan and tasks before code (OpenSpec, Spec Kit, BMad Method, ...). | Approach, workflow steps, the files it keeps, the agents it works with, licence, stars. |
 | `ui` | An app or workspace for running, watching and reviewing agents (Orca, T3 Code, bb, Herdr, JetBrains Air, Kiro, the Claude and ChatGPT desktop apps, ...). | Screenshots of the UI, the agents it runs (`agents`), platforms, licence, features, pricing. |
 
 A product that is both (Antigravity is an agent and an app) goes in the group the user named or the
@@ -30,6 +31,20 @@ one its vendor leads with; the other side shows up in `surfaces`.
 - When a chart gives several effort levels, record the best one and put the level in `note`.
 - The comparison table shows benchmarks reported for at least two models (up to seven columns).
   Scores are the vendors' own, with their settings; the page says so.
+
+## Spec-driven development
+
+- `spec`: `approach`, `workflow` (the steps or commands, in order), `artifacts` (the files it keeps),
+  optional `note`. `agents` lists the agents it works with.
+- `approach` uses Birgitta Böckeler's levels from
+  [Understanding Spec-Driven Development](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)
+  (martinfowler.com, Oct 2025): **spec-first** (a spec is written per task, then left behind),
+  **spec-anchored** (specs are kept and updated as the feature changes), **spec-as-source** (people
+  edit only the spec). The level given for each tool is AI map's reading of its docs; the page says so.
+- A tool in another group with a spec workflow (Kiro is a UI) gets a `spec` block and is listed in
+  this section too.
+- Tessl, one of the three tools in Böckeler's article, now presents itself as a skills and context
+  platform rather than a spec framework, so it is not listed.
 
 ## Agents and UIs
 

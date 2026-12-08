@@ -1,0 +1,22 @@
+date: 2025-09-06
+date_precision: day
+title: "OpenSpec: spec-driven development for existing codebases"
+organization: Fission AI
+product:
+  - OpenSpec
+category: spec_framework
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Open-source framework where each change is a proposal with spec deltas and tasks, merged into living specs
+  when archived.
+tags:
+  - coding
+  - open-source
+  - spec-driven
+source_url: https://github.com/Fission-AI/OpenSpec/releases/tag/v0.1.0
+source_type: primary
+verification: verified
+tools:
+  - openspec
+notes: Repo created 2025-08-05; first release v0.1.0 on 2025-09-06.

@@ -13,8 +13,11 @@ const GROUPS = [
   { id: 'models', group: 'model', name: 'Models', lede: 'Frontier and open-weight models: the current version of each line, with benchmark results and numbers from the vendor’s announcement.' },
   { id: 'agents', group: 'agent', name: 'Agents', lede: 'Coding agents: the harness that reads a codebase, edits files and runs commands. Numbers from official materials.' },
   { id: 'uis', group: 'ui', name: 'UIs', lede: 'Apps and workspaces for running, watching and reviewing agents: editors, desktop apps and multi-agent orchestrators.' },
+  { id: 'sdd', group: 'sdd', name: 'Spec-driven development', lede: 'Frameworks that have the agent write a spec, a plan and tasks before code, and keep those files in the repo. Approach uses Birgitta Böckeler’s levels: spec-first (a spec per task), spec-anchored (specs kept and updated as the feature changes), spec-as-source (people edit only the spec).' },
 ] as const;
-const byGroup = (g: string) => tools.filter(t => t.data.group === g);
+// The spec-driven section also lists tools from other groups that have a spec workflow (Kiro).
+const byGroup = (g: string) => tools.filter(t => t.data.group === g || (g === 'sdd' && t.data.spec && t.data.group !== 'sdd'));
+const stars = (t: Tool) => t.data.numbers.find(n => /GitHub stars/.test(n.label))?.value;
 
 // Benchmark columns for the model table: those reported for at least two models, most common first.
 const models = byGroup('model');
@@ -23,7 +26,9 @@ models.forEach(m => m.data.benchmarks.forEach(b => benchCount.set(b.name, (bench
 const benchCols = [...benchCount].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 7).map(([n]) => n);
 const bench = (t: Tool, name: string) => t.data.benchmarks.find(b => b.name === name);
 
-const highlights = (t: Tool) => t.data.group === 'model'
+const highlights = (t: Tool) => t.data.group === 'sdd'
+  ? t.data.numbers.slice(0, 1).map(n => ({ value: n.value, label: n.label })).concat(t.data.spec ? [{ value: t.data.spec.approach, label: 'approach' }] : [])
+  : t.data.group === 'model'
   ? t.data.benchmarks.slice(0, 2).map(b => ({ value: b.value, label: b.name }))
   : t.data.numbers.slice(0, 2).map(n => ({ value: n.value, label: n.label }));
 ---
@@ -53,7 +58,7 @@ const highlights = (t: Tool) => t.data.group === 'model'
             const hl = highlights(t);
             return (
               <a class="panel tool-card" href={url(`tools/${t.id}/`)}>
-                {g.group !== 'model' && <div class="thumb">{shot ? <img src={url(shot.file)} alt={`${t.data.name}: ${shot.caption}`} loading="lazy" width={shot.width} height={shot.height} /> : <span class="ph">{t.data.name}</span>}</div>}
+                {g.group !== 'model' && g.group !== 'sdd' && <div class="thumb">{shot ? <img src={url(shot.file)} alt={`${t.data.name}: ${shot.caption}`} loading="lazy" width={shot.width} height={shot.height} /> : <span class="ph">{t.data.name}</span>}</div>}
                 <div class="body">
                   <h3>
                     {t.data.name}{t.data.model && <span class="ver"> {t.data.model.version}</span>}
@@ -111,6 +116,24 @@ const highlights = (t: Tool) => t.data.group === 'model'
                 </tbody>
               </table>
             )}
+            {g.group === 'sdd' && (
+              <table class="cmp">
+                <thead><tr><th>Framework</th><th>Org</th><th>Approach</th><th>Workflow</th><th>Files it keeps</th><th>License</th><th class="n">Stars</th></tr></thead>
+                <tbody>
+                  {list.map(t => (
+                    <tr>
+                      <td><a href={url(`tools/${t.id}/`)}>{t.data.name}</a></td>
+                      <td>{t.data.org}</td>
+                      <td>{t.data.spec?.approach ?? '—'}</td>
+                      <td>{t.data.spec?.workflow.join(' → ')}</td>
+                      <td>{t.data.spec?.artifacts.join(', ') || '—'}</td>
+                      <td>{t.data.license ?? 'proprietary'}</td>
+                      <td class="n">{stars(t) ?? '—'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
             {g.group === 'ui' && (
               <table class="cmp">
                 <thead><tr><th>UI</th><th>Org</th><th>Runs agents</th><th>Platforms</th><th>License</th><th>Free plan</th><th>Plans</th></tr></thead>
@@ -131,6 +154,7 @@ const highlights = (t: Tool) => t.data.group === 'model'
             )}
           </div>
         )}
+        {g.group === 'sdd' && <p class="small">Levels from <a href="https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html" rel="noopener" target="_blank">Understanding Spec-Driven Development</a> (Böckeler, martinfowler.com, Oct 2025); the approach given for each tool is AI map's reading of its docs.</p>}
         {g.group === 'model' && <p class="small">Benchmark scores are as published by each vendor for its own model, so settings (effort, tools, attempts) can differ; hover a score for the vendor's note. Columns show benchmarks reported for at least two models.</p>}
       </section>
     );

@@ -1,0 +1,22 @@
+date: 2025-03-27
+date_precision: day
+title: "Taskmaster: PRD-to-tasks system for coding agents"
+organization: Hamster
+product:
+  - Taskmaster
+category: spec_framework
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Open-source tool that turns a product requirements document into dependent tasks for Cursor and other
+  agents, through a CLI and an MCP server.
+tags:
+  - coding
+  - open-source
+  - spec-driven
+source_url: https://github.com/eyaltoledano/claude-task-master/releases/tag/v0.9.30
+source_type: primary
+verification: verified
+tools:
+  - taskmaster
+notes: Repo created 2025-03-04; earliest tagged release v0.9.30 on 2025-03-27.

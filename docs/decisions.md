@@ -93,9 +93,9 @@ Chrome (`playwright-core`, no browser download).
 - Sites that block headless browsers (openai.com, chatgpt.com) are skipped, not worked around.
 - Each image records its source URL and capture date, shown under it on the tool page.
 
-## 2026-12-08: Tools are grouped as models, agents and UIs
+## 2026-12-08: Tools are grouped as models, agents, UIs and spec-driven frameworks
 
-**Decision.** Every tool profile has a `group`: `model`, `agent` or `ui`. The tools page has one
+**Decision.** Every tool profile has a `group`: `model`, `agent`, `ui` or `sdd` (spec-driven development, added the same day). The tools page has one
 section and one comparison table per group. Models are tracked per line (Claude Opus, GPT Sol), with
 the current version in a `model` block, not one profile per release; releases stay on the timeline.
 

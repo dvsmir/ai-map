@@ -1,0 +1,68 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: TRAE
+org: ByteDance
+group: ui
+category: ai_ide
+status: active
+summary: ByteDance's AI development environment. TraeCode (the IDE) and TraeWork (the SOLO agent) are now merged into
+  one TRAE with an Agent mode for running agents across projects in parallel and an IDE mode for hands-on editing, on
+  desktop, web and mobile.
+links:
+  site: https://www.trae.ai
+  docs: https://docs.trae.ai/
+  pricing: https://www.trae.ai/pricing
+  changelog: https://www.trae.ai/changelog
+agents:
+  - TRAE SOLO
+  - built-in and custom agents
+surfaces:
+  - desktop
+  - web
+  - mobile
+  - IDE plugin
+features:
+  - "Agent mode: several agents work on projects in parallel, with progress in one view"
+  - "IDE mode: AI-assisted editor for detailed editing and debugging"
+  - SOLO, its most capable coding agent, for delegated tasks
+  - Custom agents with their own tools and skills, usable as sub-agents; community agent sharing
+  - MCP tools and a built-in preview tab where agents read the page and console
+  - "Cloud tasks: 2 concurrent on Free, up to 20 on Ultra"
+pricing:
+  - plan: Free
+    price: $0
+    note: Auto mode only, limited usage
+  - plan: Pro
+    price: $20/month
+    note: $20 of usage, all models, 10 cloud tasks
+  - plan: Pro+
+    price: $60/month
+    note: $60 of usage, 15 cloud tasks
+  - plan: Ultra
+    price: $200/month
+    note: $200 of usage, 20 cloud tasks, early model access
+  - plan: Enterprise
+    price: via BytePlus
+pricing_source: https://www.trae.ai/pricing
+pricing_note: Yearly billing saves 17%.
+numbers:
+  - label: Registered users
+    value: 6M+
+    source: https://www.trae.ai/blog/trae_2025_yearly_review
+    as_of: 2025-12-25
+  - label: Countries
+    value: nearly 200
+    source: https://www.trae.ai/blog/trae_2025_yearly_review
+    as_of: 2025-12-25
+aliases:
+  - TRAE
+  - Trae
+  - TRAE SOLO
+  - TraeWork
+monitor:
+  tier: watch
+  sources: []
+screenshots:
+  - url: https://www.trae.ai
+    caption: Agent mode running projects in parallel
+    selector: img[alt="Run Projects in Parallel"]
+reviewed: 2026-12-08

@@ -42,6 +42,11 @@ pricing:
     note: 500 pooled credits per seat
 pricing_source: https://kiro.dev/pricing/
 pricing_note: Extra credits $0.04 each.
+spec:
+  approach: spec-first
+  workflow: [requirements, design, tasks, implement]
+  artifacts: [requirements.md, design.md, tasks.md]
+  note: Feature, bugfix and quick specs in the IDE, CLI, web and mobile; tasks can run in parallel.
 numbers:
   - label: GitHub stars (issues repo)
     value: 4.5k

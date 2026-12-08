@@ -90,6 +90,12 @@ herdr: [herdr.dev, github.com/herdrdev, github.com/ogulcancelik/herdr]
 Stably AI: [orca.dev, stably.ai, github.com/stablyai]
 T3 Tools: [t3.codes, github.com/pingdotgg]
 
+Fission AI: [openspec.dev, github.com/Fission-AI]
+BMad Code: [bmad-method.org, github.com/bmad-code-org]
+Builder Methods: [buildermethods.com, github.com/buildermethods]
+gotalab: [github.com/gotalab]
+Hamster: [tryhamster.com, github.com/eyaltoledano]
+
 # Governments and regulators
 US Government: [whitehouse.gov, federalregister.gov, commerce.gov, bis.gov, bis.doc.gov, congress.gov, senate.gov, house.gov, defense.gov, war.gov, nist.gov, energy.gov, justice.gov]
 NSA: [nsa.gov]

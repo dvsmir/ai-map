@@ -1,0 +1,22 @@
+date: 2025-04-13
+date_precision: day
+title: BMad Method published on GitHub
+organization: BMad Code
+product:
+  - BMad Method
+category: spec_framework
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: "Agile AI-driven development method: specialist agents produce briefs, specs, architecture and stories before code."
+tags:
+  - coding
+  - open-source
+  - spec-driven
+source_url: https://github.com/bmad-code-org/BMAD-METHOD
+source_type: primary
+verification: candidate
+tools:
+  - bmad-method
+notes: Date is the repository creation date from the GitHub API; the repo has no release before v1.0.0 (2025-09-28)
+  under its current numbering.

@@ -1,0 +1,58 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: GitHub Copilot app
+org: GitHub (Microsoft)
+group: ui
+category: agent_dev_env
+status: active
+summary: "GitHub's desktop app for agent-driven development, built on Copilot CLI: parallel agent sessions in their own
+  worktrees or cloud sandboxes, with issues, pull requests and CI in the same window. Generally available since
+  Microsoft Build in June 2026."
+links:
+  site: https://github.blog/news-insights/product-news/github-copilot-app-the-agent-native-desktop-experience/
+  docs: https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app
+  pricing: https://github.com/features/copilot/plans
+  repo: github/app
+agents:
+  - Copilot CLI agent
+  - Copilot cloud agent
+surfaces:
+  - macOS
+  - Windows
+  - Linux
+features:
+  - Parallel sessions, each with its own git worktree and branch, locally or in a cloud sandbox
+  - "Session modes: Interactive, Plan or Autopilot; model and reasoning effort per session, including your own keys"
+  - "Projects: give Copilot a goal across one or more repositories"
+  - Issues, pull requests, reviews and CI checks inside the app; Azure DevOps integration
+  - "Canvases: shared, agent-driven interfaces for people and agents"
+  - Automations on a schedule, browser use, and computer use on macOS and Windows
+pricing:
+  - plan: All Copilot plans
+    price: from $0
+    note: including Copilot Free; Business and Enterprise need the app policy enabled
+pricing_source: https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app
+pricing_note: Usage counts against the Copilot plan; see the GitHub Copilot profile for plan prices.
+numbers:
+  - label: GitHub stars (public repo)
+    value: 2.4k
+    source: https://github.com/github/app
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v1.6.2 (2026-12-05)
+    source: https://github.com/github/app/releases
+    as_of: 2026-12-08
+aliases:
+  - GitHub Copilot app
+  - Copilot app
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: github/app
+screenshots:
+  - url: https://images.ctfassets.net/8aevphvgewt8/1qjloDzHSXZObidJzDfa9F/970e04544523b0338c3c85d9c7002e78/copilot-riveraccordion-01-session-start-mac.webp
+    caption: App with an open GitHub issue and a new session (product image from github.com/features/copilot)
+    selector: img
+  - url: https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app
+    caption: Docs overview
+reviewed: 2026-12-08

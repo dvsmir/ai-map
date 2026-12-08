@@ -52,7 +52,7 @@ const tools = defineCollection({
     org: z.string(),
     // model: a model line (current version below); agent: the thing that does the coding work;
     // ui: an app or workspace for running and reviewing agents
-    group: z.enum(['model', 'agent', 'ui']),
+    group: z.enum(['model', 'agent', 'ui', 'sdd']),
     category: z.enum(keys(taxonomy.categories)),
     status: z.enum(['active', 'sunsetting', 'sunset']),
     status_note: z.string().optional(),
@@ -88,7 +88,15 @@ const tools = defineCollection({
     benchmarks: z.array(z.object({
       name: z.string(), value: z.string(), note: z.string().optional(), source: z.string().url(), as_of: day,
     })).default([]),
-    // UIs: the agents they run
+    // spec-driven development: how the tool keeps specs (levels from Böckeler, see docs/tools.md),
+    // the steps it runs and the files it writes
+    spec: z.object({
+      approach: z.enum(['spec-first', 'spec-anchored', 'spec-as-source']),
+      workflow: z.array(z.string()).min(1),
+      artifacts: z.array(z.string()).default([]),
+      note: z.string().optional(),
+    }).optional(),
+    // UIs: the agents they run; spec-driven frameworks: the agents they work with
     agents: z.array(z.string()).default([]),
     aliases: z.array(z.string()).default([]),
     match: z.array(z.string()).default([]),

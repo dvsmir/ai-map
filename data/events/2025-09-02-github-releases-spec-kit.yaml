@@ -1,0 +1,24 @@
+date: 2025-09-02
+date_precision: day
+title: GitHub releases Spec Kit for spec-driven development
+label: Spec Kit
+organization: GitHub
+product:
+  - Spec Kit
+category: spec_framework
+event_type: launch
+significance: 2
+is_developer_tooling: true
+description: "Open-source toolkit and specify CLI: specify, plan, tasks and implement, with any of several coding agents."
+tags:
+  - coding
+  - open-source
+  - spec-driven
+source_url: https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/
+source_type: primary
+secondary_sources:
+  - https://github.com/github/spec-kit/releases/tag/v0.0.1
+verification: verified
+tools:
+  - spec-kit
+notes: First tagged release v0.0.1 on 2025-08-22; announced on the GitHub blog on 2025-09-02.

@@ -19,7 +19,7 @@ const links = [
   ['Website', t.links.site], ['Docs', t.links.docs], ['Pricing', t.links.pricing], ['Changelog', t.links.changelog],
   ['GitHub', t.links.repo ? `https://github.com/${t.links.repo}` : undefined],
 ].filter((l): l is [string, string] => !!l[1]);
-const groupName = { model: 'Model', agent: 'Agent', ui: 'UI' } as const;
+const groupName = { model: 'Model', agent: 'Agent', ui: 'UI', sdd: 'Spec-driven' } as const;
 const modelFacts = t.model ? [
   ['Model', t.model.name], ['Released', fmtDate(t.model.released)], ['Weights', t.model.open_weights ? 'open' : 'closed'],
   ['Context', t.model.context], ['Parameters', t.model.params], ['API price', t.model.api_price && `${t.model.api_price} per M tokens`],
@@ -52,6 +52,18 @@ const monitorLabel = { core: 'core: checked every run, silence is flagged', watc
     </section>
   )}
 
+  {t.spec && (
+    <section class="panel card" aria-label="Spec workflow">
+      <h2 class="sec">Spec workflow</h2>
+      <dl class="facts">
+        <div><dt>Approach</dt><dd>{t.spec.approach}</dd></div>
+        {t.spec.artifacts.length > 0 && <div style="grid-column: span 2"><dt>Files it keeps</dt><dd>{t.spec.artifacts.join(', ')}</dd></div>}
+      </dl>
+      <ol class="flow">{t.spec.workflow.map(w => <li>{w}</li>)}</ol>
+      {t.spec.note && <p class="small">{t.spec.note}</p>}
+    </section>
+  )}
+
   {t.benchmarks.length > 0 && (
     <section style="display:grid;gap:8px" aria-label="Benchmarks">
       <h2 class="sec">Benchmarks</h2>
@@ -68,7 +80,7 @@ const monitorLabel = { core: 'core: checked every run, silence is flagged', watc
     </section>
   )}
 
-  {(shots.length > 0 || t.group !== 'model') && <section style="display:grid;gap:8px" aria-label="Screenshots">
+  {(shots.length > 0 || t.group === 'agent' || t.group === 'ui') && <section style="display:grid;gap:8px" aria-label="Screenshots">
     <h2 class="sec">Screenshots</h2>
     {shots.length > 0 ? (
       <div class="gallery">
@@ -89,7 +101,7 @@ const monitorLabel = { core: 'core: checked every run, silence is flagged', watc
       <h2 class="sec">Key features</h2>
       <ul class="features">{t.features.map(f => <li>{f}</li>)}</ul>
       {t.agents.length > 0 && (
-        <div style="display:grid;gap:6px;margin-top:6px"><span class="label">Runs these agents</span><div class="chips">{t.agents.map(a => <span class="pill">{a}</span>)}</div></div>
+        <div style="display:grid;gap:6px;margin-top:6px"><span class="label">{t.group === 'sdd' ? 'Works with' : 'Runs these agents'}</span><div class="chips">{t.agents.map(a => <span class="pill">{a}</span>)}</div></div>
       )}
       {t.surfaces.length > 0 && (
         <div style="display:grid;gap:6px;margin-top:6px"><span class="label">Runs in</span><div class="chips">{t.surfaces.map(s => <span class="pill">{s}</span>)}</div></div>

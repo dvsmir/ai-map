@@ -1,0 +1,21 @@
+date: 2025-08-24
+date_precision: day
+title: cc-sdd brings Kiro-style specs to Claude Code
+organization: gotalab
+product:
+  - cc-sdd
+category: spec_framework
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Open-source requirements → design → tasks workflow modelled on Kiro, for Claude Code and later other agents.
+tags:
+  - coding
+  - open-source
+  - spec-driven
+source_url: https://github.com/gotalab/cc-sdd/releases/tag/v1.0.0-beta.4
+source_type: primary
+verification: verified
+tools:
+  - cc-sdd
+notes: Repo created 2025-07-17; earliest tagged release v1.0.0-beta.4 on 2025-08-24.

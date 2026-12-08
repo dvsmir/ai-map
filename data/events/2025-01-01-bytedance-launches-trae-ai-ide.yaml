@@ -12,5 +12,8 @@ description: Free VS Code-fork AI IDE.
 tags:
   - coding
   - china
-source_type: none
-verification: knowledge
+source_url: https://www.trae.ai/blog/trae_2025_yearly_review
+source_type: primary
+verification: verified
+tools: [trae]
+notes: "TRAE's 2025 review (2025-12-25) says it launched in January 2025 and reached 6 million registered users by the end of the year."

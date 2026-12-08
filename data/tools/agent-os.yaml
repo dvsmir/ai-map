@@ -1,0 +1,55 @@
+# Spec-driven development framework. Facts need a source; numbers carry `source` and `as_of`.
+name: Agent OS
+org: Builder Methods
+group: sdd
+category: spec_framework
+status: active
+summary: Brian Casel's system for capturing a codebase's standards and shaping better specs, so agents build the way the
+  team would. Works alongside Claude Code, Cursor, Antigravity and other tools.
+links:
+  site: https://buildermethods.com/agent-os
+  repo: buildermethods/agent-os
+license: MIT
+agents:
+  - Claude Code
+  - Cursor
+  - Antigravity
+  - other AI tools
+surfaces:
+  - CLI
+  - agent commands / skills
+features:
+  - "Discover standards: extract patterns and conventions from the code"
+  - "Deploy standards: inject the relevant ones for the task"
+  - "Shape spec: write better plans before building"
+  - Index standards to keep them discoverable
+pricing:
+  - plan: Open source
+    price: $0
+    note: runs in your own coding agent
+spec:
+  approach: spec-first
+  workflow:
+    - discover standards
+    - shape spec
+    - build
+  artifacts:
+    - standards
+    - specs
+numbers:
+  - label: GitHub stars
+    value: 5.7k
+    source: https://github.com/buildermethods/agent-os
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v3.0.0 (2026-01-20)
+    source: https://github.com/buildermethods/agent-os/releases
+    as_of: 2026-12-08
+aliases:
+  - Agent OS
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: buildermethods/agent-os
+reviewed: 2026-12-08

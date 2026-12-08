@@ -1,0 +1,61 @@
+# Spec-driven development framework. Facts need a source; numbers carry `source` and `as_of`.
+name: OpenSpec
+org: Fission AI
+group: sdd
+category: spec_framework
+status: active
+summary: "Lightweight spec framework for coding agents, built for existing codebases: each change is a proposal with
+  spec deltas, a design and tasks, and archiving the change merges it into the living specs. Stores (beta) keep shared
+  specs in their own repo for cross-repo features."
+links:
+  site: https://openspec.dev
+  docs: https://openspec.dev/docs
+  repo: Fission-AI/OpenSpec
+license: MIT
+agents:
+  - 30+ AI assistants via skills
+surfaces:
+  - CLI
+  - agent commands / skills
+features:
+  - Plain Markdown requirements with WHEN/THEN scenarios; no special syntax
+  - "Each change in its own folder: proposal.md, specs/ deltas, design.md, tasks.md"
+  - Archive merges the change into openspec/specs, so specs stay current
+  - "Stores (beta): planning in a separate repo, shared across teams and repos"
+  - Built for brownfield code, not only new projects
+pricing:
+  - plan: Open source
+    price: $0
+    note: runs in your own coding agent
+spec:
+  approach: spec-anchored
+  workflow:
+    - explore
+    - propose
+    - apply
+    - archive
+  artifacts:
+    - openspec/specs/
+    - openspec/changes/<change>/
+  note: Specs are updated when a change is archived, so they describe the current system.
+numbers:
+  - label: GitHub stars
+    value: 76.6k
+    source: https://github.com/Fission-AI/OpenSpec
+    as_of: 2026-12-08
+  - label: Supported tools
+    value: 30+
+    source: https://github.com/Fission-AI/OpenSpec
+    as_of: 2026-12-08
+  - label: Latest release
+    value: v2.3.0 (2026-12-02)
+    source: https://github.com/Fission-AI/OpenSpec/releases
+    as_of: 2026-12-08
+aliases:
+  - OpenSpec
+monitor:
+  tier: watch
+  sources:
+    - type: github_releases
+      repo: Fission-AI/OpenSpec
+reviewed: 2026-12-08

@@ -56,6 +56,10 @@ categories:
     name: Agent dev environment
     lane: devtools
     description: Desktop/web workspace for orchestrating multiple coding agents (ADE)
+  spec_framework:
+    name: Spec-driven framework
+    lane: devtools
+    description: Framework or toolkit for spec-driven development with coding agents (specs, plans, tasks)
   code_review:
     name: Code review
     lane: devtools

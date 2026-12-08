@@ -111,6 +111,24 @@
       "height": 900
     }
   ],
+  "copilot-app": [
+    {
+      "file": "screenshots/copilot-app/1.jpg",
+      "url": "https://images.ctfassets.net/8aevphvgewt8/1qjloDzHSXZObidJzDfa9F/970e04544523b0338c3c85d9c7002e78/copilot-riveraccordion-01-session-start-mac.webp",
+      "caption": "App with an open GitHub issue and a new session (product image from github.com/features/copilot)",
+      "captured": "2026-12-08",
+      "width": 821,
+      "height": 900
+    },
+    {
+      "file": "screenshots/copilot-app/2.jpg",
+      "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app",
+      "caption": "Docs overview",
+      "captured": "2026-12-08",
+      "width": 1440,
+      "height": 900
+    }
+  ],
   "devin": [
     {
       "file": "screenshots/devin/1.jpg",
@@ -295,6 +313,16 @@
       "captured": "2026-12-08",
       "width": 1440,
       "height": 900
+    }
+  ],
+  "trae": [
+    {
+      "file": "screenshots/trae/1.jpg",
+      "url": "https://www.trae.ai",
+      "caption": "Agent mode running projects in parallel",
+      "captured": "2026-12-08",
+      "width": 640,
+      "height": 410
     }
   ]
 }

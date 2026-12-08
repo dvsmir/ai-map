@@ -69,3 +69,6 @@ table.cmp td.n { font-variant-numeric: tabular-nums; }
 .cmp.nowrap td, .cmp.nowrap th { white-space: nowrap; }
 .cmp.nowrap th { white-space: normal; min-width: 70px; vertical-align: bottom; }
 .cols.single { grid-template-columns: 1fr; }
+.flow { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 4px 0 0; padding: 0; counter-reset: step; }
+.flow li { counter-increment: step; border: 1px solid var(--rule); border-radius: 6px; padding: 4px 10px; font-family: var(--font-mono); font-size: 12px; }
+.flow li::before { content: counter(step) ". "; color: var(--ink-3); }
