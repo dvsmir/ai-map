@@ -1,0 +1,16 @@
+date: 2026-11-24
+date_note: Date of SD Times coverage; the report page shows no date. First results were published on Aug 18, 2026.
+title: State of Developer Ecosystem 2026
+publisher: JetBrains
+url: https://devecosystem.jetbrains.com/
+kind: survey
+basis: 28,945 developers from 198 countries, surveyed May to July 2026; the tenth edition.
+findings:
+  - text: 90% of professional developers use coding agents at work at least weekly, and 68% daily.
+    source: https://blog.jetbrains.com/research/2026/08/18/ai-coding-agent-adoption-2026
+  - text: More than half use coding agents for over 60% of their work tasks.
+    source: https://sdtimes.com/softwaredev/state-of-developer-ecosystem-report-2026/
+  - text: 58% spend more time reviewing agent-written code, and 42% more time correcting or rewriting it.
+    source: https://sdtimes.com/softwaredev/state-of-developer-ecosystem-report-2026/
+  - text: 46% say their sense of code ownership dropped over the past year because of AI.
+    source: https://sdtimes.com/softwaredev/state-of-developer-ecosystem-report-2026/

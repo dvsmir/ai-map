@@ -33,6 +33,14 @@ export async function getTools(): Promise<Tool[]> {
   return list.sort((a, b) => order[a.data.status] - order[b.data.status] || a.data.name.localeCompare(b.data.name));
 }
 
+export type Report = CollectionEntry<'reports'>;
+
+/** "State of" reports, newest first. */
+export async function getReports(): Promise<Report[]> {
+  const list = await getCollection('reports');
+  return list.sort((a, b) => b.data.date.localeCompare(a.data.date) || a.id.localeCompare(b.id));
+}
+
 export function screenshotsFor(id: string): Shot[] {
   return ((shots as Record<string, Shot[]>)[id] ?? []);
 }

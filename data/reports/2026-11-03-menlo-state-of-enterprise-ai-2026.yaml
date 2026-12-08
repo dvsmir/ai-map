@@ -1,0 +1,11 @@
+date: 2026-11-03
+title: "2026: The State of Enterprise AI"
+publisher: Menlo Ventures
+url: https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/
+kind: analysis
+basis: Menlo Ventures' annual estimate of enterprise spending on generative AI.
+findings:
+  - text: Enterprise AI spend reached $176.8B by September 2026, up from $33B in Menlo's previous estimate (5.4x).
+  - text: Model labs take 69% of every dollar. Anthropic and OpenAI together take 86% of LLM API spend.
+  - text: Enterprises spent 2.5 times what they had budgeted.
+notes: Menlo Ventures invests in Anthropic and OpenRouter.

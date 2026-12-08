@@ -7,6 +7,8 @@ A working map of the AI landscape, published at **dsmirnov.dev/ai-map**:
   brushable overview, lanes, filters, search and an event log.
 - **Tracked tools**: an overview of the AI coding tools I follow and a page per tool with screenshots,
   key features, pricing, sourced numbers and the tool's events from the timeline.
+- **State of**: a list of recent "State of" reports on AI adoption (developer surveys, usage data,
+  industry reviews) with a few sourced headline findings each.
 - **Data**: JSON and CSV downloads generated from the source files.
 
 ## How it works
@@ -17,6 +19,7 @@ Everything is plain files in git; the site is static (Astro) and served by an as
 data/
   events/<id>.yaml       one file per event; id = date + slug, never changes once published
   tools/<id>.yaml        one file per tracked tool: profile, pricing, numbers (with sources), what to monitor
+  reports/<id>.yaml      one file per "State of" report: publisher, link, basis, headline findings
   taxonomy.yaml          categories, lanes, event types, verification levels
   screenshots.json       written by `npm run screenshots`
 public/screenshots/      captured images, one folder per tool
@@ -50,6 +53,11 @@ checks (duplicates, screenshot files, every tool linked from the timeline).
 - **A tool**: add `data/tools/<id>.yaml` (copy `claude-code.yaml`), list 1-3 public pages under
   `screenshots:`, run `npm run screenshots -- --tool <id>`, and tag its events with `tools: [<id>]`.
   Every number needs `source` and `as_of`.
+- **A report**: add `data/reports/YYYY-MM-DD-publisher-slug.yaml` (copy a neighbour) with the publication
+  date, the report's own page as `url`, `kind` (survey, usage or analysis), `basis` (sample or data) and
+  2-4 findings. Findings come from the report; give a finding its own `source` when it was taken from
+  press coverage or the publisher's announcement instead. Note when the publisher invests in the
+  companies it covers.
 
 ## Hosting
 

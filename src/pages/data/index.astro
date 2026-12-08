@@ -1,22 +1,23 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { getEvents, getTools, url, lastUpdated } from '../../lib/data';
+import { getEvents, getTools, getReports, url, lastUpdated } from '../../lib/data';
 import { fmtDate } from '../../lib/format';
 import { taxonomy } from '../../lib/taxonomy';
 
-const [events, tools] = await Promise.all([getEvents(), getTools()]);
+const [events, tools, reports] = await Promise.all([getEvents(), getTools(), getReports()]);
 const byVer = Object.keys(taxonomy.verification).map(k => [k, events.filter(e => e.verification === k).length] as const);
 const files = [
   { href: url('data/events.json'), name: 'events.json', what: `All ${events.length} events with taxonomy and tool names` },
   { href: url('data/events.csv'), name: 'events.csv', what: 'The same events as a spreadsheet (lists joined with ;)' },
   { href: url('data/tools.json'), name: 'tools.json', what: `${tools.length} tool profiles with sources and screenshots` },
+  { href: url('data/reports.json'), name: 'reports.json', what: `${reports.length} State of reports with their headline findings` },
 ];
 ---
 <Base title="Data" section="data" description="Download the AI map dataset: events and tool profiles as JSON and CSV.">
   <header class="page-head">
     <div class="eyebrow">Last event {fmtDate(lastUpdated(events))}</div>
     <h1>Data</h1>
-    <p class="lede">Everything on this site is built from plain files in the repository: one YAML file per event and per tool. These downloads are generated from them on every build.</p>
+    <p class="lede">Everything on this site is built from plain files in the repository: one YAML file per event, per tool and per report. These downloads are generated from them on every build.</p>
   </header>
 
   <section class="panel" style="padding:6px 16px">

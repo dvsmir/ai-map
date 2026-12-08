@@ -1,0 +1,12 @@
+date: 2026-11-11
+title: Ramp AI Index, November 2026 update
+publisher: Ramp Economics Lab
+url: https://ramp.com/data/ai-index
+kind: usage
+basis: Card and bill-pay spending of 85,000+ US businesses on Ramp; this update covers October 2026.
+findings:
+  - text: 56.8% of US businesses paid for AI in October 2026, a record and up 1.0 point from September.
+  - text: 44.8% of businesses pay Anthropic and 40.6% pay OpenAI.
+  - text: The median business spent $16.32 per employee a month on AI. The top 1% spent $10,199.
+    source: https://cryptobriefing.com/ramp-ai-index-top-1-percent-spending/
+notes: The index is updated monthly; the page always shows the latest month.

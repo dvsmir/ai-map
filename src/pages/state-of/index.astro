@@ -1,0 +1,47 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getReports } from '../../lib/data';
+import { fmtDate, host } from '../../lib/format';
+
+const reports = await getReports();
+const kinds = { survey: 'Survey', usage: 'Usage data', analysis: 'Analysis' } as const;
+const oldest = reports.at(-1)?.data.date ?? '';
+---
+<Base title="State of" section="reports" description="Recent State of reports on AI adoption: developer surveys, usage data from platforms and industry reviews, with their headline findings and sources.">
+  <header class="page-head">
+    <div class="eyebrow">{reports.length} reports since {fmtDate(oldest)}</div>
+    <h1>State of</h1>
+    <p class="lede">Recurring reports on how AI is adopted and used: developer surveys, usage data from platforms and industry reviews. Newest first, with a few headline findings each. When a finding has its own link, it comes from that page (press coverage or the publisher's announcement) rather than the report.</p>
+  </header>
+
+  <ol class="reports">
+    {reports.map(({ id, data: r }) => (
+      <li class="panel report" id={id}>
+        <div class="meta">
+          <time datetime={r.date} title={r.date_note}>{fmtDate(r.date)}{r.date_note && '*'}</time>
+          <span>{r.publisher}</span>
+          <span class="kind">{kinds[r.kind]}</span>
+        </div>
+        <h2><a href={r.url}>{r.title}</a></h2>
+        {r.basis && <p class="basis">{r.basis}</p>}
+        <ul class="findings">
+          {r.findings.map(f => <li>{f.text}{f.source && <> <a class="src" href={f.source}>{host(f.source)}</a></>}</li>)}
+        </ul>
+        {(r.notes || r.date_note) && <p class="note">{[r.date_note && `* ${r.date_note}`, r.notes].filter(Boolean).join(' ')}</p>}
+      </li>
+    ))}
+  </ol>
+</Base>
+
+<style>
+  .reports { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .report { padding: 14px 16px; display: grid; gap: 6px; scroll-margin-top: 70px; }
+  .report:target { border-color: var(--ink-2); }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 14px; font-family: var(--font-mono); font-size: 12px; color: var(--ink-3); }
+  .kind { border: 1px solid var(--rule); border-radius: 999px; padding: 0 7px; }
+  h2 { margin: 0; font-size: 1.1rem; }
+  .basis { margin: 0; color: var(--ink-2); font-size: 14px; }
+  .findings { margin: 2px 0 0; padding-left: 18px; display: grid; gap: 3px; max-width: 90ch; }
+  .src { font-family: var(--font-mono); font-size: 11px; color: var(--ink-3); white-space: nowrap; }
+  .note { margin: 0; font-size: 12.5px; color: var(--ink-3); }
+</style>

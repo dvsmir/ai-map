@@ -114,3 +114,22 @@ mixed them, and a single table had no columns that fit all three.
 **Decision.** A weekly GitHub Action fetches tool sources (guaranteed) and broad discovery feeds,
 extracts candidate events with Claude, removes duplicates and opens one pull request. A person
 reviews and merges it, and the merge deploys. See `plan.md` (phase 6) and `pipeline-diagram.html`.
+
+## 2026-12-08: "State of" reports are their own collection, not timeline events
+
+**Decision.** Recurring reports on AI adoption (developer surveys, platform usage data, industry
+reviews) live in `data/reports/<id>.yaml` and are listed on their own page, `/state-of/`, newest first.
+
+**Why.**
+- A report is a snapshot of how things stand, not something that happened. As events they would
+  crowd the timeline with a dot per survey.
+- Their value is in a few numbers, and each number needs a source. A report can carry findings
+  with their own `source` when they come from press coverage of a gated or slide-only report.
+
+**Rules.**
+- `url` is the report's own page. Use the publication date; if only coverage dates it, say so in
+  `date_note`.
+- Note in `notes` when the publisher invests in the companies the report ranks.
+
+**Revisit when** a report's release should also appear on the timeline (then add an event that
+links to it rather than moving it).

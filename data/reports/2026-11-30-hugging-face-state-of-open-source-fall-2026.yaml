@@ -1,0 +1,11 @@
+date: 2026-11-30
+title: "State of Open Source on Hugging Face: Fall 2026"
+publisher: Hugging Face
+url: https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
+kind: usage
+basis: Hugging Face Hub data and open benchmark results. Updated Dec 3.
+findings:
+  - text: The Hub holds over 3M public models, 1M datasets and 1.5M Spaces.
+  - text: Qwen3.8-27B is the most-liked model, with about 19k likes.
+  - text: On DeepSWE, GLM-5.3 resolves 69% of tasks at $3.99 each, against 70% at $13.41 for Claude Fable 5.
+  - text: Scientific datasets grew to 18,400 from 4,200.

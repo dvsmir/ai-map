@@ -8,11 +8,12 @@ import '@fontsource/ibm-plex-mono/500.css';
 import '../styles/global.css';
 import { url } from '../lib/data';
 
-interface Props { title: string; description?: string; section?: 'home' | 'timeline' | 'tools' | 'data'; wide?: boolean }
+interface Props { title: string; description?: string; section?: 'home' | 'timeline' | 'tools' | 'reports' | 'data'; wide?: boolean }
 const { title, description = 'A map of the AI landscape: a timeline of models, coding tools and industry events, and profiles of tracked AI coding tools.', section, wide = false } = Astro.props;
 const nav = [
   { id: 'timeline', label: 'Timeline', href: url('timeline/') },
   { id: 'tools', label: 'Tools', href: url('tools/') },
+  { id: 'reports', label: 'State of', href: url('state-of/') },
   { id: 'data', label: 'Data', href: url('data/') },
 ];
 const fullTitle = section === 'home' ? title : `${title} · AI map`;

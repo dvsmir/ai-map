@@ -1,0 +1,14 @@
+date: 2026-10-06
+title: 2026 Developer Survey
+publisher: Stack Overflow
+url: https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/
+kind: survey
+basis: Stack Overflow's annual developer survey.
+findings:
+  - text: 66% use coding assistants or agents, 63% general chat tools and 26% automated agent workflows. 17% use no AI tools.
+    source: https://theregister.com/software/2026/10/10/stack-overflow-survey-finds-devs-hooked-on-ai-but-not-totally-sold-on-its-judgment/5301662
+  - text: 73% of those who use AI coding tools use them daily. 31% of daily users spend four hours or more a day with AI.
+  - text: Only 6.6% would trust AI with an important decision, and 78.7% say source attribution matters when judging AI answers.
+    source: https://itbrief.co.uk/story/stack-overflow-survey-finds-developers-wary-of-ai-tools
+  - text: JavaScript leads for the twelfth year in a row, at 62%.
+    source: https://itbrief.co.uk/story/stack-overflow-survey-finds-developers-wary-of-ai-tools

@@ -1,0 +1,12 @@
+date: 2026-11-12
+title: 2027 State of Code Developer Survey
+publisher: Sonar
+url: https://www.sonarsource.com/the-state-of-code/developer-survey-report/
+kind: survey
+basis: 1,026 developers, surveyed in September 2026.
+findings:
+  - text: AI writes or substantially helps write 65% of committed code.
+  - text: 77% say verification tools make them trust AI code more.
+  - text: 55% of organizations have AI guidelines, but only 23% call them well defined or automated.
+secondary_sources:
+  - https://www.sonarsource.com/company/press-releases/sonar-releases-2027-developer-survey-report/

@@ -83,3 +83,24 @@ describe('tools', () => {
     }
   });
 });
+
+describe('reports', () => {
+  const files = fs.readdirSync(path.join(root, 'data/reports')).filter(f => f.endsWith('.yaml'));
+  const reports = files.map(f => ({ id: f.replace(/\.yaml$/, ''), ...readYaml(`data/reports/${f}`) }));
+
+  it('ids are date-prefixed slugs that match the report date', () => {
+    for (const r of reports) {
+      expect(r.id, r.id).toMatch(/^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/);
+      expect(r.id.slice(0, 4), r.id).toBe(String(r.date).slice(0, 4));
+    }
+  });
+
+  it('list each report once', () => {
+    const urls = reports.map(r => r.url);
+    expect(new Set(urls).size).toBe(urls.length);
+  });
+
+  it('give a finding its own source only when it is not the report page', () => {
+    for (const r of reports) for (const f of r.findings) if (f.source) expect(f.source, r.id).not.toBe(r.url);
+  });
+});

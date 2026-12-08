@@ -1,0 +1,14 @@
+date: 2026-10-08
+title: State of AI Report 2026
+publisher: Air Street Capital (Nathan Benaich)
+url: https://www.stateof.ai/
+kind: analysis
+basis: Ninth annual review of AI research, industry, politics and safety, published as a slide deck.
+findings:
+  - text: OpenAI and Anthropic's combined revenue run rate went from about $30B to about $105B in eight months.
+    source: https://www.the-ai-corner.com/p/state-of-ai-report-2026-findings
+  - text: The frontier is a three-lab race. Anthropic leads the Artificial Analysis Intelligence Index and Google leads the Arena user-preference ranking.
+    source: https://www.remio.ai/ko/post/state-of-ai-report-2026-ai-builds-ai-but-power-and-safety-set-the-limits-ko
+  - text: The contest is shifting from benchmark leads to inference revenue, access to infrastructure and the ability to supervise agents.
+    source: https://magica.com/news/air-street-state-of-ai-report-2026
+notes: Air Street Capital is a venture firm that invests in AI companies.

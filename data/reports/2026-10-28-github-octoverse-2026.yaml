@@ -1,0 +1,11 @@
+date: 2026-10-28
+title: Octoverse 2026
+publisher: GitHub
+url: https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+kind: usage
+basis: Activity on GitHub from Oct 1, 2025 to Sep 30, 2026.
+findings:
+  - text: 17.9B pushes, more than 2024 and 2025 combined, and 1.3B merged pull requests.
+  - text: Agents opened over 40% of pull requests in September 2026 (110M), up from 17% in March.
+  - text: 61% of Copilot users who pick models use more than one.
+  - text: TypeScript is the most used language.

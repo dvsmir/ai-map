@@ -1,0 +1,11 @@
+date: 2026-12-02
+title: State of Java
+publisher: Datadog
+url: https://www.datadoghq.com/state-of-java/
+kind: usage
+basis: Telemetry from Java services monitored by Datadog.
+findings:
+  - text: Java 21 runs 40% of services and Java 17 runs 31%.
+  - text: 14.1% of Java services had an AI or ML dependency in October 2026, up from 4.6% in January 2025. In other languages the share rose from 8.3% to 20.8%.
+  - text: Spring AI and LangChain4j are the main AI libraries.
+  - text: 78% of Java services run in containers.

@@ -109,4 +109,23 @@ const tools = defineCollection({
   }),
 });
 
-export const collections = { events, tools };
+// "State of" reports: recurring surveys, usage-data reports and industry reviews on how AI is adopted.
+// A finding comes from the report at `url` unless it names its own source (press coverage of a gated
+// or slide-only report, or an earlier release of the same survey).
+const reports = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './data/reports', generateId: fileId }),
+  schema: z.object({
+    date: day,
+    date_note: z.string().optional(),
+    title: z.string().min(3),
+    publisher: z.string(),
+    url: z.string().url(),
+    kind: z.enum(['survey', 'usage', 'analysis']),
+    basis: z.string().optional(), // sample or data behind the report
+    findings: z.array(z.object({ text: z.string(), source: z.string().url().optional() })).min(1).max(5),
+    secondary_sources: z.array(z.string().url()).default([]),
+    notes: z.string().optional(),
+  }),
+});
+
+export const collections = { events, tools, reports };

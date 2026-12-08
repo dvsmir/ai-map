@@ -1,0 +1,13 @@
+date: 2026-11-18
+title: 2026 State of the API Report
+publisher: Postman
+url: https://www.postman.com/state-of-api/2026
+kind: survey
+basis: 8,953 developers, architects and executives; the eighth edition.
+findings:
+  - text: About one in four organizations run AI agents that call APIs in production.
+    source: https://blog.postman.com/the-2026-state-of-the-api-report-agents-are-in-production-and-most-apis-arent-ready/
+  - text: Only 13.2% say their APIs are fully ready for agents; 36.1% say fully or mostly ready.
+    source: https://blog.postman.com/the-2026-state-of-the-api-report-agents-are-in-production-and-most-apis-arent-ready/
+  - text: 55.6% use or are trying MCP, and 23.8% run it in production.
+    source: https://blog.postman.com/the-2026-state-of-the-api-report-agents-are-in-production-and-most-apis-arent-ready/

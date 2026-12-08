@@ -9,7 +9,7 @@ const read = p => fs.readFileSync(path.join(dist, p), 'utf8');
 
 describe.skipIf(!has)('build output', () => {
   it('has every section', () => {
-    for (const p of ['index.html', 'timeline/index.html', 'tools/index.html', 'data/index.html', '404.html'])
+    for (const p of ['index.html', 'timeline/index.html', 'tools/index.html', 'state-of/index.html', 'data/index.html', '404.html'])
       expect(fs.existsSync(path.join(dist, p)), p).toBe(true);
   });
 
@@ -28,6 +28,13 @@ describe.skipIf(!has)('build output', () => {
   it('events.csv has a header and one row per event', () => {
     const rows = read('data/events.csv').trimEnd().split('\r\n');
     expect(rows[0].startsWith('id,date,')).toBe(true);
+  });
+
+  it('lists every report on the State of page and in reports.json', () => {
+    const ids = fs.readdirSync(path.resolve(dist, '../data/reports')).map(f => f.replace(/\.yaml$/, ''));
+    const page = read('state-of/index.html');
+    for (const id of ids) expect(page, id).toContain(`id="${id}"`);
+    expect(JSON.parse(read('data/reports.json')).length).toBe(ids.length);
   });
 
   it('loads nothing from a CDN', () => {
