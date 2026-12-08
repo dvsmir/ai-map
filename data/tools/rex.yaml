@@ -1,0 +1,63 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Rex
+org: Superlogical
+group: ui
+category: agent_dev_env
+status: active
+summary: "Terminal and multiplexer from Superlogical, Mitchell Hashimoto's company, built on libghostty. A Rex Server
+  owns the shells, so agents keep running when you disconnect and any device picks the session up. Agents and scripts
+  drive it through a CLI, Lua and open protocols; it has no AI assistant of its own."
+links:
+  site: https://www.superlogical.com/rex
+  docs: https://www.superlogical.com/rex/docs/
+  changelog: https://www.superlogical.com/rex/changelog
+agents:
+  - Claude Code
+  - Codex
+  - any terminal agent
+surfaces:
+  - macOS
+  - iPhone and iPad
+  - Windows (alpha)
+  - Rex Server on Linux, FreeBSD and Windows
+features:
+  - Rex Server keeps shells and agents running after you disconnect; any device picks up the session
+  - "Program Status Protocol: programs report working, waiting or done, shown on tabs and in the session picker"
+  - "CLI for agents and scripts: rex run, wait, capture, send and events"
+  - Agents can start, watch and message other agents on any host
+  - Agent skill that teaches Claude Code and Codex to drive Rex
+  - Programs restart after a server update, crash or reboot; Claude Code resumes where it left off
+  - Lua scripting (rex do), custom keybindings and custom UI
+  - Connects over SSH or Tailscale
+pricing:
+  - plan: Free
+    price: $0
+    note: no account; self-hostable server
+pricing_source: https://www.superlogical.com/updates/rex-available-to-everyone
+pricing_note: Superlogical says Rex is free and will stay free, with no telemetry.
+numbers:
+  - label: Beta invitations sent
+    value: "~140,000"
+    source: https://www.superlogical.com/updates/rex-available-to-everyone
+    as_of: 2026-12-03
+  - label: Daily users (vendor claim)
+    value: tens of thousands
+    source: https://www.superlogical.com/updates/rex-available-to-everyone
+    as_of: 2026-12-03
+  - label: Daily users in private testing
+    value: "~50"
+    source: https://www.superlogical.com/updates/public-testing-beginning
+    as_of: 2026-10-05
+aliases:
+  - Rex
+  - Rex by Superlogical
+  - Superlogical Rex
+monitor:
+  tier: watch
+  sources:
+    - type: changelog_page
+      url: https://www.superlogical.com/rex/changelog
+screenshots:
+  - url: https://www.superlogical.com/rex
+    caption: Product page
+reviewed: 2026-12-08

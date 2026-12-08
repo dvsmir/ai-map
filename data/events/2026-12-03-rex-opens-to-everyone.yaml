@@ -1,0 +1,23 @@
+date: 2026-12-03
+date_precision: day
+title: "Rex opens to everyone: a free terminal that coding agents can drive"
+organization: Superlogical
+product:
+  - Rex
+category: agent_dev_env
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Superlogical drops the waitlist after inviting nearly 140,000 people to the beta and says tens of thousands
+  use Rex daily. Agents and scripts drive panes through the rex CLI and report their status through open protocols. Apps
+  for Mac, iPhone and iPad; Rex Server runs on Linux, FreeBSD and Windows.
+tags:
+  - terminal
+  - multi-agent
+  - coding
+source_url: https://www.superlogical.com/updates/rex-available-to-everyone
+source_type: primary
+secondary_sources:
+  - https://thenewstack.io/rex-terminal-coding-agents/
+verification: verified
+tools: [rex]

@@ -1,0 +1,21 @@
+date: 2026-10-05
+date_precision: day
+title: Superlogical opens public testing of Rex, a terminal built for agents
+organization: Superlogical
+product:
+  - Rex
+category: agent_dev_env
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: Mitchell Hashimoto's company starts inviting its mailing list to Rex in waves. The macOS app runs its own
+  Rex server, so sessions survive disconnects, and can connect to Rex servers on Linux and Windows. About 50 people had
+  used it daily in private testing. Free, with no account.
+tags:
+  - terminal
+  - multi-agent
+  - coding
+source_url: https://www.superlogical.com/updates/public-testing-beginning
+source_type: primary
+verification: verified
+tools: [rex]
