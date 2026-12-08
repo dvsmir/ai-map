@@ -7,6 +7,8 @@ How the AI map is meant to work, and why.
 | [plan.md](plan.md) | The phased plan: repo and hosting, data model, pages, CI/CD, collection, metrics. Status at the top. |
 | [pipeline-diagram.html](pipeline-diagram.html) | Diagrams: weekly collection loop, one-off setup, metrics, Cloudflare hosting. Open in a browser. |
 | [decisions.md](decisions.md) | Decisions with their reasons: files vs SQLite, one file per event, the dedicated repo and mount, tools, screenshots. |
+| [sources.md](sources.md) | Spec: vendor-first sources, secondary sources, the vendor map, how links are found, checked and applied; open questions and remaining work. |
+| [timeline.md](timeline.md) | Spec: the timeline plot (dots, labels, packing, zoom, hover card), lanes and colors, the People category. |
 | [original-options.md](original-options.md) | The first options sketch (Nov 2026): signal sources and views. |
 
 These started in the Ideas repo (`experiments/ai-world-map/`), which keeps the original single-file
