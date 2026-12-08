@@ -8,7 +8,7 @@ import { url } from '../lib/data';
     <header class="page-head">
       <div class="eyebrow" id="eyebrow">ChatGPT launch → today</div>
       <h1>AI landscape timeline</h1>
-      <p class="lede">Model releases, coding tools, agent platforms, funding and policy, from the ChatGPT launch to today. Each dot is one event, placed on its date; colour shows the kind of event and bigger dots matter more. Hover a dot for the details and source, click it to pin the full record below. Drag across the overview to choose the period.</p>
+      <p class="lede">Model releases, coding tools, agent platforms, funding and policy, from the ChatGPT launch to today. Each dot is one event, placed on its date; colour shows the kind of event and bigger dots matter more. Hover a dot for the details and source, click it to pin the full record below. Click a colour chip to show only that kind of event (click it again for all, Ctrl/⌘+click to add more); choose how many months fit on screen with the Show menu and scroll sideways through the rest.</p>
     </header>
 
     <div class="controls" role="group" aria-label="Filters">
@@ -18,18 +18,8 @@ import { url } from '../lib/data';
         <button type="button" data-sig="2" aria-pressed="false">Major+</button>
         <button type="button" data-sig="3" aria-pressed="false">Landmarks</button>
       </div>
-      <label class="check"><input type="checkbox" id="devOnly"> Developer tooling only</label>
-      <label class="check"><input type="checkbox" id="verOnly"> Source-checked only</label>
       <input class="search" id="search" type="search" placeholder="Search: Claude, Codex, MCP, funding…" aria-label="Search events">
     </div>
-
-    <section class="panel overview" aria-label="Overview and time range">
-      <div class="overview-head">
-        <span class="label">Events per month · drag to set the range</span>
-        <div class="presets" id="presets"></div>
-      </div>
-      <svg id="overview" role="img" aria-label="Monthly event counts, stacked by lane"></svg>
-    </section>
 
     <section class="panel chart-panel" id="chartPanel" aria-label="Timeline">
       <div class="chart-status">
@@ -37,18 +27,13 @@ import { url } from '../lib/data';
         <span class="key">
           <span><svg width="56" height="20" aria-hidden="true"><circle cx="5" cy="10" r="4" style="fill:var(--ink-3)"/><circle cx="21" cy="10" r="6.5" style="fill:var(--ink-3)"/><circle cx="44" cy="10" r="10" style="fill:var(--ink-3)"/></svg> notable · major · landmark</span>
           <span><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" style="fill:var(--surface);stroke:var(--ink-3);stroke-width:2"/></svg> open weights</span>
+          <label class="range-lbl">Show <select class="range-sel" id="rangeSel" aria-label="How much of the timeline fits the visible width"></select></label>
           <span class="seg zoom" id="layoutSeg" role="group" aria-label="Layout">
             <button type="button" data-layout="single" aria-pressed="true">One plot</button>
             <button type="button" data-layout="lanes" aria-pressed="false">By lane</button>
           </span>
-          <span class="seg zoom" id="zoomSeg" role="group" aria-label="Zoom">
-            <button type="button" data-zoom="fit" aria-pressed="false">Fit</button>
-            <button type="button" data-zoom="normal" aria-pressed="true">Zoom 1×</button>
-            <button type="button" data-zoom="wide" aria-pressed="false">2×</button>
-          </span>
         </span>
       </div>
-      <div class="lane-key" id="laneKey" hidden></div>
       <div class="plot-wrap" id="plotWrap">
         <div class="plot-lanes" id="plotLanes" aria-hidden="true"></div>
         <div class="chart-scroll" id="chartScroll"><svg id="plot" role="group" aria-label="Events plotted by date and lane"></svg></div>

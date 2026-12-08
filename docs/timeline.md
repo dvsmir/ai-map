@@ -16,9 +16,12 @@ The timeline (`/timeline/`) is a time plot, not a table: every event is a dot at
   characters, else the first product, else the title shortened. Font 12 px, 13 px for landmarks.
 - **Packing**: labels never overlap. Events are placed greedily, by significance (landmarks first, nearest the
   axis), then date, into the first row where the dot plus its measured label fits. Row height 24 px.
-- **Zoom**: Fit (whole range in the viewport), 1× (at least 150 px per month), 2× (320 px per month), with
-  horizontal scrolling.
-- **Range presets**: Last 6 months, Last 12 months (default), Since ChatGPT, All, and each year.
+- **Show menu (view width)**: the plot always covers the whole timeline; the menu sets how many months fit
+  in the visible width: Whole timeline, 4 years, 2 years, 12 months (default), 6 months, 3 months. The rest is
+  reached by scrolling sideways. The first view shows the most recent months; changing the width, the filters
+  or the window size keeps the date at the centre of the view. The status line shows the months in view and
+  how many events they hold. (A monthly overview histogram with a brush, range presets and a Fit/Zoom
+  control existed before and were removed.)
 - Axis: a "ChatGPT launch" marker; the first month's year label is skipped when the next January is too
   close, so axis labels never collide.
 
@@ -62,3 +65,10 @@ and categories live in `data/taxonomy.yaml`; the dev server must be restarted af
 Leadership and talent moves at frontier labs are tracked as events in the People lane (category `people`):
 for example Karpathy's moves, Suleyman to Microsoft, Leike and Schulman to Anthropic, Shazeer back to Google,
 Zoph's returns, the Nvidia board reinstating Jensen Huang. Same sourcing rules as other events.
+
+## Filters
+
+- **Lane chips**: a click shows only that lane; clicking it again (while it is the only one) shows all lanes.
+  Ctrl+click (⌘+click on Mac) adds a lane to the selection or removes it; removing the last one shows all
+  lanes again, and Ctrl+clicking while all are shown starts a selection with that lane.
+- Significance (All / Major+ / Landmarks) and text search combine with the lane selection.

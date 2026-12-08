@@ -1,4 +1,4 @@
-/* Timeline page: filters, overview brush, month grid, detail and event log (ported from the original index.html). */
+/* Timeline page: filters, range menu, time plot, detail and event log (ported from the original index.html). */
 /* Filters */
 .controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
 .lanes { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -15,8 +15,6 @@
 .seg button { border: 0; background: transparent; padding: 5px 11px; cursor: pointer; font-size: 13px; color: var(--ink-2); }
 .seg button + button { border-left: 1px solid var(--rule); }
 .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-.check { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-2); cursor: pointer; }
-.check input { accent-color: var(--focus); margin: 0; }
 .search {
   flex: 1 1 200px; max-width: 300px; min-width: 0;
   padding: 6px 11px; border-radius: 8px; border: 1px solid var(--rule); background: var(--surface); font-size: 13px;
@@ -24,21 +22,14 @@
 
 /* Panels */
 .panel { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; }
-.overview { padding: 12px 14px 8px; display: grid; gap: 8px; }
-.overview-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
 .label {
   font-family: var(--font-mono); font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-3);
 }
-.presets { display: flex; flex-wrap: wrap; gap: 4px; }
-.presets button {
-  border: 1px solid transparent; background: transparent; border-radius: 6px; padding: 2px 8px;
-  font-family: var(--font-mono); font-size: 12px; color: var(--ink-2); cursor: pointer;
+.range-sel {
+  border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); color: var(--ink);
+  padding: 3px 8px; font: inherit; font-size: 12px; cursor: pointer;
 }
-.presets button:hover { border-color: var(--rule); }
-.presets button[aria-pressed="true"] { border-color: var(--ink-2); color: var(--ink); }
-#overview { width: 100%; height: 84px; display: block; overflow: visible; }
-#overview .selection { fill: var(--focus); fill-opacity: .1; stroke: var(--focus); stroke-width: 1px; }
-#overview .handle { fill: var(--focus); fill-opacity: .7; rx: 2px; }
+.range-sel:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
 
 .chart-panel { position: relative; padding: 4px 0 6px; }
 .chart-status {
@@ -54,10 +45,6 @@
 .plot-wrap { display: grid; grid-template-columns: 158px minmax(0, 1fr); margin-top: 8px; border-top: 1px solid var(--rule); }
 .plot-wrap.single { grid-template-columns: minmax(0, 1fr); }
 .plot-wrap.single .plot-lanes { display: none; }
-.lane-key { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 8px 16px 0; font-size: 12.5px; color: var(--ink-2); }
-.lane-key[hidden] { display: none; }
-.lane-key .lk { display: inline-flex; align-items: center; gap: 6px; }
-.lane-key .lk i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); flex: none; }
 .plot-lanes { position: relative; border-right: 1px solid var(--rule); background: var(--surface); }
 .pl-corner { display: flex; align-items: flex-end; padding: 0 0 10px 16px; box-sizing: border-box; }
 .pl-lane { position: absolute; left: 0; right: 0; padding: 10px 10px 0 16px; box-sizing: border-box; border-top: 1px solid var(--rule); }
@@ -180,3 +167,4 @@
   .row .main { grid-column: 2; }
   .row .ver { grid-column: 2; justify-self: start; }
 }
+.range-lbl { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-3); }

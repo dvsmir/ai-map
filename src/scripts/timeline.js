@@ -1,4 +1,4 @@
-// Timeline page: filters, brushable monthly overview, time plot (a dot and short label per event), detail panel and event log.
+// Timeline page: filters, view-width menu, scrollable time plot (a dot and short label per event), detail panel and event log.
 // Ported from the original single-file page; lanes and labels now come from data/taxonomy.yaml via events.json.
 import * as d3 from 'd3';
 
@@ -31,12 +31,21 @@ const parse = d3.timeParse('%Y-%m-%d');
 const fmtDay = d3.timeFormat('%b %-d, %Y'), fmtMon = d3.timeFormat('%b %Y'), fmtYear = d3.timeFormat('%Y');
 const fmtShort = d3.timeFormat('%b %Y');
 const CHATGPT = parse('2022-11-30');
-let FULL, DEFAULT_RANGE, PRESETS;
+let FULL;
+// How many months the plot's visible width shows; the plot always covers the whole timeline and scrolls.
+const WIDTHS = [
+  { label: 'Whole timeline', months: 0 },
+  { label: '4 years', months: 48 },
+  { label: '2 years', months: 24 },
+  { label: '12 months', months: 12 },
+  { label: '6 months', months: 6 },
+  { label: '3 months', months: 3 },
+];
 
 let ALL = [], META = {};
 const state = {
-  lanes: new Set(), minSig: 1, dev: false, verOnly: false, q: '',
-  range: null, selected: null, zoom: 'normal', layout: 'single',
+  lanes: new Set(), minSig: 1, q: '',
+  range: null, win: 12, selected: null, layout: 'single',
 };
 
 const $ = id => document.getElementById(id);
@@ -83,24 +92,13 @@ function init(data) {
 
   const first = d3.timeMonth.floor(ALL[0].d), last = d3.timeMonth.offset(d3.timeMonth.floor(ALL[ALL.length - 1].d), 1);
   FULL = [first, last];
-  DEFAULT_RANGE = [parse('2022-11-01'), FULL[1]];
-  const years = d3.range(CHATGPT.getFullYear() + 1, ALL[ALL.length - 1].d.getFullYear() + 1);
-  const lastMonths = n => [d3.max([FULL[0], d3.timeMonth.offset(FULL[1], -n)]), FULL[1]];
-  PRESETS = [
-    { label: 'Last 6 months', range: lastMonths(6) },
-    { label: 'Last 12 months', range: lastMonths(12) },
-    { label: 'Since ChatGPT', range: DEFAULT_RANGE },
-    { label: 'All', range: FULL },
-    ...years.map(y => ({ label: String(y), range: [new Date(y, 0, 1), d3.min([new Date(y + 1, 0, 1), FULL[1]])] })),
-  ];
-  state.range = PRESETS[1].range.slice();
-  // A deep link (#event-id) opens that event; otherwise the most significant, most recent event in view.
+  state.range = FULL; // the plot always spans all events
+  // A deep link (#event-id) opens that event; otherwise the most significant event of the last 12 months.
   const linked = ALL.find(e => e.id === decodeURIComponent(location.hash.slice(1)));
-  const inView = ALL.filter(inRange);
+  const inView = ALL.filter(e => e.d >= d3.timeMonth.offset(FULL[1], -12));
   state.selected = linked || (inView.length
     ? inView.reduce((a, b) => (b.significance > a.significance || (b.significance === a.significance && b.d > a.d) ? b : a))
     : ALL[ALL.length - 1]);
-  if (linked && !inRange(linked)) state.range = centredRange(linked, d3.timeMonth.count(state.range[0], state.range[1]));
 
   const lastDate = ALL[ALL.length - 1].d;
   $('eyebrow').textContent = `${ALL.length} events · ${fmtShort(ALL[0].d)} → ${fmtDay(lastDate)}`;
@@ -108,7 +106,8 @@ function init(data) {
   buildControls();
   buildFooter();
   renderAll();
-  new ResizeObserver(() => { renderOverview(); renderChart(); }).observe($('chartScroll'));
+  new ResizeObserver(() => renderChart()).observe($('chartScroll'));
+  let raf = 0; $('chartScroll').addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(updateStatus); });
   if (document.fonts) document.fonts.ready.then(() => { textWidth.reset(); renderChart(); });
   initTip();
   if (linked) requestAnimationFrame(() => select(linked, true));
@@ -118,27 +117,14 @@ function init(data) {
   });
 }
 
-// Same number of months as now, centred on the event's month, clamped to the data.
-function centredRange(e, n) {
-  let r0 = d3.timeMonth.offset(d3.timeMonth.floor(e.d), -Math.floor((n - 1) / 2));
-  if (r0 < FULL[0]) r0 = FULL[0];
-  let r1 = d3.timeMonth.offset(r0, n);
-  if (r1 > FULL[1]) { r1 = FULL[1]; r0 = d3.max([FULL[0], d3.timeMonth.offset(r1, -n)]); }
-  return [r0, r1];
-}
-
 // ---------- filtering ----------
 function passes(e) {
   if (!state.lanes.has(e.lane.id)) return false;
   if (e.significance < state.minSig) return false;
-  if (state.dev && !e.is_developer_tooling) return false;
-  if (state.verOnly && !(e.verification === 'verified' || e.verification === 'partially_verified')) return false;
   if (state.q) { for (const w of state.q.split(/\s+/)) if (w && !e.search.includes(w)) return false; }
   return true;
 }
 const filtered = () => ALL.filter(passes);
-// ranges run from the first day of a month up to (not including) the first day of a later month
-const inRange = e => e.d >= state.range[0] && e.d < state.range[1];
 
 // ---------- controls ----------
 function buildControls() {
@@ -148,11 +134,8 @@ function buildControls() {
     b.style.setProperty('--c', l.color); b.setAttribute('aria-pressed', 'true');
     const n = ALL.filter(e => e.lane === l).length;
     b.append(el('span', 'sw'), el('span', null, l.name), el('span', 'n', n));
-    b.addEventListener('click', () => {
-      state.lanes.has(l.id) ? state.lanes.delete(l.id) : state.lanes.add(l.id);
-      b.setAttribute('aria-pressed', state.lanes.has(l.id));
-      renderAll();
-    });
+    b.title = 'Click: show only this lane (click again for all). Ctrl/⌘+click: add or remove it.';
+    b.addEventListener('click', ev => { pickLane(l.id, ev.ctrlKey || ev.metaKey); renderAll(); });
     chips.append(b);
   });
   $('sigSeg').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
@@ -160,8 +143,6 @@ function buildControls() {
     $('sigSeg').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
     renderAll();
   }));
-  $('devOnly').addEventListener('change', e => { state.dev = e.target.checked; renderAll(); });
-  $('verOnly').addEventListener('change', e => { state.verOnly = e.target.checked; renderAll(); });
   let t; $('search').addEventListener('input', e => {
     clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); renderAll(); }, 120);
   });
@@ -170,112 +151,35 @@ function buildControls() {
     $('layoutSeg').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
     renderChart();
   }));
-  $('zoomSeg').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
-    state.zoom = b.dataset.zoom;
-    $('zoomSeg').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    renderChart();
-  }));
-  const pr = $('presets');
-  PRESETS.forEach(p => {
-    const b = el('button', null, p.label); b.type = 'button';
-    b.addEventListener('click', () => setRange(p.range.slice(), true));
-    pr.append(b);
-  });
+  // View width: how many months fit in the visible part of the plot
+  const rs = $('rangeSel');
+  WIDTHS.forEach(w => rs.append(new Option(w.label, w.months)));
+  rs.value = String(state.win);
+  rs.addEventListener('change', () => { state.win = +rs.value; renderChart(); });
 }
-function updatePresets() {
-  const btns = $('presets').querySelectorAll('button');
-  PRESETS.forEach((p, i) => {
-    const on = Math.abs(p.range[0] - state.range[0]) < 864e5 * 3 && Math.abs(p.range[1] - state.range[1]) < 864e5 * 3;
-    btns[i].setAttribute('aria-pressed', on);
-  });
-}
-
-function renderAll() { renderOverview(); renderChart(); renderDetail(); renderList(); }
-
-function setRange(r, moveBrush) {
-  state.range = r;
-  if (moveBrush && ov.g) ov.g.call(ov.brush.move, r.map(ov.x));
-  renderChart(); renderList(); updatePresets();
+// Lane chips: a click shows only that lane, and clicking the sole selected lane again shows all lanes.
+// Ctrl/⌘+click adds the lane to the selection or removes it; removing the last one shows all lanes.
+function pickLane(id, additive) {
+  const all = LANES.map(l => l.id), s = state.lanes;
+  const isAll = s.size === all.length;
+  if (additive) {
+    if (isAll) state.lanes = new Set([id]);
+    else { s.has(id) ? s.delete(id) : s.add(id); if (!s.size) state.lanes = new Set(all); }
+  } else {
+    state.lanes = s.size === 1 && s.has(id) ? new Set(all) : new Set([id]);
+  }
+  LANES.forEach(l => $('lane-' + l.id).setAttribute('aria-pressed', state.lanes.has(l.id)));
 }
 
-// ---------- overview (stacked monthly histogram + brush) ----------
-const ov = {};
-function renderOverview() {
-  const svg = d3.select('#overview');
-  const W = $('overview').clientWidth || 800, H = 84, AX = 18, plotH = H - AX;
-  svg.attr('viewBox', `0 0 ${W} ${H}`).selectAll('*').remove();
-  const x = d3.scaleTime().domain(FULL).range([0, W]);
-  ov.x = x;
-  const months = d3.timeMonth.range(FULL[0], FULL[1]);
-  const ev = filtered();
-  const byMonth = d3.rollup(ev, v => v.length, e => +d3.timeMonth.floor(e.d), e => e.lane.id);
-  const totals = months.map(m => d3.sum(LANES, l => (byMonth.get(+m) || new Map()).get(l.id) || 0));
-  const y = d3.scaleLinear().domain([0, Math.max(4, d3.max(totals))]).range([0, plotH - 4]);
-
-  // faint grid at the max
-  const yMax = y.domain()[1];
-  svg.append('line').attr('x1', 0).attr('x2', W).attr('y1', plotH + 0.5).attr('y2', plotH + 0.5).style('stroke', 'var(--rule)');
-  svg.append('text').attr('x', 2).attr('y', 10).text(`max ${d3.max(totals)} / month`)
-    .style('font', '10.5px var(--font-mono)').style('fill', 'var(--ink-3)');
-
-  const g = svg.append('g');
-  months.forEach(m => {
-    const x0 = x(m), w = Math.max(1, x(d3.timeMonth.offset(m, 1)) - x0 - 2);
-    let yb = plotH;
-    const mm = byMonth.get(+m); if (!mm) return;
-    LANES.forEach(l => {
-      const c = mm.get(l.id); if (!c) return;
-      const h = y(c);
-      g.append('rect').attr('x', x0 + 1).attr('width', w).attr('y', yb - h).attr('height', Math.max(0, h - 1))
-        .style('fill', l.color);
-      yb -= h;
-    });
-  });
-  // year ticks
-  const years = d3.timeYear.range(d3.timeYear.ceil(FULL[0]), FULL[1]);
-  years.forEach(yr => {
-    const xx = x(yr);
-    svg.append('line').attr('x1', xx).attr('x2', xx).attr('y1', plotH).attr('y2', plotH + 4).style('stroke', 'var(--ink-3)');
-    svg.append('text').attr('x', xx + 3).attr('y', H - 3).text(fmtYear(yr))
-      .style('font', '11px var(--font-mono)').style('fill', 'var(--ink-2)');
-  });
-  // ChatGPT marker
-  svg.append('line').attr('x1', x(CHATGPT)).attr('x2', x(CHATGPT)).attr('y1', 14).attr('y2', plotH)
-    .style('stroke', 'var(--ink-2)').style('stroke-dasharray', '2 3');
-
-  // the brush snaps to whole months
-  const snap = sel => {
-    let r0 = d3.timeMonth.floor(x.invert(sel[0])), r1 = d3.timeMonth.ceil(x.invert(sel[1]));
-    if (+r1 <= +r0) r1 = d3.timeMonth.offset(r0, 1);
-    return [d3.max([r0, FULL[0]]), d3.min([r1, FULL[1]])];
-  };
-  const same = (a, b) => +a[0] === +b[0] && +a[1] === +b[1];
-  const brush = d3.brushX().extent([[0, 0], [W, plotH]])
-    .on('brush', e => {
-      if (!e.sourceEvent || !e.selection) return;
-      const r = snap(e.selection);
-      if (!same(r, state.range)) { state.range = r; renderChart(); updatePresets(); }
-    })
-    .on('end', e => {
-      if (!e.sourceEvent) return;
-      if (e.selection) state.range = snap(e.selection);
-      ov.g.call(brush.move, state.range.map(x));
-      renderChart(); renderList(); updatePresets();
-    });
-  ov.brush = brush;
-  ov.g = svg.append('g').attr('class', 'brush').call(brush);
-  ov.g.call(brush.move, state.range.map(x));
-  updatePresets();
-}
+function renderAll() { renderChart(); renderDetail(); renderList(); }
 
 // ---------- plot: time on x, one band per lane, a dot and a short label per event ----------
 // Events are packed into rows so that no two labels overlap. Rows start at the time axis at the bottom
 // and build upward; landmarks get the rows closest to the axis.
-const ZOOM = { fit: 0, normal: 150, wide: 320 }; // minimum pixels per month
 const R = { 1: 4, 2: 6.5, 3: 10 }; // diameters 8, 13, 20 px: area roughly 1 : 2.6 : 6
 const FONT = { 1: 12, 2: 12, 3: 13 };
 const ROW = 24, PAD = 10, AXIS = 40, FOOT = 46, LEFT = 14, RIGHT = 150, LABEL_GAP = 6;
-let lastPlotKey = '';
+const plot = { x: null, evts: [] };
 let tipFor = null, hideTimer = null;
 const monthsIn = r => d3.timeMonth.range(r[0], r[1]);
 const WEIGHT = { 1: 400, 2: 500, 3: 600 };
@@ -313,22 +217,18 @@ function renderChart() {
   const scroll = $('chartScroll');
   const avail = scroll.clientWidth || 1000;
   const months = monthsIn(state.range);
-  const fit = (avail - LEFT - RIGHT) / months.length;
-  const pxm = Math.max(fit, ZOOM[state.zoom]);
+  // the chosen number of months fills the visible width; the rest of the timeline is reached by scrolling
+  const fitW = Math.max(200, avail - LEFT - RIGHT);
+  const pxm = state.win && state.win < months.length ? fitW / state.win : fitW / months.length; // pixels per month
   const plotW = Math.round(pxm * months.length);
+  // keep the date at the centre of the view where it was (after a filter, width or resize change)
+  const centre = plot.x ? plot.x.invert(scroll.scrollLeft + scroll.clientWidth / 2) : null;
   const W = LEFT + plotW + RIGHT;
   const x = d3.scaleTime().domain(state.range).range([LEFT, LEFT + plotW]);
-  const evts = filtered().filter(inRange);
+  const evts = filtered();
+  plot.x = x; plot.evts = evts;
   const lanes = LANES.filter(l => state.lanes.has(l.id));
 
-  const s = $('status'); s.replaceChildren();
-  s.append(el('strong', null, evts.length),
-    ` of ${ALL.length} events · ${fmtShort(months[0])} – ${fmtShort(months[months.length - 1])} · ${months.length} month${months.length === 1 ? '' : 's'}`);
-
-  const key = `${+state.range[0]}|${+state.range[1]}|${state.zoom}`;
-  const first = lastPlotKey === '';
-  const keepScroll = key === lastPlotKey ? scroll.scrollLeft : null;
-  lastPlotKey = key;
 
   hideTip(true);
   const svg = d3.select('#plot'), side = $('plotLanes');
@@ -342,7 +242,6 @@ function renderChart() {
   // geometry: one shared area (single), or one band per lane
   const single = state.layout === 'single';
   $('plotWrap').classList.toggle('single', single);
-  renderLaneKey(single ? lanes : []);
   const byLane = d3.group(evts, e => e.lane.id);
   let y = AXIS;
   const geo = single ? [{ l: null, i: 1, list: evts, y0: y, h: PAD * 2 + pack(evts, x) * ROW }] : lanes.map((l, i) => {
@@ -427,15 +326,19 @@ function renderChart() {
     node.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); node.click(); } });
   }));
 
-  if (keepScroll != null) scroll.scrollLeft = keepScroll;
-  else if (first || +state.range[1] === +FULL[1]) scroll.scrollLeft = scroll.scrollWidth;
-  else scroll.scrollLeft = 0;
+  // first render: show the most recent months
+  scroll.scrollLeft = centre ? x(centre) - scroll.clientWidth / 2 : scroll.scrollWidth;
+  updateStatus();
 }
 
-// Colour legend for the single plot: the lanes currently shown.
-function renderLaneKey(lanes) {
-  const k = $('laneKey'); k.replaceChildren(); k.hidden = !lanes.length;
-  lanes.forEach(l => { const s = el('span', 'lk'); s.style.setProperty('--c', l.color); s.append(el('i'), l.name); k.append(s); });
+// Status line: events matching the filters, and the months currently visible.
+function updateStatus() {
+  const s = $('status'); if (!plot.x) return;
+  const sc = $('chartScroll');
+  const last = d3.timeDay.offset(FULL[1], -1);
+  const d0 = d3.max([FULL[0], plot.x.invert(sc.scrollLeft)]), d1 = d3.min([last, plot.x.invert(sc.scrollLeft + sc.clientWidth)]);
+  const visible = plot.evts.filter(e => e.d >= d0 && e.d <= d1).length;
+  s.replaceChildren(el('strong', null, plot.evts.length), ` of ${ALL.length} events · showing ${fmtShort(d0)} – ${fmtShort(d1)} (${visible} in view)`);
 }
 
 // ---------- hover card ----------
@@ -542,10 +445,6 @@ function select(e, fromList) {
   renderDetail(); markSelected();
   if (!fromList) return;
   hideTip(true);
-  if (!inRange(e)) {
-    setRange(centredRange(e, d3.timeMonth.count(state.range[0], state.range[1])), true);
-    markSelected();
-  }
   const it = document.getElementById('p-' + e.id), sc = $('chartScroll');
   if (it) sc.scrollLeft += it.getBoundingClientRect().left - sc.getBoundingClientRect().left - sc.clientWidth / 2;
   $('chartPanel').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
@@ -598,9 +497,9 @@ function renderDetail() {
 // ---------- event log ----------
 function renderList() {
   const box = $('log'); box.replaceChildren();
-  const ev = filtered().filter(inRange);
-  $('logCount').textContent = `${ev.length} event${ev.length === 1 ? '' : 's'} in range`;
-  if (!ev.length) { box.append(el('div', 'empty', 'No events match these filters in this range.')); return; }
+  const ev = filtered();
+  $('logCount').textContent = `${ev.length} event${ev.length === 1 ? '' : 's'}`;
+  if (!ev.length) { box.append(el('div', 'empty', 'No events match these filters.')); return; }
   const byQ = d3.groups(ev, e => e.quarter || `${e.d.getFullYear()}-Q${Math.floor(e.d.getMonth() / 3) + 1}`);
   const frag = document.createDocumentFragment();
   byQ.forEach(([q, list]) => {
