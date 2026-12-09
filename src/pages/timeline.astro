@@ -1,56 +1,20 @@
 ---
-import Base from '../layouts/Base.astro';
-import '../styles/timeline.css';
+// The timeline moved to the home page. This page keeps old links working: /timeline/#<event id>
+// forwards to /#<event id>, which selects the same event.
 import { url } from '../lib/data';
+const home = url();
 ---
-<Base title="Timeline" section="timeline" wide description="Timeline of AI model releases, coding tools, agent platforms, funding and policy since the ChatGPT launch.">
-  <div id="timeline" data-src={url('data/events.json')} data-tools={url('tools/')} style="display:grid;gap:18px">
-    <header class="page-head">
-      <div class="eyebrow" id="eyebrow">ChatGPT launch → today</div>
-      <h1>AI landscape timeline</h1>
-    </header>
-
-    <div class="controls" role="group" aria-label="Filters">
-      <div class="lanes" id="laneChips"></div>
-      <div class="seg" id="sigSeg" role="group" aria-label="Significance">
-        <button type="button" data-sig="1" aria-pressed="true">All</button>
-        <button type="button" data-sig="2" aria-pressed="false">Major+</button>
-        <button type="button" data-sig="3" aria-pressed="false">Landmarks</button>
-      </div>
-      <input class="search" id="search" type="search" placeholder="Search: Claude, Codex, MCP, funding…" aria-label="Search events">
-    </div>
-
-    <section class="panel chart-panel" id="chartPanel" aria-label="Timeline">
-      <div class="chart-status">
-        <span id="status">Loading events…</span>
-        <span class="key">
-          <span><svg width="56" height="20" aria-hidden="true"><circle cx="5" cy="10" r="4" style="fill:var(--ink-3)"/><circle cx="21" cy="10" r="6.5" style="fill:var(--ink-3)"/><circle cx="44" cy="10" r="10" style="fill:var(--ink-3)"/></svg> notable · major · landmark</span>
-          <span><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" style="fill:var(--surface);stroke:var(--ink-3);stroke-width:2"/></svg> open weights</span>
-          <label class="range-lbl">Show <select class="range-sel" id="rangeSel" aria-label="How much of the timeline fits the visible width"></select></label>
-          <span class="seg zoom" id="layoutSeg" role="group" aria-label="Layout">
-            <button type="button" data-layout="single" aria-pressed="true">One plot</button>
-            <button type="button" data-layout="lanes" aria-pressed="false">By lane</button>
-          </span>
-        </span>
-      </div>
-      <div class="plot-wrap" id="plotWrap">
-        <div class="plot-lanes" id="plotLanes" aria-hidden="true"></div>
-        <div class="chart-scroll" id="chartScroll"><svg id="plot" role="group" aria-label="Events plotted by date and lane"></svg></div>
-      </div>
-    </section>
-
-    <section class="panel detail" id="detail" aria-live="polite"></section>
-
-    <section class="log" aria-label="Event log">
-      <div class="log-head"><h2>Event log</h2><span class="label" id="logCount"></span></div>
-      <div id="log"></div>
-    </section>
-
-    <footer class="tl-foot" id="footer"></footer>
-    <div class="tip" id="tip" role="dialog" aria-label="Event details" hidden></div>
-  </div>
-</Base>
-
-<script>
-  import '../scripts/timeline.js';
-</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Timeline · AI map</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href={new URL(home, Astro.site)}>
+  <meta http-equiv="refresh" content={`0; url=${home}`}>
+  <script is:inline define:vars={{ home }}>location.replace(home + location.hash);</script>
+</head>
+<body>
+  <p>The timeline is now the <a href={home}>AI map home page</a>.</p>
+</body>
+</html>

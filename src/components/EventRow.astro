@@ -8,7 +8,7 @@ interface Props { e: Event; showDescription?: boolean }
 const { e, showDescription = true } = Astro.props;
 const lane = laneOf(e.category);
 ---
-<a class="evrow" href={url(`timeline/#${e.id}`)} style={`--c: var(--${lane.color})`}>
+<a class="evrow" href={url(`#${e.id}`)} style={`--c: var(--${lane.color})`}>
   <span class="rd">{fmtDate(e.date, e.date_precision)}</span>
   <span class="dot"></span>
   <span>

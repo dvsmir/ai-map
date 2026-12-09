@@ -1,57 +1,62 @@
 ---
+// The home page is the timeline. /timeline/ forwards here, keeping the #<event id> of old deep links.
 import Base from '../layouts/Base.astro';
-import EventRow from '../components/EventRow.astro';
-import '../styles/tools.css';
-import { getEvents, getTools, url, lastUpdated, screenshotsFor } from '../lib/data';
-import { fmtDate, statusLabel } from '../lib/format';
-import { catName } from '../lib/taxonomy';
+import '../styles/timeline.css';
+import { getEvents, url, lastUpdated } from '../lib/data';
+import { fmtDate } from '../lib/format';
 
-const [events, tools] = await Promise.all([getEvents(), getTools()]);
-const recent = events.filter(e => e.date_precision === 'day').slice(-10).reverse();
+const events = await getEvents();
 const updated = lastUpdated(events);
-const landmarks = events.filter(e => e.significance === 3).length;
-const latestFor = (id: string) => events.filter(e => e.tools.includes(id)).at(-1);
 ---
-<Base title="AI map" section="home">
-  <header class="page-head">
-    <div class="eyebrow">Updated {fmtDate(updated)}</div>
-    <h1>AI map</h1>
-    <p class="lede">A working map of the AI landscape: a timeline of model releases, coding tools, platforms, money and policy since ChatGPT, and profiles of the AI coding tools I follow.</p>
-  </header>
+<Base title="AI map" section="timeline" wide description="Timeline of AI model releases, coding tools, agent platforms, funding and policy since the ChatGPT launch, and profiles of AI coding tools.">
+  <div id="timeline" data-src={url('data/events.json')} data-tools={url('tools/')} style="display:grid;gap:18px">
+    <header class="page-head">
+      <h1>AI landscape timeline</h1>
+      <p class="updated">Updated daily · latest event <time datetime={updated}>{fmtDate(updated)}</time></p>
+    </header>
 
-  <section class="stats" aria-label="Key figures">
-    <div class="panel stat"><span class="label">Events</span><b>{events.length}</b><span class="muted">since {fmtDate(events[0].date, 'year')}</span></div>
-    <div class="panel stat"><span class="label">Landmarks</span><b>{landmarks}</b><span class="muted">turning points</span></div>
-    <div class="panel stat"><span class="label">Tracked tools</span><b>{tools.length}</b><span class="muted">coding agents and IDEs</span></div>
-    <div class="panel stat"><span class="label">Latest event</span><b style="font-size:1.35rem">{fmtDate(updated)}</b><span class="muted"><a href={url('timeline/')}>open the timeline →</a></span></div>
-  </section>
+    <div class="controls" role="group" aria-label="Filters">
+      <div class="lanes" id="laneChips"></div>
+      <div class="seg" id="sigSeg" role="group" aria-label="Significance">
+        <button type="button" data-sig="1" aria-pressed="true">All</button>
+        <button type="button" data-sig="2" aria-pressed="false">Major+</button>
+        <button type="button" data-sig="3" aria-pressed="false">Landmarks</button>
+      </div>
+      <input class="search" id="search" type="search" placeholder="Search: Claude, Codex, MCP, funding…" aria-label="Search events">
+    </div>
 
-  <section style="display:grid;gap:8px">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap">
-      <h2 class="sec">Latest events</h2><a href={url('timeline/')}>Full timeline →</a>
-    </div>
-    <div class="evlist">{recent.map(e => <EventRow e={e} />)}</div>
-  </section>
+    <section class="panel chart-panel" id="chartPanel" aria-label="Timeline">
+      <div class="chart-status">
+        <span id="status">Loading events…</span>
+        <span class="key">
+          <span><svg width="56" height="20" aria-hidden="true"><circle cx="5" cy="10" r="4" style="fill:var(--ink-3)"/><circle cx="21" cy="10" r="6.5" style="fill:var(--ink-3)"/><circle cx="44" cy="10" r="10" style="fill:var(--ink-3)"/></svg> notable · major · landmark</span>
+          <span><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" style="fill:var(--surface);stroke:var(--ink-3);stroke-width:2"/></svg> open weights</span>
+          <label class="range-lbl">Show <select class="range-sel" id="rangeSel" aria-label="How much of the timeline fits the visible width"></select></label>
+          <span class="seg zoom" id="layoutSeg" role="group" aria-label="Layout">
+            <button type="button" data-layout="single" aria-pressed="true">One plot</button>
+            <button type="button" data-layout="lanes" aria-pressed="false">By lane</button>
+          </span>
+        </span>
+      </div>
+      <div class="plot-wrap" id="plotWrap">
+        <div class="plot-lanes" id="plotLanes" aria-hidden="true"></div>
+        <div class="chart-scroll" id="chartScroll"><svg id="plot" role="group" aria-label="Events plotted by date and lane"></svg></div>
+      </div>
+    </section>
 
-  <section style="display:grid;gap:10px">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap">
-      <h2 class="sec">Tracked tools</h2><a href={url('tools/')}>Overview →</a>
+    <div class="lower">
+      <section class="panel detail" id="detail" aria-live="polite"></section>
+      <section class="log" aria-label="Event log">
+        <div class="log-head"><h2>Event log · newest first</h2><span class="label" id="logCount"></span></div>
+        <div id="log"></div>
+      </section>
     </div>
-    <div class="tool-grid">
-      {tools.map(t => {
-        const shot = screenshotsFor(t.id)[0];
-        const last = latestFor(t.id);
-        return (
-          <a class="panel tool-card" href={url(`tools/${t.id}/`)}>
-            <div class="thumb">{shot ? <img src={url(shot.file)} alt={`${t.data.name}: ${shot.caption}`} loading="lazy" width={shot.width} height={shot.height} /> : <span class="ph">{t.data.name}</span>}</div>
-            <div class="body">
-              <h3>{t.data.name} {t.data.status !== 'active' && <span class:list={['status', t.data.status]}>{statusLabel[t.data.status]}</span>}</h3>
-              <div class="org">{t.data.org} · {catName(t.data.category)}</div>
-              {last && <div class="last">Latest: <b>{last.title}</b> · {fmtDate(last.date, last.date_precision)}</div>}
-            </div>
-          </a>
-        );
-      })}
-    </div>
-  </section>
+
+    <footer class="tl-foot" id="footer"></footer>
+    <div class="tip" id="tip" role="dialog" aria-label="Event details" hidden></div>
+  </div>
 </Base>
+
+<script>
+  import '../scripts/timeline.js';
+</script>

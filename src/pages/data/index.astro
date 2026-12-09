@@ -5,6 +5,7 @@ import { fmtDate } from '../../lib/format';
 import { taxonomy } from '../../lib/taxonomy';
 
 const [events, tools, reports] = await Promise.all([getEvents(), getTools(), getReports()]);
+const landmarks = events.filter(e => e.significance === 3).length;
 const byVer = Object.keys(taxonomy.verification).map(k => [k, events.filter(e => e.verification === k).length] as const);
 const files = [
   { href: url('data/events.json'), name: 'events.json', what: `All ${events.length} events with taxonomy and tool names` },
@@ -19,6 +20,12 @@ const files = [
     <h1>Data</h1>
     <p class="lede">Everything on this site is built from plain files in the repository: one YAML file per event, per tool and per report. These downloads are generated from them on every build.</p>
   </header>
+
+  <dl class="strip" aria-label="Key figures">
+    <div><dt>Events</dt><dd>{events.length}</dd><dd class="sub">since {fmtDate(events[0].date, 'year')}</dd></div>
+    <div><dt>Landmarks</dt><dd>{landmarks}</dd><dd class="sub">turning points</dd></div>
+    <div><dt>Tools</dt><dd><a href={url('tools/')}>{tools.length}</a></dd><dd class="sub">models, agents, UIs, specs</dd></div>
+  </dl>
 
   <section class="panel" style="padding:6px 16px">
     {files.map(f => (

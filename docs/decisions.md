@@ -133,3 +133,15 @@ reviews) live in `data/reports/<id>.yaml` and are listed on their own page, `/st
 
 **Revisit when** a report's release should also appear on the timeline (then add an event that
 links to it rather than moving it).
+
+## 2026-12-09: The timeline is the home page, in one dark "instrument" theme
+
+**Decision.** `/` shows the timeline (filters, plot, event log), with a strip of key figures above
+it. `/timeline/` is kept as a page that forwards to `/`, carrying the `#<event id>` with it. The
+site has one dark theme: near-black ground, JetBrains Mono for navigation, labels, numbers and
+headings, Inter for body text and event titles, one sky-blue accent. The lane colors are the
+existing validated dark set.
+
+**Why.** The timeline is the part of AI map nobody else has; the old start page repeated its latest
+events and the tools list. Of three directions mocked up (almanac, instrument, chart-first), the dense
+dark one suits scanning hundreds of events. Forwarding keeps every deep link already shared working.

@@ -40,6 +40,7 @@ const WIDTHS = [
   { label: '12 months', months: 12 },
   { label: '6 months', months: 6 },
   { label: '3 months', months: 3 },
+  { label: '1 month', months: 1 },
 ];
 
 let ALL = [], META = {};
@@ -89,6 +90,7 @@ function init(data) {
   })).filter(e => e.d);
   ALL.forEach(e => { e.label = shortLabel(e); e.search = [e.title, e.label, e.organization, e.product.join(' '), e.description, (e.tags || []).join(' '), CAT_NAME[e.category], e.tools.map(t => TOOL_NAME[t]).join(' ')].join(' ').toLowerCase(); });
   ALL.sort((a, b) => a.d - b.d || b.significance - a.significance);
+  ALL.forEach(e => e.rank = LANES.indexOf(e.lane)); // lane order from the taxonomy: Coding tools first
 
   const first = d3.timeMonth.floor(ALL[0].d), last = d3.timeMonth.offset(d3.timeMonth.floor(ALL[ALL.length - 1].d), 1);
   FULL = [first, last];
@@ -100,8 +102,6 @@ function init(data) {
     ? inView.reduce((a, b) => (b.significance > a.significance || (b.significance === a.significance && b.d > a.d) ? b : a))
     : ALL[ALL.length - 1]);
 
-  const lastDate = ALL[ALL.length - 1].d;
-  $('eyebrow').textContent = `${ALL.length} events · ${fmtShort(ALL[0].d)} → ${fmtDay(lastDate)}`;
 
   buildControls();
   buildFooter();
@@ -199,9 +199,10 @@ const textWidth = (() => {
   return fn;
 })();
 
+// Rows are filled from the axis up in lane order (Coding tools nearest the axis), then by significance.
 function pack(evts, x) {
   const rows = [];
-  evts.slice().sort((a, b) => b.significance - a.significance || a.d - b.d).forEach(e => {
+  evts.slice().sort((a, b) => a.rank - b.rank || b.significance - a.significance || a.d - b.d).forEach(e => {
     const cx = x(e.d), r = R[e.significance];
     const x0 = cx - r - 4, x1 = cx + r + LABEL_GAP + textWidth(e.label, e.significance) + 10;
     let j = 0;
@@ -266,6 +267,19 @@ function renderChart() {
 
   // month and year grid + axes (top and bottom)
   const grid = svg.append('g').attr('class', 'grid');
+  // zoomed in far enough, days get faint lines and numbers: every day from ~28 px a day, else every Monday
+  const pxd = pxm / 30.4, dayMode = pxd >= 8;
+  if (dayMode) {
+    const days = pxd >= 28 ? d3.timeDay.range(state.range[0], state.range[1]) : d3.timeMonday.range(state.range[0], state.range[1]);
+    days.forEach(d => {
+      if (d.getDate() === 1) return; // month lines and labels already mark the 1st
+      const xx = Math.round(x(d)) + .5;
+      grid.append('line').attr('x1', xx).attr('x2', xx).attr('y1', AXIS - 6).attr('y2', y).attr('class', 'dy');
+      // the month name sits at the start of the month in this mode; keep day numbers clear of it
+      if (x(d) - x(d3.timeMonth.floor(d)) < 34) return;
+      grid.append('text').attr('x', xx + 3).attr('y', AXIS - 10).attr('class', 'ax-d').text(d.getDate());
+    });
+  }
   const ticks = [...months, state.range[1]];
   const monthFmt = pxm >= 44 ? d3.timeFormat('%b') : pxm >= 16 ? (d => d3.timeFormat('%b')(d)[0]) : null;
   ticks.forEach((m, i) => {
@@ -274,11 +288,11 @@ function renderChart() {
       .attr('class', jan ? 'yr' : 'mo');
     if (i === months.length) return;
     const mid = (x(m) + x(d3.timeMonth.offset(m, 1))) / 2;
-    const quarterly = !monthFmt && m.getMonth() % 3 === 0;
+    const quarterly = !monthFmt && m.getMonth() % 3 === 0, atStart = quarterly || dayMode;
     if (monthFmt || quarterly) {
       const t = quarterly ? d3.timeFormat('%b')(m) : monthFmt(m);
-      grid.append('text').attr('x', quarterly ? x(m) + 3 : mid).attr('y', AXIS - 10).attr('class', 'ax-m' + (quarterly ? ' start' : '')).text(t);
-      grid.append('text').attr('x', quarterly ? x(m) + 3 : mid).attr('y', y + 16).attr('class', 'ax-m' + (quarterly ? ' start' : '')).text(t);
+      grid.append('text').attr('x', atStart ? x(m) + 3 : mid).attr('y', AXIS - 10).attr('class', 'ax-m' + (atStart ? ' start' : '')).text(t);
+      grid.append('text').attr('x', atStart ? x(m) + 3 : mid).attr('y', y + 16).attr('class', 'ax-m' + (atStart ? ' start' : '')).text(t);
     }
     // the first month gets a year label only if the next January is not right next to it
     const nextJan = d3.timeYear.ceil(d3.timeDay.offset(m, 1));
@@ -447,6 +461,8 @@ function select(e, fromList) {
   hideTip(true);
   const it = document.getElementById('p-' + e.id), sc = $('chartScroll');
   if (it) sc.scrollLeft += it.getBoundingClientRect().left - sc.getBoundingClientRect().left - sc.clientWidth / 2;
+  // On wide screens the card sits beside the log, so stay in the list instead of jumping to the plot.
+  if (matchMedia('(min-width: 1100px)').matches) return;
   $('chartPanel').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
 }
 
@@ -513,10 +529,10 @@ function renderList() {
       const dot = el('span', 'dot' + (e.category === 'open_weights_model' ? ' ow' : ''));
       const main = el('span', 'main');
       const tt = el('div', 'rt', e.title);
-      const meta = el('div', 'rm', `${e.organization || '—'} · ${CAT_NAME[e.category]}${e.significance === 3 ? ' · Landmark' : ''}`);
+      const meta = el('div', 'rm', `${fmtDate(e)} · ${e.organization || '—'} · ${CAT_NAME[e.category]}${e.significance === 3 ? ' · Landmark' : ''}`);
       main.append(tt, meta);
       if (e.description) main.append(el('div', 'rx', e.description));
-      r.append(el('span', 'rd', fmtDate(e)), dot, main, el('span', 'ver ' + e.verification, VER_NAME[e.verification] || e.verification));
+      r.append(dot, main); // date sits in the meta line; verification shows in the event card only
       r.addEventListener('click', () => select(e, true));
       frag.append(r);
     });

@@ -1,32 +1,32 @@
-# Categories, lanes and labels for events. Lane colors refer to the --s1..--s6 CSS variables.
+# Categories, lanes and labels for events. Lane colors refer to the --s1..--s9 CSS variables; the order of lanes is the filter and band order.
 lanes:
-  - id: models
-    name: Models
-    color: s1
   - id: devtools
     name: Coding tools
     color: s2
-  - id: platform
-    name: Platforms & protocols
-    color: s3
   - id: consumer
     name: Assistants & agents
+    color: s3
+  - id: platform
+    name: Platforms & protocols
     color: s4
-  - id: money
-    name: Funding & deals
+  - id: models
+    name: Models
+    color: s1
+  - id: policy
+    name: Policy & safety
     color: s5
   - id: industry
     name: Industry
     color: s6
+  - id: research
+    name: Research
+    color: s7
+  - id: money
+    name: Funding & deals
+    color: s8
   - id: people
     name: People
     color: s9
-  - id: policy
-    name: Policy & safety
-    color: s7
-  - id: research
-    name: Research
-    color: s8
 categories:
   frontier_model:
     name: Frontier model
