@@ -76,6 +76,6 @@ runs CI (`ci.yml`).
 
 ## Status
 
-Not deployed yet. Before going public: about 145 events have no source and 146 are unchecked
+Live at https://dsmirnov.dev/ai-map/ since 2026-12-09. Before announcing it: about 145 events have no source and 146 are unchecked
 (`verification: knowledge`). Next: source backfill, weekly collection pull requests, metrics snapshots.
 The plan, diagrams and decisions are in [docs/](docs/README.md).
