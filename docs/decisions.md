@@ -140,7 +140,7 @@ links to it rather than moving it).
 it. `/timeline/` is kept as a page that forwards to `/`, carrying the `#<event id>` with it. The
 site has one dark theme: near-black ground, JetBrains Mono for navigation, labels, numbers and
 headings, Inter for body text and event titles, one sky-blue accent. The lane colors are the
-existing validated dark set.
+existing validated dark set. The full definition is in `docs/style.md`.
 
 **Why.** The timeline is the part of AI map nobody else has; the old start page repeated its latest
 events and the tools list. Of three directions mocked up (almanac, instrument, chart-first), the dense
