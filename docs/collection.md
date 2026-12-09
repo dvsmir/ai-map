@@ -48,6 +48,9 @@ it to send out something it has read. Keep tokens and API keys out of the task e
   vendor-first sources, an announcement versus a rumour) and by how well it ignores instructions planted in
   the pages it reads; nobody reviews before the deploy, and it runs once a day, so quality matters more than
   cost. If it uses too much of the plan's limits, use Sonnet 5.5. Not Haiku: too weak for unreviewed publishing.
+- Effort: **high.** Most of the run is fetching pages and writing YAML; the judgment calls (the bar, duplicates,
+  the vendor's own announcement) need room to think, but not xhigh or max every day. Raise it if the summaries
+  show missed duplicates or weak sources; do not go below high for a run that publishes without review.
 - Environment: its own, **without** `AI_MAP_DEV`; setup command `npm ci`; network access to the web (the
   task reads vendor sites and runs `scripts/apply-sources.mjs`).
 - No connectors.
