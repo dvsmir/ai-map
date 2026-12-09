@@ -1,0 +1,20 @@
+date: 2026-12-08
+date_precision: day
+title: Google releases Nano Banana 3
+label: "Nano Banana 3"
+organization: Google DeepMind
+product:
+  - Nano Banana 3
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Google's new image model edits single objects, splits images into layers, recolors by hex code and returns editable SVG in the API and Flow; output is 1K or 2K, upscaled to 4K or 8K. It rolls out in the Gemini app, Search, Antigravity, the paid Gemini API and Google Ads.
+tags:
+  - image
+  - multimodal
+source_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+source_type: primary
+secondary_sources:
+  - https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/
+verification: verified

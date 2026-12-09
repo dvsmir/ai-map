@@ -1,0 +1,21 @@
+date: 2026-12-09
+date_precision: day
+title: Google takes the Gemini agent for business global and adds minis
+label: "Gemini for business global"
+organization: Google
+product:
+  - Gemini for business
+category: always_on_agent
+event_type: launch
+significance: 2
+is_developer_tooling: false
+description: Sundar Pichai opens the business agent introduced in October worldwide on web and mobile, with "minis" in preview, coworker agents for recurring tasks that can get their own Workspace accounts. Admins can opt in to Claude Opus 5.5 and Sonnet 5.5, with OpenAI models to follow in preview.
+tags:
+  - agents
+  - enterprise
+source_url: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/
+verification: verified
+notes: Google cites more than 100 million knowledge-work seats sold across its AI services and says a consumer personal agent is coming. The October introduction of the business agent is not in the dataset.

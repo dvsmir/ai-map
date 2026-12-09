@@ -1,0 +1,22 @@
+date: 2026-12-08
+date_precision: day
+title: Anthropic bars using Claude to break cryptography
+label: "Claude crypto ban"
+organization: Anthropic
+product:
+  - Claude
+category: safety_security
+event_type: update
+significance: 2
+is_developer_tooling: false
+description: The usage policy now forbids developing new attacks on widely used cryptography, including post-quantum algorithms, with safeguards live on Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers. Anthropic expects them to touch under 0.006% of Opus sessions.
+tags:
+  - cybersecurity
+  - cryptography
+  - safety
+source_url: https://claude.com/changelog/cyber-safeguards-cryptanalysis
+source_type: primary
+secondary_sources:
+  - https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html
+verification: verified
+notes: Follows the OpenAI-Anthropic joint statement (2026-12-05) and the NSA's request to pause AI cryptography research (2026-12-06). Fixing flaws in cryptographic code and adding encryption to apps stay allowed.

@@ -1,0 +1,18 @@
+date: 2026-12-07
+date_precision: day
+title: DatologyAI raises $100M Series B at a $1B valuation
+label: "DatologyAI $100M"
+organization: DatologyAI
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Bain Capital Ventures and NEA co-lead the round for the training-data curation startup, with Battery and HRT Ventures joining. It helps enterprises train their own models, such as Thomson Reuters' legal model Thomson-1.
+tags:
+  - training-data
+  - enterprise
+source_url: https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data
+source_type: primary
+secondary_sources:
+  - https://unite.ai/datologyai-raises-100m-series-b-at-1b-valuation-to-fund-ai-expansion
+verification: verified

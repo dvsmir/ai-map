@@ -1,0 +1,21 @@
+date: 2026-12-09
+date_precision: day
+title: OpenAI adds violence interventions to ChatGPT
+label: "ChatGPT violence safeguards"
+organization: OpenAI
+product:
+  - ChatGPT
+category: safety_security
+event_type: update
+significance: 1
+is_developer_tooling: false
+description: ChatGPT can now warn users fixated on violence, end a conversation and pause an account for 24 hours, and notify parents of linked teen accounts. Built with the violence-prevention group Moonshot; rolling out gradually.
+tags:
+  - safety
+  - consumer
+source_url: https://openai.com/index/violence-interventions-in-chatgpt/
+source_type: primary
+secondary_sources:
+  - https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html
+verification: verified
+notes: CNBC notes it came a day after a court filing about ChatGPT and the Tumbler Ridge shooter; OpenAI has moved to dismiss the related lawsuits.

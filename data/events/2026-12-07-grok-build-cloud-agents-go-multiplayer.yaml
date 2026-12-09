@@ -1,0 +1,19 @@
+date: 2026-12-07
+date_precision: day
+title: Grok Build cloud agents go multiplayer
+label: "Multiplayer cloud agents"
+organization: SpaceXSI
+product:
+  - Grok Build
+category: cloud_coding_agent
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Teammates can steer a running cloud agent from Slack, Microsoft Teams, Linear, Jira or GitHub via @Build. Agents started on shared surfaces run under a team-owned service account rather than one person's secrets.
+tags:
+  - agents
+  - collaboration
+source_url: https://cursor.com/changelog/multiplayer-slack
+source_type: primary
+verification: verified
+tools: [grok-build]

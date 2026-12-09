@@ -1,0 +1,20 @@
+date: 2026-12-08
+date_precision: day
+title: Microsoft calls for frontier AI safety legislation
+label: "Microsoft: AI safety law"
+organization: Microsoft
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Brad Smith's five-point plan asks Congress for a bipartisan AI safety law in the first half of 2027, with government testing before frontier releases, power to delay them, and know-your-customer checks for frontier compute. Satya Nadella backs it.
+tags:
+  - policy
+  - safety
+  - regulation
+source_url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers
+verification: verified
+notes: Published with a white paper and a Washington convening; the plan excludes smaller developers and open-weight models from pre-release testing.
