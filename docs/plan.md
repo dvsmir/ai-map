@@ -217,6 +217,9 @@ Prove the mount works before moving any data.
 
 ## Phase 6: Semi-automated collection
 
+> **Replaced (2026-12-09)** by one daily scheduled Claude Code task that pushes to main, guarded by a hook:
+> see [collection.md](collection.md) and decisions.md. The design below is kept for reference.
+
 This is a weekly GitHub Action (cron, plus a manual trigger).
 
 1. **Sources come in two parts:**

@@ -110,7 +110,7 @@ mixed them, and a single table had no columns that fit all three.
 - UI screenshots can capture one element (`selector`), so a product image can be used instead of
   the whole homepage.
 
-## 2026-12-07: Semi-automated collection (planned)
+## 2026-12-07: Semi-automated collection (planned; replaced on 2026-12-09 by the daily collection)
 
 **Decision.** A weekly GitHub Action fetches tool sources (guaranteed) and broad discovery feeds,
 extracts candidate events with Claude, removes duplicates and opens one pull request. A person
@@ -163,3 +163,25 @@ out optional peer packages that npm 10 requires (the first build failed on `@emn
 dependency changes.
 
 **Revisit when** the build needs secrets or steps that Workers Builds cannot run.
+
+## 2026-12-09: Daily collection by one scheduled Claude Code task that pushes to main (replaces the weekly plan)
+
+**Decision.** One scheduled Claude Code task (cloud) collects every day, commits to `main` and pushes, which
+deploys. No branches, no merge job, no review step. The rules are in `docs/collection.md`.
+
+**Why.** The data has to be current every day without anyone's involvement, and one task is the simplest
+setup that does it. Instead of review, the task is boxed in by a hook in this repo. While it works, the hook
+allows writes only to new events and reports and to existing tool files, and only an allowlist of commands.
+On `git push` it checks everything the push would add (tree clean, only those files, build and tests
+pass). Cloudflare runs the build and tests again before deploying. Unchecked events carry
+`verification: candidate` so they can be reviewed later.
+
+**Rules.**
+- The hook is on by default and turned off per machine with `AI_MAP_DEV=1`, so a misconfigured run is
+  still guarded; if the hook fails, the call is blocked.
+- Existing events are never edited by the collection. Corrections go through a person.
+
+**Watch out.** The checks live in the same repo the task pushes to; the hook stops the task from changing
+them, and nothing else does. A bad day is undone with `git revert`.
+
+**Revisit when** candidates pile up unreviewed, or a bad event reaches the site despite the checks.

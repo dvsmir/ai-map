@@ -26,6 +26,8 @@ public/screenshots/      captured images, one folder per tool
 docs/                    plan, pipeline diagram, decisions
 scripts/
   capture-screenshots.mjs  captures each tool's `screenshots:` pages with the local Chrome
+  lib/collect-policy.mjs   which data files the daily collection may change
+  lib/guard.mjs            the hook rules for unattended runs, used by .claude/hooks/guard.mjs
   migrate-from-json.mjs    one-off import from the original single-file JSON
 src/                     Astro pages, layout, styles and the timeline script (d3)
 ```
@@ -74,8 +76,16 @@ repo in the Cloudflare dashboard, with build command `npm run build && npm test`
 them here rather than in the dashboard (a deploy overwrites dashboard routes). GitHub Actions only
 runs CI (`ci.yml`).
 
+## Daily collection
+
+One scheduled Claude Code task adds the day's events, commits to `main` and pushes (which deploys). A hook
+in `.claude/` keeps it to the data files and checks every push (only allowed files, build and tests pass).
+Setup, rules and the task's instructions: [docs/collection.md](docs/collection.md).
+Working on the site yourself: set `AI_MAP_DEV=1` in `.claude/settings.local.json`, or the hook blocks edits
+outside `data/`.
+
 ## Status
 
 Live at https://dsmirnov.dev/ai-map/ since 2026-12-09. Before announcing it: about 145 events have no source and 146 are unchecked
-(`verification: knowledge`). Next: source backfill, weekly collection pull requests, metrics snapshots.
+(`verification: knowledge`). Next: source backfill, metrics snapshots (the daily collection is set up, see above).
 The plan, diagrams and decisions are in [docs/](docs/README.md).

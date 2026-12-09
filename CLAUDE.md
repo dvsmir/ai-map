@@ -14,6 +14,9 @@ and docs/ for the plan and the reasons behind decisions (check docs/decisions.md
 - After changing data run `npm run build && npm test`; the build is the schema check.
 - `npm run screenshots` uses the locally installed Chrome. It hides cookie banners with CSS and never
   accepts them; pages that block headless browsers (openai.com, chatgpt.com) are skipped, not worked around.
+- A scheduled task collects news daily: docs/collection.md. A PreToolUse hook (`.claude/hooks/guard.mjs`)
+  limits every session to the data files and checks every push unless `AI_MAP_DEV=1` (set it in `.claude/settings.local.json`).
+  If you are the collection run, never try to get around the guard; report what it blocked.
 - Every push to `main` deploys: Cloudflare Workers Builds builds and runs `wrangler deploy --env path`.
   Do not run `wrangler deploy` by hand without being asked. Cloudflare installs with npm 10, so after
   changing dependencies regenerate the lock with `npx npm@10 install --package-lock-only` (npm 11
