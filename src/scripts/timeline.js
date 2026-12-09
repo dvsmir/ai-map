@@ -559,8 +559,7 @@ function renderList() {
       const tt = el('div', 'rt', e.title);
       const meta = el('div', 'rm', `${fmtDate(e)} · ${e.organization || '—'} · ${CAT_NAME[e.category]}${e.significance === 3 ? ' · Landmark' : ''}`);
       main.append(tt, meta);
-      if (e.description) main.append(el('div', 'rx', e.description));
-      r.append(dot, main); // date sits in the meta line; verification shows in the event card only
+      r.append(dot, main); // title and meta line only: the description and verification are in the event card
       // A click selects the row and shows its card; clicking the selected row again clears it.
       r.addEventListener('click', () => select(state.selected === e ? null : e, { centerPlot: true }));
       frag.append(r);

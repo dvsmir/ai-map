@@ -93,10 +93,10 @@ Zoph's returns, the Nvidia board reinstating Jensen Huang. Same sourcing rules a
 
 The list below the plot shows every event that passes the filters, grouped by quarter, **newest
 first**: the latest quarter on top and, within a quarter, the latest event on top. Clicking a row
-selects the event on the plot. Each row is one column: lane dot, title, a meta line (date ·
-organization · category, plus "Landmark"), and the description. The verification status is shown
+selects it and shows its event card. Each row has the lane dot, the title and a meta line (date ·
+organization · category, plus "Landmark"). The description, verification and sources are shown
 only in the event card, not in the log.
 
 The event card (`#detail`) comes before the log. From 1100 px wide it sits beside the log, sticky,
-and clicking a row updates it without scrolling the page up to the plot; on narrower screens it
-stacks above the log and a click scrolls to the plot as before.
+up to 1040 px wide (the log keeps at least 360 px), and clicking a row updates it without scrolling
+the page; on narrower screens it stacks above the log and a click scrolls to the card.
