@@ -1,0 +1,19 @@
+date: 2026-12-03
+date_precision: day
+title: Cognition raises over $3B at a $78B valuation
+label: "Cognition $3B"
+organization: Cognition
+product:
+  - Devin
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: true
+description: Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir lead. Cognition says daily merged Devin pull requests rose 95% since its September round and its revenue run-rate grew from nearly $900M to over $1.4B.
+tags:
+  - coding
+  - agents
+source_url: https://cognition.com/blog/cognition-at-78b
+source_type: primary
+verification: verified
+tools: [devin]

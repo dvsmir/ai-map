@@ -1,0 +1,19 @@
+date: 2026-11-09
+date_precision: day
+title: Meta releases Muse Ember, its smallest Muse model
+label: "Muse Ember"
+organization: Meta
+product:
+  - Muse Ember
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Built for high-volume work such as coding subtasks, tool calls and document extraction, with text, image, audio and video input. In all Muse Code plans and on the Meta Model API at $0.10 / $0.50 per million input / output tokens (up to 200k input).
+tags:
+  - coding
+  - agents
+source_url: https://developer.meta.com/ai/resources/blog/build-with-muse-ember
+source_type: primary
+verification: verified
+notes: Model id muse-ember-1.0. Meta reports a score of 36 on the Artificial Analysis Intelligence Index.

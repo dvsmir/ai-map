@@ -1,0 +1,19 @@
+date: 2026-12-02
+date_precision: day
+title: Google launches Gemini 4 Live and Gemini 4 Live Translate
+label: "Gemini 4 Live"
+organization: Google
+product:
+  - Gemini 4 Live
+  - Gemini 4 Live Translate
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Real-time voice models. Gemini 4 Live cuts audio latency by over 3x and has adjustable thinking levels; Live Translate shortens waits in live speech translation across more than 70 languages. Rolling out to the Gemini app, Search, Google Translate, Google Meet and intelligent eyewear.
+tags:
+  - voice
+  - translation
+source_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+source_type: primary
+verification: verified

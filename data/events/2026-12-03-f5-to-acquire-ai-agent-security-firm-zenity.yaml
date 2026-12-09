@@ -1,0 +1,21 @@
+date: 2026-12-03
+date_precision: day
+title: F5 to acquire AI agent security firm Zenity for about $700M
+label: "F5 buys Zenity"
+organization: F5
+product:
+  - Zenity
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: Zenity's agent controls join the F5 AI Security Platform. F5 pays about $700M plus retention equity, funded with cash and a term loan of up to $500M; closing is expected in F5's fiscal Q2 2027.
+tags:
+  - security
+  - agents
+source_url: https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity
+source_type: primary
+secondary_sources:
+  - https://zenity.io/blog/zenity-joins-f5-securing-ai-everywhere
+  - https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/
+verification: verified

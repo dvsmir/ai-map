@@ -1,0 +1,21 @@
+date: 2026-12-04
+date_precision: day
+title: Alibaba releases Qwen4-35B-A3B, the first open Qwen 4 model
+organization: Alibaba
+product:
+  - Qwen4-35B-A3B
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+open_weights: true
+description: A mixture-of-experts model with 35B parameters, 3B active per token, under Apache 2.0. It takes text, image and video input and has a native context of 1M tokens.
+tags:
+  - china
+  - moe
+source_url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+source_type: primary
+secondary_sources:
+  - https://huggingface.co/blog/qwen4
+verification: verified
+tools: [qwen]

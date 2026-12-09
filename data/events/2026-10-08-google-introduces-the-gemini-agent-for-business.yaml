@@ -1,0 +1,22 @@
+date: 2026-10-08
+date_precision: day
+title: Google introduces the Gemini agent for business
+label: "Gemini agent for work"
+organization: Google
+product:
+  - Gemini agent
+category: always_on_agent
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: Announced at Gemini at Work 2026, one agent for work in the Gemini Enterprise app and Workspace. It plans tasks, creates sub-agents with their own identities and can act as a persistent coworker agent, running each job on Gemini or Anthropic's Claude models.
+tags:
+  - agents
+  - enterprise
+source_url: https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026
+source_type: primary
+secondary_sources:
+  - https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/
+  - https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/
+verification: verified
+notes: Versions for financial services and legal are in preview. Opened worldwide on 2026-12-09 (separate event).
