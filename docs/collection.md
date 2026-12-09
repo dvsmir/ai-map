@@ -12,7 +12,7 @@ The hook (`.claude/hooks/guard.mjs`, registered in `.claude/settings.json`) runs
 | While working | On `git push origin main` (the push check) |
 |---|---|
 | Writes only to the allowed data files (below) and `/tmp`, through the Write/Edit tools or shell redirects | `git status` must be clean |
-| Bash runs only an allowlist (read-only tools, `npm ci/test/run build`, two scripts, `git` on `main`); anything it cannot parse is refused | Every commit since `origin/main` may touch only the allowed data files: no other file, no deletes or renames, at most 40 files |
+| Bash runs only an allowlist (read-only tools, `npm ci/test/run build`, two scripts, `git` on `main`, `curl` for plain GETs); anything it cannot parse is refused. Options that run a program or write or upload a file are refused (`rg`, `git grep` and `tree` are not allowed at all) | Every commit since `origin/main` may touch only the allowed data files: no other file, no deletes or renames, at most 40 files |
 | `git push` only as `git push origin main`, never force; no branches, resets or rebases except `git pull --rebase origin main` | `npm run build` and `npm test` pass |
 | No connectors, notebooks, PowerShell or other tools beyond reading, searching and the web | |
 
@@ -29,6 +29,13 @@ It never edits or deletes an existing event or report, never adds a tool, and ne
 **The hook is on unless `AI_MAP_DEV=1`**, so a run with missing settings is still guarded. For your own
 sessions on this repo put `{ "env": { "AI_MAP_DEV": "1" } }` in `.claude/settings.local.json` (git-ignored).
 Never set it in the scheduled task's environment. If Node or the hook itself fails, the call is blocked.
+
+**The hook loads only when the session starts inside the repo.** Claude Code reads `.claude/settings.json` from
+the folder it starts in, at start-up. A session that starts elsewhere and clones the repo later (a scheduled
+task created from a claude.ai chat does this) runs with no hook at all. Step 0 of the run checks for this.
+
+**What the hook cannot stop.** The run may read any file and fetch any URL, so a malicious page could still get
+it to send out something it has read. Keep tokens and API keys out of the task environment's variables.
 
 **To undo a day:** `git revert <commit>` and push.
 
@@ -48,6 +55,9 @@ Never set it in the scheduled task's environment. If Node or the hook itself fai
 
 These are the instructions for the scheduled task.
 
+0. **Guard check.** Run `whoami`. The collection guard must refuse it ("Blocked by the collection guard"). If it
+   runs, the hook is not loaded: do nothing else, and end the run with a summary that says the guard was not
+   active and nothing was collected.
 1. **Start.** `git switch main` and `git pull --rebase origin main`.
 2. **Window.** Find the newest event date in `data/events` (file names start with the date). Collect what
    was announced from two days before that date up to today; anything older belongs in a backfill, not here.

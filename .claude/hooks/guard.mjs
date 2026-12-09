@@ -27,6 +27,11 @@ try {
   const pushGate = () => {
     const { checkRawDiff } = policy;
     const run = (cmd, args) => execFileSync(cmd, args, { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], shell: process.platform === 'win32' });
+    // The checks below look at HEAD; `git push origin main` sends the branch main. They are the same commit only
+    // when HEAD is on main (not detached, e.g. by a rebase that stopped on a conflict).
+    let head = '';
+    try { head = run('git', ['symbolic-ref', '-q', 'HEAD']).trim(); } catch { /* detached */ }
+    if (head !== 'refs/heads/main') return 'HEAD is not on the branch main (detached, or a rebase is in progress); report it in the summary';
     if (run('git', ['status', '--porcelain']).trim()) return 'git status is not clean: commit or remove every change before pushing';
     run('git', ['fetch', 'origin', 'main']);
     const problems = checkRawDiff(run('git', ['diff', '--raw', '--no-renames', 'origin/main...HEAD']));

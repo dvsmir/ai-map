@@ -165,10 +165,13 @@ export function parse(cmd) {
 
 // ---------- commands ----------
 
+// Commands that only read, whatever their options. Not here on purpose, because an option runs a program or
+// writes a file: rg (--pre, --hostname-bin), tree (-o), git grep (-O). uniq, sort, file, date and curl are
+// checked below.
 const READERS = new Set([
-  'ls', 'cat', 'head', 'tail', 'wc', 'grep', 'egrep', 'fgrep', 'rg', 'uniq', 'cut', 'tr', 'diff', 'cmp', 'file',
-  'stat', 'basename', 'dirname', 'realpath', 'pwd', 'echo', 'printf', 'date', 'true', 'false', 'test', '[', 'which',
-  'jq', 'comm', 'nl', 'column', 'du', 'tree', 'sleep',
+  'ls', 'cat', 'head', 'tail', 'wc', 'grep', 'egrep', 'fgrep', 'cut', 'tr', 'diff', 'cmp',
+  'stat', 'basename', 'dirname', 'realpath', 'pwd', 'echo', 'printf', 'true', 'false', 'test', '[', 'which',
+  'jq', 'comm', 'nl', 'column', 'du', 'sleep',
 ]);
 
 function checkCommand({ words, redirs }, state, ctx) {
@@ -190,7 +193,22 @@ function checkCommand({ words, redirs }, state, ctx) {
       state.cwd = path.resolve(state.cwd, to); return null;
     }
     case 'sort':
+      if (args.some(a => /^--co/.test(a))) return 'sort --compress-program runs a program; not allowed';
       return args.some(a => a === '-o' || a.startsWith('--output') || /^-[a-zA-Z]*o/.test(a)) ? 'sort -o writes a file; use the Write tool' : null;
+    case 'uniq': {
+      // uniq [OPTION]... [INPUT [OUTPUT]]: a second file name is written to
+      let files = 0;
+      for (let k = 0; k < args.length; k++) {
+        if (/^-[fsw]$/.test(args[k])) { k++; continue; } // options that take a number
+        if (args[k].startsWith('-') && args[k] !== '-') continue;
+        files++;
+      }
+      return files > 1 ? 'uniq INPUT OUTPUT writes a file; give it at most one input' : null;
+    }
+    case 'file':
+      return args.some(a => /^(-[a-zA-Z]*C|--compile)/.test(a)) ? 'file -C writes a file; not allowed' : null;
+    case 'date':
+      return args.some(a => /^(-[uR]*s|--s)/.test(a)) ? 'date: reading the date only, not setting it' : null;
     case 'sed':
       // printing a line range is fine; sed scripts can also write files and run commands
       if (args.length >= 2 && args[0] === '-n' && /^(\d+|\$)(,(\d+|\$))?p$/.test(args[1])) return null;
@@ -200,11 +218,24 @@ function checkCommand({ words, redirs }, state, ctx) {
       return bad ? `find ${bad} is not allowed` : null;
     }
     case 'curl': {
-      for (const a of args) {
-        if (/^--(output|remote-name|remote-name-all|dump-header|cookie-jar|trace|trace-ascii|config|upload-file|output-dir|create-dirs)(=|$)/.test(a)) return `curl ${a} is not allowed; pipe the response instead`;
-        if (/^-[a-zA-Z]+$/.test(a) && /[oODcKT]/.test(a.slice(1))) return `curl ${a} is not allowed (writes or uploads files); pipe the response instead`;
+      // Plain GET requests to http(s) URLs, piped into grep or jq (sitemaps, feeds, release lists). Every other
+      // option is refused: they can write files (-o), read files and send them (-d @f, -F, -T, -H @f, -K),
+      // or change the method. Reading pages is WebFetch's job.
+      if (args.some(a => a.includes('$SUB'))) return 'curl: no $(...) in its arguments';
+      let urls = 0;
+      for (let k = 0; k < args.length; k++) {
+        const a = args[k];
+        if (/^-[sSLfIiv]+$/.test(a) || /^--(silent|show-error|location|fail|fail-with-body|compressed|head|include|verbose)$/.test(a)) continue;
+        if (/^--(max-time|connect-timeout|retry)=\d+$/.test(a)) continue;
+        if (/^(-m|--max-time|--connect-timeout|--retry)$/.test(a)) {
+          if (!/^\d+$/.test(args[k + 1] ?? '')) return `curl ${a} needs a number`;
+          k++; continue;
+        }
+        if (a.startsWith('-')) return `curl ${a} is not allowed: plain GET requests only (-s, -S, -L, -f, -I, -i, --compressed, -m N)`;
+        if (!/^https?:\/\/\S+$/.test(a)) return `curl ${a}: only http(s) URLs`;
+        urls++;
       }
-      return null;
+      return urls ? null : 'curl needs a URL';
     }
     case 'rm': {
       const files = args.filter(a => !a.startsWith('-'));
@@ -243,7 +274,8 @@ function checkNpm(args) {
 }
 
 const MAIN_REFS = new Set(['main', 'HEAD:main', 'main:main', 'refs/heads/main', 'HEAD:refs/heads/main']);
-const READ_GIT = new Set(['status', 'diff', 'log', 'show', 'rev-parse', 'ls-files', 'ls-tree', 'grep', 'blame', 'shortlog', 'describe', 'cat-file', 'fetch', 'merge-base', 'rev-list']);
+// Not here: grep (-O runs a program on the matching files) and fetch (checked below).
+const READ_GIT = new Set(['status', 'diff', 'log', 'show', 'rev-parse', 'ls-files', 'ls-tree', 'blame', 'shortlog', 'describe', 'cat-file', 'merge-base', 'rev-list']);
 
 function checkGit(args, ctx) {
   const [sub, ...rest] = args;
@@ -252,6 +284,15 @@ function checkGit(args, ctx) {
   if (READ_GIT.has(sub)) return rest.some(a => /^--(output|ext-diff|upload-pack|exec)(=|$)/.test(a)) ? `git ${sub}: option not allowed` : null;
   const paths = rest.filter(a => !a.startsWith('-'));
   switch (sub) {
+    case 'grep':
+      return 'git grep is not allowed (its -O option runs a program); use grep or the Grep tool';
+    case 'fetch':
+      // From origin only: no other URLs, and no refspecs or --update-head-ok that move local branches.
+      if (rest.some(a => a.startsWith('-') && !/^(-q|--quiet|--prune|--unshallow|--depth=\d+|--deepen=\d+)$/.test(a))) {
+        return 'git fetch: only git fetch origin [main], optionally with --depth=N or --unshallow';
+      }
+      return paths.length === 0 || (paths[0] === 'origin' && (paths.length === 1 || (paths.length === 2 && paths[1] === 'main')))
+        ? null : 'git fetch: only from origin (git fetch origin main)';
     case 'remote':
       return rest.every(a => a === '-v') ? null : 'git remote: listing only';
     case 'branch':
