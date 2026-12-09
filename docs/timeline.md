@@ -20,7 +20,9 @@ The timeline is the home page (`/`; `/timeline/` forwards there). It is a time p
 - **Show menu (view width)**: the plot always covers the whole timeline; the menu sets how many months fit
   in the visible width: Whole timeline, 4 years, 2 years, 12 months (default), 6 months, 3 months, 1 month. Zoomed in to
   3 months or less, the axis also gets faint day lines with day numbers (every Monday, or every day when a
-  day is at least 28 px wide). The rest is
+  day is at least 28 px wide). Ctrl+scroll over
+  the plot (or a trackpad pinch) steps through the same widths, wheel up to zoom in, keeping the date under
+  the pointer in place. The rest is
   reached by scrolling sideways. The first view shows the most recent months; changing the width, the filters
   or the window size keeps the date at the centre of the view. The status line shows the months in view and
   how many events they hold. (A monthly overview histogram with a brush, range presets and a Fit/Zoom

@@ -156,6 +156,26 @@ function buildControls() {
   WIDTHS.forEach(w => rs.append(new Option(w.label, w.months)));
   rs.value = String(state.win);
   rs.addEventListener('change', () => { state.win = +rs.value; renderChart(); });
+  // Ctrl+wheel over the plot (a trackpad pinch arrives the same way) steps through the same widths,
+  // keeping the date under the pointer where it is. Small deltas add up, and steps are spaced out a little.
+  let acc = 0, quietUntil = 0;
+  $('plotWrap').addEventListener('wheel', ev => {
+    if (!ev.ctrlKey) return;
+    ev.preventDefault(); // stop the browser's own page zoom
+    if (ev.timeStamp < quietUntil) return;
+    acc += ev.deltaMode === 1 ? ev.deltaY * 33 : ev.deltaY;
+    if (Math.abs(acc) < 50) return;
+    const i = Math.max(0, WIDTHS.findIndex(w => w.months === state.win));
+    const next = Math.max(0, Math.min(WIDTHS.length - 1, i + (acc < 0 ? 1 : -1))); // wheel up = zoom in
+    acc = 0; quietUntil = ev.timeStamp + 120;
+    if (next === i) return;
+    const sc = $('chartScroll'), box = sc.getBoundingClientRect();
+    const off = Math.max(0, Math.min(sc.clientWidth, ev.clientX - box.left));
+    const at = plot.x.invert(sc.scrollLeft + off);
+    state.win = WIDTHS[next].months; rs.value = String(state.win);
+    renderChart();
+    sc.scrollLeft = plot.x(at) - off;
+  }, { passive: false });
 }
 // Lane chips: a click shows only that lane, and clicking the sole selected lane again shows all lanes.
 // Ctrl/⌘+click adds the lane to the selection or removes it; removing the last one shows all lanes.
