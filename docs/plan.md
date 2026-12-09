@@ -27,7 +27,7 @@
 |---|---|---|
 | Repo | **Dedicated repo** (working name `dvsmir/ai-map`) | It will hold several products (timeline, tools overview, later the map and metrics), its own pipeline and frequent bot pull requests. None of that belongs in the personal site repo. |
 | Hosting | **Its own assets-only Cloudflare Worker**, mounted at `dsmirnov.dev/ai-map` by a Worker route | It deploys independently of the main site. Cloudflare runs a route before a custom domain on the same hostname, so the main site needs no change apart from a link. |
-| Where it's mounted | **Configurable**: path (`dsmirnov.dev/ai-map`) or subdomain (`ai.dsmirnov.dev`), chosen by one repo variable | See "Repo and hosting". You can switch without touching code. |
+| Where it's mounted | **Configurable**: path (`dsmirnov.dev/ai-map`) or subdomain (`ai.dsmirnov.dev`), chosen in the Worker's build settings | See "Repo and hosting". You can switch without touching code. |
 | Storage | **Text files in git, no SQLite** | Changes can be reviewed in pull requests, git history is the audit trail, and the schema is checked at build time. |
 | File layout | One YAML file per event, **one YAML file per tool** | Bot pull requests add files and rarely conflict. Tools now need a full profile for the overview, so a single file per tool is easier to edit than one long list. |
 | Watchlist | A `monitor` field in each tool file, not a separate list | The tools overview and the monitoring list are the same set of things. One file per tool keeps them in step. |
@@ -52,7 +52,7 @@ ai-map/
   site/                        # Astro project (or repo root, if simpler)
     src/pages/                 # /, /timeline, /tools, /tools/[id], /data, later /map
   .github/workflows/
-    ci.yml  deploy.yml  collect.yml  snapshot.yml
+    ci.yml  collect.yml  snapshot.yml   # deploys: Cloudflare Workers Builds, not an Action
   wrangler.jsonc
 ```
 
@@ -81,9 +81,10 @@ sections.
 - **Subdomain mode:** a custom domain `ai.dsmirnov.dev`, with no `base_path` and Astro `base: "/"`.
 
 **How the mode is configured:** `wrangler.jsonc` has two environments, `env.path` and
-`env.subdomain`, each with its own routes and asset settings. A GitHub repo variable `MOUNT` (`path` or
-`subdomain`, with `MOUNT_BASE` for the path name) decides which environment `deploy.yml` builds and
-deploys. Switching means changing the variable and re-running the deploy.
+`env.subdomain`, each with its own routes and asset settings. The Worker's build settings in the
+Cloudflare dashboard (Workers Builds) pick one: the build variable `MOUNT` (`path` or `subdomain`, with
+`MOUNT_BASE` for the path name) and the deploy command `npx wrangler deploy --env <mode>`. Switching
+means changing both and redeploying.
 
 **Why the routes are kept in code:** if `wrangler.jsonc` contains routes, every deploy overwrites
 routes edited in the Cloudflare dashboard. The other option is to leave routes out of the config and
@@ -150,7 +151,7 @@ Rules:
 
 Prove the mount works before moving any data.
 
-1. Create `dvsmir/ai-map` with Astro, `wrangler.jsonc` (both environments) and the deploy workflow.
+1. Create `dvsmir/ai-map` with Astro, `wrangler.jsonc` (both environments), connected to Cloudflare Workers Builds.
 2. Deploy a placeholder page to `dsmirnov.dev/ai-map`. Check that:
    - the main site is unaffected, including its `/`, its 404 page and www;
    - assets load under the base path;
@@ -211,7 +212,8 @@ Prove the mount works before moving any data.
 1. **On every pull request:** schema check (`astro build`), source links still resolve (as a warning,
    not a failure), duplicate detection (same organization and product within ±7 days), and tests.
    Optionally a preview deploy.
-2. **On a push to main:** build for the `MOUNT` target and run `wrangler deploy --env <target>`.
+2. **On a push to main:** Cloudflare Workers Builds builds for the `MOUNT` target and runs
+   `wrangler deploy --env <target>` (see decisions.md, 2026-12-09).
 
 ## Phase 6: Semi-automated collection
 

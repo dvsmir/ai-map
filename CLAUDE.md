@@ -14,4 +14,7 @@ and docs/ for the plan and the reasons behind decisions (check docs/decisions.md
 - After changing data run `npm run build && npm test`; the build is the schema check.
 - `npm run screenshots` uses the locally installed Chrome. It hides cookie banners with CSS and never
   accepts them; pages that block headless browsers (openai.com, chatgpt.com) are skipped, not worked around.
-- Deploy only through the GitHub workflow; do not run `wrangler deploy` by hand without being asked.
+- Every push to `main` deploys: Cloudflare Workers Builds builds and runs `wrangler deploy --env path`.
+  Do not run `wrangler deploy` by hand without being asked. Cloudflare installs with npm 10, so after
+  changing dependencies regenerate the lock with `npx npm@10 install --package-lock-only` (npm 11
+  drops optional peer entries that npm 10's `npm ci` requires).

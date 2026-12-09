@@ -188,7 +188,7 @@
       <path d="M620,510 V580 H738" class="ar" marker-end="url(#f1a)"/>
       <text x="680" y="573" text-anchor="middle" class="lab">push to main</text>
       <rect x="740" y="540" width="160" height="80" rx="8" class="b"/>
-      <text x="820" y="564" text-anchor="middle" class="t">Deploy Action</text>
+      <text x="820" y="564" text-anchor="middle" class="t">Workers Builds</text>
       <text x="820" y="584" text-anchor="middle" class="l">astro build</text>
       <text x="820" y="600" text-anchor="middle" class="l">wrangler deploy --env</text>
 
@@ -321,7 +321,7 @@
       <text x="766" y="69" text-anchor="middle" class="lab">deploys</text>
       <rect x="800" y="45" width="280" height="62" rx="8" class="store"/>
       <text x="940" y="68" text-anchor="middle" class="t">ai-map repo</text>
-      <text x="940" y="88" text-anchor="middle" class="mono" style="font-size:11px">wrangler deploy --env $MOUNT</text>
+      <text x="940" y="88" text-anchor="middle" class="mono" style="font-size:11px">Workers Builds · wrangler deploy --env path</text>
 
       <path d="M800,161 H732" class="ar" marker-end="url(#f4a)"/>
       <text x="766" y="154" text-anchor="middle" class="lab">deploys</text>
@@ -329,7 +329,7 @@
       <text x="940" y="153" text-anchor="middle" class="t">dsmirnov.dev repo</text>
       <text x="940" y="173" text-anchor="middle" class="l">as today · gains only a nav link</text>
     </svg>
-    <figcaption>Path mode, the default. In subdomain mode the ai-map Worker gets the custom domain <code>ai.dsmirnov.dev</code> instead of the route. Switching is one repo variable (<code>MOUNT</code>) and a redeploy, because both setups are defined in <code>wrangler.jsonc</code>.</figcaption>
+    <figcaption>Path mode, the default. In subdomain mode the ai-map Worker gets the custom domain <code>ai.dsmirnov.dev</code> instead of the route. Switching means changing the build variable <code>MOUNT</code> and the deploy command in the Worker's Cloudflare build settings, then redeploying; both setups are defined in <code>wrangler.jsonc</code>.</figcaption>
   </figure>
 
   <h2>When things run</h2>
@@ -337,7 +337,7 @@
     <tr><th>Trigger</th><th>What happens</th><th>Your part</th></tr>
     <tr><td>Weekly cron (+ manual)</td><td>fetch → extract → dedupe → pull request with coverage report</td><td>review and merge</td></tr>
     <tr><td>Every pull request</td><td>CI: schema, source links, duplicates, tests</td><td>none</td></tr>
-    <tr><td>Merge to main</td><td><code>astro build</code> → <code>wrangler deploy</code> → dsmirnov.dev/ai-map</td><td>none</td></tr>
+    <tr><td>Merge to main</td><td>Cloudflare Workers Builds: <code>astro build</code> + tests → <code>wrangler deploy --env path</code> → dsmirnov.dev/ai-map</td><td>none</td></tr>
     <tr><td>Once, at the start</td><td>migration to one file per event, sources backfill</td><td>review the PRs</td></tr>
     <tr><td>Monthly (later)</td><td>metrics snapshot for monitored tools</td><td>none</td></tr>
   </table>

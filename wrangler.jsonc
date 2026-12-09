@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // Assets-only Worker: no server code. Two ways to mount it, chosen at deploy time with --env.
+  // Deployed by Cloudflare Workers Builds on push to main with: npx wrangler deploy --env path
   "name": "ai-map",
   "compatibility_date": "2026-12-07",
   "assets": { "directory": "./dist", "not_found_handling": "404-page" },

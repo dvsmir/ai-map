@@ -67,10 +67,12 @@ checks (duplicates, screenshot files, every tool linked from the timeline).
   the main site's custom domain, so the dsmirnov.dev Worker is not touched.
 - `subdomain`: custom domain `ai.dsmirnov.dev`, built with `MOUNT=subdomain`.
 
-Deploys run from `.github/workflows/deploy.yml` on push to `main` once the repo variable
-`DEPLOY_ENABLED` is `true` and `CLOUDFLARE_API_TOKEN` / `CLOUDFLARE_ACCOUNT_ID` secrets exist.
-The repo variable `MOUNT` (`path` or `subdomain`) picks the environment. Routes live in code, so
-edit them here rather than in the Cloudflare dashboard (a deploy overwrites dashboard routes).
+Cloudflare Workers Builds deploys every push to `main`: the `ai-map` Worker is connected to this
+repo in the Cloudflare dashboard, with build command `npm run build && npm test` and deploy command
+`npx wrangler deploy --env path`. To switch to the subdomain, change the deploy command to
+`--env subdomain` and set the build variable `MOUNT=subdomain` there. Routes live in code, so edit
+them here rather than in the dashboard (a deploy overwrites dashboard routes). GitHub Actions only
+runs CI (`ci.yml`).
 
 ## Status
 

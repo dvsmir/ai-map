@@ -66,7 +66,8 @@ assets-only Cloudflare Worker, mounted at `dsmirnov.dev/ai-map` by a Worker rout
   `base_path` and can be disregarded. Wrangler would separately warn if the base path were unreachable.
 
 **Switching to a subdomain.** `wrangler.jsonc` has a `subdomain` environment (`ai.dsmirnov.dev`). Set
-the repo variable `MOUNT=subdomain`; the build switches Astro's base to `/`.
+the build variable `MOUNT=subdomain` and the deploy command `npx wrangler deploy --env subdomain` in the
+Worker's build settings in the Cloudflare dashboard; the build switches Astro's base to `/`.
 
 ## 2026-12-07: Tools are files that double as the watchlist
 
@@ -145,3 +146,20 @@ existing validated dark set. The full definition is in `docs/style.md`.
 **Why.** The timeline is the part of AI map nobody else has; the old start page repeated its latest
 events and the tools list. Of three directions mocked up (almanac, instrument, chart-first), the dense
 dark one suits scanning hundreds of events. Forwarding keeps every deep link already shared working.
+
+## 2026-12-09: Deploy with Cloudflare Workers Builds, not a GitHub Action
+
+**Decision.** The `ai-map` Worker is connected to `dvsmir/ai-map` in the Cloudflare dashboard
+(Workers Builds), the same way dsmirnov.dev deploys. Every push to `main` runs `npm run build && npm test`
+and then `npx wrangler deploy --env path`; non-production branch builds are off. The GitHub deploy
+workflow (`deploy.yml`, never enabled) is removed; `ci.yml` still checks pull requests.
+
+**Why.** One deploy mechanism for both sites, and no Cloudflare API token or account id stored as
+GitHub secrets. Routes stay in `wrangler.jsonc`, so the deploy still sets them.
+
+**Watch out.** Workers Builds installs with npm 10 (`npm ci`). A lock file written by npm 11 can leave
+out optional peer packages that npm 10 requires (the first build failed on `@emnapi/core` and
+`@emnapi/runtime`). Regenerate the lock with `npx npm@10 install --package-lock-only` after
+dependency changes.
+
+**Revisit when** the build needs secrets or steps that Workers Builds cannot run.
