@@ -160,7 +160,7 @@ Prove the mount works before moving any data.
 
 ## Phase 1: Data model and migration
 
-1. A one-off script splits the JSON into `data/events/<id>.yaml`. The old folder in `Ideas/` stays
+1. A one-off script splits the JSON into `data/events/<id>.yaml`. The original prototype stays
    as an archive.
 2. Make the `id` permanent: if a date is later corrected, the id stays the same, because it is used
    in deep links (`/timeline#<id>`).

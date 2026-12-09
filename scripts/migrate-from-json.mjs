@@ -1,4 +1,4 @@
-// One-off migration: the single-file timeline JSON (Ideas/experiments/ai-world-map) into
+// One-off migration: the single-file timeline JSON of the original prototype into
 // data/events/<id>.yaml + data/taxonomy.yaml. Kept for reference and for re-running on a fresh export.
 // Usage: node scripts/migrate-from-json.mjs <path/to/ai_landscape_timeline.json>
 import fs from 'node:fs';

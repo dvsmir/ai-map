@@ -2,6 +2,7 @@
   "name": "ai-map",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "AI landscape: timeline of events and a tracked-tools overview. Published under dsmirnov.dev/ai-map.",
   "scripts": {
