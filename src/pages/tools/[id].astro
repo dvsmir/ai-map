@@ -92,8 +92,22 @@ const monitorLabel = { core: 'core: checked every run, silence is flagged', watc
         ))}
       </div>
     ) : (
-      <div class="panel gallery-empty">No screenshots yet. Run <code>npm run screenshots -- --tool {tool.id}</code>.</div>
+      <div class="panel gallery-empty">No product image from the vendor yet.</div>
     )}
+  </section>}
+
+  {t.videos.length > 0 && <section style="display:grid;gap:8px" aria-label="Videos">
+    <h2 class="sec">Videos</h2>
+    <div class="panel videos">
+      {[...t.videos].sort((a, b) => Number(b.official) - Number(a.official) || (a.published < b.published ? 1 : -1)).map(v => (
+        <a class="video" href={v.url} target="_blank" rel="noopener">
+          <span class="vt">{v.title}</span>
+          <span class="vm">{v.channel} · {fmtDate(v.published)}{v.length && ` · ${v.length}`}</span>
+          {v.official && <span class="official">official</span>}
+        </a>
+      ))}
+    </div>
+    <p class="small">Links open YouTube. "Official" means the vendor's own channel; the others are independent walkthroughs.</p>
   </section>}
 
   <div class:list={['cols', { single: t.group === 'model' && t.numbers.length === 0 }]}>

@@ -60,7 +60,10 @@ monitor:
   sources:
     - type: changelog_page
       url: https://www.notion.com/releases
+videos:
+  - { url: "https://www.youtube.com/watch?v=OR2zYx842Q4", title: "How to build a sales AI agent for better follow‑up emails with Notion Custom Agents (full tutorial)", channel: "Notion", published: 2026-06-16, length: "5:01", official: true }
+  - { url: "https://www.youtube.com/watch?v=fcfbAAczSJg", title: "Easy project management and reporting with Notion AI and Custom Agents (full tutorial)", channel: "Notion", published: 2026-05-26, length: "8:19", official: true }
+  - { url: "https://www.youtube.com/watch?v=ofzHbyxkpVg", title: "I knew AI + Notion would be good, but this... wow.", channel: "Jeff Su", published: 2026-10-27, length: "14:21" }
 screenshots:
-  - url: https://www.notion.com/product/agents
-    caption: Notion Agents
+  - { url: "https://images.ctfassets.net/spoqsaf9291f/49tuy8l5kL1bN6d2ga4J4P/f3e2a8a0c0b6aea54396ae042870d622/image.png?w=1600&fm=webp", selector: "img", caption: "Notion agent building a bug-tracking dashboard (image from notion.com/product/agents)" }
 reviewed: 2026-12-08

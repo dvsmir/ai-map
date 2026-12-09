@@ -40,7 +40,11 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=Rv5Cf260MzY", title: "Google Antigravity Livestream: Building automations", channel: "Google Antigravity", published: 2026-12-03, length: "1:03:09", official: true }
+  - { url: "https://www.youtube.com/watch?v=3FGRgi9QxwY", title: "Mission Report Ep. 10 | Antigravity Updates", channel: "Google Antigravity", published: 2026-12-01, length: "7:53", official: true }
+  - { url: "https://www.youtube.com/watch?v=lOIiZD4iuto", title: "Google Antigravity Just Became a Whole New App (20 New Features You Need to See)", channel: "Vaibhav Sisinty", published: 2026-12-04, length: "27:48" }
+  - { url: "https://www.youtube.com/watch?v=oBaT-wo9RTY", title: "Google Antigravity Explained for Normal People (Full Tutorial)", channel: "Paul J Lipsky", published: 2026-11-05, length: "22:57" }
 screenshots:
-  - url: https://antigravity.google
-    caption: Homepage
+  - { url: "https://antigravity.google", selector: "img[src*=\"product/new-chat.png\"]", caption: "Agent Manager: starting a new agent in a project" }
 reviewed: 2026-12-08

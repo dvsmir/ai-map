@@ -55,7 +55,9 @@ monitor:
   sources:
     - type: changelog_page
       url: https://www.atlassian.com/software/jira/release
+videos:
+  - { url: "https://www.youtube.com/watch?v=3OBCigF5rGY", title: "How to Run Multi-Agent Orchestration in Jira from Spec to Pull Request", channel: "Atlassian", published: 2026-09-10, length: "1:20", official: true }
+  - { url: "https://www.youtube.com/watch?v=pVGVPvSjW0k", title: "How to Set Up AI Agents in Jira with the Agentic Engineering Template", channel: "Atlassian", published: 2026-08-17, length: "2:11", official: true }
 screenshots:
-  - url: https://www.atlassian.com/software/jira/dev
-    caption: Jira for developers, with coding agents as assignees
+  - { url: "https://support.atlassian.com/jira-software-cloud/docs/collaborate-on-work-items-with-ai-agents/", selector: "img[alt^=\"A Jira work item with an AI agent\"]", caption: "A Jira work item with an AI agent co-assigned" }
 reviewed: 2026-12-08

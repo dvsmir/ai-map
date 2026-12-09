@@ -58,7 +58,11 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=w-fn-vELIEs", title: "AWS Tech Tales | Catching Up with Kiro", channel: "AWS Events", published: 2026-05-05, length: "59:44", official: true }
+  - { url: "https://www.youtube.com/watch?v=CJoZWsvWals", title: "Kiro IDE em 15 minutos: tudo que você precisa saber", channel: "AWS Developers LATAM", published: 2026-04-10, length: "15:11", official: true }
+  - { url: "https://www.youtube.com/watch?v=73h5Lb_N9r8", title: "Kiro explained in 5 minutes", channel: "Caleb Writes Code", published: 2025-07-20, length: "4:30" }
+  - { url: "https://www.youtube.com/watch?v=Z9fUPyowRLI", title: "Amazon's NEW AI IDE is Actually Different (in a good way!) – Kiro", channel: "Better Stack", published: 2025-07-14, length: "10:43" }
 screenshots:
-  - url: https://kiro.dev
-    caption: Homepage
+  - { url: "https://kiro.dev/docs/specs/", selector: "video", caption: "Kiro spec: implementation plan with tasks (frame from the docs video)" }
 reviewed: 2026-12-08

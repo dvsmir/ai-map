@@ -61,6 +61,9 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=nqpN291wsnc", title: "AI Coding with TRAE AI: The Real Path from Concept to Launch Plan — Lessons and Pitfalls", channel: "Shark Numbers", published: 2026-07-17, length: "10:36" }
+  - { url: "https://www.youtube.com/watch?v=Z-CiaR8s-R4", title: "The Easiest Pro-Grade AI Coding Tool — TRAE SOLO Coder Review", channel: "Shark Numbers", published: 2025-11-17, length: "6:40" }
 screenshots:
   - url: https://www.trae.ai
     caption: Agent mode running projects in parallel

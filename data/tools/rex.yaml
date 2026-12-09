@@ -57,7 +57,9 @@ monitor:
   sources:
     - type: changelog_page
       url: https://www.superlogical.com/rex/changelog
+videos:
+  - { url: "https://www.youtube.com/watch?v=zZYWQRE-0xs", title: "Why I'm betting on Rex", channel: "reemus_dev", published: 2026-11-10, length: "17:22" }
+  - { url: "https://www.youtube.com/watch?v=pkH_WJApzH0", title: "Rex Demo: Remote Copy/Paste, Drag/Drop, and Port Forwarding", channel: "Mitchell Hashimoto", published: 2026-11-16, length: "7:07" }
 screenshots:
-  - url: https://www.superlogical.com/rex
-    caption: Product page
+  - { url: "https://www.superlogical.com/rex", selector: "img[src*=\"ScreenshotMac\"]", caption: "Rex on a Mac: sessions sidebar and a Claude Code session" }
 reviewed: 2026-12-08

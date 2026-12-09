@@ -62,4 +62,7 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=XJUpuOBpT-4", title: "The insane engineering of Deepseek V4", channel: "AI Search", published: 2026-04-30, length: "29:31" }
+  - { url: "https://www.youtube.com/watch?v=9tOu4r-FiQI", title: "This DeepSeek v4.1 is powerful and uncensored, let's run it", channel: "David Ondrej", published: 2026-11-01, length: "35:44" }
 reviewed: 2026-12-08

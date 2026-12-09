@@ -37,7 +37,10 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=MrKU-CDV32U", title: "Full walkthrough: Getting started with Conductor", channel: "Conductor and Matt Palmer", published: 2026-06-22, length: "14:11", official: true }
+  - { url: "https://www.youtube.com/watch?v=62JpnCDxc2E", title: "Paper and Conductor: design to code with parallel AI agents", channel: "Paper Design", published: 2026-08-19, length: "13:53" }
+  - { url: "https://www.youtube.com/watch?v=fQmlML9Lay4", title: "Conductor CEO Charlie Holtz Walks Us Through His AI Coding Setup", channel: "Y Combinator", published: 2026-06-04, length: "16:35" }
 screenshots:
-  - url: https://conductor.build
-    caption: Homepage
+  - { url: "https://conductor.build", selector: "img[src*=\"conductor-app-hero\"]", caption: "Conductor app: agent chats and a change list" }
 reviewed: 2026-12-08

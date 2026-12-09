@@ -58,4 +58,8 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=C1zYX5jwqq4", title: "GPT-6.2 Astra and GPT-6.2 Sol—Models built for the real world", channel: "OpenAI", published: 2026-11-17, length: "1:59", official: true }
+  - { url: "https://www.youtube.com/watch?v=tKoDPOrLMX0", title: "Building 3D video sets with GPT-6.2 Astra", channel: "OpenAI", published: 2026-11-17, length: "1:23", official: true }
+  - { url: "https://www.youtube.com/watch?v=9KvI-zg4mfo", title: "Astra 6.2 Is Unusable", channel: "Theo - t3․gg", published: 2026-11-18, length: "45:45" }
 reviewed: 2026-12-08

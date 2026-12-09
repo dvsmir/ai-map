@@ -59,10 +59,13 @@ monitor:
   sources:
     - type: github_releases
       repo: pingdotgg/t3code
+videos:
+  - { url: "https://www.youtube.com/watch?v=uLGxb4F3SyI", title: "T3 Code broke me", channel: "Theo - t3․gg", published: 2026-10-29, length: "41:50", official: true }
+  - { url: "https://www.youtube.com/watch?v=atyZsZ4W9ag", title: "T3 Code Review, but I Respect Your Time (November 2026)", channel: "Your Average Tech Bro", published: 2026-11-02, length: "4:29" }
+  - { url: "https://www.youtube.com/watch?v=6x7hh6Qzm9U", title: "T3 Code: Better Than Codex?", channel: "Better Stack", published: 2026-03-07, length: "6:48" }
 screenshots:
   - url: https://github.com/pingdotgg/t3code
     caption: Desktop thread with the phone app approving a Codex command
     selector: article img[alt^="T3 Code on desktop"]
-  - url: https://t3.codes
-    caption: Homepage
+  - { url: "https://t3.codes", selector: "img[src*=\"app-desktop\"]", caption: "T3 Code running several agents as subagents" }
 reviewed: 2026-12-08

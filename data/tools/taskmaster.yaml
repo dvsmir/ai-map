@@ -60,4 +60,7 @@ monitor:
   sources:
     - type: github_releases
       repo: eyaltoledano/claude-task-master
+videos:
+  - { url: "https://www.youtube.com/watch?v=dH4mc9VQ96g", title: "TaskMaster AI and Cursor setup guide for vibe coding entire apps with Claude Sonnet", channel: "Morning Maker Show with Sandra and Dan ", published: 2025-05-12, length: "17:17" }
+  - { url: "https://www.youtube.com/watch?v=iGqjh6cNEz8", title: "Taskmaster AI Tutorial: 10X AI Coding & Cut 90% of Errors", channel: "Eric Tech", published: 2025-07-08, length: "17:42" }
 reviewed: 2026-12-08

@@ -58,4 +58,7 @@ monitor:
   sources:
     - type: github_releases
       repo: Fission-AI/OpenSpec
+videos:
+  - { url: "https://www.youtube.com/watch?v=gHkdrO6IExM", title: "OpenSpec: NEW Toolkit Ends Vibe Coding! 100x Better Than Vibe Coding (Full Tutorial)", channel: "WorldofAI", published: 2025-10-11, length: "11:57" }
+  - { url: "https://www.youtube.com/watch?v=9MImID9o8MQ", title: "Beginner's Guide to Spec-Driven Development (SDD) With OpenSpec", channel: "Philipp Lackner", published: 2026-10-07, length: "42:44" }
 reviewed: 2026-12-08

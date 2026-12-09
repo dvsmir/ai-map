@@ -104,6 +104,8 @@ const tools = defineCollection({
     match: z.array(z.string()).default([]),
     monitor: z.object({ tier: z.enum(['core', 'watch', 'off']), sources: z.array(source).default([]) }),
     // selector: capture only that element (e.g. the product image), scrolled into view
+    // videos about the tool on YouTube: the vendor's own (official) and a few independent walkthroughs
+    videos: z.array(z.object({ url: z.string().url(), title: z.string(), channel: z.string(), published: day, length: z.string().optional(), official: z.boolean().default(false) })).default([]),
     screenshots: z.array(z.object({ url: z.string().url(), caption: z.string(), selector: z.string().optional() })).default([]),
     reviewed: day,
   }),

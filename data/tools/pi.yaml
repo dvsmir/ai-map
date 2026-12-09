@@ -50,7 +50,9 @@ monitor:
   sources:
     - type: github_releases
       repo: earendil-works/pi
-screenshots:
-  - url: https://pi.dev
-    caption: Homepage
+videos:
+  - { url: "https://www.youtube.com/watch?v=4p2uQ4FQtis", title: "pi - a radically minimal, opinionated multi-model coding agent", channel: "Mario Zechner", published: 2025-11-12, length: "11:54", official: true }
+  - { url: "https://www.youtube.com/watch?v=dWlhu0aWCb8", title: "Hacking pi, the little coding agent that could, using pi", channel: "Mario Zechner", published: 2025-11-14, length: "2:13:21", official: true }
+  - { url: "https://www.youtube.com/watch?v=RjfbvDXpFls", title: "Building pi in a World of Slop — Mario Zechner", channel: "AI Engineer", published: 2026-04-16, length: "18:25" }
+  - { url: "https://www.youtube.com/watch?v=Dli5slNaJu0", title: "I Hated Every Coding Agent, So I Built My Own — Mario Zechner (Pi)", channel: "Mastra", published: 2026-03-31, length: "27:16" }
 reviewed: 2026-12-08

@@ -35,5 +35,10 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=dB6pOolO7io", title: "ChatGPT can now complete tasks on your computer", channel: "OpenAI", published: 2026-07-16, length: "1:20", official: true }
+  - { url: "https://www.youtube.com/watch?v=GphgJjaKKhw", title: "Get started with ChatGPT Work", channel: "OpenAI", published: 2026-07-09, length: "5:53", official: true }
+  - { url: "https://www.youtube.com/watch?v=KmcTu2EigTs", title: "Learn 95% of ChatGPT Work in Under 20 Minutes", channel: "Jeff Su", published: 2026-08-25, length: "19:35" }
+  - { url: "https://www.youtube.com/watch?v=fuYbUWjxig4", title: "8 Insane ChatGPT Work Use Cases! (automate anything)", channel: "9x", published: 2026-08-06, length: "27:28" }
 screenshots: []
 reviewed: 2026-12-08

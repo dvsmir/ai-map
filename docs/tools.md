@@ -52,7 +52,12 @@ one its vendor leads with; the other side shows up in `surfaces`.
 - `numbers` need `source` and `as_of`, like every number. GitHub stars, forks and latest release come
   from the repository; user counts only from the vendor ("22M+ developers" is marked as a vendor claim).
 - `agents` (UIs only): the agents the UI runs, as the vendor lists them.
-- Screenshots: for UIs, a product image beats a homepage. A screenshot entry can have a `selector`;
+- Screenshots show the product itself, never the vendor's homepage: a product image or demo-video
+  frame published by the vendor (product page, docs, changelog, README). A tool with no such image
+  gets none, and its card shows its name. For UIs, a product image beats a homepage.
+- Videos: up to two from the vendor's own YouTube channel (`official: true`, newest first) and up
+  to two independent walkthroughs from the last 12 months, picked by views. Each entry carries the
+  upload date from the video page. They are links only; nothing is embedded. A screenshot entry can have a `selector`;
   the capture script then photographs only that element (for example the hero image in a GitHub
   README: `article img[alt^="Orca desktop app"]`). Pages that block headless browsers (openai.com)
   are skipped, so the ChatGPT desktop app has no screenshot.

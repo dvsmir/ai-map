@@ -33,7 +33,11 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=qMUf-jwSpMo", title: "Claude Cowork and chat are now one Claude", channel: "Claude", published: 2026-09-16, length: "1:12", official: true }
+  - { url: "https://www.youtube.com/watch?v=Lbml7IuGJYw", title: "Getting started with Claude Cowork", channel: "Claude", published: 2026-05-08, length: "4:17", official: true }
+  - { url: "https://www.youtube.com/watch?v=z9rdrNrkvDY", title: "Learn 80% of Claude in Under 20 Minutes", channel: "Jeff Su", published: 2026-04-07, length: "18:55" }
+  - { url: "https://www.youtube.com/watch?v=uGwDuvSqgYI", title: "Claude Cowork Fundamentals In 22 Minutes", channel: "Tina Huang", published: 2026-05-10, length: "22:51" }
 screenshots:
-  - url: https://claude.com/download
-    caption: Download page
+  - { url: "https://www.claude.com/product/cowork", selector: "img[src*=\"e0035a095d8888c9739f8acb305f517b25d469eb\"]", caption: "Claude desktop app working in Cowork" }
 reviewed: 2026-12-08

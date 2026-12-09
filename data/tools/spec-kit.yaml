@@ -65,4 +65,7 @@ monitor:
   sources:
     - type: github_releases
       repo: github/spec-kit
+videos:
+  - { url: "https://www.youtube.com/watch?v=a9eR1xsfvHg", title: "The ONLY guide you'll need for GitHub Spec Kit", channel: "Den", published: 2025-09-13, length: "40:01" }
+  - { url: "https://www.youtube.com/watch?v=em3vIT9aUsg", title: "Spec Kit: Github's NEW tool That FINALLY Fixes AI Coding", channel: "Better Stack", published: 2025-09-06, length: "10:33" }
 reviewed: 2026-12-08

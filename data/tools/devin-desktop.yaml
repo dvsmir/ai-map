@@ -39,7 +39,9 @@ monitor:
   tier: core
   sources:
     - { type: changelog_page, url: "https://docs.devin.ai/desktop/releases" }
+videos:
+  - { url: "https://www.youtube.com/watch?v=LvvmSStpVok", title: "Windsurf 2.0 is Here: Agent Command Center + Devin Integration", channel: "Cognition", published: 2026-04-17, length: "3:24", official: true }
+  - { url: "https://www.youtube.com/watch?v=l6jut8s8DEg", title: "Cognition | Windsurf", channel: "Windsurf", published: 2025-07-14, length: "1:14", official: true }
 screenshots:
-  - { url: "https://devin.ai/desktop", caption: Product page }
-  - { url: "https://devin.ai/blog/windsurf-is-now-devin-desktop", caption: Rename announcement }
+  - { url: "https://devin.ai/blog/windsurf-is-now-devin-desktop", selector: "img[src*=\"ide-showcase\"]", caption: "Devin Desktop file editor with inline hover docs" }
 reviewed: 2026-12-07

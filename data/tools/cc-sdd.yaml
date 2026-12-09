@@ -60,4 +60,6 @@ monitor:
   sources:
     - type: github_releases
       repo: gotalab/cc-sdd
+screenshots:
+  - { url: "https://github.com/gotalab/cc-sdd", selector: "article img[src*=\"design-system_flow\"]", caption: "A generated design.md with its system flow, in the editor" }
 reviewed: 2026-12-08

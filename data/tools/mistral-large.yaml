@@ -60,4 +60,8 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=TEeYj20JQkw", title: "Object detection with Mistral Large 4", channel: "Mistral", published: 2026-12-07, length: "7:43", official: true }
+  - { url: "https://www.youtube.com/watch?v=OyzP0Rgiz2I", title: "Mistral Is BACK – Mistral Large 4 First Test (Le Chonk!)", channel: "Bijan Bowen", published: 2026-10-06, length: "38:50" }
+  - { url: "https://www.youtube.com/watch?v=JdMaqUCKb2M", title: "Mistral Large 4 Tested: Is Europe’s New AI Worth the Cost?", channel: "Robbert van Empel", published: 2026-10-06, length: "6:17" }
 reviewed: 2026-12-08

@@ -56,4 +56,6 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=VmT7SU81tuM", title: "GLM 5.3 Flash Is HERE – Is THIS Better Than the FULL GLM 5.3?", channel: "Bijan Bowen", published: 2026-08-27, length: "36:56" }
 reviewed: 2026-12-08

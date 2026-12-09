@@ -48,4 +48,7 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=9zVYS00N6mg", title: "MiniMax M3.1 Flash IS REALLY GOOD! INSANELY FAST & FREE! (Fully Tested)", channel: "WorldofAI", published: 2026-10-01, length: "21:07" }
+  - { url: "https://www.youtube.com/watch?v=p6Npi-HBoRU", title: "MiniMax M3 IS INSANE! BEST Opensource AI Model! Beats Opus 4.7 and 50x Cheaper! (Fully Tested)", channel: "WorldofAI", published: 2026-06-01, length: "12:23" }
 reviewed: 2026-12-08

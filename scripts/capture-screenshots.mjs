@@ -74,7 +74,7 @@ for (const tool of tools) {
         await page.waitForTimeout(800);
         const box = await target.boundingBox();
         if (!box || box.width < 200 || box.height < 120) throw new Error(`element too small or hidden: ${shot.selector}`);
-        await target.screenshot({ path: path.join(root, 'public', rel), type: 'jpeg', quality: 85 });
+        await target.screenshot({ path: path.join(root, 'public', rel), type: 'jpeg', quality: 85, animations: 'disabled' });
         size = { width: Math.round(box.width), height: Math.round(box.height) };
       } else {
         await page.screenshot({ path: path.join(root, 'public', rel), type: 'jpeg', quality: 82 });

@@ -56,7 +56,9 @@ aliases:
   - monday agents
 monitor:
   tier: off
+videos:
+  - { url: "https://www.youtube.com/watch?v=oYaUA24GkJs", title: "Meet your new teammates: monday agents", channel: "monday.com", published: 2026-06-11, length: "51:59", official: true }
+  - { url: "https://www.youtube.com/watch?v=uqjjVTAWCpE", title: "How to Set Up AI Agents in monday.com (Full Guide)", channel: "Metics Media", published: 2026-08-25, length: "26:14" }
 screenshots:
-  - url: https://monday.com
-    caption: Homepage
+  - { url: "https://monday.com", selector: "img[src*=\"hp-agents-card-1\"]", caption: "monday.com project board with an agent creating tasks" }
 reviewed: 2026-12-08

@@ -50,7 +50,11 @@ aliases:
   - AI Teammates
 monitor:
   tier: off
+videos:
+  - { url: "https://www.youtube.com/watch?v=IutJqPlZPp0", title: "Asana AI Teammates for Strategic Operations", channel: "Asana", published: 2026-10-22, length: "11:52", official: true }
+  - { url: "https://www.youtube.com/watch?v=2gb3kIdU7hc", title: "How Asana is supporting hundreds of sales reps with AI Teammates", channel: "Asana", published: 2026-09-17, length: "2:32", official: true }
+  - { url: "https://www.youtube.com/watch?v=uNXoG9trQxU", title: "How to Build Asana AI Teammates: Project Manager and Auditor", channel: "Cirface", published: 2026-09-17, length: "32:28" }
+  - { url: "https://www.youtube.com/watch?v=wUFxAK3w1CQ", title: "Asana AI Studio for Beginners: Build Your First AI Agent", channel: "Cirface", published: 2025-07-30, length: "22:20" }
 screenshots:
-  - url: https://asana.com/product/ai/ai-teammates
-    caption: AI Teammates
+  - { url: "https://asana.com/product/ai/ai-teammates", selector: "img[alt^=\"Asana task showing a Compliance Manager\"]", caption: "An AI teammate delivering work on an Asana task" }
 reviewed: 2026-12-08

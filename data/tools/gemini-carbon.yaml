@@ -70,4 +70,7 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=yNI84SU9x4I", title: "Gemini 4 Carbon - The Worlds Smartest AI (Beats Opus 5.5 and GPT-6 Astra)", channel: "TheAIGRID", published: 2026-10-29, length: "30:01" }
+  - { url: "https://www.youtube.com/watch?v=0GSvcg9wncc", title: "Gemini 4 Carbon Is INSANE – Seriously, This Model Is Ridiculous!", channel: "Bijan Bowen", published: 2026-11-10, length: "38:36" }
 reviewed: 2026-12-08

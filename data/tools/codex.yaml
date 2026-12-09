@@ -42,7 +42,11 @@ monitor:
   tier: core
   sources:
     - { type: github_releases, repo: openai/codex }
+videos:
+  - { url: "https://www.youtube.com/watch?v=NXDwvNO4_HI", title: "Codex for Creatives", channel: "OpenAI", published: 2026-12-02, length: "7:15", official: true }
+  - { url: "https://www.youtube.com/watch?v=eiQgljOrkWU", title: "Codex just got better for developers", channel: "OpenAI", published: 2026-07-14, length: "7:13", official: true }
+  - { url: "https://www.youtube.com/watch?v=7XzjQa8z0uc", title: "How to Use OpenAI Codex (Step-by-Step Tutorial)", channel: "Kevin Stratvert", published: 2026-10-08, length: "17:11" }
+  - { url: "https://www.youtube.com/watch?v=0TitiOk7hbI", title: "The Ultimate Codex Tutorial: How To Use Codex For Beginners 2026", channel: "Charlie Chang", published: 2026-05-24, length: "13:50" }
 screenshots:
-  - { url: "https://learn.chatgpt.com/docs", caption: Docs }
-  - { url: "https://github.com/openai/codex", caption: GitHub repository }
+  - { url: "https://github.com/openai/codex", selector: "article img[src*=\"codex-cli-splash\"]", caption: "Codex CLI in the terminal" }
 reviewed: 2026-12-07

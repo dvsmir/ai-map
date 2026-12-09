@@ -42,7 +42,9 @@ monitor:
   sources:
     - type: github_releases
       repo: cline/cline
+videos:
+  - { url: "https://www.youtube.com/watch?v=f33Fw6NiPpw", title: "Getting Started with Cline—The Best VS Code AI Plugin", channel: "ZazenCodes", published: 2025-03-24, length: "20:27" }
+  - { url: "https://www.youtube.com/watch?v=TFU33etuKb0", title: "Cline - the most underrated AI code editor", channel: "David Ondrej", published: 2025-05-05, length: "14:42" }
 screenshots:
-  - url: https://cline.bot
-    caption: Homepage
+  - { url: "https://cline.bot", selector: "img[src*=\"desktop_app_light\"]", caption: "Cline desktop app" }
 reviewed: 2026-12-08

@@ -54,7 +54,9 @@ monitor:
   sources:
     - type: github_releases
       repo: anomalyco/opencode
+videos:
+  - { url: "https://www.youtube.com/watch?v=e9j2iEwJru0", title: "Opencode Is Probably The Best Coding Agent I've Ever Used", channel: "DevOps Toolbox", published: 2025-10-17, length: "12:43" }
+  - { url: "https://www.youtube.com/watch?v=UhRGHr7pgnU", title: "My Opencode Workflow As A Senior Engineer", channel: "DevOps Toolbox", published: 2026-03-13, length: "19:16" }
 screenshots:
-  - url: https://opencode.ai
-    caption: Homepage
+  - { url: "https://github.com/anomalyco/opencode", selector: "article img[alt=\"OpenCode Terminal UI\"]", caption: "OpenCode terminal UI" }
 reviewed: 2026-12-08

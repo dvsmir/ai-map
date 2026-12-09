@@ -47,7 +47,9 @@ aliases:
   - Korey
 monitor:
   tier: off
+videos:
+  - { url: "https://www.youtube.com/watch?v=CwSUfvWHCIA", title: "Build a Shortcut Open Agent: Deploy, Register, Activate (Ep 3, 3/4)", channel: "Shortcut", published: 2026-12-07, length: "2:29", official: true }
+  - { url: "https://www.youtube.com/watch?v=CfvFERuOMIg", title: "Shortcut Open Agents: Your Own AI Agent as a Teammate (Ep 3, 1/4)", channel: "Shortcut", published: 2026-12-07, length: "2:33", official: true }
 screenshots:
-  - url: https://www.shortcut.com/agents
-    caption: Shortcut for Agents
+  - { url: "https://www.shortcut.com/assets/blog/shortcut-open-agents/agent-chat.avif", selector: "img", caption: "Shortcut chat window with agent conversations (image from shortcut.com/agents)" }
 reviewed: 2026-12-08

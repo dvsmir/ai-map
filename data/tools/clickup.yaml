@@ -55,7 +55,11 @@ aliases:
   - ClickUp
 monitor:
   tier: off
+videos:
+  - { url: "https://www.youtube.com/watch?v=FHtE8t9IrpY", title: "6 Custom AI Agents for Partner Services: A Real ClickUp Workflow", channel: "ClickUp", published: 2026-09-17, length: "1:12", official: true }
+  - { url: "https://www.youtube.com/watch?v=D0_Z2iVCueM", title: "How to Talk to Your Super Agents in ClickUp For Better Results", channel: "ClickUp", published: 2026-03-29, length: "4:33", official: true }
+  - { url: "https://www.youtube.com/watch?v=-58QW-fJq0I", title: "He Built a Cursor Rival. Then Sold It to ClickUp | Jay Hack, ClickUp Head of AI", channel: "TwoSetAI", published: 2026-07-17, length: "59:59" }
+  - { url: "https://www.youtube.com/watch?v=zbUW_EwEC3Y", title: "ClickUp AI: How to Use ClickUp Brain (Step by Step)", channel: "George Vlasyev", published: 2025-10-09, length: "23:18" }
 screenshots:
-  - url: https://clickup.com/agents/codegen
-    caption: Turn a ClickUp task into a pull request
+  - { url: "https://clickup.com/ai", selector: "img[src*=\"brain-device-desktop\"]", caption: "ClickUp Brain in the desktop app" }
 reviewed: 2026-12-08

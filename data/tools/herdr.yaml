@@ -57,7 +57,9 @@ monitor:
   sources:
     - type: github_releases
       repo: herdrdev/herdr
+videos:
+  - { url: "https://www.youtube.com/watch?v=9_FzA-J9S2E", title: "you need to use Herdr RIGHT NOW!!", channel: "NetworkChuck", published: 2026-11-06, length: "20:31" }
+  - { url: "https://www.youtube.com/watch?v=2CR9tDNAzB0", title: "herdr is a must use", channel: "Academind", published: 2026-07-16, length: "9:19" }
 screenshots:
-  - url: https://herdr.dev
-    caption: Homepage with the app gallery
+  - { url: "https://herdr.dev", selector: "img[src*=\"foldable\"]", caption: "Herdr on an Android foldable: sidebar and an agent session" }
 reviewed: 2026-12-08

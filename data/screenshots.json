@@ -1,30 +1,42 @@
 {
+  "agent-os": [
+    {
+      "file": "screenshots/agent-os/1.jpg",
+      "url": "https://buildermethods.com/agent-os",
+      "caption": "Agent OS (frame from the teaser video)",
+      "captured": "2026-12-09",
+      "width": 878,
+      "height": 494
+    }
+  ],
   "amp": [
     {
       "file": "screenshots/amp/1.jpg",
-      "url": "https://ampcode.com",
-      "caption": "Homepage",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
-    },
-    {
-      "file": "screenshots/amp/2.jpg",
       "url": "https://ampcode.com/manual",
-      "caption": "Manual",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
+      "caption": "Amp workspace with chat, files and terminal (frame from the manual’s demo video)",
+      "captured": "2026-12-09",
+      "width": 704,
+      "height": 389
     }
   ],
   "antigravity": [
     {
       "file": "screenshots/antigravity/1.jpg",
       "url": "https://antigravity.google",
-      "caption": "Homepage",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "caption": "Agent Manager: starting a new agent in a project",
+      "captured": "2026-12-09",
+      "width": 624,
+      "height": 624
+    }
+  ],
+  "asana": [
+    {
+      "file": "screenshots/asana/1.jpg",
+      "url": "https://asana.com/product/ai/ai-teammates",
+      "caption": "An AI teammate delivering work on an Asana task",
+      "captured": "2026-12-09",
+      "width": 588,
+      "height": 441
     }
   ],
   "bb": [
@@ -32,83 +44,89 @@
       "file": "screenshots/bb/1.jpg",
       "url": "https://github.com/get-bb/bb",
       "caption": "Desktop app: code review thread, dispatch panel and task board",
-      "captured": "2026-12-08",
+      "captured": "2026-12-09",
       "width": 800,
       "height": 625
-    },
+    }
+  ],
+  "bmad-method": [
     {
-      "file": "screenshots/bb/2.jpg",
-      "url": "https://getbb.app",
-      "caption": "Homepage",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "file": "screenshots/bmad-method/1.jpg",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "caption": "How BMad works: the BMad agent coordinating specialist agents (README diagram)",
+      "captured": "2026-12-09",
+      "width": 838,
+      "height": 367
+    }
+  ],
+  "cc-sdd": [
+    {
+      "file": "screenshots/cc-sdd/1.jpg",
+      "url": "https://github.com/gotalab/cc-sdd",
+      "caption": "A generated design.md with its system flow, in the editor",
+      "captured": "2026-12-09",
+      "width": 838,
+      "height": 581
     }
   ],
   "claude-code": [
     {
       "file": "screenshots/claude-code/1.jpg",
-      "url": "https://www.claude.com/product/claude-code",
-      "caption": "Product page",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
-    },
-    {
-      "file": "screenshots/claude-code/2.jpg",
       "url": "https://github.com/anthropics/claude-code",
-      "caption": "GitHub repository",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
+      "caption": "Claude Code in the terminal (README demo)",
+      "captured": "2026-12-09",
+      "width": 838,
+      "height": 536
     }
   ],
   "claude-desktop": [
     {
       "file": "screenshots/claude-desktop/1.jpg",
-      "url": "https://claude.com/download",
-      "caption": "Download page",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "url": "https://www.claude.com/product/cowork",
+      "caption": "Claude desktop app working in Cowork",
+      "captured": "2026-12-09",
+      "width": 1088,
+      "height": 612
+    }
+  ],
+  "clickup": [
+    {
+      "file": "screenshots/clickup/1.jpg",
+      "url": "https://clickup.com/ai",
+      "caption": "ClickUp Brain in the desktop app",
+      "captured": "2026-12-09",
+      "width": 678,
+      "height": 478
     }
   ],
   "cline": [
     {
       "file": "screenshots/cline/1.jpg",
       "url": "https://cline.bot",
-      "caption": "Homepage",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "caption": "Cline desktop app",
+      "captured": "2026-12-09",
+      "width": 752,
+      "height": 485
     }
   ],
   "codex": [
     {
       "file": "screenshots/codex/1.jpg",
-      "url": "https://learn.chatgpt.com/docs",
-      "caption": "Docs",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
-    },
-    {
-      "file": "screenshots/codex/2.jpg",
       "url": "https://github.com/openai/codex",
-      "caption": "GitHub repository",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
+      "caption": "Codex CLI in the terminal",
+      "captured": "2026-12-09",
+      "width": 670,
+      "height": 420
     }
   ],
   "conductor": [
     {
       "file": "screenshots/conductor/1.jpg",
       "url": "https://conductor.build",
-      "caption": "Homepage",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "caption": "Conductor app: agent chats and a change list",
+      "captured": "2026-12-09",
+      "width": 1366,
+      "height": 883
     }
   ],
   "copilot-app": [
@@ -116,184 +134,188 @@
       "file": "screenshots/copilot-app/1.jpg",
       "url": "https://images.ctfassets.net/8aevphvgewt8/1qjloDzHSXZObidJzDfa9F/970e04544523b0338c3c85d9c7002e78/copilot-riveraccordion-01-session-start-mac.webp",
       "caption": "App with an open GitHub issue and a new session (product image from github.com/features/copilot)",
-      "captured": "2026-12-08",
+      "captured": "2026-12-09",
       "width": 821,
-      "height": 900
-    },
-    {
-      "file": "screenshots/copilot-app/2.jpg",
-      "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app",
-      "caption": "Docs overview",
-      "captured": "2026-12-08",
-      "width": 1440,
       "height": 900
     }
   ],
   "devin": [
     {
       "file": "screenshots/devin/1.jpg",
-      "url": "https://devin.ai",
-      "caption": "Homepage",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "url": "https://docs.devin.ai/get-started/devin-intro",
+      "caption": "Devin taking a task in a Slack thread (from the docs)",
+      "captured": "2026-12-09",
+      "width": 673,
+      "height": 379
     }
   ],
   "devin-desktop": [
     {
       "file": "screenshots/devin-desktop/1.jpg",
-      "url": "https://devin.ai/desktop",
-      "caption": "Product page",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
-    },
-    {
-      "file": "screenshots/devin-desktop/2.jpg",
       "url": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
-      "caption": "Rename announcement",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
+      "caption": "Devin Desktop file editor with inline hover docs",
+      "captured": "2026-12-09",
+      "width": 710,
+      "height": 520
     }
   ],
   "github-copilot": [
     {
       "file": "screenshots/github-copilot/1.jpg",
       "url": "https://github.com/features/copilot",
-      "caption": "Product page",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
-    },
-    {
-      "file": "screenshots/github-copilot/2.jpg",
-      "url": "https://github.com/features/copilot/plans",
-      "caption": "Plans",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
+      "caption": "Copilot code review suggesting a fix on a pull request",
+      "captured": "2026-12-09",
+      "width": 540,
+      "height": 378
     }
   ],
   "grok-build": [
     {
       "file": "screenshots/grok-build/1.jpg",
       "url": "https://cursor.com",
-      "caption": "Homepage",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
-    },
-    {
-      "file": "screenshots/grok-build/2.jpg",
-      "url": "https://docs.grok.com/build",
-      "caption": "Docs landing page",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
+      "caption": "Grok Build (formerly Cursor) desktop app",
+      "captured": "2026-12-09",
+      "width": 1300,
+      "height": 720
     }
   ],
   "herdr": [
     {
       "file": "screenshots/herdr/1.jpg",
       "url": "https://herdr.dev",
-      "caption": "Homepage with the app gallery",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "caption": "Herdr on an Android foldable: sidebar and an agent session",
+      "captured": "2026-12-09",
+      "width": 520,
+      "height": 540
     }
   ],
   "jetbrains-air": [
     {
       "file": "screenshots/jetbrains-air/1.jpg",
       "url": "https://www.jetbrains.com/air/",
-      "caption": "Product page",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "caption": "JetBrains Air: agent sessions beside the code",
+      "captured": "2026-12-09",
+      "width": 1189,
+      "height": 624
+    }
+  ],
+  "jira": [
+    {
+      "file": "screenshots/jira/1.jpg",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/collaborate-on-work-items-with-ai-agents/",
+      "caption": "A Jira work item with an AI agent co-assigned",
+      "captured": "2026-12-09",
+      "width": 747,
+      "height": 375
     }
   ],
   "jules": [
     {
       "file": "screenshots/jules/1.jpg",
-      "url": "https://jules.google",
-      "caption": "Homepage",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
-    },
-    {
-      "file": "screenshots/jules/2.jpg",
       "url": "https://jules.google/docs",
-      "caption": "Docs",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
+      "caption": "Starting a task in Jules",
+      "captured": "2026-12-09",
+      "width": 720,
+      "height": 603
     }
   ],
   "junie": [
     {
       "file": "screenshots/junie/1.jpg",
       "url": "https://junie.jetbrains.com/",
-      "caption": "Product page",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
-    },
-    {
-      "file": "screenshots/junie/2.jpg",
-      "url": "https://www.jetbrains.com/air/",
-      "caption": "JetBrains Air",
-      "captured": "2026-12-07",
-      "width": 1440,
-      "height": 900
+      "caption": "Junie CLI",
+      "captured": "2026-12-09",
+      "width": 697,
+      "height": 545
     }
   ],
   "kiro": [
     {
       "file": "screenshots/kiro/1.jpg",
-      "url": "https://kiro.dev",
-      "caption": "Homepage",
-      "captured": "2026-12-08",
-      "width": 1440,
+      "url": "https://kiro.dev/docs/specs/",
+      "caption": "Kiro spec: implementation plan with tasks (frame from the docs video)",
+      "captured": "2026-12-09",
+      "width": 660,
+      "height": 413
+    }
+  ],
+  "linear": [
+    {
+      "file": "screenshots/linear/1.jpg",
+      "url": "https://linear.app/changelog/2026-06-11-coding-sessions",
+      "caption": "Linear agent working alongside a diff",
+      "captured": "2026-12-09",
+      "width": 624,
+      "height": 374
+    }
+  ],
+  "monday": [
+    {
+      "file": "screenshots/monday/1.jpg",
+      "url": "https://monday.com",
+      "caption": "monday.com project board with an agent creating tasks",
+      "captured": "2026-12-09",
+      "width": 704,
+      "height": 498
+    }
+  ],
+  "notion": [
+    {
+      "file": "screenshots/notion/1.jpg",
+      "url": "https://images.ctfassets.net/spoqsaf9291f/49tuy8l5kL1bN6d2ga4J4P/f3e2a8a0c0b6aea54396ae042870d622/image.png?w=1600&fm=webp",
+      "caption": "Notion agent building a bug-tracking dashboard (image from notion.com/product/agents)",
+      "captured": "2026-12-09",
+      "width": 1200,
       "height": 900
     }
   ],
   "opencode": [
     {
       "file": "screenshots/opencode/1.jpg",
-      "url": "https://opencode.ai",
-      "caption": "Homepage",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "url": "https://github.com/anomalyco/opencode",
+      "caption": "OpenCode terminal UI",
+      "captured": "2026-12-09",
+      "width": 838,
+      "height": 684
     }
   ],
+  "openspec": [],
   "orca": [
     {
       "file": "screenshots/orca/1.jpg",
       "url": "https://github.com/stablyai/orca",
       "caption": "Desktop app with a coordinator and worker agents, and the mobile app",
-      "captured": "2026-12-08",
+      "captured": "2026-12-09",
       "width": 838,
       "height": 524
     },
     {
       "file": "screenshots/orca/2.jpg",
-      "url": "https://orca.dev",
-      "caption": "Homepage",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "url": "https://orca.dev/docs",
+      "caption": "Orca main window: worktrees and split panes with agents",
+      "captured": "2026-12-09",
+      "width": 790,
+      "height": 444
     }
   ],
-  "pi": [
+  "pi": [],
+  "rex": [
     {
-      "file": "screenshots/pi/1.jpg",
-      "url": "https://pi.dev",
-      "caption": "Homepage",
-      "captured": "2026-12-08",
-      "width": 1440,
+      "file": "screenshots/rex/1.jpg",
+      "url": "https://www.superlogical.com/rex",
+      "caption": "Rex on a Mac: sessions sidebar and a Claude Code session",
+      "captured": "2026-12-09",
+      "width": 631,
+      "height": 439
+    }
+  ],
+  "shortcut": [
+    {
+      "file": "screenshots/shortcut/1.jpg",
+      "url": "https://www.shortcut.com/assets/blog/shortcut-open-agents/agent-chat.avif",
+      "caption": "Shortcut chat window with agent conversations (image from shortcut.com/agents)",
+      "captured": "2026-12-09",
+      "width": 1353,
       "height": 900
     }
   ],
@@ -302,17 +324,17 @@
       "file": "screenshots/t3-code/1.jpg",
       "url": "https://github.com/pingdotgg/t3code",
       "caption": "Desktop thread with the phone app approving a Codex command",
-      "captured": "2026-12-08",
+      "captured": "2026-12-09",
       "width": 838,
       "height": 573
     },
     {
       "file": "screenshots/t3-code/2.jpg",
       "url": "https://t3.codes",
-      "caption": "Homepage",
-      "captured": "2026-12-08",
-      "width": 1440,
-      "height": 900
+      "caption": "T3 Code running several agents as subagents",
+      "captured": "2026-12-09",
+      "width": 1176,
+      "height": 739
     }
   ],
   "trae": [
@@ -320,9 +342,10 @@
       "file": "screenshots/trae/1.jpg",
       "url": "https://www.trae.ai",
       "caption": "Agent mode running projects in parallel",
-      "captured": "2026-12-08",
+      "captured": "2026-12-09",
       "width": 640,
       "height": 410
     }
-  ]
+  ],
+  "viktor": []
 }

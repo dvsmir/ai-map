@@ -35,7 +35,11 @@ monitor:
   tier: core
   sources:
     - { type: changelog_page, url: "https://junie.jetbrains.com/" }
+videos:
+  - { url: "https://www.youtube.com/watch?v=l0B1snRl7pM", title: "Free Agentic AI in PyCharm: Testing JetBrains Air with Junie Lite", channel: "PyCharm, a JetBrains IDE", published: 2026-10-08, length: "2:40", official: true }
+  - { url: "https://www.youtube.com/watch?v=bFOfuO8A1K4", title: "Meet Junie CLI: an overview of JetBrains’ model-agnostic agent", channel: "JetBrains", published: 2026-03-26, length: "14:03", official: true }
+  - { url: "https://www.youtube.com/watch?v=IJVHvAY5lXQ", title: "Junie Review - 2026 | I Tested JetBrains’ AI Coding Agent - It Just Changed Programming Forever", channel: "Daniel | Tech & Data", published: 2025-12-10, length: "7:40" }
+  - { url: "https://www.youtube.com/watch?v=WHoTpk_BJys", title: "Junie The Anti-Vibe Coding IDE", channel: "Sam Witteveen", published: 2025-12-10, length: "14:15" }
 screenshots:
-  - { url: "https://junie.jetbrains.com/", caption: Product page }
-  - { url: "https://www.jetbrains.com/air/", caption: JetBrains Air }
+  - { url: "https://junie.jetbrains.com/", selector: "img[src*=\"junie-cli\"]", caption: "Junie CLI" }
 reviewed: 2026-12-07

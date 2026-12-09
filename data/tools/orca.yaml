@@ -54,10 +54,12 @@ monitor:
   sources:
     - type: github_releases
       repo: stablyai/orca
+videos:
+  - { url: "https://www.youtube.com/watch?v=8QgBcI40VC8", title: "The Best Agent IDE I've ever used (Orca)", channel: "Better Stack", published: 2026-10-23, length: "7:05" }
+  - { url: "https://www.youtube.com/watch?v=tzDDNWU21uQ", title: "My NEW AI Terminal and Code Editor // Orca Review", channel: "Christian Lempa", published: 2026-07-21, length: "26:04" }
 screenshots:
   - url: https://github.com/stablyai/orca
     caption: Desktop app with a coordinator and worker agents, and the mobile app
     selector: article img[alt^="Orca desktop app"]
-  - url: https://orca.dev
-    caption: Homepage
+  - { url: "https://orca.dev/docs", selector: "img[src*=\"orca-split-screen\"]", caption: "Orca main window: worktrees and split panes with agents" }
 reviewed: 2026-12-08

@@ -57,4 +57,8 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=C1zYX5jwqq4", title: "GPT-6.2 Astra and GPT-6.2 Sol—Models built for the real world", channel: "OpenAI", published: 2026-11-17, length: "1:59", official: true }
+  - { url: "https://www.youtube.com/watch?v=z2m8RI1upl4", title: "GPT-6.2 Is Destroying Your Codebase", channel: "Theo - t3․gg", published: 2026-12-08, length: "10:43" }
+  - { url: "https://www.youtube.com/watch?v=nEYuoqqMgyg", title: "GPT-6.2 Honest Review: Is ChatGPT Still Worth Paying For?", channel: "Matthew Berman", published: 2026-11-19, length: "16:03" }
 reviewed: 2026-12-08

@@ -37,7 +37,11 @@ monitor:
   tier: core
   sources:
     - { type: rss, url: "https://github.blog/changelog/label/copilot/feed/" }
+videos:
+  - { url: "https://www.youtube.com/watch?v=0kOXsQUNzss", title: "GitHub Copilot Day live: new releases, real workflows, and live coding", channel: "GitHub", published: 2026-09-10, length: "4:11:41", official: true }
+  - { url: "https://www.youtube.com/watch?v=1GVBRhDI5No", title: "How the GitHub Copilot coding agent works | GitHub Checkout", channel: "GitHub", published: 2025-05-30, length: "6:58", official: true }
+  - { url: "https://www.youtube.com/watch?v=wlpBCazAY9Q", title: "AI-Assisted Coding Tutorial – OpenClaw, GitHub Copilot, Claude Code, CodeRabbit, Gemini CLI", channel: "freeCodeCamp.org and Beau Carnes", published: 2026-03-31, length: "1:25:26" }
+  - { url: "https://www.youtube.com/watch?v=ZzMr9TeJoTs", title: "GitHub Copilot One Shot 2026 | Master Instructions, Skills, MCP, Hooks & Agents", channel: "CodeSnippet by Chetan", published: 2026-10-03, length: "1:57:23" }
 screenshots:
-  - { url: "https://github.com/features/copilot", caption: Product page }
-  - { url: "https://github.com/features/copilot/plans", caption: Plans }
+  - { url: "https://github.com/features/copilot", selector: "img[src*=\"copilot-code-review-img\"]", caption: "Copilot code review suggesting a fix on a pull request" }
 reviewed: 2026-12-07

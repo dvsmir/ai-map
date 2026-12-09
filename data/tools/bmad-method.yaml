@@ -60,4 +60,11 @@ monitor:
   sources:
     - type: github_releases
       repo: bmad-code-org/BMAD-METHOD
+videos:
+  - { url: "https://www.youtube.com/watch?v=LHQbLmKJWDs", title: "Why BMad V7 Stops Writing Every Story Up Front", channel: "BMad Code", published: 2026-10-21, length: "9:24", official: true }
+  - { url: "https://www.youtube.com/watch?v=6XgSpFdD3EU", title: "BMAD's Founder on the Future of AI Coding (And the Slop Apocalypse)", channel: "Cole Medin and BMad Code", published: 2026-08-25, length: "1:24:28", official: true }
+  - { url: "https://www.youtube.com/watch?v=fD8NLPU0WYU", title: "The BMAD Method: The Ultimate AI Coding System", channel: "AI LABS", published: 2025-07-15, length: "13:09" }
+  - { url: "https://www.youtube.com/watch?v=sGYvGUkerA0", title: "BMAD vs. Spek Kit vs. Open Spec: Which AI Coding Methodology is Best?", channel: "The Gray Cat", published: 2025-10-19, length: "11:12" }
+screenshots:
+  - { url: "https://github.com/bmad-code-org/BMAD-METHOD", selector: "article img[src*=\"bmad-delivery-loop\"]", caption: "How BMad works: the BMad agent coordinating specialist agents (README diagram)" }
 reviewed: 2026-12-08

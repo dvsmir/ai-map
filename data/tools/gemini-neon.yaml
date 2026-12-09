@@ -62,4 +62,8 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=wr_RP850CIY", title: "What Googlers built with Gemini 4 Neon", channel: "Google for Developers", published: 2026-12-08, length: "6:51", official: true }
+  - { url: "https://www.youtube.com/watch?v=5eON_8rgKzk", title: "Google Gemini 4 Neon Review: Benchmarks, Coding Tests, and Demos", channel: "Matthew Berman", published: 2026-11-19, length: "9:53" }
+  - { url: "https://www.youtube.com/watch?v=3FE-hBh1rsY", title: "Gemini 4 Neon is on fire!", channel: "AI Search", published: 2026-11-19, length: "27:24" }
 reviewed: 2026-12-08

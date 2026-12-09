@@ -77,7 +77,10 @@ monitor:
   sources:
     - type: changelog_page
       url: https://linear.app/changelog
+videos:
+  - { url: "https://www.youtube.com/watch?v=MBqlLGilgpo", title: "Feature overview: Linear cloud coding agent", channel: "Linear", published: 2026-11-12, length: "1:17", official: true }
+  - { url: "https://www.youtube.com/watch?v=RcltvZFEJZA", title: "Linear Agent Demos – Product", channel: "Linear", published: 2026-05-22, length: "7:16", official: true }
+  - { url: "https://www.youtube.com/watch?v=icRjQePEa_A", title: "Behind The Scenes Of Linear's INSANE Design (w. Linear Team)", channel: "Enrico Tartarotti", published: 2026-11-25, length: "32:56" }
 screenshots:
-  - url: https://linear.app
-    caption: Homepage
+  - { url: "https://linear.app/changelog/2026-06-11-coding-sessions", selector: "img[alt=\"Linear agent working alongside a diff\"]", caption: "Linear agent working alongside a diff" }
 reviewed: 2026-12-08

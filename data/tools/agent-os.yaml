@@ -52,4 +52,10 @@ monitor:
   sources:
     - type: github_releases
       repo: buildermethods/agent-os
+videos:
+  - { url: "https://www.youtube.com/watch?v=mcxgLB5-eZc", title: "Agent OS v3: Leaner & Smarter for Building in 2026", channel: "Brian Casel", published: 2026-01-22, length: "23:54", official: true }
+  - { url: "https://www.youtube.com/watch?v=4PlVnrliN3Q", title: "Agent OS: The System for Spec-Driven Development", channel: "Brian Casel", published: 2025-08-25, length: "33:02", official: true }
+  - { url: "https://www.youtube.com/watch?v=0rK4-8TryBo", title: "Time to UPGRADE... Agent OS Replaces 95% of AI Coding", channel: "AI LABS", published: 2025-07-30, length: "11:02" }
+screenshots:
+  - { url: "https://buildermethods.com/agent-os", selector: "video", caption: "Agent OS (frame from the teaser video)" }
 reviewed: 2026-12-08

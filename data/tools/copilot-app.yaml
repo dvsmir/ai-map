@@ -49,10 +49,13 @@ monitor:
   sources:
     - type: github_releases
       repo: github/app
+videos:
+  - { url: "https://www.youtube.com/watch?v=LsA4vIX_3UY", title: "Meet the GitHub Copilot app: Your new AI desktop assistant", channel: "GitHub", published: 2026-07-21, length: "7:43", official: true }
+  - { url: "https://www.youtube.com/watch?v=UzYm0kyVY9s", title: "Exploring the agent-first GitHub Copilot desktop app | GitHub Checkout", channel: "GitHub", published: 2026-06-15, length: "12:16", official: true }
+  - { url: "https://www.youtube.com/watch?v=sspesgDbWLc", title: "GitHub Copilot App Is Actually Good… Just Not with Copilot", channel: "Chris Titus Tech", published: 2026-08-19, length: "8:21" }
+  - { url: "https://www.youtube.com/watch?v=5Lg_bG907k8", title: "How To Use GitHub Copilot in 2026: VS Code + the New Desktop App (Complete Guide)", channel: "Powercademy", published: 2026-07-17, length: "20:44" }
 screenshots:
   - url: https://images.ctfassets.net/8aevphvgewt8/1qjloDzHSXZObidJzDfa9F/970e04544523b0338c3c85d9c7002e78/copilot-riveraccordion-01-session-start-mac.webp
     caption: App with an open GitHub issue and a new session (product image from github.com/features/copilot)
     selector: img
-  - url: https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app
-    caption: Docs overview
 reviewed: 2026-12-08

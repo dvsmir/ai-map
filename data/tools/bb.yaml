@@ -58,10 +58,11 @@ monitor:
   sources:
     - type: github_releases
       repo: get-bb/bb
+videos:
+  - { url: "https://www.youtube.com/watch?v=OeHJuxi-6Cs", title: "BB IDE: не боимся банов. Claude Code и Codex в одном окне", channel: "НЕЙРОБЛАГОВ", published: 2026-11-12, length: "17:23" }
+  - { url: "https://www.youtube.com/watch?v=I7kd8Fp0n6Y", title: "Claude Code и Codex в BB: программа, которая достраивает себя сама", channel: "Вячеслав Старцев | ИИ-агенты", published: 2026-09-28, length: "18:23" }
 screenshots:
   - url: https://github.com/get-bb/bb
     caption: "Desktop app: code review thread, dispatch panel and task board"
     selector: article img[alt^="bb desktop app"]
-  - url: https://getbb.app
-    caption: Homepage
 reviewed: 2026-12-08

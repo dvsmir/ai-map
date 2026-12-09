@@ -43,7 +43,11 @@ monitor:
   sources:
     - { type: github_releases, repo: anthropics/claude-code }
     - { type: changelog_page, url: "https://code.claude.com/docs/en/changelog" }
+videos:
+  - { url: "https://www.youtube.com/watch?v=IlqJqcl8ONE", title: "How we Claude Code", channel: "Claude", published: 2026-05-22, length: "31:43", official: true }
+  - { url: "https://www.youtube.com/watch?v=gv0WHhKelSE", title: "Claude Code best practices | Code w/ Claude", channel: "Anthropic", published: 2025-07-31, length: "25:53", official: true }
+  - { url: "https://www.youtube.com/watch?v=QoQBzR1NIqI", title: "CLAUDE CODE FULL COURSE 4 HOURS: Build & Sell (2026)", channel: "Nick Saraev", published: 2026-02-12, length: "4:10:43" }
+  - { url: "https://www.youtube.com/watch?v=jdbOVepEtUE", title: "Claude Code for Non-Coders (6 Hour Course)", channel: "Nate Herk | AI Automation", published: 2026-07-11, length: "5:59:00" }
 screenshots:
-  - { url: "https://www.claude.com/product/claude-code", caption: Product page }
-  - { url: "https://github.com/anthropics/claude-code", caption: GitHub repository }
+  - { url: "https://github.com/anthropics/claude-code", selector: "article img[src*=\"demo.gif\"]", caption: "Claude Code in the terminal (README demo)" }
 reviewed: 2026-12-07

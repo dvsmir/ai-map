@@ -37,7 +37,9 @@ monitor:
   tier: watch
   sources:
     - { type: changelog_page, url: "https://jules.google/docs/changelog" }
+videos:
+  - { url: "https://www.youtube.com/watch?v=o2ohTTcOOXo", title: "Google Jules 3.0 UPDATE: FULLY FREE Async AI Coder IS INSANELY GOOD! (Jules API, Tools, CLI, & More)", channel: "WorldofAI", published: 2025-10-28, length: "9:20" }
+  - { url: "https://www.youtube.com/watch?v=LWqxbq2smp0", title: "Easily Automate Your Coding With Google Jules - Beginner Tutorial", channel: "Nathan Sebhastian", published: 2025-05-26, length: "11:47" }
 screenshots:
-  - { url: "https://jules.google", caption: Homepage }
-  - { url: "https://jules.google/docs", caption: Docs }
+  - { url: "https://jules.google/docs", selector: "img[src*=\"starting_a_task1\"]", caption: "Starting a task in Jules" }
 reviewed: 2026-12-07

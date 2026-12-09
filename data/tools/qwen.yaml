@@ -54,4 +54,7 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=IDbTaNZjEfA", title: "These 6 Cheap GPUs can NOW RUN Qwen 4 35B with 400k+ Context!", channel: "Weights & Wonders", published: 2026-12-06, length: "23:23" }
+  - { url: "https://www.youtube.com/watch?v=xvBzC-o7LcA", title: "Qwen 4, but 100% uncensored... it's insane", channel: "David Ondrej", published: 2026-12-08, length: "35:11" }
 reviewed: 2026-12-08

@@ -72,3 +72,12 @@ table.cmp td.n { font-variant-numeric: tabular-nums; }
 .flow { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 4px 0 0; padding: 0; counter-reset: step; }
 .flow li { counter-increment: step; border: 1px solid var(--rule); border-radius: 6px; padding: 4px 10px; font-family: var(--font-mono); font-size: 12px; }
 .flow li::before { content: counter(step) ". "; color: var(--ink-3); }
+
+/* Videos on a tool page: one row per video, links out to YouTube */
+.videos { padding: 4px 14px; display: grid; }
+.video { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--band); color: inherit; text-decoration: none; }
+.video:last-child { border-bottom: 0; }
+.video:hover .vt { color: var(--focus); }
+.video .vt { font-weight: 500; }
+.video .vm { grid-column: 1; font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-3); }
+.video .official { grid-column: 2; grid-row: 1; justify-self: end; font-family: var(--font-mono); font-size: 10.5px; padding: 1px 7px; border-radius: 999px; background: var(--band); color: var(--ink); }

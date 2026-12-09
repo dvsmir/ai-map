@@ -43,7 +43,11 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=Iic1tklofWE", title: "Meet Devin Bots", channel: "Cognition", published: 2026-11-17, length: "1:34", official: true }
+  - { url: "https://www.youtube.com/watch?v=jaI4qdVKTKU", title: "Introduction to Devin - Overview", channel: "Cognition", published: 2026-06-11, length: "1:29", official: true }
+  - { url: "https://www.youtube.com/watch?v=X533xEtOEDo", title: "Devin AI Tutorial - 2026 | How to Use Devin AI? (Step-by-step Guide)", channel: "Dan - Smart Tutorials", published: 2025-07-15, length: "8:48" }
+  - { url: "https://www.youtube.com/watch?v=GFlFABWeqDc", title: "Devin AI Is the Future of Coding… Full Tutorial", channel: "Tech With Tim", published: 2026-05-18, length: "38:06" }
 screenshots:
-  - url: https://devin.ai
-    caption: Homepage
+  - { url: "https://docs.devin.ai/get-started/devin-intro", selector: "img[src*=\"SlackGIF\"]", caption: "Devin taking a task in a Slack thread (from the docs)" }
 reviewed: 2026-12-08

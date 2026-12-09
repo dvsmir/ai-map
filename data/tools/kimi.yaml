@@ -62,4 +62,8 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=DIyHTpfWctU", title: "Meet Kimi K3.1 Pro", channel: "Kimi AI", published: 2026-10-23, length: "1:34", official: true }
+  - { url: "https://www.youtube.com/watch?v=rD20wJkPUB4", title: "Kimi K3 explained in 13min..", channel: "Caleb Writes Code", published: 2026-07-21, length: "13:20" }
+  - { url: "https://www.youtube.com/watch?v=Q4LoxsIwriA", title: "Kimi K3 is the best model ever made (sometimes)", channel: "Theo - t3․gg", published: 2026-07-17, length: "41:35" }
 reviewed: 2026-12-08

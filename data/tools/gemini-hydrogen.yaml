@@ -55,4 +55,9 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=3tacaSEZM9M", title: "Bug Triage with Gemini 4 Hydrogen and Gemini 4 Carbon", channel: "Google Antigravity", published: 2026-11-12, length: "1:51", official: true }
+  - { url: "https://www.youtube.com/watch?v=kyhw-v_iVf0", title: "Gemini 4 Hydrogen available in Google Antigravity", channel: "Google Antigravity", published: 2026-11-12, length: "1:28", official: true }
+  - { url: "https://www.youtube.com/watch?v=bm8x0hopWTU", title: "Gemini 4 Hydrogen Just Dropped (Personally Tested)", channel: "Paul J Lipsky", published: 2026-11-12, length: "8:50" }
+  - { url: "https://www.youtube.com/watch?v=prA0iTPDqfo", title: "Gemini 4 Hydrogen Is the BEST Flash Model Yet – Full Test!", channel: "Bijan Bowen", published: 2026-11-12, length: "32:20" }
 reviewed: 2026-12-08

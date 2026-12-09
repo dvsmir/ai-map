@@ -38,7 +38,9 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=BRfArTPbVJA", title: "JetBrains Air in 4 Minutes: Run, Automate and Govern Coding Agents", channel: "JetBrains", published: 2026-12-01, length: "3:54", official: true }
+  - { url: "https://www.youtube.com/watch?v=cnQa6NJA3q0", title: "JetBrains Air - Mobile app walk through", channel: "JetBrains", published: 2026-12-01, length: "1:43", official: true }
 screenshots:
-  - url: https://www.jetbrains.com/air/
-    caption: Product page
+  - { url: "https://www.jetbrains.com/air/", selector: "img[src*=\"air-ides\"]", caption: "JetBrains Air: agent sessions beside the code" }
 reviewed: 2026-12-08

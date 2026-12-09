@@ -42,7 +42,9 @@ monitor:
   tier: core
   sources:
     - { type: changelog_page, url: "https://cursor.com/changelog" }
+videos:
+  - { url: "https://www.youtube.com/watch?v=QTcZPI-g7is", title: "Cursor Just Released Grok Bot (An Insanely Easy AI Agent)", channel: "Paul J Lipsky", published: 2026-08-11, length: "13:19" }
+  - { url: "https://www.youtube.com/watch?v=_EA33zKk75w", title: "Cursor Is Now Grok Build: What Actually Changed (and Should You Care?)", channel: "The Metaverse Guy", published: 2026-12-03, length: "8:12" }
 screenshots:
-  - { url: "https://cursor.com", caption: Homepage }
-  - { url: "https://docs.grok.com/build", caption: Docs landing page }
+  - { url: "https://cursor.com", selector: "img[src*=\"_next/image\"]", caption: "Grok Build (formerly Cursor) desktop app" }
 reviewed: 2026-12-07

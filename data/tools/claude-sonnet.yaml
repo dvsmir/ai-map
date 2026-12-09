@@ -53,4 +53,7 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=7eo-11K2e3c", title: "I Tested Sonnet 5.5 vs Opus 5.5. What You Need to Know.", channel: "Nate Herk | AI Automation", published: 2026-09-28, length: "25:49" }
+  - { url: "https://www.youtube.com/watch?v=ENWVpqtOdRI", title: "Claude Sonnet 5.5 Is INSANE – Seriously, This Model Is Ridiculous!", channel: "Bijan Bowen", published: 2026-09-28, length: "30:42" }
 reviewed: 2026-12-08

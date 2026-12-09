@@ -71,4 +71,7 @@ aliases:
 monitor:
   tier: watch
   sources: []
+videos:
+  - { url: "https://www.youtube.com/watch?v=S7lpCyZSdJQ", title: "Claude Fable 5.2 is a freak", channel: "AI Search", published: 2026-11-10, length: "32:46" }
+  - { url: "https://www.youtube.com/watch?v=5mA9Hab09Do", title: "13 INSANE Things You Can Build w/ Claude Fable 5.2", channel: "Nick Saraev", published: 2026-11-10, length: "9:13" }
 reviewed: 2026-12-08

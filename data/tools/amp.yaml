@@ -38,7 +38,11 @@ monitor:
   tier: core
   sources:
     - { type: changelog_page, url: "https://ampcode.com/news" }
+videos:
+  - { url: "https://www.youtube.com/watch?v=Z7l1EHfCMU8", title: "How Thorsten Ball Uses Amp, October 2026", channel: "Amp, Inc.", published: 2026-10-13, length: "34:32", official: true }
+  - { url: "https://www.youtube.com/watch?v=0WeQLAZVJ8w", title: "Working Day to Day in Amp", channel: "Amp, Inc.", published: 2026-09-13, length: "26:06", official: true }
+  - { url: "https://www.youtube.com/watch?v=Xyb1Bn_L2U4", title: "How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp", channel: "AI Engineer", published: 2026-11-25, length: "18:01" }
+  - { url: "https://www.youtube.com/watch?v=gvIAkmZUEZY", title: "Amp Code: Next Generation AI Coding – Beyang Liu, Amp Code", channel: "AI Engineer", published: 2025-12-22, length: "18:31" }
 screenshots:
-  - { url: "https://ampcode.com", caption: Homepage }
-  - { url: "https://ampcode.com/manual", caption: Manual }
+  - { url: "https://ampcode.com/manual", selector: "video", caption: "Amp workspace with chat, files and terminal (frame from the manual’s demo video)" }
 reviewed: 2026-12-07
