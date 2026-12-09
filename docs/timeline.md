@@ -72,3 +72,9 @@ Zoph's returns, the Nvidia board reinstating Jensen Huang. Same sourcing rules a
   Ctrl+click (⌘+click on Mac) adds a lane to the selection or removes it; removing the last one shows all
   lanes again, and Ctrl+clicking while all are shown starts a selection with that lane.
 - Significance (All / Major+ / Landmarks) and text search combine with the lane selection.
+
+## Event log
+
+The list below the plot shows every event that passes the filters, grouped by quarter, **newest
+first**: the latest quarter on top and, within a quarter, the latest event on top. Clicking a row
+selects the event on the plot.

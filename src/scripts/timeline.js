@@ -500,7 +500,8 @@ function renderList() {
   const ev = filtered();
   $('logCount').textContent = `${ev.length} event${ev.length === 1 ? '' : 's'}`;
   if (!ev.length) { box.append(el('div', 'empty', 'No events match these filters.')); return; }
-  const byQ = d3.groups(ev, e => e.quarter || `${e.d.getFullYear()}-Q${Math.floor(e.d.getMonth() / 3) + 1}`);
+  // Newest first: quarters and the events within them run from the latest down.
+  const byQ = d3.groups([...ev].reverse(), e => e.quarter || `${e.d.getFullYear()}-Q${Math.floor(e.d.getMonth() / 3) + 1}`);
   const frag = document.createDocumentFragment();
   byQ.forEach(([q, list]) => {
     const h = el('div', 'q-head'); h.append(el('span', null, q.replace('-', ' ')), el('span', null, `${list.length}`));
