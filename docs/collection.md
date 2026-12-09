@@ -44,6 +44,10 @@ it to send out something it has read. Keep tokens and API keys out of the task e
 - Repository: `dvsmir/ai-map`, with **unrestricted branch pushes on** (otherwise cloud sessions can push
   only `claude/` branches, and the push to `main` is refused).
 - Schedule: daily, e.g. 05:00 UTC.
+- Model: **Claude Opus 5.5.** What reaches the site is decided by the run's judgment (the bar, duplicates,
+  vendor-first sources, an announcement versus a rumour) and by how well it ignores instructions planted in
+  the pages it reads; nobody reviews before the deploy, and it runs once a day, so quality matters more than
+  cost. If it uses too much of the plan's limits, use Sonnet 5.5. Not Haiku: too weak for unreviewed publishing.
 - Environment: its own, **without** `AI_MAP_DEV`; setup command `npm ci`; network access to the web (the
   task reads vendor sites and runs `scripts/apply-sources.mjs`).
 - No connectors.
