@@ -112,6 +112,7 @@
 
 /* Detail */
 .detail { padding: 18px 20px; display: grid; gap: 10px; }
+.detail[hidden] { display: none; }
 .detail-top { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; }
 .detail h2 { font-family: var(--font-body); font-weight: 600; font-size: 1.45rem; margin: 0; line-height: 1.15; text-wrap: balance; flex: 1 1 320px; min-width: 0; }
 .detail .date { font-family: var(--font-mono); font-size: 13px; color: var(--ink-2); }

@@ -30,10 +30,11 @@ The timeline is the home page (`/`; `/timeline/` forwards there). It is a time p
 - Axis: a "ChatGPT launch" marker; the first month's year label is skipped when the next January is too
   close, so axis labels never collide.
 
-## Hover card
+## Popup and event card
 
-Hovering or focusing a dot dims the others and opens a card next to it (position: fixed, stays open for
-220 ms so the pointer can move into it and click links):
+Clicking a dot (or Enter/Space on a focused dot) dims the others and opens a popup next to it; hovering
+opens nothing. Clicking the same dot again, clicking elsewhere, Escape or scrolling closes it. The popup
+does not change the selection. It shows:
 
 - category and significance;
 - title and the exact date written out;
@@ -41,9 +42,15 @@ Hovering or focusing a dot dims the others and opens a card next to it (position
 - organization, product, event type, tracked tool links;
 - source link with an `official` pill when the source is the vendor's own, the verification pill;
 - **Also**: secondary sources (see [sources.md](sources.md));
-- tags; "Full record" (opens the detail panel) and "Link to this event".
+- tags; "Full record", which selects the event in the log.
 
-Deep links: `/#<event id>` selects and scrolls to the event. Old `/timeline/#<event id>` links still
+The event card (the full record) belongs to the log: it shows the event selected there and is hidden when
+nothing is selected, which is the state on page load. Clicking a row selects it and scrolls the plot to its
+dot; clicking the selected row again clears the selection. When the filters hide the selected row, the
+selection is cleared. Wide screens keep the card sticky beside the log; narrow screens scroll to the card,
+which sits above the log.
+
+Deep links: `/#<event id>` selects the event in the log and scrolls to it; selecting a row updates the hash. Old `/timeline/#<event id>` links still
 work: that page forwards to `/` with the same `#<event id>`. Ids are permanent.
 
 ## Lanes and colors

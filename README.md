@@ -3,7 +3,7 @@
 A working map of the AI landscape, published at **dsmirnov.dev/ai-map**:
 
 - **Timeline**: 460+ dated events since the ChatGPT launch (models, coding tools, platforms, funding,
-  policy), plotted as dots on a time axis with short labels and a hover card for each event, plus a
+  policy), plotted as dots on a time axis with short labels and a popup for each event, plus a
   brushable overview, lanes, filters, search and an event log.
 - **Tracked tools**: an overview of the AI coding tools I follow and a page per tool with screenshots,
   key features, pricing, sourced numbers and the tool's events from the timeline.

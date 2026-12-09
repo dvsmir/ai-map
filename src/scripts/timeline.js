@@ -95,13 +95,9 @@ function init(data) {
   const first = d3.timeMonth.floor(ALL[0].d), last = d3.timeMonth.offset(d3.timeMonth.floor(ALL[ALL.length - 1].d), 1);
   FULL = [first, last];
   state.range = FULL; // the plot always spans all events
-  // A deep link (#event-id) opens that event; otherwise the most significant event of the last 12 months.
+  // A deep link (#event-id) selects that event in the log; otherwise nothing is selected and the card is hidden.
   const linked = ALL.find(e => e.id === decodeURIComponent(location.hash.slice(1)));
-  const inView = ALL.filter(e => e.d >= d3.timeMonth.offset(FULL[1], -12));
-  state.selected = linked || (inView.length
-    ? inView.reduce((a, b) => (b.significance > a.significance || (b.significance === a.significance && b.d > a.d) ? b : a))
-    : ALL[ALL.length - 1]);
-
+  state.selected = linked || null;
 
   buildControls();
   buildFooter();
@@ -110,10 +106,10 @@ function init(data) {
   let raf = 0; $('chartScroll').addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(updateStatus); });
   if (document.fonts) document.fonts.ready.then(() => { textWidth.reset(); renderChart(); });
   initTip();
-  if (linked) requestAnimationFrame(() => select(linked, true));
+  if (linked) requestAnimationFrame(() => select(linked, { centerPlot: true, reveal: true }));
   addEventListener('hashchange', () => {
     const e = ALL.find(x => x.id === decodeURIComponent(location.hash.slice(1)));
-    if (e && e !== state.selected) select(e, true);
+    if (e && e !== state.selected) select(e, { centerPlot: true, reveal: true });
   });
 }
 
@@ -191,7 +187,11 @@ function pickLane(id, additive) {
   LANES.forEach(l => $('lane-' + l.id).setAttribute('aria-pressed', state.lanes.has(l.id)));
 }
 
-function renderAll() { renderChart(); renderDetail(); renderList(); }
+function renderAll() {
+  // The card belongs to a row in the log: when the filters hide that row, nothing is selected.
+  if (state.selected && !passes(state.selected)) { state.selected = null; setHash(null); }
+  renderChart(); renderDetail(); renderList();
+}
 
 // ---------- plot: time on x, one band per lane, a dot and a short label per event ----------
 // Events are packed into rows so that no two labels overlap. Rows start at the time axis at the bottom
@@ -200,7 +200,7 @@ const R = { 1: 4, 2: 6.5, 3: 10 }; // diameters 8, 13, 20 px: area roughly 1 : 2
 const FONT = { 1: 12, 2: 12, 3: 13 };
 const ROW = 24, PAD = 10, AXIS = 40, FOOT = 46, LEFT = 14, RIGHT = 150, LABEL_GAP = 6;
 const plot = { x: null, evts: [] };
-let tipFor = null, hideTimer = null;
+let tipFor = null, tipNode = null;
 const monthsIn = r => d3.timeMonth.range(r[0], r[1]);
 const WEIGHT = { 1: 400, 2: 500, 3: 600 };
 
@@ -251,7 +251,7 @@ function renderChart() {
   const lanes = LANES.filter(l => state.lanes.has(l.id));
 
 
-  hideTip(true);
+  hideTip();
   const svg = d3.select('#plot'), side = $('plotLanes');
   svg.selectAll('*').remove(); side.replaceChildren();
   if (!lanes.length) {
@@ -352,11 +352,8 @@ function renderChart() {
     p.append('circle').attr('class', 'mk' + (ow ? ' ow' : '')).attr('r', ow ? r - 1 : r);
     p.append('text').attr('x', r + LABEL_GAP).attr('dy', '.35em').text(e.label);
     const node = p.node();
-    node.addEventListener('pointerenter', () => showTip(e, node));
-    node.addEventListener('pointerleave', () => hideTip());
-    node.addEventListener('focus', () => showTip(e, node));
-    node.addEventListener('blur', () => hideTip());
-    node.addEventListener('click', () => { select(e, false); showTip(e, node); });
+    // A click opens the popup (a second click on the same dot closes it); it does not change the selection.
+    node.addEventListener('click', () => (tipFor === e ? hideTip() : showTip(e, node)));
     node.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); node.click(); } });
   }));
 
@@ -375,7 +372,7 @@ function updateStatus() {
   s.replaceChildren(el('strong', null, plot.evts.length), ` of ${ALL.length} events · showing ${fmtShort(d0)} – ${fmtShort(d1)} (${visible} in view)`);
 }
 
-// ---------- hover card ----------
+// ---------- popup (opened by clicking a dot) ----------
 function fmtDateLong(e) {
   if (e.date_precision === 'day') return d3.timeFormat('%A, %B %-d, %Y')(e.d);
   if (e.date_precision === 'month') return `${d3.timeFormat('%B %Y')(e.d)} (day not known)`;
@@ -424,16 +421,15 @@ function buildCard(e) {
 
   const foot = el('div', 'tc-foot');
   const more = el('button', null, 'Full record ↓'); more.type = 'button';
-  more.addEventListener('click', () => { select(e, false); hideTip(true); $('detail').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
-  const link = el('a', null, 'Link to this event'); link.href = '#' + encodeURIComponent(e.id);
-  foot.append(more, link);
+  more.addEventListener('click', () => select(e, { reveal: true }));
+  foot.append(more);
   tip.append(foot);
 }
 
 function showTip(e, node) {
-  clearTimeout(hideTimer);
   const tip = $('tip');
   if (tipFor !== e) { tipFor = e; buildCard(e); }
+  tipNode = node;
   tip.hidden = false;
   document.querySelectorAll('.pt.on').forEach(n => n.classList.remove('on'));
   node.classList.add('on');
@@ -448,23 +444,20 @@ function showTip(e, node) {
   if (top + th > vh - 8) top = vh - th - 8;
   tip.style.left = left + 'px'; tip.style.top = Math.max(8, top) + 'px';
 }
-function hideTip(now) {
-  clearTimeout(hideTimer);
-  const go = () => {
-    $('tip').hidden = true; tipFor = null;
-    document.querySelectorAll('.pt.on').forEach(n => n.classList.remove('on'));
-    const p = $('plot'); if (p) p.classList.remove('hovering');
-  };
-  now ? go() : (hideTimer = setTimeout(go, 220));
+function hideTip() {
+  $('tip').hidden = true; tipFor = null; tipNode = null;
+  document.querySelectorAll('.pt.on').forEach(n => n.classList.remove('on'));
+  const p = $('plot'); if (p) p.classList.remove('hovering');
 }
 function initTip() {
   const tip = $('tip');
-  tip.addEventListener('pointerenter', () => clearTimeout(hideTimer));
-  tip.addEventListener('pointerleave', () => hideTip());
-  addEventListener('keydown', ev => { if (ev.key === 'Escape') hideTip(true); });
-  addEventListener('pointerdown', ev => { if (!tip.hidden && !tip.contains(ev.target) && !ev.target.closest('.pt')) hideTip(true); });
-  addEventListener('scroll', () => hideTip(true), { passive: true });
-  $('chartScroll').addEventListener('scroll', () => hideTip(true), { passive: true });
+  addEventListener('keydown', ev => {
+    if (ev.key !== 'Escape' || tip.hidden) return;
+    const back = tipNode; hideTip(); if (back) back.focus(); // keyboard users land back on the dot
+  });
+  addEventListener('pointerdown', ev => { if (!tip.hidden && !tip.contains(ev.target) && !ev.target.closest('.pt')) hideTip(); });
+  addEventListener('scroll', () => hideTip(), { passive: true });
+  $('chartScroll').addEventListener('scroll', () => hideTip(), { passive: true });
 }
 
 function markSelected() {
@@ -473,24 +466,39 @@ function markSelected() {
   ['ev-', 'p-'].forEach(p => { const n = document.getElementById(p + e.id); if (n) n.setAttribute('aria-current', 'true'); });
 }
 
-function select(e, fromList) {
+function setHash(e) {
+  history.replaceState(null, '', e ? '#' + encodeURIComponent(e.id) : location.pathname + location.search);
+}
+
+// Selects an event in the log (or clears the selection with null); the card shows the selected event only.
+//   centerPlot: scroll the plot sideways to the event's dot (a click in the log, a deep link);
+//   reveal:     bring the selection into view (the popup's "Full record", a deep link).
+function select(e, { centerPlot = false, reveal = false } = {}) {
   state.selected = e;
-  history.replaceState(null, '', '#' + encodeURIComponent(e.id));
+  setHash(e);
   renderDetail(); markSelected();
-  if (!fromList) return;
-  hideTip(true);
-  const it = document.getElementById('p-' + e.id), sc = $('chartScroll');
-  if (it) sc.scrollLeft += it.getBoundingClientRect().left - sc.getBoundingClientRect().left - sc.clientWidth / 2;
-  // On wide screens the card sits beside the log, so stay in the list instead of jumping to the plot.
-  if (matchMedia('(min-width: 1100px)').matches) return;
-  $('chartPanel').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  if (!e) return;
+  hideTip();
+  if (centerPlot) {
+    const it = document.getElementById('p-' + e.id), sc = $('chartScroll');
+    if (it) sc.scrollLeft += it.getBoundingClientRect().left - sc.getBoundingClientRect().left - sc.clientWidth / 2;
+  }
+  const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  // Wide screens: the card is sticky beside the log, so the row is what needs to be in view.
+  // Narrow screens: the card sits above the log, so show the card.
+  if (matchMedia('(min-width: 1100px)').matches) {
+    if (reveal) document.getElementById('ev-' + e.id)?.scrollIntoView({ behavior, block: 'center' });
+  } else {
+    $('detail').scrollIntoView({ behavior, block: 'start' });
+  }
 }
 
 // ---------- detail ----------
 function renderDetail() {
   const box = $('detail'); box.replaceChildren();
   const e = state.selected;
-  if (!e) { box.append(el('div', 'label', 'Click a dot or a row to see the full record.')); return; }
+  box.hidden = !e;
+  if (!e) return;
   const top = el('div', 'detail-top');
   top.append(el('h2', null, e.title), el('span', 'date', fmtDate(e)));
   box.append(top);
@@ -553,7 +561,8 @@ function renderList() {
       main.append(tt, meta);
       if (e.description) main.append(el('div', 'rx', e.description));
       r.append(dot, main); // date sits in the meta line; verification shows in the event card only
-      r.addEventListener('click', () => select(e, true));
+      // A click selects the row and shows its card; clicking the selected row again clears it.
+      r.addEventListener('click', () => select(state.selected === e ? null : e, { centerPlot: true }));
       frag.append(r);
     });
   });
