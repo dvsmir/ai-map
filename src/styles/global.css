@@ -34,7 +34,11 @@ img { max-width: 100%; height: auto; }
 .site-nav a.nav { color: var(--ink-2); text-decoration: none; text-transform: lowercase; padding: 14px 0 12px; border-bottom: 2px solid transparent; }
 .site-nav a.nav:hover { color: var(--ink); }
 .site-nav a.nav[aria-current="page"] { color: var(--ink); border-bottom-color: var(--focus); }
-.site-nav .home { margin-left: auto; font-family: var(--font-mono); font-size: 12px; color: var(--ink-3); text-decoration: none; }
+/* Two groups, each on one line: brand + link home, then the sections. When both do not fit, the sections wrap
+   to a second row starting under the brand; each row keeps the full 48px height. */
+.site-nav .nav-id, .site-nav .nav-links { display: flex; align-items: center; flex-wrap: wrap; gap: 0 24px; white-space: nowrap; }
+.site-nav .nav-id { min-height: 47px; gap: 0 16px; } /* 48px with the nav's 1px bottom border */
+.site-nav .home { font-family: var(--font-mono); font-size: 12px; color: var(--ink-3); text-decoration: none; }
 .site-nav .home:hover { color: var(--ink); }
 
 .wrap {

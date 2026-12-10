@@ -28,9 +28,15 @@ const fullTitle = title === 'AI map' ? title : `${title} · AI map`;
 </head>
 <body>
   <nav class="site-nav" aria-label="Site">
-    <a class="brand" href={url()}>ai-map<span>/</span></a>
-    {nav.map(n => <a class="nav" href={n.href} aria-current={section === n.id ? 'page' : undefined}>{n.label}</a>)}
-    <a class="home" href="https://dsmirnov.dev/">dsmirnov.dev ↗</a>
+    {/* Two groups, each kept on one line: the brand with the link home, then the sections. If both do not
+        fit, the sections wrap to a second row under the brand. Same pattern as dsmirnov.dev. */}
+    <span class="nav-id">
+      <a class="brand" href={url()}>ai-map<span>/</span></a>
+      <a class="home" href="https://dsmirnov.dev/">dsmirnov.dev ↗</a>
+    </span>
+    <span class="nav-links">
+      {nav.map(n => <a class="nav" href={n.href} aria-current={section === n.id ? 'page' : undefined}>{n.label}</a>)}
+    </span>
   </nav>
   <main class:list={['wrap', { wide }]}>
     <slot />
