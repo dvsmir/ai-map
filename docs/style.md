@@ -23,7 +23,8 @@ gradients, shadows or decorative backgrounds.
 | `--focus` | `#7dd3fc` | Links, focus ring, active nav underline |
 
 **Type.** Mono: JetBrains Mono, weights 400 and 500 only. Sans: Inter (variable), 400 to 600. Each
-stack ends in system fonts and a generic family.
+stack ends in system fonts and a generic family. In CSS they are named `'Site Mono'` and
+`'Site Sans'`; see Font delivery below.
 
 | Role | Font | Size and treatment |
 |---|---|---|
@@ -47,3 +48,15 @@ stack ends in system fonts and a generic family.
 - *Pill.* Mono 11px, padding 1px 7px, 3px radius, `--band` fill, `--ink-2` text.
 - *Links and focus.* Links are `--focus`; the focus ring is 2px `--focus`, offset 2px.
 - *Footer.* `--rule` top border, 12.5px, `--ink-3`.
+
+**Font delivery.** Fonts are bundled and painted once, the same way as on dsmirnov.dev. `Base.astro`
+imports the Latin subset of JetBrains Mono 400 and 500 and Inter's variable font (~95 KB in all) from
+the `@fontsource` packages as files, preloads each one, and declares them in an inline `@font-face` with
+`font-display: block`, so the browser holds text until the real font arrives instead of painting a
+fallback and swapping. Until 2026-12-10 the fonts came from the `@fontsource` CSS with
+`font-display: swap`: every page painted in Consolas and Segoe UI first and jumped when the fonts
+landed. The families are named `'Site Mono'` and `'Site Sans'`, not `'JetBrains Mono'` and `'Inter'`,
+so a browser extension that injects `@font-face` for a popular family cannot override them, and a
+reader with either font installed sees the same page as everyone else. Every other family in a stack
+is a system font. Other scripts (a Cyrillic name, a Greek letter) fall back to system fonts glyph by
+glyph. `tests/common.test.ts` (shared with dsmirnov.dev and smirnova.nl) holds these rules on every built page.

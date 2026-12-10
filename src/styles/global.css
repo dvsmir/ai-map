@@ -5,9 +5,10 @@
   --rule: #22262d; --band: #171a20; --focus: #7dd3fc;
   --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263; --s9: #29a3c2;
   --warn: #f59e0b;
-  --font-display: "JetBrains Mono", ui-monospace, Consolas, monospace;
-  --font-body: "Inter Variable", "Segoe UI", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  /* 'Site Mono' is JetBrains Mono and 'Site Sans' is Inter, bundled in Base.astro under names only this site uses. */
+  --font-display: 'Site Mono', ui-monospace, Consolas, monospace;
+  --font-body: 'Site Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Site Mono', ui-monospace, Consolas, monospace;
   --maxw: 1240px;
   color-scheme: dark;
 }

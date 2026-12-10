@@ -1,7 +1,13 @@
 ---
-import '@fontsource-variable/inter';
-import '@fontsource/jetbrains-mono/400.css';
-import '@fontsource/jetbrains-mono/500.css';
+// Fonts are bundled and painted once, the same way as dsmirnov.dev (docs/style.md, "Font delivery"): each file is
+// preloaded and its @font-face uses font-display: block, so the browser holds text until the real font is in
+// instead of painting a fallback and swapping it, which made the page jump on opening. The families get
+// site-only names ('Site Mono', 'Site Sans') so no browser extension's @font-face for 'JetBrains Mono' or
+// 'Inter' can match them. Latin subset only; other scripts (a Cyrillic name, a Greek letter) fall back to
+// system fonts glyph by glyph, which are there at first paint.
+import monoRegular from '@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2?url';
+import monoMedium from '@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2?url';
+import inter from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import '../styles/global.css';
 import { url } from '../lib/data';
 
@@ -14,6 +20,14 @@ const nav = [
   { id: 'data', label: 'Data', href: url('data/') },
 ];
 const fullTitle = title === 'AI map' ? title : `${title} · AI map`;
+const LATIN = 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD';
+const faces = [
+  { family: 'Site Mono', file: monoRegular, weight: '400' },
+  { family: 'Site Mono', file: monoMedium, weight: '500' },
+  { family: 'Site Sans', file: inter, weight: '100 900' },
+];
+const fontCss = faces.map(f => `@font-face{font-family:'${f.family}';font-style:normal;font-weight:${f.weight};` +
+  `font-display:block;src:url(${f.file}) format('woff2');unicode-range:${LATIN}}`).join('');
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -25,6 +39,8 @@ const fullTitle = title === 'AI map' ? title : `${title} · AI map`;
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)}>
   <link rel="icon" href={url('favicon.svg')} type="image/svg+xml">
   <meta name="color-scheme" content="dark">
+  {faces.map(f => <link rel="preload" href={f.file} as="font" type="font/woff2" crossorigin>)}
+  <style is:inline set:html={fontCss} />
 </head>
 <body>
   <nav class="site-nav" aria-label="Site">
