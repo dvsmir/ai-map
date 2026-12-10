@@ -89,6 +89,17 @@ Zoph's returns, the Nvidia board reinstating Jensen Huang. Same sourcing rules a
   lanes again, and Ctrl+clicking while all are shown starts a selection with that lane.
 - Significance (All / Major+ / Landmarks) and text search combine with the lane selection.
 
+## Nothing moves on opening
+
+The page is laid out in its final shape before the script runs, so nothing jumps when it does (until
+2026-12-10 the filters dropped a row and the event log flashed up and was pushed away, a layout shift of
+0.6 to 0.7). The lane chips with their counts, the "Show" menu (`src/scripts/timeline-widths.js`, shared
+with the script) and the default "One plot" layout are rendered by `index.astro`; `timeline.js` wires
+them up and refreshes the counts. Until the first draw the plot holds a screen's height
+(`.plot-wrap:not(.drawn)`), so the event log starts below the fold. Fonts are preloaded and block
+rather than swap (docs/style.md, "Font delivery"). Measured with the browser's layout-shift entries:
+0.000 on desktop, under 0.01 on a phone, where the status line grows from "Loading events…" to two lines.
+
 ## Event log
 
 The list below the plot shows every event that passes the filters, grouped by quarter, **newest

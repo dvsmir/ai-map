@@ -42,6 +42,9 @@
 .chart-scroll { overflow-x: auto; overscroll-behavior-x: contain; min-width: 0; }
 
 /* Plot: sticky lane names on the left, scrollable time plot on the right */
+/* Until the script draws the plot, hold a screen's height for it, so the event log and footer start below the fold
+   instead of showing for a moment and being pushed down. The drawn plot is taller than that (1,800px and up). */
+.plot-wrap:not(.drawn) { min-height: 100vh; }
 .plot-wrap { display: grid; grid-template-columns: 158px minmax(0, 1fr); margin-top: 8px; border-top: 1px solid var(--rule); }
 .plot-wrap.single { grid-template-columns: minmax(0, 1fr); }
 .plot-wrap.single .plot-lanes { display: none; }

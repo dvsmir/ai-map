@@ -1,6 +1,7 @@
 // Timeline page: filters, view-width menu, scrollable time plot (a dot and short label per event), detail panel and event log.
 // Ported from the original single-file page; lanes and labels now come from data/taxonomy.yaml via events.json.
 import * as d3 from 'd3';
+import { WIDTHS, DEFAULT_MONTHS } from './timeline-widths.js';
 
 const root = document.getElementById('timeline');
 const DATA_URL = root.dataset.src;
@@ -33,20 +34,11 @@ const fmtShort = d3.timeFormat('%b %Y');
 const CHATGPT = parse('2022-11-30');
 let FULL;
 // How many months the plot's visible width shows; the plot always covers the whole timeline and scrolls.
-const WIDTHS = [
-  { label: 'Whole timeline', months: 0 },
-  { label: '4 years', months: 48 },
-  { label: '2 years', months: 24 },
-  { label: '12 months', months: 12 },
-  { label: '6 months', months: 6 },
-  { label: '3 months', months: 3 },
-  { label: '1 month', months: 1 },
-];
 
 let ALL = [], META = {};
 const state = {
   lanes: new Set(), minSig: 1, q: '',
-  range: null, win: 12, selected: null, layout: 'single',
+  range: null, win: DEFAULT_MONTHS, selected: null, layout: 'single',
 };
 
 const $ = id => document.getElementById(id);
@@ -74,7 +66,7 @@ function load() {
     .catch(showFallback);
 }
 function showFallback(err) {
-  $('status').textContent = 'The event data did not load.';
+  $('status').textContent = 'The event data did not load.'; $('plotWrap').classList.add('drawn');
   const box = el('div', 'fallback', `Could not load ${DATA_URL}${err && err.message ? ` (${err.message})` : ''}. Reload the page to try again.`);
   $('chartPanel').append(box);
 }
@@ -125,14 +117,20 @@ const filtered = () => ALL.filter(passes);
 // ---------- controls ----------
 function buildControls() {
   const chips = $('laneChips');
+  // The chips come with the page (index.astro), so the filters do not move when this runs. A lane the page
+  // does not have yet (the dataset is newer than the build) gets its chip here; the counts are refreshed.
   LANES.forEach(l => {
-    const b = el('button', 'chip'); b.type = 'button'; b.id = 'lane-' + l.id;
-    b.style.setProperty('--c', l.color); b.setAttribute('aria-pressed', 'true');
     const n = ALL.filter(e => e.lane === l).length;
-    b.append(el('span', 'sw'), el('span', null, l.name), el('span', 'n', n));
-    b.title = 'Click: show only this lane (click again for all). Ctrl/⌘+click: add or remove it.';
+    let b = $('lane-' + l.id);
+    if (!b) {
+      b = el('button', 'chip'); b.type = 'button'; b.id = 'lane-' + l.id;
+      b.style.setProperty('--c', l.color); b.setAttribute('aria-pressed', 'true');
+      b.append(el('span', 'sw'), el('span', null, l.name), el('span', 'n', n));
+      b.title = 'Click: show only this lane (click again for all). Ctrl/⌘+click: add or remove it.';
+      chips.append(b);
+    }
+    b.querySelector('.n').textContent = n;
     b.addEventListener('click', ev => { pickLane(l.id, ev.ctrlKey || ev.metaKey); renderAll(); });
-    chips.append(b);
   });
   $('sigSeg').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
     state.minSig = +b.dataset.sig;
@@ -149,7 +147,7 @@ function buildControls() {
   }));
   // View width: how many months fit in the visible part of the plot
   const rs = $('rangeSel');
-  WIDTHS.forEach(w => rs.append(new Option(w.label, w.months)));
+  if (!rs.options.length) WIDTHS.forEach(w => rs.append(new Option(w.label, w.months))); // the page renders them
   rs.value = String(state.win);
   rs.addEventListener('change', () => { state.win = +rs.value; renderChart(); });
   // Ctrl+wheel over the plot (a trackpad pinch arrives the same way) steps through the same widths,
@@ -235,6 +233,7 @@ function pack(evts, x) {
 
 function renderChart() {
   if (!state.range) return;
+  $('plotWrap').classList.add('drawn'); // drops the height held for the plot until its first draw (timeline.css)
   const scroll = $('chartScroll');
   const avail = scroll.clientWidth || 1000;
   const months = monthsIn(state.range);

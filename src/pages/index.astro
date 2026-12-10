@@ -4,9 +4,14 @@ import Base from '../layouts/Base.astro';
 import '../styles/timeline.css';
 import { getEvents, url, lastUpdated } from '../lib/data';
 import { fmtDate } from '../lib/format';
+import { taxonomy, laneOf } from '../lib/taxonomy';
+import { WIDTHS, DEFAULT_MONTHS } from '../scripts/timeline-widths.js';
 
 const events = await getEvents();
 const updated = lastUpdated(events);
+// The lane chips are in the page, not added by the script, so the filters are in place at first paint and
+// do not jump down a row when the script runs. timeline.js wires them up (buildControls).
+const lanes = taxonomy.lanes.map(l => ({ ...l, n: events.filter(e => laneOf(e.category).id === l.id).length }));
 ---
 <Base title="AI map" section="timeline" wide description="Timeline of AI model releases, coding tools, agent platforms, funding and policy since the ChatGPT launch, and profiles of AI coding tools.">
   <div id="timeline" data-src={url('data/events.json')} data-tools={url('tools/')} style="display:grid;gap:18px">
@@ -16,7 +21,12 @@ const updated = lastUpdated(events);
     </header>
 
     <div class="controls" role="group" aria-label="Filters">
-      <div class="lanes" id="laneChips"></div>
+      <div class="lanes" id="laneChips">
+        {lanes.map(l => (
+          <button type="button" class="chip" id={`lane-${l.id}`} style={`--c: var(--${l.color})`} aria-pressed="true"
+            title="Click: show only this lane (click again for all). Ctrl/⌘+click: add or remove it."><span class="sw"></span><span>{l.name}</span><span class="n">{l.n}</span></button>
+        ))}
+      </div>
       <div class="seg" id="sigSeg" role="group" aria-label="Significance">
         <button type="button" data-sig="1" aria-pressed="true">All</button>
         <button type="button" data-sig="2" aria-pressed="false">Major+</button>
@@ -31,14 +41,14 @@ const updated = lastUpdated(events);
         <span class="key">
           <span><svg width="56" height="20" aria-hidden="true"><circle cx="5" cy="10" r="4" style="fill:var(--ink-3)"/><circle cx="21" cy="10" r="6.5" style="fill:var(--ink-3)"/><circle cx="44" cy="10" r="10" style="fill:var(--ink-3)"/></svg> notable · major · landmark</span>
           <span><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" style="fill:var(--surface);stroke:var(--ink-3);stroke-width:2"/></svg> open weights</span>
-          <label class="range-lbl">Show <select class="range-sel" id="rangeSel" aria-label="How much of the timeline fits the visible width"></select></label>
+          <label class="range-lbl">Show <select class="range-sel" id="rangeSel" aria-label="How much of the timeline fits the visible width">{WIDTHS.map(w => <option value={w.months} selected={w.months === DEFAULT_MONTHS}>{w.label}</option>)}</select></label>
           <span class="seg zoom" id="layoutSeg" role="group" aria-label="Layout">
             <button type="button" data-layout="single" aria-pressed="true">One plot</button>
             <button type="button" data-layout="lanes" aria-pressed="false">By lane</button>
           </span>
         </span>
       </div>
-      <div class="plot-wrap" id="plotWrap">
+      <div class="plot-wrap single" id="plotWrap">
         <div class="plot-lanes" id="plotLanes" aria-hidden="true"></div>
         <div class="chart-scroll" id="chartScroll"><svg id="plot" role="group" aria-label="Events plotted by date and lane"></svg></div>
       </div>
