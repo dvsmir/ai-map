@@ -109,5 +109,5 @@ organization · category, plus "Landmark"). The description, verification and so
 only in the event card, not in the log.
 
 The event card (`#detail`) comes before the log. From 1100 px wide it sits beside the log, sticky,
-up to 1040 px wide (the log keeps at least 360 px), and clicking a row updates it without scrolling
+the log taking a third of the width and the card two thirds, and clicking a row updates it without scrolling
 the page; on narrower screens it stacks above the log and a click scrolls to the card.
