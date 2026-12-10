@@ -41,7 +41,7 @@ describe('ai-map: build output', () => {
     const page = read('index.html');
     const lanes = YAML.parse(fs.readFileSync(path.resolve(dist, '../data/taxonomy.yaml'), 'utf8')).lanes;
     for (const l of lanes) expect(page, l.id).toMatch(new RegExp(`<button[^>]*class="chip"[^>]*id="lane-${l.id}"[^>]*>.*?<span class="n">\\d+</span>`));
-    expect(page).toMatch(/<option value="12" selected>12 months<\/option>/);
+    expect(page).toMatch(/<option value="6" selected>6 months<\/option>/);
     expect(page).toContain('class="plot-wrap single"');
   });
 });

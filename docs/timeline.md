@@ -18,7 +18,7 @@ The timeline is the home page (`/`; `/timeline/` forwards there). It is a time p
   nearest the axis), then significance (landmarks first), then date, into the first row where the dot plus its
   measured label fits. Row height 24 px.
 - **Show menu (view width)**: the plot always covers the whole timeline; the menu sets how many months fit
-  in the visible width: Whole timeline, 4 years, 2 years, 12 months (default), 6 months, 3 months, 1 month. Zoomed in to
+  in the visible width: Whole timeline, 4 years, 2 years, 12 months, 6 months (default), 3 months, 1 month. Zoomed in to
   3 months or less, the axis also gets faint day lines with day numbers (every Monday, or every day when a
   day is at least 28 px wide). Ctrl+scroll over
   the plot (or a trackpad pinch) steps through the same widths, wheel up to zoom in, keeping the date under

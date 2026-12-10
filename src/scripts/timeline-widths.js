@@ -9,4 +9,4 @@ export const WIDTHS = [
   { label: '3 months', months: 3 },
   { label: '1 month', months: 1 },
 ];
-export const DEFAULT_MONTHS = 12;
+export const DEFAULT_MONTHS = 6;
