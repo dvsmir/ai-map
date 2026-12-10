@@ -25,7 +25,10 @@ function applyTaxonomy(data) {
   VER_NAME = tx.verification;
   TOOL_NAME = data.tools || {};
   LANES.forEach(l => l.cats.forEach(c => CAT_LANE[c] = l));
-  state.lanes = new Set(LANES.map(l => l.id));
+  // state.lanes holds the lanes the URL asked for (readUrl); ids the taxonomy does not have are dropped,
+  // and if none is left, every lane is shown.
+  const ids = LANES.map(l => l.id), asked = [...state.lanes].filter(id => ids.includes(id));
+  state.lanes = new Set(asked.length ? asked : ids);
 }
 
 const parse = d3.timeParse('%Y-%m-%d');
@@ -43,6 +46,55 @@ const state = {
 
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+// ---------- URL: the filters and view settings that differ from the defaults ----------
+// They are kept in the query string, so a copied link opens the same view, e.g.
+//   ?lanes=devtools,models&sig=major&q=claude+code&show=3m&layout=lanes#<event id>
+// The hash stays the selected event. A value the page does not know is ignored, and that setting keeps its
+// default. Other parameters (utm_… and the like) are left as they are.
+const URL_KEYS = ['lanes', 'sig', 'q', 'show', 'layout'];
+const SIG_KEY = { 2: 'major', 3: 'landmark' };
+
+function readUrl() {
+  const p = new URLSearchParams(location.search);
+  const sig = Object.keys(SIG_KEY).find(k => SIG_KEY[k] === p.get('sig'));
+  if (sig) state.minSig = +sig;
+  const w = WIDTHS.find(x => x.id === p.get('show'));
+  if (w) state.win = w.months;
+  if (p.get('layout') === 'lanes') state.layout = 'lanes';
+  const q = (p.get('q') || '').trim();
+  $('search').value = q; state.q = q.toLowerCase();
+  state.lanes = new Set((p.get('lanes') || '').split(',').filter(Boolean)); // checked in applyTaxonomy
+}
+
+function writeUrl() {
+  const w = WIDTHS.find(x => x.months === state.win);
+  const ours = {
+    lanes: state.lanes.size < LANES.length ? LANES.filter(l => state.lanes.has(l.id)).map(l => l.id).join(',') : '',
+    sig: SIG_KEY[state.minSig] || '',
+    q: state.q ? $('search').value.trim() : '',
+    show: w && state.win !== DEFAULT_MONTHS ? w.id : '',
+    layout: state.layout === 'single' ? '' : state.layout,
+  };
+  const other = location.search.slice(1).split('&').filter(s => s && !URL_KEYS.includes(s.split('=')[0]));
+  // commas and spaces stay readable: lanes=devtools,models&q=claude+code
+  const enc = v => encodeURIComponent(v).replace(/%2C/gi, ',').replace(/%20/g, '+');
+  const qs = [...URL_KEYS.filter(k => ours[k]).map(k => `${k}=${enc(ours[k])}`), ...other].join('&');
+  const next = location.pathname + (qs ? '?' + qs : '') + location.hash;
+  if (next !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', next);
+}
+
+// The page renders the controls in their default state; this puts them in step with `state`.
+// Before the data has loaded, no known lane in state.lanes means all lanes (see applyTaxonomy).
+function syncControls() {
+  const chips = [...$('laneChips').querySelectorAll('.chip')], lane = b => b.id.replace(/^lane-/, '');
+  const any = chips.some(b => state.lanes.has(lane(b)));
+  chips.forEach(b => b.setAttribute('aria-pressed', !any || state.lanes.has(lane(b))));
+  $('sigSeg').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.sig === state.minSig));
+  $('layoutSeg').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.layout === state.layout));
+  const rs = $('rangeSel');
+  if (rs.options.length) rs.value = String(state.win);
+}
 
 
 function fmtDate(e) {
@@ -98,10 +150,13 @@ function init(data) {
   let raf = 0; $('chartScroll').addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(updateStatus); });
   if (document.fonts) document.fonts.ready.then(() => { textWidth.reset(); renderChart(); });
   initTip();
-  if (linked) requestAnimationFrame(() => select(linked, { centerPlot: true, reveal: true }));
+  // renderAll has dropped the linked event if the link's own filters hide it (?sig=landmark#<a notable event>)
+  if (state.selected) requestAnimationFrame(() => select(state.selected, { centerPlot: true, reveal: true }));
   addEventListener('hashchange', () => {
     const e = ALL.find(x => x.id === decodeURIComponent(location.hash.slice(1)));
-    if (e && e !== state.selected) select(e, { centerPlot: true, reveal: true });
+    if (!e || e === state.selected) return;
+    if (passes(e)) select(e, { centerPlot: true, reveal: true });
+    else setHash(state.selected); // the filters hide it: keep the selection, and the hash that names it
   });
 }
 
@@ -134,22 +189,20 @@ function buildControls() {
   });
   $('sigSeg').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
     state.minSig = +b.dataset.sig;
-    $('sigSeg').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    renderAll();
+    syncControls(); renderAll();
   }));
   let t; $('search').addEventListener('input', e => {
     clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); renderAll(); }, 120);
   });
   $('layoutSeg').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
     state.layout = b.dataset.layout;
-    $('layoutSeg').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    renderChart();
+    syncControls(); renderChart(); writeUrl();
   }));
   // View width: how many months fit in the visible part of the plot
   const rs = $('rangeSel');
   if (!rs.options.length) WIDTHS.forEach(w => rs.append(new Option(w.label, w.months))); // the page renders them
-  rs.value = String(state.win);
-  rs.addEventListener('change', () => { state.win = +rs.value; renderChart(); });
+  syncControls(); // the lanes are known now; this also sets the menu, which may have just been filled
+  rs.addEventListener('change', () => { state.win = +rs.value; renderChart(); writeUrl(); });
   // Ctrl+wheel over the plot (a trackpad pinch arrives the same way) steps through the same widths,
   // keeping the date under the pointer where it is. Small deltas add up, and steps are spaced out a little.
   let acc = 0, quietUntil = 0;
@@ -169,6 +222,7 @@ function buildControls() {
     state.win = WIDTHS[next].months; rs.value = String(state.win);
     renderChart();
     sc.scrollLeft = plot.x(at) - off;
+    writeUrl();
   }, { passive: false });
 }
 // Lane chips: a click shows only that lane, and clicking the sole selected lane again shows all lanes.
@@ -182,13 +236,14 @@ function pickLane(id, additive) {
   } else {
     state.lanes = s.size === 1 && s.has(id) ? new Set(all) : new Set([id]);
   }
-  LANES.forEach(l => $('lane-' + l.id).setAttribute('aria-pressed', state.lanes.has(l.id)));
+  syncControls();
 }
 
 function renderAll() {
   // The card belongs to a row in the log: when the filters hide that row, nothing is selected.
   if (state.selected && !passes(state.selected)) { state.selected = null; setHash(null); }
   renderChart(); renderDetail(); renderList();
+  writeUrl();
 }
 
 // ---------- plot: time on x, one band per lane, a dot and a short label per event ----------
@@ -575,4 +630,6 @@ function buildFooter() {
   }
 }
 
+readUrl();
+syncControls(); // a shared link shows its filters while the data loads
 load();

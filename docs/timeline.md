@@ -51,7 +51,25 @@ selection is cleared. Wide screens keep the card sticky beside the log; narrow s
 which sits above the log.
 
 Deep links: `/#<event id>` selects the event in the log and scrolls to it; selecting a row updates the hash. Old `/timeline/#<event id>` links still
-work: that page forwards to `/` with the same `#<event id>`. Ids are permanent.
+work: that page forwards to `/` with the same query and `#<event id>`. Ids are permanent.
+
+Filters and view settings in the URL: every control that differs from its default is written to the query
+string as it changes (`history.replaceState`, so no history entries), and a link with them opens the same view:
+
+| Parameter | Values | Default (left out) |
+|---|---|---|
+| `lanes` | lane ids from `data/taxonomy.yaml`, comma-separated: `devtools,models` | all lanes |
+| `sig` | `major` (Major+), `landmark` (Landmarks) | All |
+| `q` | the search text, spaces as `+` | empty |
+| `show` | `all`, `4y`, `2y`, `12m`, `3m`, `1m` (ids in `src/scripts/timeline-widths.js`) | `6m` |
+| `layout` | `lanes` (By lane) | One plot |
+
+Example: `/?lanes=devtools&sig=major&q=claude&show=12m#<event id>`. An unknown value is ignored and that
+setting keeps its default (unknown lane ids are dropped; none left means all lanes); other parameters, such as
+`utm_…`, are kept. The scroll position is not in the URL: a shared link opens at the most recent months, or
+centred on the `#<event id>` event. The filters win over the hash: a link whose own filters hide its event
+(`?sig=landmark#<a notable event>`) opens with nothing selected, and a hash change to a hidden event keeps the
+current selection.
 
 ## Lanes and colors
 
