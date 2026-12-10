@@ -1,3 +1,5 @@
+# The same file in each site repo (dsmirnov.dev, ai-map, smirnova.nl); see tests/README.md.
+# Builds the site and runs every test on each push to main and each pull request. Cloudflare deploys separately.
 name: CI
 on:
   pull_request:
@@ -5,14 +7,12 @@ on:
     branches: [main]
 
 jobs:
-  check:
+  test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm }
       - run: npm ci
-      - name: Build (validates every event and tool against the schema)
-        run: npm run build
-      - name: Tests
+      - name: Build and test
         run: npm test

@@ -1,5 +1,5 @@
 // Decides whether an unattended agent (the daily collection) may run a tool call.
-// Used by the PreToolUse hook in .claude/hooks/guard.mjs; tested in tests/guard.test.mjs.
+// Used by the PreToolUse hook in .claude/hooks/guard.mjs; tested in tests/guard.test.ts.
 //
 // - Writes (Write, Edit, MultiEdit, shell redirects) go only to the data files in collect-policy.mjs, or to /tmp.
 // - Bash runs only an allowlist of commands; anything it cannot parse is refused.

@@ -1,13 +1,12 @@
-// Checks the build output. Skipped when there is no dist/ (run `npm run build` first; CI does).
+// The AI map's own checks on its built output. The checks every site gets (pages, links, fonts) are in
+// tests/common.test.ts; see tests/README.md.
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import YAML from 'yaml';
+import { dist, readDist as read } from './lib/dist';
 
-const dist = path.resolve(import.meta.dirname, '../dist');
-const has = fs.existsSync(dist);
-const read = p => fs.readFileSync(path.join(dist, p), 'utf8');
-
-describe.skipIf(!has)('build output', () => {
+describe('ai-map: build output', () => {
   it('has every section', () => {
     for (const p of ['index.html', 'timeline/index.html', 'tools/index.html', 'state-of/index.html', 'data/index.html', '404.html'])
       expect(fs.existsSync(path.join(dist, p)), p).toBe(true);
@@ -37,8 +36,12 @@ describe.skipIf(!has)('build output', () => {
     expect(JSON.parse(read('data/reports.json')).length).toBe(ids.length);
   });
 
-  it('loads nothing from a CDN', () => {
-    for (const p of ['index.html', 'timeline/index.html', 'tools/index.html'])
-      expect(read(p)).not.toMatch(/cdnjs|fonts\.googleapis|unpkg|jsdelivr/);
+  // The timeline is in its final shape before the script runs, so nothing jumps when it does (docs/timeline.md).
+  it('renders the timeline filters and layout in the page, not from the script', () => {
+    const page = read('index.html');
+    const lanes = YAML.parse(fs.readFileSync(path.resolve(dist, '../data/taxonomy.yaml'), 'utf8')).lanes;
+    for (const l of lanes) expect(page, l.id).toMatch(new RegExp(`<button[^>]*class="chip"[^>]*id="lane-${l.id}"[^>]*>.*?<span class="n">\\d+</span>`));
+    expect(page).toMatch(/<option value="12" selected>12 months<\/option>/);
+    expect(page).toContain('class="plot-wrap single"');
   });
 });

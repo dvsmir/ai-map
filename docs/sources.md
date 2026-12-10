@@ -116,7 +116,7 @@ Event ids never change, even when the date is corrected (see decisions.md).
 
 - `npm run audit:sources`: how many events link to a vendor source, then the count without one per vendor.
   `--vendor <name>` lists those events with their current URL; `--all` lists everything.
-- `tests/sources.test.mjs`:
+- `tests/sources.test.ts`:
   - `matchesDomain` cases (subdomains, path prefixes, no false matches like `notopenai.com`);
   - for every event, `source_type === 'primary'` exactly when `isVendorUrl()` says so;
   - `secondary_sources` has no duplicates and does not repeat `source_url`;

@@ -9,8 +9,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "test": "vitest run",
-    "check": "astro build && vitest run",
+    "test": "node scripts/test.mjs",
     "screenshots": "node scripts/capture-screenshots.mjs",
     "deploy:dry-run": "astro build && wrangler deploy --env path --dry-run",
     "audit:sources": "node scripts/audit-sources.mjs"

@@ -7,7 +7,7 @@ decides what the task can do and what can be pushed.
 ## Guardrails
 
 The hook (`.claude/hooks/guard.mjs`, registered in `.claude/settings.json`) runs before every tool call. Rules are in
-`scripts/lib/guard.mjs` and `scripts/lib/collect-policy.mjs`; tests in `tests/guard.test.mjs`.
+`scripts/lib/guard.mjs` and `scripts/lib/collect-policy.mjs`; tests in `tests/guard.test.ts`.
 
 | While working | On `git push origin main` (the push check) |
 |---|---|

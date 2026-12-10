@@ -39,7 +39,7 @@ If you use Claude Code in this repo: a hook (below) limits every session to the 
 |---|---|
 | `npm run dev` | Local dev server |
 | `npm run build` | Build to `dist/`; also validates every data file against the schema |
-| `npm test` | Cross-file data checks and build-output tests |
+| `npm test` | Builds the site, then runs every test: cross-file data checks, build-output and hook tests |
 | `npm run audit:sources` | Count events without a vendor source, per vendor |
 | `npm run screenshots [-- --tool <id>]` | Re-capture tool screenshots (needs Google Chrome) |
 | `npm run deploy:dry-run` | Build and check the Cloudflare deploy without uploading |
@@ -64,7 +64,7 @@ scripts/
   apply-sources.mjs        checks vendor pages (publish date, title) and sets them as event sources
   audit-sources.mjs        reports events without a vendor source
   lib/                     shared helpers, the collection policy and the hook rules
-tests/                   data, sources, build-output and hook tests (vitest)
+tests/                   data, sources, build-output and hook tests (vitest); tests/README.md, same setup as dsmirnov.dev and smirnova.nl
 .claude/                 the hook that guards unattended Claude Code runs
 docs/                    specs, decisions and the collection instructions
 ```
