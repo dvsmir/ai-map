@@ -37,10 +37,12 @@ stack ends in system fonts and a generic family. In CSS they are named `'Site Mo
 
 **Components.**
 
-- *Site nav.* Full width, at least 48px tall, `--bg` with a `--rule` bottom border, mono 12px. Brand
-  first: mono 500, 13px, `--ink`, ending in a `/` in `--ink-3`. Then links, lowercase, `--ink-2`,
-  turning `--ink` on hover; the current one has a 2px `--focus` underline. An outbound link sits at
-  the right end in `--ink-3`.
+- *Site nav.* Full width, at least 48px tall, `--bg` with a `--rule` bottom border, mono 12px. Two
+  groups, each kept on one line. First the brand (mono 500, 13px, `--ink`, ending in a `/` in
+  `--ink-3`) with the outbound link `dsmirnov.dev ↗` beside it in `--ink-3`; then the section links,
+  lowercase, `--ink-2`, turning `--ink` on hover, the current one with a 2px `--focus` underline.
+  When both groups do not fit, the sections wrap to a second row starting under the brand, each row
+  48px tall; nothing is hidden at any width. dsmirnov.dev uses the same pattern.
 - *Panel.* `--surface` fill, 1px `--rule` border, 6px radius.
 - *Ruled row list.* Rows padded 9px 4px, divided by a 1px `--band` line; the date or period comes
   first, in its own mono 12px `--ink-2` column, then the title (sans 500, `--ink`) and its context in
