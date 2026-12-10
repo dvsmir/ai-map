@@ -1,0 +1,20 @@
+date: 2026-12-08
+date_precision: day
+title: Claude Tag is generally available in Slack
+label: "Claude Tag GA"
+organization: Anthropic
+product:
+  - Claude Tag
+category: consumer_ai
+event_type: ga
+significance: 1
+is_developer_tooling: false
+description: Six months after the beta, the team agent that answers when tagged or watches a channel is GA on Team and Enterprise plans, billed by usage with no per-seat charge. Anthropic says more than 20,000 organizations in over 100 countries use it weekly.
+tags:
+  - agents
+  - collaboration
+  - enterprise
+source_url: https://claude.com/resources/articles/claude-tag-generally-available-in-slack
+source_type: primary
+verification: verified
+notes: Adds Slack Connect channels, group DMs, personal connectors, per-channel notes and a Claude Tag API in beta for Enterprise admins.

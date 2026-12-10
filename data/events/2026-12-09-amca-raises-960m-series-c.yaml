@@ -1,0 +1,19 @@
+date: 2026-12-09
+date_precision: day
+title: Amca raises $960M Series C for AI-redesigned defense parts
+label: "Amca $960M"
+organization: Amca
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Andreessen Horowitz leads $660M in equity, with $300M in debt arranged by J.P. Morgan and Erebor Bank. Amca uses AI trained on its factories' design and production data to re-engineer hard-to-source parts, then builds and tests them; total funding passes $1.3B in two years.
+tags:
+  - defense
+  - manufacturing
+source_url: https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html
+source_type: primary
+secondary_sources:
+  - https://www.unite.ai/amca-lands-960m-series-c-to-join-ai-design-with-physical-testing/
+verification: verified
+notes: Lightspeed, Caffeinated Capital, Altimeter, Lux and Construct also joined. No valuation was disclosed.

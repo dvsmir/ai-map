@@ -1,0 +1,20 @@
+date: 2026-12-08
+date_precision: day
+title: "Workload Authorization Grant: an open standard for agent access"
+label: "Workload Authorization Grant"
+organization: Anthropic
+product:
+  - Workload Authorization Grant
+category: protocol_standard
+event_type: announcement
+significance: 1
+is_developer_tooling: true
+description: An OAuth-based IETF draft, co-authored by engineers from Anthropic, OpenAI, Okta, Ping Identity and Defakto, gives each agent its own short-lived, scoped credential instead of shared API keys or service accounts. Claude Tag and Claude Managed Agents support it, as do the Datadog and PostHog MCP servers.
+tags:
+  - agents
+  - security
+  - mcp
+source_url: https://claude.com/resources/articles/workload-authorization-grant
+source_type: primary
+verification: verified
+notes: Draft name draft-carleton-workload-authz-grant, with a companion MCP extension. Defakto supports it today, Okta is building support, and CVS Health uses it with Claude Managed Agents.

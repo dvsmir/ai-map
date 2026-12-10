@@ -1,0 +1,20 @@
+date: 2026-12-08
+date_precision: day
+title: Claude Fable 5.2 finds a dwarf planet candidate beyond Neptune
+label: "Claude finds a dwarf planet"
+organization: Anthropic
+product:
+  - Claude Fable 5.2
+category: research_benchmark
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: Directed by a University of Toronto PhD student, Claude wrote its own shift-and-stack search and found an object about 700-900 km across in archival TESS data in under five hours. An MIT team had independently found the same object; together the data give an orbit about four times more precise.
+tags:
+  - science
+  - agents
+source_url: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
+source_type: primary
+verification: verified
+tools: [claude-fable]
+notes: Measurements were submitted to the Minor Planet Center; the post does not say the object has been confirmed. The MIT paper (arXiv 2611.18452) calls it TESS TNO-2.

@@ -1,0 +1,21 @@
+date: 2026-12-07
+date_precision: day
+title: Cohere releases Transcribe 2 and Transcribe 2 Nano as open weights
+label: "Cohere Transcribe 2"
+organization: Cohere
+product:
+  - Transcribe 2
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: A 2B-parameter speech recognition model and a 450M Nano version that runs on consumer devices, covering 14 languages under Apache 2.0. Cohere reports a 4.39% average word error rate on the English Open ASR Leaderboard sets (Nano 5.22%).
+tags:
+  - speech
+  - open-source
+source_url: https://cohere.com/blog/transcribe-2
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/
+verification: verified
+notes: Weights on Hugging Face; also on the Cohere API, Model Vault and OpenRouter. Successor to the first Transcribe model from March 2026.

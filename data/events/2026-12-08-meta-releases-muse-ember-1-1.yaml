@@ -1,0 +1,22 @@
+date: 2026-12-08
+date_precision: day
+title: Meta releases Muse Ember 1.1
+label: "Muse Ember 1.1"
+organization: Meta
+product:
+  - Muse Ember 1.1
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Meta's small subagent model gets better at agents and coding (Terminal-Bench 4.1-AA 54.0 vs 41.9) at 30% lower prices, $0.07 / $0.35 per million input / output tokens, with no long-context premium. It is free until December 15 on Muse Code and the Meta Model API.
+tags:
+  - coding
+  - agents
+  - pricing
+source_url: https://research.meta.ai/blog/muse-ember-1-1
+source_type: primary
+secondary_sources:
+  - https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/
+verification: verified
+notes: Model id muse-ember-1.1. Meta reports 41 on the Artificial Analysis Intelligence Index (1.0 scored 36). Also offered through Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel and Box.

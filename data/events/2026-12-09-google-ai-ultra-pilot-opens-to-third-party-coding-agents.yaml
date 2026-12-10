@@ -1,0 +1,23 @@
+date: 2026-12-09
+date_precision: day
+title: Google AI Ultra pilot opens Gemini models to third-party coding agents
+label: "AI Ultra in coding agents"
+organization: Google
+product:
+  - Google AI Ultra
+category: cli_agent
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: For 30 days, individual Ultra subscribers can use Gemini 4 Neon, Carbon, Hydrogen and Gemini 3.5 Flash-Lite in seven outside agents (Amp, Vercel's fx, Hermes Agent, omp, OpenClaw, OpenCode and Pi) on a separate monthly allowance, then switch to an API key.
+tags:
+  - coding
+  - pricing
+  - gemini
+source_url: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+source_type: primary
+secondary_sources:
+  - https://github.com/earendil-works/pi/releases
+verification: verified
+tools: [amp, opencode, pi]
+notes: The pilot runs to January 9, 2027; Workspace, Education, Ultra for Business, Pro and Plus accounts are excluded. Pi 1.9.0 added /login google-ai-ultra the same day.

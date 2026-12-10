@@ -1,0 +1,22 @@
+date: 2026-12-09
+date_precision: day
+title: Magic drops frontier model work for alignment research
+label: "Magic pivots to alignment"
+organization: Magic
+product:
+  - Longrun
+category: industry
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: CEO Eric Steinberger says the coding-model lab is stopping capabilities work for an alignment effort called Longrun, turning down an offer at a $10B valuation; about a third of staff were cut with six months' severance. Magic will fund the work by licensing its IP and selling infrastructure services.
+tags:
+  - safety
+  - startups
+source_url: https://ericsteinberger.org/alignment-pivot
+source_type: primary
+secondary_sources:
+  - https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff
+  - https://magic.dev
+verification: verified
+notes: Daniel Kokotajlo joins the board and Apollo Research is a partner. Magic was last valued at $2.75B; the share of staff cut is from SiliconANGLE, citing Business Insider.

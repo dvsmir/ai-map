@@ -1,0 +1,19 @@
+date: 2026-12-08
+date_precision: day
+title: Samsung to acquire data-center cooling maker Modexus for $14.5B
+label: "Samsung buys Modexus"
+organization: Samsung / Modexus
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: Samsung Electronics will pay $267.35 a share in cash, about $14.5B in equity value, for the HVAC and data-center thermal management company, whose air and liquid cooling serves North American hyperscalers. Closing is expected in mid-2027, subject to shareholder, HSR and CFIUS approval.
+tags:
+  - data-centers
+  - infrastructure
+source_url: https://investors.modexussolutions.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx
+source_type: primary
+secondary_sources:
+  - https://www.unite.ai/samsung-signs-agreement-to-acquire-modexus-for-ai-data-center-cooling/
+verification: verified
+notes: Samsung's own release (news.samsung.com) did not load in this run. Modexus stays a standalone subsidiary with its Wisconsin headquarters.

@@ -1,0 +1,19 @@
+date: 2026-12-08
+date_precision: day
+title: Mecka raises $126M Series C at a $1.4B valuation
+label: "Mecka $126M"
+organization: Mecka
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Lightspeed leads, with CapitalG and Sequoia, two months after a $60M Series B. Mecka records humans doing physical tasks on video and sells the data to AI labs for training robot models; TechCrunch reports it passed $100M in annualized revenue.
+tags:
+  - robotics
+  - training-data
+source_url: https://mecka.ai/news
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/
+verification: verified
+notes: Mecka announced the round on X and through Forbes; its news page links both.
