@@ -13,12 +13,21 @@ const files = [
   { href: url('data/tools.json'), name: 'tools.json', what: `${tools.length} tool profiles with sources and screenshots` },
   { href: url('data/reports.json'), name: 'reports.json', what: `${reports.length} State of reports with their headline findings` },
 ];
+const repo = 'https://github.com/dvsmir/ai-map';
+const sources = [
+  { href: repo, name: 'dvsmir/ai-map', what: 'The website sources on GitHub' },
+  { href: `${repo}/tree/main/data`, name: 'data/', what: 'Events and cards are built from the files in this folder' },
+];
+const licenses = [
+  { href: 'https://creativecommons.org/licenses/by/4.0/', name: 'CC BY 4.0', what: 'The data: events, tool profiles, reports and these downloads. Credit: “AI map by Dmitrii Smirnov, dsmirnov.dev/ai-map”' },
+  { href: `${repo}/blob/main/LICENSE`, name: 'MIT', what: "The site's code" },
+  { name: 'Screenshots', what: 'Not covered; product screenshots belong to their owners' },
+];
 ---
 <Base title="Data" section="data" description="Download the AI map dataset: events and tool profiles as JSON and CSV.">
   <header class="page-head">
     <div class="eyebrow">Last event {fmtDate(lastUpdated(events))}</div>
     <h1>Data</h1>
-    <p class="lede">Everything on this site is built from plain files in the repository: one YAML file per event, per tool and per report. These downloads are generated from them on every build.</p>
   </header>
 
   <dl class="strip" aria-label="Key figures">
@@ -33,6 +42,17 @@ const files = [
         <a href={f.href} style="font-family:var(--font-mono);min-width:120px">{f.name}</a><span class="muted">{f.what}</span>
       </div>
     ))}
+  </section>
+
+  <section style="display:grid;gap:8px">
+    <h2 class="sec">Source</h2>
+    <div class="panel" style="padding:6px 16px">
+      {sources.map(f => (
+        <div style="display:flex;gap:6px 16px;flex-wrap:wrap;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--band)">
+          <a href={f.href} style="font-family:var(--font-mono);min-width:120px">{f.name}</a><span class="muted">{f.what}</span>
+        </div>
+      ))}
+    </div>
   </section>
 
   <section style="display:grid;gap:8px">
@@ -51,6 +71,19 @@ const files = [
   <section style="display:grid;gap:8px">
     <h2 class="sec">Caveats</h2>
     <ul style="margin:0;padding-left:18px;display:grid;gap:4px;max-width:80ch">{taxonomy.caveats.map(c => <li>{c}</li>)}</ul>
-    <p class="small">License: the data (events, tool profiles, reports and these downloads) is <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>. Reuse it with credit: “AI map by Dmitrii Smirnov, dsmirnov.dev/ai-map”. Product screenshots are not covered; they belong to their owners. The site's code is MIT.</p>
+  </section>
+
+  <section style="display:grid;gap:8px">
+    <h2 class="sec">License</h2>
+    <div class="panel" style="padding:6px 16px">
+      {licenses.map(f => (
+        <div style="display:flex;gap:6px 16px;flex-wrap:wrap;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--band)">
+          {f.href
+            ? <a href={f.href} rel="license noopener" target="_blank" style="font-family:var(--font-mono);min-width:120px">{f.name}</a>
+            : <span style="font-family:var(--font-mono);min-width:120px">{f.name}</span>}
+          <span class="muted">{f.what}</span>
+        </div>
+      ))}
+    </div>
   </section>
 </Base>

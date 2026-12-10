@@ -172,8 +172,4 @@ source_types:
   - none
 caveats:
   - Dates are announcement/launch dates in US time unless noted; GA and API dates may differ.
-  - For date_precision 'month' or 'year' the day (and month) is set to 01 for sorting only.
-  - "Check 'verification' before citing: 'secondary' and 'knowledge' rows should be re-checked for
-    publication."
-  - Funding figures are as reported at the time; valuations are post-money unless stated.
   - Descriptions are short paraphrases, not quotes.
