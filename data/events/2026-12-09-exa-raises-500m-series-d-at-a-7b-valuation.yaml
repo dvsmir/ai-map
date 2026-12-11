@@ -1,0 +1,20 @@
+date: 2026-12-09
+date_precision: day
+title: Exa raises $500M Series D at a $7B valuation
+label: "Exa $500M"
+organization: Exa
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: true
+description: Menlo Ventures leads the round for the search engine built for AI agents, about seven months after a $250M Series C at $2.2B. Exa says about 1 million developers and 8,000 companies build on it, including Cursor and Cognition.
+tags:
+  - search
+  - agents
+source_url: https://exa.ai/blog/announcing-series-d
+source_type: primary
+secondary_sources:
+  - https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/
+  - https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/
+verification: verified
+notes: Exa's post gives only the month; the day is from Fortune and TechCrunch. TCV, Tiger Global, Evantic, Madrona and Sapphire also joined (Fortune). Menlo says Exa recently passed $100M ARR (TechCrunch).

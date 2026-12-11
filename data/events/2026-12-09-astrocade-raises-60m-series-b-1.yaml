@@ -1,0 +1,19 @@
+date: 2026-12-09
+date_precision: day
+title: Astrocade raises $60M Series B-1 for AI-made games
+label: "Astrocade $60M"
+organization: Astrocade
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Sequoia and Peak XV co-lead, with GV joining, taking total funding to $125M. The platform where people make games by prompting grew from about 5 million monthly players in May to more than 15 million by October.
+tags:
+  - games
+  - consumer
+source_url: https://www.astrocade.com/blog/astrocade-125-million-funding
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/
+verification: verified
+notes: No valuation disclosed. Follows $56M in Series A and B funding announced in May 2026. TechCrunch counts $128M in total, including a $12M seed in 2024; Astrocade's post says $125M.

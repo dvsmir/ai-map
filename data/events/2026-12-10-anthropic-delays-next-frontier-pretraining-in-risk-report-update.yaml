@@ -1,0 +1,18 @@
+date: 2026-12-10
+date_precision: day
+title: Anthropic raises its risk ratings and delays its next frontier pretraining run
+label: "Anthropic risk report update"
+organization: Anthropic
+category: safety_security
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: An update to the August Risk Report moves catastrophic misalignment risk from "very low" to "low" and AI R&D automation risk from "low" to "uncertain", citing the capability of its best internal model and weak defenses against weight theft. Pretraining of the next frontier model is held until January while security and alignment work continues.
+tags:
+  - safety
+  - alignment
+  - security
+source_url: https://www.anthropic.com/news/risk-report-updates
+source_type: primary
+verification: verified
+notes: Anthropic says no incident triggered the change and that no frontier developer can yet stop the best-resourced attackers from stealing weights. It is also testing a 14-day wait before using new frontier models for capabilities research and moving its most capable models to restricted compute clusters.

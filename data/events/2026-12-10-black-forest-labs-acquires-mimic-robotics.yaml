@@ -1,0 +1,17 @@
+date: 2026-12-10
+date_precision: day
+title: Black Forest Labs acquires mimic robotics
+label: "BFL buys mimic"
+organization: Black Forest Labs
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: The FLUX image-model lab buys the Zurich robot-learning startup, whose 60+ staff become Black Forest Labs Robotics, taking the combined team past 175. The division will deploy robotic systems for manufacturers and offer FLUX world-action models as open weights, an API and closed enterprise models.
+tags:
+  - robotics
+  - world-models
+source_url: https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics
+source_type: primary
+verification: verified
+notes: Terms not disclosed. mimic was founded in 2024 by ETH Zurich researchers and also builds dexterous robot hands and wearable data-collection devices. Zurich becomes the lab's third hub after Freiburg and San Francisco.

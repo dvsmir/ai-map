@@ -1,0 +1,20 @@
+date: 2026-12-10
+date_precision: day
+title: Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1
+label: "Gemini Transcribe 1"
+organization: Google DeepMind
+product:
+  - Gemini Transcribe 1
+  - Gemini Transcribe Live 1
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Two speech-to-text models, the first under the new Gemini Audio naming. The batch model handles recordings up to 8 hours in 93 languages at 2.2% WER on Artificial Analysis; the streaming Live model covers 88 languages at 2.6% for voice agents and phone calls.
+tags:
+  - speech
+  - gemini
+source_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+source_type: primary
+verification: verified
+notes: Available in the Gemini API and AI Studio, Gemini for business, the Gemini app and YouTube automatic captions; Chrome and Antigravity are rolling out. Both take up to 1,000 custom vocabulary terms; the batch model separates up to 8 speakers. Pipecat, Agora, LiveKit and Stream are integrating Live 1. No pricing in the post.

@@ -1,0 +1,19 @@
+date: 2026-12-10
+date_precision: day
+title: Google DeepMind releases AlphaFold Kinome
+label: "AlphaFold Kinome"
+organization: Google DeepMind
+product:
+  - AlphaFold Kinome
+category: research_benchmark
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: A model built on AlphaFold 3 that predicts which kinase adds a phosphate tag at a given protein site, with over 150 million predictions across six species released in the AlphaFold Database with EMBL-EBI. A known kinase typically ranks in its top 12 candidates, against the top 33 for wet-lab peptide screens.
+tags:
+  - science
+  - biology
+source_url: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+source_type: primary
+verification: verified
+notes: Predictions are free for non-commercial research; the post does not say whether code or weights are released. Trained on human and mouse data only; it also ships as a Science Skill for Google Antigravity. Validated with the Francis Crick Institute on the yeast kinase Ark1.

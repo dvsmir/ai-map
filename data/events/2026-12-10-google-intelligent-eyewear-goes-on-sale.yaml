@@ -1,0 +1,20 @@
+date: 2026-12-10
+date_precision: day
+title: Google's Gemini intelligent eyewear goes on sale
+label: "Gemini glasses on sale"
+organization: Google
+product:
+  - Intelligent eyewear
+category: consumer_ai
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: Glasses engineered with Samsung, with frames by Warby Parker (from $395) and Gentle Monster (from $449), go on sale in stores and online after a month of pre-orders. Gemini answers about what the wearer sees, gives spoken Maps directions and translates speech in more than 70 languages.
+tags:
+  - hardware
+  - gemini
+  - consumer
+source_url: https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/
+source_type: primary
+verification: verified
+notes: The source is the pre-order post of 2026-11-12, which gives the December 10 on-sale date. Google accounts must be from the US or South Korea. Works with Pixel 7 and later, recent Galaxy phones and iPhone 13 Pro and later; some accessibility features are Android-only at launch.

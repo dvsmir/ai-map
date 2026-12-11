@@ -1,0 +1,20 @@
+date: 2026-12-10
+date_precision: day
+title: Claude Duet leaves research preview
+label: "Claude Duet out of preview"
+organization: Anthropic
+product:
+  - Claude Duet
+category: always_on_agent
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: The proactive agent, which watches connected tools such as email and calendar and picks up tasks unasked, opens without a waitlist on Pro, Max and Ultra, with Team plans following on December 17. It runs on iOS, Android, Mac and the web, and checks in before steps such as sending email or buying.
+tags:
+  - agents
+  - proactive
+  - consumer
+source_url: https://claude.com/changelog/claude-duet-out-of-research-preview
+source_type: primary
+verification: verified
+notes: Not yet available in the EEA, the UK or Switzerland. Research preview started 2026-10-21. Anthropic says it now finishes more work, interrupts less and shows more of what it is doing.

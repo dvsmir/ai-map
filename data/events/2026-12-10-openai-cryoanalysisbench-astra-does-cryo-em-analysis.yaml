@@ -1,0 +1,21 @@
+date: 2026-12-10
+date_precision: day
+title: "OpenAI's CryoAnalysisBench: GPT-6.2 Astra does cryo-EM structure analysis"
+label: "CryoAnalysisBench"
+organization: OpenAI
+product:
+  - GPT-6.2 Astra
+category: research_benchmark
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: A 100-task benchmark built with Ligo Biosciences tests agents on turning cryo-electron microscopy data into molecular structures. Running in Codex without internet, Astra came within 0.1 Å of the deposited resolution on three standard specimens and built backbones close to the deposited structure in over 80% of complexes.
+tags:
+  - science
+  - biology
+  - agents
+source_url: https://openai.com/index/reconstructing-molecular-structures-with-ai/
+source_type: primary
+verification: verified
+tools: [gpt-astra]
+notes: Tasks cover map reconstruction, model building, movies-to-model and local resolution improvement on complexes from 40 kDa to 3.4 MDa. OpenAI says expert-level results are mostly on easier complexes, and early mistakes sometimes hurt later steps. A preprint is linked.

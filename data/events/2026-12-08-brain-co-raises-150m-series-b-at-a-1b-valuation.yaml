@@ -1,0 +1,17 @@
+date: 2026-12-08
+date_precision: day
+title: Brain Co. raises $150M Series B at a $1B valuation
+label: "Brain Co. $150M"
+organization: Brain Co.
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Kleiner Perkins leads the round, with Bezos Expeditions, Uncork and others; partner Ilya Fushman joins the board. Brain Co. builds secure, auditable agent workflows for insurers, banks, real estate firms and state and local governments.
+tags:
+  - agents
+  - enterprise
+source_url: https://brain.co/blog/brain-co-raises-150-million-series-b
+source_type: primary
+verification: verified
+notes: Angels include Nikesh Arora, Brian Armstrong, Fidji Simo and Jack Altman; Gil Capital and Affinity Partners are existing investors. The money goes to the platform and industry products, engineering and deployment teams, and international growth.

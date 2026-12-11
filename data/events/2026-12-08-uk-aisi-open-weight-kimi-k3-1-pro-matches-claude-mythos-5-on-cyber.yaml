@@ -1,0 +1,21 @@
+date: 2026-12-08
+date_precision: day
+title: UK AISI finds open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges
+label: "AISI: open model at Mythos 5"
+organization: UK AI Security Institute
+product:
+  - Kimi K3.1 Pro
+category: safety_security
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: On three new simulated network ranges, Moonshot's open-weight model did about as well as Anthropic's June 2026 Mythos 5, completing the 23-step Doing Life range in 3 of 10 attempts against 2 of 10, at about $42 in API fees per solve and with no refusals. AISI calls it the first open-weight model at this level.
+tags:
+  - cybersecurity
+  - open-source
+  - evals
+source_url: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+source_type: primary
+verification: verified
+tools: [kimi]
+notes: Neither model solved the hardest range, Zero Energy, which GPT-6 Astra and GPT-6.2 Astra solved in every completed run. The ranges have no active defenders, and Mythos 5 ran with its system-level safeguards off. AISI estimated in July that open-weight models trail closed ones on offensive cyber tasks by 4-7 months.
