@@ -1,0 +1,61 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: OpenBot
+org: Synthetify Labs
+group: ui
+category: always_on_agent
+status: active
+summary: >-
+  A local-first desktop workspace (openbot.run, not CopilotKit's OpenBot) where the coding agents you
+  already pay for, such as Codex, Claude Code, Grok and Gemini, work as a team of persistent teammates that
+  message each other and share channels with your coworkers. Source-available; free for personal use,
+  with a licence needed at work.
+links:
+  site: https://openbot.run
+  docs: https://github.com/nightly-labs/openbot#readme
+  pricing: https://openbot.run/pricing
+  changelog: https://openbot.run/changelog
+  repo: nightly-labs/openbot
+license: PolyForm Noncommercial 1.0.0 (source-available)
+agents:
+  - Codex
+  - Claude Code
+  - Grok Build
+  - OpenCode
+  - Gemini
+  - Cursor CLI
+  - Cline CLI
+  - Kimi Code CLI
+  - Devin CLI
+  - GitHub Copilot CLI
+  - Mistral Vibe
+  - Hermes Agent
+  - ACP agents
+surfaces: [macOS, Windows, Linux, iPhone, Android, web, Linux server]
+features:
+  - Every agent is a persistent teammate with its own workspace, conversation, message queue and context
+  - Runs on your existing plans, custom ACP agents, OpenAI-compatible endpoints, Ollama or LM Studio
+  - Move an agent to another provider and it keeps its workspace and conversation; fall back to a backup model at a plan's limit
+  - "Multiplayer: people and agents in shared channels; agents message each other and pass files"
+  - Embedded browser the agents control, and optional computer use on macOS, Windows and Linux
+  - Workflows that combine agents, schedules and approval steps
+  - Agents run with full access and no per-action approval after a first-launch consent (README warning)
+pricing:
+  - { plan: Personal, price: Free, note: "every feature on your own computer; personal and noncommercial use" }
+  - { plan: Starter licence, price: €10/month, note: "for work; 1 member, 50 credits a month" }
+  - { plan: Team licence, price: €25/month, note: "for work; 2 members included, 150 credits a month" }
+  - { plan: Hosted server, price: €30 / €50 / €100 a month, note: "Starter, Standard, Pro; OpenBot runs on the vendor's server" }
+pricing_source: https://openbot.run/pricing
+pricing_note: Monthly prices in EUR excluding VAT; 20% less when billed yearly, 10% off a licence bought with a server.
+numbers:
+  - { label: GitHub stars, value: 16.2k, source: "https://github.com/nightly-labs/openbot", as_of: 2026-12-11 }
+  - { label: GitHub forks, value: 1.6k, source: "https://github.com/nightly-labs/openbot", as_of: 2026-12-11 }
+  - { label: Latest release, value: v0.88.0 (2026-12-11), source: "https://github.com/nightly-labs/openbot/releases", as_of: 2026-12-11 }
+aliases: [openbot.run, OpenBot (openbot.run)]
+monitor:
+  tier: watch
+  sources:
+    - { type: github_releases, repo: nightly-labs/openbot }
+videos:
+  - { url: "https://www.youtube.com/watch?v=LEJpu92UBYA", title: "OPENBOT roda até no CLAUDE CODE. E sai mais barato.", channel: "mano deyvin", published: 2026-11-26, length: "19:00" }
+  - { url: "https://www.youtube.com/watch?v=8iX0AcScOFM", title: "You HAVE to try OpenBot (goodbye Grokbot)", channel: "Oliur Online", published: 2026-11-26, length: "19:03" }
+reviewed: 2026-12-11

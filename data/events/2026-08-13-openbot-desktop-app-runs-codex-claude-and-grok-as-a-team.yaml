@@ -1,0 +1,22 @@
+date: 2026-08-13
+date_precision: day
+title: OpenBot (openbot.run) desktop app runs Codex, Claude and Grok as a team
+label: "OpenBot (openbot.run)"
+organization: Synthetify Labs
+product:
+  - OpenBot
+category: always_on_agent
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: Two days after Grok Bot's beta, a source-available desktop app turns the agents people already pay for into persistent teammates with their own workspaces, queues and a shared browser, which message each other. Free for personal use.
+tags:
+  - agents
+  - computer-use
+source_url: https://github.com/nightly-labs/openbot/releases/tag/v0.1.0
+source_type: primary
+secondary_sources:
+  - https://openbot.run/news/introducing-openbot
+verification: verified
+tools: [synthetify-openbot]
+notes: v0.1.0 is dated 2026-08-13 on GitHub (repository created 2026-08-12); the "Introducing OpenBot" post followed on 2026-09-14.

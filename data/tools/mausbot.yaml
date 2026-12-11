@@ -1,0 +1,62 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: MausBot
+formerly: [OpenGrokBot]
+org: Supamaus
+group: ui
+category: always_on_agent
+status: active
+summary: >-
+  "The open source Grok Bot alternative": a desktop chat app where every contact is a bot with its own
+  model, folder, connected apps and computer. Bots run on the agent CLIs already on your machine
+  (Claude Code, Codex, Grok Build, ...) with your own subscriptions. Also called OpenMausBot.
+links:
+  site: https://mausbot.com
+  docs: https://docs.openmausbot.com/docs
+  pricing: https://mausbot.com/pricing
+  changelog: https://github.com/milind-soni/OpenMausBot/releases
+  repo: milind-soni/OpenMausBot
+license: Apache-2.0 (the enterprise/ folder is source-available)
+agents:
+  - Claude Code
+  - Codex
+  - Grok Build
+  - Cursor
+  - Kimi
+  - Droid
+  - Antigravity
+  - OpenCode
+  - Qwen
+  - Hermes Agent
+surfaces: [macOS, Windows, Linux, iPhone, Android, Slack]
+features:
+  - Every bot is a chat contact with its own model, instructions, working folder and connected apps
+  - Bots run on the agent CLIs installed on your computer, with your logins and no proxy in between
+  - Each bot can use a cloud desktop, an isolated local VM, or your own computer with approval
+  - Shell commands, file edits and questions appear in the chat as Allow / Deny cards
+  - Automations on a schedule, a webhook, or an event in Gmail, Slack, HubSpot or Stripe
+  - Connected-apps marketplace (Composio), whole teams installed from one Markdown file, voice calls
+  - An MCP link so Claude Code, Codex or Cursor can hand tasks to your bots
+pricing:
+  - { plan: Free, price: $0, note: "your own computer and AI account; unlimited bots, they run while the computer is on" }
+  - { plan: Starter, price: $15/month, note: "5 bots awake, 100 computer-hours a month" }
+  - { plan: Pro, price: $49/month, note: "300 computer-hours a month, bots in Slack" }
+  - { plan: Max, price: $99/month, note: "800 computer-hours a month" }
+  - { plan: Team, price: $40/month for 2 people, note: "+$12 a month per extra person, up to 50" }
+  - { plan: Business (self-hosted), price: $299/month for 20 people, note: "+$12 a month per extra person" }
+pricing_source: https://mausbot.com/pricing
+pricing_note: Model usage is not included in any plan; it is billed by your provider.
+numbers:
+  - { label: GitHub stars, value: 31.9k, source: "https://github.com/milind-soni/OpenMausBot", as_of: 2026-12-11 }
+  - { label: GitHub forks, value: 4.6k, source: "https://github.com/milind-soni/OpenMausBot", as_of: 2026-12-11 }
+  - { label: Latest release, value: v0.1.201 (2026-12-10), source: "https://github.com/milind-soni/OpenMausBot/releases", as_of: 2026-12-11 }
+aliases: [MausBot, OpenMausBot, OpenGrokBot, mausbot.com]
+monitor:
+  tier: watch
+  sources:
+    - { type: github_releases, repo: milind-soni/OpenMausBot }
+videos:
+  - { url: "https://www.youtube.com/watch?v=Dflv1AeVcu4", title: "MausBot Review: FREE Open-Source Alternative to Grok Bot", channel: "Superbash (BoxminingAI)", published: 2026-12-02, length: "11:10" }
+  - { url: "https://www.youtube.com/watch?v=vPQGXZMCkJU", title: "I Made a Free Grok Bot (Open Source, No Limits)", channel: "The Next New Thing", published: 2026-11-17, length: "20:48" }
+screenshots:
+  - { url: "https://github.com/milind-soni/OpenMausBot", selector: "article img[alt^=\"OpenMausBot — a Telegram-style\"]", caption: "A chat app where every chat is an AI agent" }
+reviewed: 2026-12-11

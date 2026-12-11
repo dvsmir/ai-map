@@ -1,0 +1,24 @@
+date: 2026-08-11
+date_precision: day
+title: MausBot (then OpenGrokBot) launches as an open-source Grok Bot
+label: "MausBot"
+organization: MausBot
+product:
+  - MausBot
+category: always_on_agent
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: Released the day Grok Bot entered beta. A desktop chat app of bots that run on the Claude, Codex and Grok CLIs with the user's own subscriptions, each with its own virtual machine for computer use. Apache 2.0.
+tags:
+  - agents
+  - open-source
+  - computer-use
+source_url: https://x.com/milindlabs/status/2087289803964559746
+source_type: primary
+secondary_sources:
+  - https://github.com/milind-soni/OpenMausBot
+  - https://mausbot.com/blog/meet-mausbot
+verification: verified
+tools: [mausbot]
+notes: The repository was created on 2026-08-11 and renamed from OpenGrokBot to OpenMausBot the same evening (commit history). The oldest release still on GitHub is v0.1.46 (2026-09-01).

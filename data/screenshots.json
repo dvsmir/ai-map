@@ -139,6 +139,16 @@
       "height": 900
     }
   ],
+  "copilotkit-openbot": [
+    {
+      "file": "screenshots/copilotkit-openbot/1.jpg",
+      "url": "https://open.bot",
+      "caption": "OpenBot's plugin catalog: search tools, Google Drive, Notion and routines",
+      "captured": "2026-12-11",
+      "width": 553,
+      "height": 509
+    }
+  ],
   "devin": [
     {
       "file": "screenshots/devin/1.jpg",
@@ -187,6 +197,16 @@
       "captured": "2026-12-09",
       "width": 520,
       "height": 540
+    }
+  ],
+  "hermes-agent": [
+    {
+      "file": "screenshots/hermes-agent/1.jpg",
+      "url": "https://hermesagent.com",
+      "caption": "Hermes in the browser, sorting an inbox and drafting the replies",
+      "captured": "2026-12-11",
+      "width": 1080,
+      "height": 780
     }
   ],
   "jetbrains-air": [
@@ -247,6 +267,16 @@
       "captured": "2026-12-09",
       "width": 624,
       "height": 374
+    }
+  ],
+  "mausbot": [
+    {
+      "file": "screenshots/mausbot/1.jpg",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "caption": "A chat app where every chat is an AI agent",
+      "captured": "2026-12-11",
+      "width": 838,
+      "height": 524
     }
   ],
   "monday": [

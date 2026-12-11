@@ -1,0 +1,19 @@
+date: 2026-12-08
+date_precision: day
+title: Hermes Agent 1.0 ships with a redesigned desktop app and Hermes Cloud machines
+label: "Hermes Agent 1.0"
+organization: Nous Research
+product:
+  - Hermes Agent
+category: always_on_agent
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: The "Olympus" release starts Hermes at login, connects new chat channels without a restart, lets a cloud agent work on your own computer when you allow it, and stops unattended turns from pushing to main. About 2,300 contributors since v0.23.
+tags:
+  - agents
+  - open-source
+source_url: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0
+source_type: primary
+verification: verified
+tools: [hermes-agent]

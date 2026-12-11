@@ -19,5 +19,5 @@ source_type: primary
 secondary_sources:
   - https://github.com/earendil-works/pi/releases
 verification: verified
-tools: [amp, opencode, pi]
+tools: [amp, hermes-agent, opencode, pi]
 notes: The pilot runs to January 9, 2027; Workspace, Education, Ultra for Business, Pro and Plus accounts are excluded. Pi 1.9.0 added /login google-ai-ultra the same day.

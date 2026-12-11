@@ -1,0 +1,50 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Hermes Agent
+org: Nous Research
+group: agent
+category: always_on_agent
+status: active
+summary: >-
+  Nous Research's open-source agent that lives on your own server or computer and "grows with you": it
+  keeps memory across sessions, writes and improves its own skills, runs scheduled jobs and answers in
+  20+ messaging apps. Terminal, desktop app and web app; works with any model.
+links:
+  site: https://hermesagent.com
+  docs: https://hermesagent.com/docs
+  changelog: https://github.com/NousResearch/hermes-agent/releases
+  repo: NousResearch/hermes-agent
+license: MIT
+surfaces: [terminal, desktop, web, messaging apps]
+features:
+  - "Learning loop: writes a skill after a complex task and improves it as it is used (agentskills.io format)"
+  - Memory it curates itself, a profile of the user and full-text search over past sessions
+  - Built-in cron for reports, backups and audits written in plain language, delivered to any chat app
+  - "One gateway for 20+ messaging platforms: Telegram, Discord, Slack, WhatsApp, Signal, Teams, email, ..."
+  - Subagents for parallel work; they resume after a crash or a usage limit
+  - Runs commands locally, in Docker, over SSH or in cloud sandboxes (Modal, Daytona, Vercel Sandbox)
+  - "Any model: Nous Portal, OpenRouter, OpenAI or your own endpoint; MCP servers and a plugin catalog"
+pricing:
+  - { plan: Open source, price: $0, note: "MIT; bring your own model keys or subscription" }
+  - { plan: Nous Portal Free, price: $0, note: pay as you go }
+  - { plan: Nous Portal Plus, price: $20/month }
+  - { plan: Nous Portal Super, price: $100/month }
+  - { plan: Nous Portal Ultra, price: $200/month }
+pricing_source: https://hermesagent.com
+pricing_note: The agent is free. Nous Portal is optional and pays for models, bundled tool usage and always-on Hermes Cloud machines.
+numbers:
+  - { label: GitHub stars, value: 270.6k, source: "https://github.com/NousResearch/hermes-agent", as_of: 2026-12-11 }
+  - { label: GitHub forks, value: 61.8k, source: "https://github.com/NousResearch/hermes-agent", as_of: 2026-12-11 }
+  - { label: Messaging platforms, value: 20+, source: "https://hermesagent.com/docs", as_of: 2026-12-11 }
+  - { label: Plugin catalog, value: "2,918 entries", source: "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0", as_of: 2026-12-08 }
+  - { label: Latest release, value: v1.0.2 (2026-12-11), source: "https://github.com/NousResearch/hermes-agent/releases", as_of: 2026-12-11 }
+aliases: [Hermes Agent, Hermes Desktop, hermesagent.com]
+monitor:
+  tier: watch
+  sources:
+    - { type: github_releases, repo: NousResearch/hermes-agent }
+videos:
+  - { url: "https://www.youtube.com/watch?v=rCkYVxOX-dI", title: "Build Your First AI Agent in 20 Minutes (No Coding)", channel: "Metics Media", published: 2026-10-19, length: "21:13" }
+  - { url: "https://www.youtube.com/watch?v=QQEgIo4Juxg", title: "you need to use Hermes RIGHT NOW!! (goodbye OpenClaw!!)", channel: "NetworkChuck", published: 2026-05-20, length: "32:39" }
+screenshots:
+  - { url: "https://hermesagent.com", selector: "img[alt^=\"Hermes in the browser\"]", caption: "Hermes in the browser, sorting an inbox and drafting the replies" }
+reviewed: 2026-12-11

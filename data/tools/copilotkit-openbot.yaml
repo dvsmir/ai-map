@@ -1,0 +1,48 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: OpenBot
+org: CopilotKit
+group: agent
+category: always_on_agent
+status: active
+summary: >-
+  CopilotKit's open-source, self-hostable workspace for "AI coworkers": Bots with their own computer,
+  tools and skills that ask before they act. A desktop app for one person, or OpenBot for Business on a
+  company's own Kubernetes with SSO, roles, approvals and an audit trail.
+links:
+  site: https://open.bot
+  pricing: https://open.bot/pricing
+  changelog: https://github.com/CopilotKit/OpenBot/releases
+  repo: CopilotKit/OpenBot
+license: MIT (CopilotKit Intelligence, which keeps memory and learning, is licensed separately)
+surfaces: [desktop, web, mobile, Slack, Microsoft Teams]
+features:
+  - "Each Bot gets its own computer: a container with its own browser, logins and files"
+  - Any model (OpenAI, Anthropic, Google, xAI or an OpenAI-compatible endpoint, including local ones), or an agent built with LangGraph, Google ADK or the Claude Agent SDK, connected over AG-UI
+  - "Per-Bot tool rules: allow, ask for approval or deny; every action is recorded in an audit trail"
+  - Take over the Bot's browser (to sign in or enter a code) and hand it back
+  - MCP tools, apps through Composio and Arcade, and interactive components instead of only text
+  - Skills, scheduled routines, and Automatic Learning that proposes Skills from your corrections
+  - Desktop app for Mac and Windows; Slack and Teams in early access
+pricing:
+  - { plan: OpenBot (personal), price: "Free, then $5/user/month", note: "desktop use is free; OpenBot Cloud includes 500 completed runs before billing" }
+  - { plan: OpenBot for Business, price: Up to $29/user/month, note: "self-hosted or hosted; per-user rate falls as the team grows" }
+  - { plan: Business annual, price: Custom, note: "SSO, role-based access, air-gapped deployment" }
+pricing_source: https://open.bot/pricing
+pricing_note: Model usage is charged by your provider.
+numbers:
+  - { label: GitHub stars, value: 15.2k, source: "https://github.com/CopilotKit/OpenBot", as_of: 2026-12-11 }
+  - { label: GitHub forks, value: 1.9k, source: "https://github.com/CopilotKit/OpenBot", as_of: 2026-12-11 }
+  - { label: Latest release, value: v1.2.16 (2026-12-11), source: "https://github.com/CopilotKit/OpenBot/releases", as_of: 2026-12-11 }
+aliases: [OpenBot, OpenBot for Business, open.bot]
+monitor:
+  tier: watch
+  sources:
+    - { type: github_releases, repo: CopilotKit/OpenBot }
+videos:
+  - { url: "https://www.youtube.com/watch?v=RaVDUkCR0yE", title: "OpenBot by CopilotKit: The Free Grok Bot Alternative", channel: "CopilotKit", published: 2026-12-02, length: "0:55", official: true }
+  - { url: "https://www.youtube.com/watch?v=-djoaQyM4lA", title: "Introducing OpenBot 1.0: Open-Source AI Coworkers You Can Self-Host", channel: "CopilotKit", published: 2026-11-10, length: "1:20", official: true }
+  - { url: "https://www.youtube.com/watch?v=qBlvJ2JEd74", title: "Grok Bot, But FREE and Open Source? (Open.bot)", channel: "Universe of AI", published: 2026-11-25, length: "8:00" }
+  - { url: "https://www.youtube.com/watch?v=QhA5d3p4E1o", title: "Saiu a versão open source do Grok Bot e roda na tua máquina (OpenBot)", channel: "Matheus Battisti - Hora de Codar", published: 2026-08-27, length: "11:13" }
+screenshots:
+  - { url: "https://open.bot", selector: "img[src*=\"plugins-3x.png\"] >> visible=true", caption: "OpenBot's plugin catalog: search tools, Google Drive, Notion and routines" }
+reviewed: 2026-12-11

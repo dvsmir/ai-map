@@ -1,0 +1,22 @@
+date: 2026-02-25
+date_precision: day
+title: Nous Research releases Hermes Agent
+label: "Hermes Agent"
+organization: Nous Research
+product:
+  - Hermes Agent
+category: always_on_agent
+event_type: launch
+significance: 2
+is_developer_tooling: false
+description: An open-source (MIT) agent that lives on your own server, remembers what it learns, writes its own skills and answers in messaging apps. It passes 270,000 GitHub stars by December 2026.
+tags:
+  - agents
+  - open-source
+source_url: https://nousresearch.com/releases
+source_type: primary
+secondary_sources:
+  - https://github.com/NousResearch/hermes-agent
+verification: verified
+tools: [hermes-agent]
+notes: The Nous Research releases page dates the launch 02/25/26; Product Hunt lists it on February 26. The first tagged GitHub release is v0.2.0 (2026-03-12).

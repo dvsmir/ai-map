@@ -1,0 +1,23 @@
+date: 2026-08-17
+date_precision: day
+title: CopilotKit open-sources OpenBot, self-hosted AI coworkers (alpha)
+label: "OpenBot alpha"
+organization: CopilotKit
+product:
+  - OpenBot
+category: always_on_agent
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: Each Bot gets its own computer (a container with its own browser and logins), and every action passes a written policy and lands in an audit trail. Works with any AG-UI agent; MIT.
+tags:
+  - agents
+  - open-source
+  - enterprise
+source_url: https://github.com/CopilotKit/OpenBot/releases/tag/v0.0.1
+source_type: primary
+secondary_sources:
+  - https://www.copilotkit.ai/blog/openbot-updates-v0.0.5
+verification: verified
+tools: [copilotkit-openbot]
+notes: v0.0.1 is dated 2026-08-17 on GitHub; press reports date CEO Atai Barkai's announcement on X to August 19.

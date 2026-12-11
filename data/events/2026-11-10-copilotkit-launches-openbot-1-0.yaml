@@ -1,0 +1,24 @@
+date: 2026-11-10
+date_precision: day
+title: CopilotKit launches OpenBot 1.0, a self-hostable workspace for AI coworkers
+label: "OpenBot 1.0"
+organization: CopilotKit
+product:
+  - OpenBot
+category: always_on_agent
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: A free desktop app for Mac and Windows, and OpenBot for Business on a company's own infrastructure. Bots use any model or an agent built with LangGraph, Google ADK or the Claude Agent SDK, and each tool can be allowed, gated on approval or denied.
+tags:
+  - agents
+  - open-source
+  - enterprise
+source_url: https://www.copilotkit.ai/blog/introducing-openbot-1-0
+source_type: primary
+secondary_sources:
+  - https://github.com/CopilotKit/OpenBot/releases/tag/v1.0.0
+  - https://www.marktechpost.com/2026/11/12/copilotkit-openbot-1-0-open-source-ai-coworker/
+verification: verified
+tools: [copilotkit-openbot]
+notes: The v1.0.0 tag on GitHub is dated 2026-11-09.
