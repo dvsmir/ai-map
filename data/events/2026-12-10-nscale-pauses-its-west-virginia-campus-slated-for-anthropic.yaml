@@ -1,0 +1,20 @@
+date: 2026-12-10
+date_precision: day
+title: Nscale pauses its West Virginia campus slated for Anthropic
+label: "Nscale pauses Monarch"
+organization: Nscale
+category: infrastructure
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Nscale begins a managed ramp-down of construction at its Monarch Compute Campus in West Virginia while it looks for project financing, a pause now expected to run into 2027. About a third of the campus's first 1.38 GW was to serve Anthropic, which has said it would spend up to $45B on Nvidia chips hosted there.
+tags:
+  - data-centers
+  - compute
+  - anthropic
+source_url: https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+source_type: press
+secondary_sources:
+  - https://www.facebook.com/permalink.php?story_fbid=pfbid02jaFYf1AcThCGP3ufN2Kz4bkSpWosRanBzHDD1FfKDzThKpQzd4H68XTYrVSoFn3pl&id=61595688883869
+verification: verified
+notes: Nscale's statement was a Facebook post (secondary source); Nscale hopes to close new financing in the first quarter of 2027, saying market conditions are making it take longer. The work was due to stop over the holidays anyway.

@@ -1,0 +1,12 @@
+date: 2026-12-09
+title: The State of Production AI in 2026
+publisher: Vercel
+url: https://vercel.com/blog/the-state-of-production-ai-in-2026
+kind: usage
+basis: Anonymized, aggregated traffic from paid teams on Vercel AI Gateway, December 2025 to November 2026; spend estimated at list prices.
+findings:
+  - text: Open-weight models went from 7% of AI Gateway tokens to 62% in 11 months, and Z.ai and Moonshot together rose from under 2% of spend to 25%.
+  - text: Anthropic's share of spend fell from 69% to 40%; its lead over the next lab shrank from 55 points to 27.
+  - text: Agents accounted for nearly nine in ten dollars spent on the gateway in November, by Vercel's estimate.
+  - text: In November, 65% of requests went to models less than three months old, up from a quarter a year earlier; token demand grew more than 30x over the year.
+notes: Gateway traffic only, so it reflects teams that route models through Vercel rather than all business AI spend.

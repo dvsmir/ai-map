@@ -1,0 +1,14 @@
+date: 2026-12-09
+title: Ramp AI Index, December 2026 update
+publisher: Ramp Economics Lab
+url: https://ramp.com/data/ai-index-dec-2026
+kind: usage
+basis: Card and bill-pay spending of 85,000+ US businesses on Ramp; this update covers November 2026.
+findings:
+  - text: 57.8% of US businesses paid for AI in November 2026, up 1.0 point from October; 45.6% pay Anthropic and 40.6% pay OpenAI.
+    source: https://ramp.com/data/ai-index
+  - text: Business spend on OpenAI fell 6.2% in November while spend on Anthropic rose 5.5%; total spend on model providers rose 0.6%.
+  - text: In the week ending December 4, Anthropic took 60.7% of business token spend and OpenAI 34.2%, against 52.9% and 42.7% four weeks earlier.
+    source: https://ramp.com/data/ai-index
+  - text: A typical firm's AI spend grows about 23.6% a month in its first year, slowing to about 6.8% a month by month 18; open-source models are about 1% of spend.
+notes: Written by Ara Kharazian, Ramp's lead economist, under the title "Busting myths on business AI spend". The index page always shows the latest month.

@@ -1,0 +1,24 @@
+date: 2026-12-11
+date_precision: day
+title: OpenAI releases GPT-6.3 Astra
+label: "GPT-6.3 Astra"
+organization: OpenAI
+product:
+  - GPT-6.3 Astra
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: OpenAI's new flagship rolls out in ChatGPT and Codex for paid plans and in the API at unchanged prices ($8 / $40 per million tokens). It adds native audio and video input and a persistent mode in Codex and the Responses API that works on one problem for up to a day, and OpenAI reports 67.3% on Terminal-Bench 4.1.
+tags:
+  - coding
+  - multimodal
+  - agents
+source_url: https://openai.com/index/introducing-gpt-6-3-astra/
+source_type: primary
+secondary_sources:
+  - https://developers.openai.com/api/docs/models/gpt-6.3-astra
+  - https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
+verification: partially_verified
+tools: [gpt-astra]
+notes: The post shows no date; the day is from OpenAI's news RSS feed and GitHub's changelog (generally available in Copilot Pro+, Max, Business and Enterprise the same day). Persistent mode lifted OpenAI's open math research score from 67.3% to 78.5% versus max effort. Same Preparedness thresholds as GPT-6.2 Astra (Critical for cybersecurity); OpenAI notes it was more likely to continue past warnings. ChatGPT Plus, Pro and Business get 3x the usage of GPT-6.2 Astra.

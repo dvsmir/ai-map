@@ -6,53 +6,54 @@ category: frontier_model
 status: active
 summary: "OpenAI's most capable model line, for hard, long projects: software, computer use and documents."
 links:
-  site: https://openai.com/index/introducing-gpt-6-2-astra-sol/
-  docs: https://developers.openai.com/api/docs/models/gpt-6.2-astra
+  site: https://openai.com/index/introducing-gpt-6-3-astra/
+  docs: https://developers.openai.com/api/docs/models/gpt-6.3-astra
   pricing: https://developers.openai.com/api/docs/pricing
 surfaces:
   - ChatGPT
   - API
 features:
+  - Persistent mode in Codex and the Responses API (up to a day on one problem)
+  - Native audio and video input
   - Multi-agent beta in the Responses API
-  - Text and image input
-  - 20% lower token prices than GPT-6 Astra, 60% off cached input
+  - Same token prices as GPT-6.2 Astra; 25% faster in the API
 model:
-  name: GPT-6.2 Astra
-  version: "6.2"
-  released: 2026-11-17
-  announcement: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+  name: GPT-6.3 Astra
+  version: "6.3"
+  released: 2026-12-11
+  announcement: https://openai.com/index/introducing-gpt-6-3-astra/
   context: 1.05M tokens
   api_price: $8 / $40
 benchmarks:
-  - name: Agents' Last Exam v1.1
-    value: 78.3%
-    note: Xhigh effort
-    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
-    as_of: 2026-11-17
+  - name: Terminal-Bench 4.1
+    value: 67.3%
+    note: effort not stated; OpenAI says medium scores highest
+    source: https://openai.com/index/introducing-gpt-6-3-astra/
+    as_of: 2026-12-12
   - name: Terminal-Bench-Science 0.1
-    value: 77.1%
-    note: best effort setting in the chart
-    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
-    as_of: 2026-11-17
-  - name: AutomationBench
-    value: 52.4%
-    note: v1.0.6, best effort setting
-    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
-    as_of: 2026-11-17
-  - name: FrontierCode 2.0
-    value: 44.2%
-    note: Max effort
-    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
-    as_of: 2026-11-17
+    value: 78.9%
+    note: effort not stated
+    source: https://openai.com/index/introducing-gpt-6-3-astra/
+    as_of: 2026-12-12
+  - name: FrontierCode-AA 2.0
+    value: 48.4%
+    note: effort not stated
+    source: https://openai.com/index/introducing-gpt-6-3-astra/
+    as_of: 2026-12-12
   - name: AA Intelligence Index v5
-    value: "62.1"
-    note: v5.0.1
-    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
-    as_of: 2026-11-17
-  - name: BenchCAD 2.1 Core
-    value: "83"
-    source: https://openai.com/index/introducing-gpt-6-2-astra-sol/
-    as_of: 2026-11-17
+    value: "64.0"
+    note: v5.0.2
+    source: https://openai.com/index/introducing-gpt-6-3-astra/
+    as_of: 2026-12-12
+  - name: Vals Index v2.3
+    value: 71.7%
+    note: professional work
+    source: https://openai.com/index/introducing-gpt-6-3-astra/
+    as_of: 2026-12-12
+  - name: Vals Code Migration v1.1
+    value: 89.6%
+    source: https://openai.com/index/introducing-gpt-6-3-astra/
+    as_of: 2026-12-12
 aliases:
   - GPT Astra
 monitor:
