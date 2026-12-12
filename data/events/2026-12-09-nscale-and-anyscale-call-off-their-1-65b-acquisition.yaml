@@ -1,0 +1,22 @@
+date: 2026-12-09
+date_precision: day
+title: Nscale and Anyscale call off their $1.65B acquisition
+label: "Nscale–Anyscale deal off"
+organization: Nscale / Anyscale
+product:
+  - Ray
+category: m_and_a
+event_type: announcement
+significance: 1
+is_developer_tooling: true
+description: The AI cloud and the company behind Ray end the all-stock deal agreed on July 30, which Bloomberg valued at $1.65B, and replace it with a partnership. An Anyscale inference service on Nscale infrastructure is to be offered through OpenRouter, and both stay independent.
+tags:
+  - compute
+  - open-source
+source_url: https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement
+source_type: primary
+secondary_sources:
+  - https://www.anyscale.com/blog/building-a-multi-cloud-full-stack-ai-platform
+  - https://stockanalysis.com/news/nscale-drops-anyscale-deal-cash-crunch/
+verification: verified
+notes: Nscale calls the end mutual; Anyscale says it decided to walk away. Neither gives a reason; Bloomberg reports a cash crunch at Nscale, whose IPO has slipped to 2027. The deal value is from Nscale's IPO filing as reported, not from either company's post. Ray stays open source under the PyTorch Foundation.
