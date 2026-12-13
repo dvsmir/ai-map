@@ -1,0 +1,19 @@
+date: 2026-12-10
+date_precision: day
+title: Rogo raises $400M Series E at a $3.75B valuation
+label: "Rogo $400M"
+organization: Rogo
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Bessemer Venture Partners and General Catalyst co-lead the round for the AI platform used by investment banks and investors. Rogo says it passed $100M in ARR, nearly 6x since January, and serves more than 500 firms, including seven of the eight largest global investment banks.
+tags:
+  - finance
+  - enterprise
+source_url: https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/
+verification: verified
+notes: Rogo's post shows no date; the day is from TechCrunch. Sapphire, Pershing Square, Hedosophia and Geodesic also joined. The previous round was a $160M Series D in April 2026.

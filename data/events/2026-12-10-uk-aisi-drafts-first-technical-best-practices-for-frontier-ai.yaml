@@ -1,0 +1,18 @@
+date: 2026-12-10
+date_precision: day
+title: UK AISI drafts its first technical best practices for frontier AI developers
+label: "AISI draft best practices"
+organization: UK AI Security Institute
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: The institute publishes first drafts of three practices for frontier labs, covering monitoring of high-risk internal deployments, transparency about how far AI R&D is automated, and risk documentation before high-stakes work. They are discussion drafts meant to support existing commitments such as the White House Accord on Super Intelligence, not certification.
+tags:
+  - safety
+  - standards
+  - uk
+source_url: https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices
+source_type: primary
+verification: verified
+notes: Anthropic, Google DeepMind, Meta, OpenAI, METR and Guidelight AI Standards gave input on earlier drafts, which AISI says does not imply endorsement. Feedback is invited over the coming months; no deadline given. Follows AISI's October 2026 post on eight priority areas.

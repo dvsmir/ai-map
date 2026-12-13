@@ -1,0 +1,21 @@
+date: 2026-12-09
+date_precision: day
+title: UK CMA investigates Meta over rival AI agents on WhatsApp
+label: "CMA probes Meta on WhatsApp"
+organization: UK Government / Meta
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: The Competition and Markets Authority opens a Competition Act abuse-of-dominance case into Meta blocking third-party AI assistants and agents from WhatsApp, including withdrawing access some had, while giving its own Muse agent a prominent place. The CMA says it is minded to impose interim measures that would restore the earlier terms for rivals during the investigation.
+tags:
+  - regulation
+  - competition
+  - agents
+source_url: https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp
+source_type: primary
+secondary_sources:
+  - https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk
+  - https://www.itv.com/news/2026-12-09/competition-watchdog-investigates-meta-over-rival-ai-access-to-whatsapp
+verification: verified
+notes: Meta launched Muse in the UK on 2026-11-23. The CMA stresses no finding of infringement has been made; Meta must be heard before any interim measures. The European Commission has run a similar antitrust probe since December 2025.

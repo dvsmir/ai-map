@@ -1,0 +1,18 @@
+date: 2026-12-11
+date_precision: day
+title: Maryland declares a state of emergency over AI-driven cyberattacks
+label: "Maryland cyber emergency"
+organization: State of Maryland
+category: safety_security
+event_type: incident
+significance: 1
+is_developer_tooling: false
+description: Governor Wes Moore's executive order follows a series of incidents that took the state's unemployment insurance system offline, which the state attributes to attackers using AI tools to find and exploit weaknesses faster than defenders can respond. The National Guard's cyber units are assisting state agencies.
+tags:
+  - cybersecurity
+  - government
+  - incident
+source_url: https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc
+source_type: primary
+verification: verified
+notes: The BEACON unemployment system stopped accepting new claims; the release gives no count of incidents or affected people. The same day the White House issued NSPM-19 on federal cyber defense.

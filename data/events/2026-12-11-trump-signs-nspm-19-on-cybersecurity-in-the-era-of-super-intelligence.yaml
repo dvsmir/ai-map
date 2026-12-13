@@ -1,0 +1,19 @@
+date: 2026-12-11
+date_precision: day
+title: Trump signs NSPM-19 on cybersecurity in the era of super intelligence
+label: "NSPM-19 cyber memo"
+organization: US Government
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: The memorandum orders civilian agencies to use AI tools where effective to inventory internet-facing systems within 30 days, assess and fix risks within 90, and replace end-of-life systems within a year. It also sets up outreach on secure AI test environments for critical infrastructure and updates incident response for simultaneous AI-driven attacks across agencies.
+tags:
+  - cybersecurity
+  - government
+source_url: https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
+source_type: primary
+secondary_sources:
+  - https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/
+verification: verified
+notes: Title "Strengthening American Cybersecurity in the Era of Super Intelligence". Builds on Executive Order 14409 (June 2026). Released on the evening of Friday, December 11 (Federal News Network).

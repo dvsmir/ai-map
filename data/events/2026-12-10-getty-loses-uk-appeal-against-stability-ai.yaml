@@ -1,0 +1,21 @@
+date: 2026-12-10
+date_precision: day
+title: Getty loses its UK copyright appeal against Stability AI
+label: "Getty v Stability appeal"
+organization: Getty Images / Stability AI
+category: policy
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: The Court of Appeal of England and Wales unanimously dismisses Getty's appeal over Stable Diffusion. It holds that an "article" under the secondary-infringement provisions must be tangible, so model weights downloaded into the UK do not qualify, and agrees that a model is an infringing copy only if it contains a copy of the works.
+tags:
+  - copyright
+  - legal
+  - uk
+source_url: https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599
+source_type: reference
+secondary_sources:
+  - https://www.pinsentmasons.com/Out-Law/News/Getty-loses-appeal-over-AI-copyright-claims
+  - https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion
+verification: verified
+notes: "[2026] EWCA Civ 1599; lead judgment by Arnold LJ, with Moylan and Meade LJJ agreeing. On the tangibility point the court disagreed with the High Court (November 2025), which had dismissed the claims on the infringing-copy point. Getty's separate US lawsuit continues."

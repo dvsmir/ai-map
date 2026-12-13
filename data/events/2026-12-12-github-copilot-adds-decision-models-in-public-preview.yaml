@@ -1,0 +1,21 @@
+date: 2026-12-12
+date_precision: day
+title: GitHub Copilot adds decision models in public preview
+label: "Copilot decision models"
+organization: GitHub
+product:
+  - GitHub Copilot
+category: decision_model
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: Copilot's SDK and CLI can now ask decision models yes/no, multiple-choice and scoring questions and get a probability per answer in one pass, for routing and classification inside agents and scripts. The SDK takes up to 32 questions per request; the models are gpt-6-luna-decisions and microsoft-decision-1-1, on all Copilot plans.
+tags:
+  - decision-model
+  - agents
+  - cli
+source_url: https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/
+source_type: primary
+verification: verified
+tools: [github-copilot]
+notes: For programmatic and headless use only; the models do not appear in interactive model pickers. The CLI uses copilot -p with a --decision option and can emit JSONL. No pricing given.

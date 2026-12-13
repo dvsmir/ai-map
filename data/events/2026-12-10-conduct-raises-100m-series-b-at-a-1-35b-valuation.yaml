@@ -1,0 +1,19 @@
+date: 2026-12-10
+date_precision: day
+title: Conduct raises $100M Series B at a $1.35B valuation
+label: "Conduct $100M"
+organization: Conduct
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: true
+description: ICONIQ leads the round, under six months after a $60M Series A, for the London startup whose AI reads the code, configuration and processes behind ERP and CRM systems such as SAP to plan changes before anyone writes code. Conduct says revenue grew 25x since January; customers include Rio Tinto, DHL, Daimler Truck and Continental.
+tags:
+  - enterprise
+  - legacy-code
+source_url: https://www.conduct.ai/blog/conduct-raises-100-million
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
+verification: verified
+notes: Index Ventures and Creandum also invested. Founded in 2024 by three former Palantir employees (TechCrunch).

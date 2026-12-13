@@ -1,0 +1,20 @@
+date: 2026-12-10
+date_precision: day
+title: Runlayer raises $90M Series B to govern enterprise AI agents
+label: "Runlayer $90M"
+organization: Runlayer
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: true
+description: ICONIQ leads the round for the control layer that secures and governs agents, MCP tools and model calls across a company, its third raise in about a year for $132M in total. Runlayer says more than a trillion AI events have passed through it; customers include AppLovin, Klaviyo, PagerDuty and Hertz.
+tags:
+  - agents
+  - mcp
+  - security
+source_url: https://www.runlayer.com/blog/series-b
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/
+verification: verified
+notes: TechCrunch reports an $850M valuation, a preemptive round closed in under a week, and angel checks from Satya Nadella and Mustafa Suleyman; Runlayer's post does not state a valuation. Headline joined; Khosla Ventures and Felicis increased their stakes.
