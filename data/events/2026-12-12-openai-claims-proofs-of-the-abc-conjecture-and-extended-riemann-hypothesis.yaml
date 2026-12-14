@@ -1,0 +1,19 @@
+date: 2026-12-12
+date_precision: day
+title: OpenAI claims proofs of the abc conjecture and the extended Riemann hypothesis
+label: "OpenAI abc and ERH claims"
+organization: OpenAI
+category: research_benchmark
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Twelve new AI-generated manuscripts in OpenAI's math repository claim proofs of the extended Riemann hypothesis for Dedekind zeta functions, the abc conjecture, Vojta's conjecture, Schanuel's conjecture and other open problems in transcendence and Diophantine geometry. None has been peer reviewed or confirmed by mathematicians.
+tags:
+  - math
+  - research
+source_url: https://github.com/openai/math/blob/main/history.md
+source_type: primary
+secondary_sources:
+  - https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/
+verification: verified
+notes: The repository does not name the model. Its history entry notes that Anthropic's Levent Alpöge announced Claude-assisted results on some of the same problems on 2026-12-07. Per The Decoder, MIT's Andrew Sutherland found the Lean files pass his checks, which cover only the Lean statements, and Abhishek Saha called the roughly 150-page ERH proof very strange.

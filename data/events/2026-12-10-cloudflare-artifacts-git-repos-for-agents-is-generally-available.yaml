@@ -1,0 +1,20 @@
+date: 2026-12-10
+date_precision: day
+title: Cloudflare Artifacts, Git repos for agents, is generally available
+label: "Cloudflare Artifacts GA"
+organization: Cloudflare
+product:
+  - Cloudflare Artifacts
+category: agent_platform
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Cloudflare's on-demand Git hosting for agents and platforms, one Durable Object per repository, opens to all customers including the free tier. It holds more than 40M repositories, about 5x in 90 days, with over 500K new repos a day and about 1.5B operations a month; paid use costs $0.15 per 1,000 operations after 10,000 a month.
+tags:
+  - agents
+  - git
+  - infrastructure
+source_url: https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
+source_type: primary
+verification: verified
+notes: The GA release adds local development, a shallow-fork API and a Git engine rewritten from Zig to TypeScript. Storage is $0.50 per GB-month after the first 1 GB; per-repository pricing ($0.01 per repo after 100,000 a month) is marked as coming soon. Peak of 750K repos created in a day.

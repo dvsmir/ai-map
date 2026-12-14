@@ -1,0 +1,20 @@
+date: 2026-12-10
+date_precision: day
+title: Virginia governor proposes emergency powers over dangerous AI models
+label: "Virginia AI agenda"
+organization: State of Virginia
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Governor Abigail Spanberger's agenda for the 2027 General Assembly would let the governor restrict computing power for dangerous AI models during a declared state of emergency, with fines of $1M a day for companies that do not comply. It also proposes safety controls for frontier developers and criminal penalties for removing safeguards from open-weight models to commit crimes.
+tags:
+  - regulation
+  - frontier-ai
+  - us-states
+source_url: https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html
+source_type: primary
+secondary_sources:
+  - https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/
+verification: verified
+notes: Proposals, not law; sponsoring legislators start in January. The package also covers strict platform liability for AI-generated child sexual abuse material (damages up to $1M per penalty), a ban on surveillance-based wage and price setting, algorithmic gambling promotions and a right to sue over deceptive deepfakes.

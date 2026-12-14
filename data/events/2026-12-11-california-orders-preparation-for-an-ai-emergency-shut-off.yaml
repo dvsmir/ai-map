@@ -1,0 +1,18 @@
+date: 2026-12-11
+date_precision: day
+title: California orders preparation for an AI emergency shut-off
+label: "California EO N-16-26"
+organization: State of California
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Governor Newsom's Executive Order N-16-26 tells state agencies to set guidelines for risk containment including an emergency shut-off procedure for rogue AI, to define metrics on recursive self-improvement that developers should disclose, and to replace encryption with methods robust to AI and quantum attacks. It prepares agencies for pending bills and places no new obligations on AI developers.
+tags:
+  - regulation
+  - safety
+  - us-states
+source_url: https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/
+source_type: primary
+verification: verified
+notes: The order number is from the linked PDF's file name. Caps on recursive self-improvement, shutdown protocols and independent testing appear as recommendations from the November expert report and pending legislative proposals; SB 53 (2025) already requires frontier safety frameworks. No deadlines given.

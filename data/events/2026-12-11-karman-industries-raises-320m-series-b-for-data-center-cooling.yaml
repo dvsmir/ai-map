@@ -1,0 +1,20 @@
+date: 2026-12-11
+date_precision: day
+title: Karman Industries raises $320M Series B for AI data-center cooling
+label: "Karman $320M"
+organization: Karman Industries
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Interlagos and Riot Ventures lead the round at a $1.6B post-money valuation, with Google, Microsoft and Jane Street participating. Karman's waterless heat processing unit uses carbon dioxide to move 10 MW of heat; first commercial units are due from its Gigawerx-1 factory near Los Angeles in summer 2027.
+tags:
+  - data-centers
+  - cooling
+  - infrastructure
+source_url: https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+source_type: press
+secondary_sources:
+  - https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling
+verification: verified
+notes: No company press release found. Karman claims one unit replaces five conventional chillers with 10% less power and 80% less space, and reports demand for more than 3 GW (about 3,000 units); these are the company's claims.
