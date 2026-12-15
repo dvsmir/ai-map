@@ -22,41 +22,39 @@ features:
   - Off-peak prices at half the peak rate
   - Up to 384K output tokens
 model:
-  name: DeepSeek-V4.1-Flash-1017
-  version: V4.1 Flash-1017
-  released: 2026-10-17
+  name: DeepSeek-V4.1-Flash-1214
+  version: V4.1 Flash-1214
+  released: 2026-12-14
   announcement: https://api-docs.deepseek.com/updates/
   open_weights: true
   context: 1M tokens
   api_price: $0.30 / $1.20 (peak)
 benchmarks:
-  - name: DeepSWE v1.1
-    value: 77.0%
-    note: Mini-SWE-V2 harness
-    source: https://api-docs.deepseek.com/updates/
-    as_of: 2026-10-17
-  - name: Terminal-Bench 4.0
-    value: 42.3%
+  - name: Terminal Bench 4.1
+    value: "61.1"
     note: Claude Code harness
     source: https://api-docs.deepseek.com/updates/
-    as_of: 2026-10-17
-  - name: AutomationBench
-    value: 60.5%
-    note: v1.0.6
+    as_of: 2026-12-15
+  - name: Terminal Bench Science 0.1
+    value: "46.5"
+    note: Claude Code harness
     source: https://api-docs.deepseek.com/updates/
-    as_of: 2026-10-17
-  - name: Chartography (with tools)
-    value: 83.0%
+    as_of: 2026-12-15
+  - name: SWE-sweep
+    value: "13.1"
+    note: Claude Code harness
     source: https://api-docs.deepseek.com/updates/
-    as_of: 2026-10-17
-  - name: HLE (no tools)
-    value: 42.6%
+    as_of: 2026-12-15
+  - name: OSWorld V2.1
+    value: "83.3"
+    note: official offline subset, 82 tasks
     source: https://api-docs.deepseek.com/updates/
-    as_of: 2026-10-17
-  - name: ProgramBench
-    value: 29.1%
+    as_of: 2026-12-15
+  - name: THU-ResearchMath
+    value: "65.7"
+    note: private set of 65 research-level problems
     source: https://api-docs.deepseek.com/updates/
-    as_of: 2026-10-17
+    as_of: 2026-12-15
 aliases:
   - DeepSeek
 monitor:

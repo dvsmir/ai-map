@@ -1,0 +1,20 @@
+date: 2026-12-14
+date_precision: day
+title: Cloudflare signs an $8.6B CPU compute deal with an unnamed AI company
+label: "Cloudflare $8.6B AI deal"
+organization: Cloudflare
+category: infrastructure
+event_type: partnership
+significance: 1
+is_developer_tooling: false
+description: A seven-year agreement with an unnamed US AI company is worth more than $8.6 billion, of which $7.9 billion is dedicated CPU compute capacity and over $750 million an expanded commitment to Cloudflare's cloud services. Cloudflare plans about $2.3 billion of extra capital spending and full delivery by the end of fiscal 2027.
+tags:
+  - compute
+  - cpu
+  - agents
+source_url: https://cloudflare.net/news/news-details/2026/Cloudflare-Announces-8-6-Billion-Agreement-with-Leading-AI-Company/default.aspx
+source_type: primary
+secondary_sources:
+  - https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm
+verification: verified
+notes: Facts checked against the press release as filed with the SEC (8-K exhibit 99.1). Average annual contract value above $1.2 billion; about 45% of capacity by the end of fiscal Q2 2027. Cloudflare says CPUs handle the high-volume work of running AI workflows and that the deal barely changes its fiscal 2026 guidance.

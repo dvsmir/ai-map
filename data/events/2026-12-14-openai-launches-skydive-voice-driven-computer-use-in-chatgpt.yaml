@@ -1,0 +1,24 @@
+date: 2026-12-14
+date_precision: day
+title: OpenAI launches Skydive, voice-driven computer use in ChatGPT
+label: "ChatGPT Skydive"
+organization: OpenAI
+product:
+  - Skydive
+  - ChatGPT desktop app
+category: consumer_ai
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: A new mode in the ChatGPT desktop app for macOS watches a live video feed of the screen and clicks, types and moves between apps while the user talks or types, pausing before sends and permanent deletes. OpenAI says it responds 17x to 26x faster than ChatGPT's earlier computer use and takes about 2 minutes per OSWorld 2.1 task instead of 11, at similar accuracy.
+tags:
+  - computer-use
+  - voice
+  - agents
+source_url: https://openai.com/index/meet-skydive
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+verification: verified
+tools: [chatgpt-desktop]
+notes: For Pro users outside the EEA, UK and Switzerland and for Business Premium users; Windows is planned. Weekly limits if the whole allowance goes to Skydive range from 5 hours (Pro 100, Business Premium) to 25 hours (Pro 500, Default tier). The speed comparison is against GPT-6.1 Terra's computer use on its Fast tier.

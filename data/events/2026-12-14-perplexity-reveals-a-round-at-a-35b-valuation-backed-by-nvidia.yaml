@@ -1,0 +1,20 @@
+date: 2026-12-14
+date_precision: day
+title: Perplexity reveals a round at a $35B valuation backed by Nvidia
+label: "Perplexity at $35B"
+organization: Perplexity
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: In a year-end post, CEO Aravind Srinivas says Perplexity's latest round closed at a $35 billion valuation with substantial backing from Nvidia, without giving the amount. He reports revenue up 4.5x year on year, enterprise at 48% of revenue, and over 1 quadrillion tokens processed this year, 74% of them for agent tasks.
+tags:
+  - search
+  - nvidia
+source_url: https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+source_type: press
+secondary_sources:
+  - https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/
+  - https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation
+verification: verified
+notes: Perplexity published no announcement of its own; the source is Srinivas's LinkedIn post as reported by TechCrunch. Round size and other investors were not disclosed, and the post does not say when the round closed. The previous reported round was $200M at $20B in September 2025 (TechCrunch). Perplexity's research will also feed Nvidia's Nemotron open-weight models.

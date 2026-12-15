@@ -1,0 +1,24 @@
+date: 2026-12-14
+date_precision: day
+title: Google launches a free Gemini agent for consumers
+label: "Gemini agent (consumer)"
+organization: Google
+product:
+  - Gemini agent
+  - Gemini 4 Live
+category: always_on_agent
+event_type: launch
+significance: 2
+is_developer_tooling: false
+description: An Agent tab in the Gemini app keeps plans and background tasks in one ongoing conversation, connected to Gmail, Calendar and Drive, and can call businesses and check out with Google Pay in some countries. It is free for eligible users in the US, Canada, Australia and South Korea on Android, iOS, web, macOS and Windows, and a new Gemini 4 Live model lets voice and camera sessions start tasks that keep running afterwards.
+tags:
+  - agents
+  - consumer
+  - voice
+source_url: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+  - https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/
+verification: partially_verified
+notes: The consumer counterpart of the business agent (October 8, opened worldwide December 9). Google's post by Josh Woodward shows no date; the day is from TechCrunch and The Decoder. More countries are due early next year; the Gemini Live upgrade rolls out globally except the UK and EEA, in 70+ languages. Business calling works in the US, Canada, Australia and New Zealand; Google Pay checkout is US-only.
