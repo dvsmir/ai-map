@@ -1,0 +1,19 @@
+date: 2026-12-14
+date_precision: day
+title: OpenAI claims a proof of Beal's conjecture
+label: "OpenAI Beal claim"
+organization: OpenAI
+category: research_benchmark
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: Four more AI-generated manuscripts in OpenAI's math repository claim a proof of Beal's conjecture, which would also give a new proof of Fermat's Last Theorem, and a resolution of the Erdős–Mollin–Walsh conjecture on three consecutive powerful integers. As with the earlier batches, nothing has been peer reviewed or checked independently.
+tags:
+  - math
+  - research
+source_url: https://github.com/openai/math/blob/main/history.md
+source_type: primary
+secondary_sources:
+  - https://ai.info/news/openai-beal-conjecture-claimed-proof
+verification: verified
+notes: The third batch of claims in two weeks, after the smooth 4D Poincaré disproof (2026-12-04) and the abc and extended Riemann hypothesis claims (2026-12-12). The repository does not name the model. Per AI.info, OpenAI also released a Lean formalization that uses a different proof from the manuscript, and the Beal Prize rules (held by the AMS) require peer-reviewed publication and two years of acceptance.

@@ -1,0 +1,21 @@
+date: 2026-12-15
+date_precision: day
+title: Google DeepMind releases Lyria 4
+label: "Lyria 4"
+organization: Google DeepMind
+product:
+  - Lyria 4
+  - Google Flow Music
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: DeepMind's new music model plans a song (structure, tempo, instruments, lyrics) before generating 48kHz tracks of 45 seconds to five minutes, and can build on a user's own recordings, rewrite single sections or swap instrument stems. It launches in Google Flow Music and YouTube Dream Track for Shorts and is rolling out in the Gemini API and AI Studio.
+tags:
+  - music
+  - audio
+  - generative-media
+source_url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+source_type: primary
+verification: verified
+notes: The API accepts instrumental uploads only for now, with vocal uploads coming. Early preview in the Gemini app for eligible Google AI Ultra subscribers; private API preview for Gemini for business. Output carries a SynthID watermark.

@@ -1,0 +1,20 @@
+date: 2026-12-15
+date_precision: day
+title: Google releases Gemini Decision 2
+label: "Gemini Decision 2"
+organization: Google
+product:
+  - Gemini Decision 2
+  - Gemini Decisions API
+category: decision_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Google's second decision model takes text, images, audio, video and PDFs with up to 256K tokens of context and answers in 120 to 170 ms through the Gemini Decisions API. Input costs $0.10 per million tokens with output free, and Google says it ties for first on the Artificial Analysis Decision Index at 79, 13 points above its predecessor.
+tags:
+  - decision-model
+  - api
+source_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+source_type: primary
+verification: verified
+notes: Available in Google AI Studio (with a no-cost tier) and in public preview for enterprises through Gemini for business on Google Cloud; also usable through OpenRouter, LangChain, Vercel, LiteLLM, OpenCode and others. Google says users have scored more than 30 billion decisions since the Decisions API launched the month before; that launch and Gemini Decision 1 are not in the dataset yet.

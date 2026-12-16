@@ -1,0 +1,19 @@
+date: 2026-12-15
+date_precision: day
+title: All Purpose debuts with $180M for multi-agent systems
+label: "All Purpose $180M"
+organization: All Purpose
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: A startup founded in August 2026 comes out of stealth with $180 million in early-stage funding led by NEA, with Menlo Ventures, First Round, Sequoia and others, to build infrastructure for teams of AI agents that chooses models, tools and human oversight per task. The Wall Street Journal put its valuation just above $1 billion.
+tags:
+  - agents
+  - multi-agent
+source_url: https://rss.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html
+source_type: primary
+secondary_sources:
+  - https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea
+verification: verified
+notes: The press release states the amount and investors but no valuation; the valuation and "three rounds, latest a Series A" come from The Next Web citing the WSJ. CEO Andrew Schoen (an NEA partner), CTO John Dickerson (former Mozilla.ai CEO), Chief Scientific Officer Furong Huang (University of Maryland). No revenue yet, per the reports.

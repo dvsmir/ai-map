@@ -1,0 +1,21 @@
+date: 2026-12-15
+date_precision: day
+title: Sakana AI releases Sakana Code, an open-source coding agent, with Fugu Max v2
+label: "Sakana Code"
+organization: Sakana AI
+product:
+  - Sakana Code
+  - Fugu Max v2
+category: cli_agent
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Sakana's coding and research agent ships as a macOS app and a CLI for macOS and Linux, with the core engine and CLI under Apache 2.0, and defaults to the new Fugu Max v2 at $1.00 input and $4.50 output per million tokens. Sakana reports a 75.4% average across five coding benchmarks at $0.57 per task, ahead of Codex (72.5%) and Pi (73.4%) running the same model.
+tags:
+  - coding-agent
+  - open-source
+  - japan
+source_url: https://sakana.ai/sakana-code-release/
+source_type: primary
+verification: verified
+notes: Fugu Max v2 is also sold through Sakana's API. Benchmarks are Sakana's own runs, e.g. Terminal-Bench 4.0 72.2% and DeepSWE 85.0% for Fugu Max v2. No Windows version yet.

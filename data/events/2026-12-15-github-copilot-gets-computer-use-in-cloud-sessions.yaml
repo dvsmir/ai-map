@@ -1,0 +1,22 @@
+date: 2026-12-15
+date_precision: day
+title: GitHub Copilot gets computer use in cloud sessions
+label: "Copilot cloud computer use"
+organization: GitHub
+product:
+  - GitHub Copilot
+  - GitHub Copilot app
+category: cloud_coding_agent
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: Copilot's cloud agent can now run, test and debug applications in its cloud sandbox, using desktop apps and a preinstalled browser, and attach screenshots and videos of what it did for review, with nothing to set up locally. It works wherever Copilot runs cloud sessions, including the Copilot app, VS Code, github.com and GitHub Mobile.
+tags:
+  - computer-use
+  - agents
+  - cloud
+source_url: https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/
+source_type: primary
+verification: verified
+tools: [github-copilot, copilot-app]
+notes: Computer use came to the Copilot CLI and app as a local preview on 2026-10-01. The changelog does not say which plans get it or whether it is in preview. The same day GitHub put pull request artifacts (an Artifacts tab for Markdown or HTML evidence) into public preview and let Agent Merge fix review feedback and code scanning alerts.

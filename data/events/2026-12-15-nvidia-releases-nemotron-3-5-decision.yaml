@@ -1,0 +1,20 @@
+date: 2026-12-15
+date_precision: day
+title: Nvidia releases Nemotron 3.5 Decision, its first decision model
+label: "Nemotron 3.5 Decision"
+organization: Nvidia
+product:
+  - Nemotron 3.5 Decision
+category: decision_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: An open 8B model that picks among predefined answers (lists, yes/no, rubric scores) and returns a probability for each instead of generating text, with weights on Hugging Face in NVFP4 and BF16. Nvidia reports a median of about 18 ms per decision on one RTX PRO 6000 and partner results such as 98.7% correct on 4,062 held-out SAP invoice decisions.
+tags:
+  - decision-model
+  - open-weights
+  - agents
+source_url: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+source_type: primary
+verification: verified
+notes: Announced with Nemotron 4 on 2026-12-01 as due later in December. Also on OpenRouter, Amazon SageMaker JumpStart, Google Cloud, Microsoft Foundry and several GPU clouds, and runs locally with vLLM, SGLang or llama.cpp. The blog post does not name the license. Partner figures (CrowdStrike, Thoughtworks, SAP, Docusign) use different data and are not comparable.

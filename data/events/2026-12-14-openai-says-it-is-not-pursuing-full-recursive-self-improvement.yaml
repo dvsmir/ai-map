@@ -1,0 +1,18 @@
+date: 2026-12-14
+date_precision: day
+title: OpenAI says it is not pursuing full recursive self-improvement
+label: "OpenAI on self-improvement"
+organization: OpenAI
+category: safety_security
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: In a post on keeping human understanding of AI, OpenAI says humans must present evidence before large training runs and review safety cases before training or deploying the resulting systems, and that it would rather never build superintelligence than give up human control. It plans benchmarks for the gap between what AI produces and what people can verify, to inform when development should slow or pause.
+tags:
+  - safety
+  - alignment
+  - superintelligence
+source_url: https://openai.com/index/preserving-human-understanding/
+source_type: primary
+verification: verified
+notes: Written by Head of Alignment Kai Chen. The internal team called "RSI" is renamed Research Intelligence. OpenAI calls on every frontier lab to make the same commitment and for shared rules on development pacing. Follows its proposal of limits on superintelligence (2026-11-30).

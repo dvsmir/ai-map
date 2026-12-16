@@ -1,0 +1,18 @@
+date: 2026-12-15
+date_precision: day
+title: Anthropic proposes laws to embed independent evaluators in frontier AI labs
+label: "Anthropic embedded evaluators"
+organization: Anthropic
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Anthropic asks lawmakers to require independent verification organizations with ongoing, on-site access to frontier developers above revenue or spending thresholds and to models trained with more than 10^25 FLOPs, starting with loss of control and automated AI R&D. Their public reports would be advisory, but governments could seek fines or court orders restricting development or deployment if problems are not fixed.
+tags:
+  - regulation
+  - evaluations
+  - safety
+source_url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+source_type: primary
+verification: verified
+notes: Anthropic says it already hosts an embedded team from METR and hopes for legislation in 2027. Evaluators would get roughly the access of internal safety staff (internal models, compute, documents, employee conversations), with narrow carve-outs such as privileged material and customer data; developers could redact reports only for defined reasons.

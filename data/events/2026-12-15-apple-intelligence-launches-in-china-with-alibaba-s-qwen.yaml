@@ -1,0 +1,23 @@
+date: 2026-12-15
+date_precision: day
+title: Apple Intelligence launches in China with Alibaba's Qwen
+label: "Apple Intelligence in China"
+organization: Apple / Alibaba
+product:
+  - Apple Intelligence
+  - Qwen
+category: consumer_ai
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: iOS 27.3, iPadOS 27.3 and macOS 27.3 bring the first Apple Intelligence features to mainland China, including Live Translation, Writing Tools, Visual Intelligence, Genmoji and notification summaries, with Alibaba's Qwen model built into Siri, Writing Tools and Visual Intelligence. Siri AI and the other next-generation features from WWDC 2026 are not included.
+tags:
+  - china
+  - apple
+  - consumer
+source_url: https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/
+source_type: primary
+secondary_sources:
+  - https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/
+verification: verified
+notes: Apple's China newsroom post is dated December 15 (Beijing time); MacRumors reported the releases on December 14 US time. Requires iPhone 15 Pro or later, iPad mini (A17 Pro) or M1 iPads and later, or M1 Macs and the MacBook Neo, with Siri and the device set to English or Simplified Chinese. Qwen also writes original text inside Writing Tools.
