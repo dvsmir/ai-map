@@ -1,0 +1,20 @@
+date: 2026-12-15
+date_precision: day
+title: Claude Code adds voice conversations in beta
+label: "Claude Code voice"
+organization: Anthropic
+product:
+  - Claude Code
+category: cli_agent
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: Users can now talk with Claude in Claude Code sessions on the web and desktop app, choosing Talk to Claude to describe tasks aloud while Claude keeps working and reports back by voice. It works in cloud and local sessions, in beta for Pro, Max, Ultra and Team plans.
+tags:
+  - voice
+  - coding-agent
+source_url: https://claude.com/changelog/voice-conversations-in-claude-code
+source_type: primary
+verification: verified
+tools: [claude-code]
+notes: The changelog does not mention mobile or Enterprise plans.

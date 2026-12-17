@@ -1,0 +1,22 @@
+date: 2026-12-16
+date_precision: day
+title: FTC requires Google to pay a record $1B over Gemini and children's privacy
+label: "FTC $1B Gemini settlement"
+organization: US Government / Google
+product:
+  - Gemini
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: Google agreed to pay $1 billion, the largest penalty for a violation of the Children's Online Privacy Protection Rule, to settle FTC charges that it turned Gemini and Gemini-powered chat in Search on by default for children under 13 without parental consent. The order requires parental controls to switch Gemini off, a Search version without AI chat for under-13s and deletion of children's Gemini data.
+tags:
+  - regulation
+  - children
+  - privacy
+source_url: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
+verification: verified
+notes: The Commission voted 2-0 to file the complaint and stipulated order in the Northern District of California; it takes effect once the judge signs it. Per TechCrunch, the previous COPPA record was TikTok's $400 million. Google also announced controls for schools and parents the same day.

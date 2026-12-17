@@ -1,0 +1,21 @@
+date: 2026-12-16
+date_precision: day
+title: Cognition acquires Zellic and its V12 agent for Devin Security
+label: "Cognition buys Zellic"
+organization: Cognition
+product:
+  - Devin Security
+  - V12
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: true
+description: Cognition is buying the security research firm Zellic, founded by competitive hackers, and its autonomous vulnerability research system V12, which grew out of Zellic's DARPA AI Cyber Challenge work. V12 will power Devin Security, including Devin Red Teaming; terms were not disclosed.
+tags:
+  - cybersecurity
+  - acquisition
+source_url: https://cognition.com/blog/zellic-joining-cognition
+source_type: primary
+verification: verified
+tools: [devin]
+notes: Zellic has worked mainly in crypto security for five years, and two of Cognition's earliest engineers came from it. Press coverage calls it Cognition's second security acquisition in two months; the post does not say so.

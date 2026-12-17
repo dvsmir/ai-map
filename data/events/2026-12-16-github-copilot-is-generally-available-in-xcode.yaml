@@ -1,0 +1,21 @@
+date: 2026-12-16
+date_precision: day
+title: GitHub Copilot is generally available in Xcode
+label: "Copilot in Xcode GA"
+organization: GitHub / Apple
+product:
+  - GitHub Copilot
+  - Xcode
+category: ide_assistant
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Copilot now works in Xcode 27.3's built-in coding assistant on every Copilot plan, without a beta version of Xcode, to write code, explore a codebase and make changes across files. It is set up under Xcode's Intelligence settings, and the older GitHub Copilot for Xcode extension stays available.
+tags:
+  - apple
+  - xcode
+source_url: https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/
+source_type: primary
+verification: verified
+tools: [github-copilot]
+notes: The same day GitHub put MCP Apps in the Copilot app into public preview and added weekly scheduled AI scans for code scanning (public preview).

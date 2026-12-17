@@ -1,0 +1,23 @@
+date: 2026-12-16
+date_precision: day
+title: Perplexity releases Hydra 1 Flash, an open-weight model for teams of research agents
+label: "Hydra 1 Flash"
+organization: Perplexity
+product:
+  - Hydra 1 Flash
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: A research model trained with multi-agent reinforcement learning, in which copies of one model coordinate open-ended web research, built with LoRA adapters on the 321B-parameter GLM-5.3-Flash. Weights are on Hugging Face and the harness and CLI are open source; Perplexity says it ranks first among open-weight models on Vals AI's Legal Research Bench v2 and matches Claude Opus 5.5's recall at under a fifth of the cost.
+tags:
+  - open-weights
+  - agents
+  - research
+source_url: https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research
+source_type: primary
+secondary_sources:
+  - https://huggingface.co/perplexity-ai/hydra-1-flash
+  - https://github.com/perplexityai/hydra
+verification: verified
+notes: The blog post does not name a license. On Perplexity's in-house WANDR benchmark, single-agent reward at high effort rose from 29.8% to 63.6% over training. The legal benchmark was run by Vals AI; the Opus comparison is Perplexity's.

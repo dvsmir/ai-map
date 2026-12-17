@@ -1,0 +1,21 @@
+date: 2026-12-16
+date_precision: day
+title: Physical Intelligence raises $1.5B at a $20.6B valuation and unveils π1
+label: "Physical Intelligence $1.5B"
+organization: Physical Intelligence
+product:
+  - π1
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: The robot foundation model startup raised $1.5 billion led by existing backers Avenir and Lux Capital at a $20.6 billion valuation, bringing its total funding to about $3.5 billion. It introduced π1, which it calls an action-native multimodal model, at the same time.
+tags:
+  - robotics
+  - physical-ai
+source_url: https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding
+source_type: press
+secondary_sources:
+  - https://www.pi.website/blog/pi1
+verification: verified
+notes: The company's π1 post could not be read in this run (its site serves a bot challenge), so the source is SiliconANGLE, which attributes the valuation to the startup. Earlier investors include Jeff Bezos, Thrive Capital and CapitalG.

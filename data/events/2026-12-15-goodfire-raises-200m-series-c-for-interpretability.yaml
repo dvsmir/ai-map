@@ -1,0 +1,19 @@
+date: 2026-12-15
+date_precision: day
+title: Goodfire raises $200M Series C for interpretability research
+label: "Goodfire $200M"
+organization: Goodfire
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: The mechanistic interpretability startup raised $200 million in a Series C led by NEA, with Battery Ventures, Sound Ventures and Zanbato joining returning backers such as Lightspeed, Menlo Ventures and Salesforce Ventures. Semafor reports a $2.1 billion post-money valuation.
+tags:
+  - interpretability
+  - safety
+source_url: https://www.goodfire.com/blog/our-series-c
+source_type: primary
+secondary_sources:
+  - https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai
+verification: verified
+notes: The company post gives no valuation; the figure is from Semafor, which says the money goes to compute and hiring toward fully reverse-engineering a large language model, including at least $10 million on an open-weight Qwen model. Founded in 2024; CEO Eric Ho, CTO Daniel Balsam.

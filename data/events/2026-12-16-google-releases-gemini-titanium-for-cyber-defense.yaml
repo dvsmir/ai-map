@@ -1,0 +1,21 @@
+date: 2026-12-16
+date_precision: day
+title: Google releases Gemini Titanium, a frontier model for cyber defense
+label: "Gemini Titanium"
+organization: Google DeepMind
+product:
+  - Gemini Titanium
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Google's cybersecurity model covers vulnerability discovery, exploitation, penetration testing, patching, reverse engineering and security operations, and is sold only to vetted partners through a new Fairwind Beacon tier at $6 input and $30 output per million tokens. Google says it found 140 previously unknown vulnerabilities in Chrome and scored 92.2% pass@1 on SEC-bench Pro.
+tags:
+  - cybersecurity
+  - restricted-access
+source_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+source_type: primary
+secondary_sources:
+  - https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html
+verification: verified
+notes: Eligible users are approved critical-infrastructure operators, allied governments and authorized red-team and security research providers; testing partners include CrowdStrike, Palo Alto Networks, Fortinet, SentinelOne and Zscaler. Access is through the Gemini for business API, with CodeMender support in the coming weeks. Titanium will power Wiz's Red Agent. All results are Google's own.

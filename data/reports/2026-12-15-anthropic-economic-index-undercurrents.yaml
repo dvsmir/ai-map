@@ -1,0 +1,12 @@
+date: 2026-12-15
+title: "Anthropic Economic Index report: Undercurrents"
+publisher: Anthropic
+url: https://www.anthropic.com/research/economic-index-december-2026-report
+kind: analysis
+basis: BEA and BLS data for 63 US industries through Q2 2026, Current Population Survey data, monthly surveys of Claude users (April to October 2026) and about 17,650 respondents linked to Claude conversations from Oct 7 to Nov 13, 2026.
+findings:
+  - text: Labor productivity in the most AI-exposed industries is more than 20% above its late-2022 level, against 3% in less exposed industries; the report estimates AI adds 0.3 to 1 point a year to US productivity growth since 2025.
+  - text: No visible AI effect on unemployment or pay yet; the unemployment gap between AI-exposed and other workers has held at about 1 point since 2022.
+  - text: Among users in more exposed jobs, the share saying AI raises their productivity a lot or enormously rose from 73% in April to 84% in October.
+  - text: Four-year enrollment in computing majors is down just under 20% from its 2024 peak.
+notes: The survey covers Claude users on personal plans only. Anthropic says AI is not the only cause of the productivity gap.

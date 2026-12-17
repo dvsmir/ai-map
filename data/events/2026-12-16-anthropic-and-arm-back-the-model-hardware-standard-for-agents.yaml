@@ -1,0 +1,20 @@
+date: 2026-12-16
+date_precision: day
+title: Anthropic and Arm back the Model Hardware Standard for agents that operate devices
+label: "Model Hardware Standard"
+organization: Anthropic
+product:
+  - Model Hardware Standard
+category: protocol_standard
+event_type: partnership
+significance: 1
+is_developer_tooling: true
+description: Anthropic's Model Hardware Standard, a research-preview specification that lets AI agents operate physical devices through one interface with per-device safety limits, gains Arm as lead co-developer, extending it to fleets of networked devices and to low-power chips such as a temperature sensor's. Anthropic, Arm and HHMI Janelia plan to open-source it.
+tags:
+  - agents
+  - robotics
+  - hardware
+source_url: https://www.anthropic.com/news/model-hardware-standard-arm
+source_type: primary
+verification: verified
+notes: Partners named in the post include Infineon and NXP (chips), Universal Robots (robot arms), AWS (support in its open-source Strands Agents toolkit) and Oracle (robots in data centers and labs). No open-source date or figures given. The standard's first announcement is not in the dataset.

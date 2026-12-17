@@ -1,0 +1,18 @@
+date: 2026-12-16
+date_precision: day
+title: Databricks raises $4B at a $236B valuation
+label: "Databricks $4B"
+organization: Databricks
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: The data and AI platform raised $4 billion in strategic funding led by TPG, co-led by Clearlake, J.P. Morgan Asset Management and T. Rowe Price, and reported an $8 billion revenue run-rate growing more than 70% a year. The money goes to Genie, its always-on autonomous agent for enterprise work, and Unity Ontology, a governed context layer it is open-sourcing.
+tags:
+  - data-platform
+  - enterprise
+  - agents
+source_url: https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year
+source_type: primary
+verification: verified
+notes: The release names no round and says more than 20,000 organizations, including 70% of the Fortune 500, use the platform.

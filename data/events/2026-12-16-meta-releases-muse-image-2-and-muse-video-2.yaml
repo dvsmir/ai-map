@@ -1,0 +1,21 @@
+date: 2026-12-16
+date_precision: day
+title: Meta releases Muse Image 2 and Muse Video 2
+label: "Muse Image 2 / Video 2"
+organization: Meta
+product:
+  - Muse Image 2
+  - Muse Video 2
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Meta's new image and video models generate clips of up to 30 seconds with synchronized audio, build multi-scene videos from one request and extend clips while keeping motion, lighting and sound. They power creation in Muse and Meta AI, Instagram, Edits and Meta's ad tools, and developers can use them through the Meta Model API and Muse Code.
+tags:
+  - video
+  - image
+  - generative-media
+source_url: https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/
+source_type: primary
+verification: verified
+notes: Generated content carries Content Seal, an invisible AI watermark. Successors to Muse Image and Muse Video (July 2026). The post gives no benchmarks or prices.

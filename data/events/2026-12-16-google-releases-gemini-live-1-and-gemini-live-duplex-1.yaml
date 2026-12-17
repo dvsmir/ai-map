@@ -1,0 +1,21 @@
+date: 2026-12-16
+date_precision: day
+title: Google releases Gemini Live 1 and Gemini Live Duplex 1
+label: "Gemini Live Duplex 1"
+organization: Google
+product:
+  - Gemini Live 1
+  - Gemini Live Duplex 1
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Two real-time voice models in the Gemini API and AI Studio, Gemini Live 1 for production voice agents in 70+ languages and Gemini Live Duplex 1, Google's first full-duplex model, which can see, listen and talk at the same time. Google says Duplex 1 debuts first on the Artificial Analysis Speech-to-Speech Index, and Live 1 raises Tau-Bench 3.0 Voice task completion to 88.0% from 79.2%.
+tags:
+  - voice
+  - realtime
+  - api
+source_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+source_type: primary
+verification: verified
+notes: Model ids gemini-live-1 and gemini-live-duplex-1, over WebRTC or WebSocket; Duplex 1 is optimized mainly for English and supports async tool calls and Search grounding. Gemini Live 1 is also rolling out in the Gemini mobile app. The post gives no prices beyond a 95% discount on cached input tokens.
