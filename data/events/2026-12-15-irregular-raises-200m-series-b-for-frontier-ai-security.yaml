@@ -1,0 +1,20 @@
+date: 2026-12-15
+date_precision: day
+title: Irregular raises $200M Series B for frontier AI security
+label: "Irregular $200M"
+organization: Irregular
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: The Tel Aviv lab that tests frontier models' cyber capabilities for AI developers raised a $200 million Series B led by Greenoaks, with Thrive Capital, Sequoia Capital, Redpoint Ventures and Swish Ventures. The money goes to frontier evaluations, defensive AI and containment and control infrastructure for autonomous AI; CNBC reports a $1.5 billion valuation.
+tags:
+  - safety
+  - security
+  - evaluations
+source_url: https://www.irregular.com/research/frontier-ai-security-cannot-trail-capability
+source_type: primary
+secondary_sources:
+  - https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html
+verification: verified
+notes: The company post gives no valuation. Per CNBC, Irregular hosts testing environments for models from OpenAI, Anthropic, Google and Meta and has about 60 employees; its previous round was $80 million in September 2025.

@@ -1,0 +1,21 @@
+date: 2026-12-15
+date_precision: day
+title: Copilot code review gets Max and Adaptive effort levels
+label: "Copilot review Max/Adaptive"
+organization: GitHub
+product:
+  - Copilot code review
+category: code_review
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Copilot code review's Max effort, which runs independent review passes with models from different providers and merges the findings, and Adaptive effort, which picks Lite, Balanced or Max per pull request, became generally available, along with secret, dependency-vulnerability and license scans. GitHub estimates an average review at about $0.25 (Lite), $1.50 (Balanced) and $10 (Max) in AI credits.
+tags:
+  - code-review
+  - security
+  - pricing
+source_url: https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/
+source_type: primary
+verification: verified
+tools: [github-copilot]
+notes: Adaptive becomes the built-in default instead of Balanced on 2027-01-14. Automatic Adaptive reviews are 30% off through 2026-12-31. The scans are off by default.

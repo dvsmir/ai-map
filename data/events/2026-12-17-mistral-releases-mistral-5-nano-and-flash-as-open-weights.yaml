@@ -1,0 +1,21 @@
+date: 2026-12-17
+date_precision: day
+title: Mistral releases Mistral 5 Nano and Flash as open weights
+label: "Mistral 5 Nano/Flash"
+organization: Mistral AI
+product:
+  - Mistral 5 Nano
+  - Mistral 5 Flash
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: false
+description: The first Mistral 5 models, built with Nvidia and the Nemotron Coalition, are mixture-of-experts previews with open weights on Hugging Face - Nano at 95B total and 7B active parameters, Flash at 422B and 24B. Mistral says Flash scores 40.4 on the Artificial Analysis Intelligence Index and solved 77% of its internal monorepo PR tasks against 60% for Mistral Large 4; API prices are $0.21/$0.60 per million tokens for Flash and half that for Nano.
+tags:
+  - open-weights
+  - moe
+  - nvidia
+source_url: https://mistral.ai/news/mistral-5/
+source_type: primary
+verification: verified
+notes: Released under the Mistral Ecosystem Open-Weight 5 license, a modified MIT license that is free unless the user earns a lot from the models. Mistral says Nano runs on a single Nvidia Hopper GPU and that more Mistral 5 models will follow; it nicknames the pair the "NemoChonks".

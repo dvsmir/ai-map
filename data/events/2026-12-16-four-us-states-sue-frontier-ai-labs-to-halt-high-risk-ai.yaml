@@ -1,0 +1,21 @@
+date: 2026-12-16
+date_precision: day
+title: Four US states sue frontier AI labs to halt high-risk AI
+label: "States sue frontier labs"
+organization: State of Rhode Island / State of New Mexico / Commonwealth of Kentucky / State of New Hampshire
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX's AI unit, DeepSeek, Alibaba, Moonshot AI and Z.ai in federal court in Rhode Island, asking the court to declare high-risk AI development without independent testing an abnormally dangerous activity. They seek injunctions requiring court-approved third-party monitors to certify models as safe, disclosure of misalignment incidents, whistleblower protections and at least 10% of compute for safety research.
+tags:
+  - lawsuit
+  - states
+  - safety
+source_url: https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf
+source_type: primary
+secondary_sources:
+  - https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent
+  - https://cbs4local.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity
+verification: verified
+notes: Case 1:26-cv-00944 (D.R.I.), filed 2026-12-16; the complaint also claims public nuisance, negligence and COPPA violations, and asks for no damages beyond fees and costs. It would also bar relying on AI to lead or replace humans in developing high-risk AI. Per CBS, two of the attorneys general are Republicans and two Democrats. The Rhode Island press release refused automated requests in this run; the source is the filed complaint.

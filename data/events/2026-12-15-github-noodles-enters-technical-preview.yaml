@@ -1,0 +1,20 @@
+date: 2026-12-15
+date_precision: day
+title: GitHub Noodles enters technical preview
+label: "GitHub Noodles"
+organization: GitHub
+product:
+  - GitHub Noodles
+category: agent_work_hub
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: GitHub introduced Noodles, shared workspaces next to repositories where people and coding agents keep decisions with owners and deadlines, clickable HTML prototypes, Markdown pages, checklists tied to issues and whiteboards. Agents work in them through Copilot in the browser or through local coding agents connected with a Noodles plugin that includes an MCP server.
+tags:
+  - agents
+  - collaboration
+  - mcp
+source_url: https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/
+source_type: primary
+verification: verified
+notes: Invitation-only technical preview with a waitlist; organization owners can request access. Copilot features use GitHub AI Credits.

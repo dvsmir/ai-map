@@ -1,0 +1,20 @@
+date: 2026-12-17
+date_precision: day
+title: Anthropic launches Claude Conjectures with up to $100M in grants
+label: "Claude Conjectures"
+organization: Anthropic
+product:
+  - Claude Conjectures
+category: research_benchmark
+event_type: launch
+significance: 1
+is_developer_tooling: false
+description: Anthropic published an open catalog of several hundred candidate biology discoveries, curated by its scientists from tens of thousands of leads that teams of Claude agents found in public genomics and protein-structure data over about two months. It offers up to $100 million in grants to academic and nonprofit labs to test them, at $120,000 plus $100,000 in Claude credits per project.
+tags:
+  - science
+  - biology
+  - grants
+source_url: https://www.anthropic.com/conjectures
+source_type: primary
+verification: verified
+notes: Grantees must publish results, including null results, within six months; one grant per conjecture, review starts in the first week of January 2027. Anthropic also released VIA-align, an open-source protein-shape comparison tool, and a paper with preliminary lab tests of four conjectures.

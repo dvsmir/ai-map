@@ -1,0 +1,23 @@
+date: 2026-12-17
+date_precision: day
+title: Linear launches Workbench, Linear Code and Review Agent
+label: "Linear Orbit launches"
+organization: Linear
+product:
+  - Linear Workbench
+  - Linear Code
+  - Linear Review Agent
+category: agent_work_hub
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: At its Orbit event Linear introduced Workbench (beta), a place to run local and cloud coding agents in parallel and review their changes next to the conversation; Linear Code, a cloud coding agent that turns issues into tested pull requests from Linear or Slack; and Review Agent, which reviews pull requests against the original issue, customer requests and past decisions. Signals (preview), Autopilot (coming soon) and Documents were announced alongside.
+tags:
+  - coding-agent
+  - code-review
+  - issue-tracking
+source_url: https://linear.app/changelog/2026-12-17-orbit-launches
+source_type: primary
+verification: verified
+tools: [linear]
+notes: The changelog gives no pricing; Review Agent starts with trial credits and Workbench is opt-in.
