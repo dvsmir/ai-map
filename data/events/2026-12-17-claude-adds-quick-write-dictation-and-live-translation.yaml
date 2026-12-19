@@ -1,0 +1,24 @@
+date: 2026-12-17
+date_precision: day
+title: Claude adds Quick write dictation and live translation
+label: "Claude Quick write"
+organization: Anthropic
+product:
+  - Claude desktop app
+  - Quick write
+category: consumer_ai
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: Quick write (beta) lets Claude desktop users on Mac, Windows and Linux dictate into almost any app while holding a shortcut, with Claude cleaning up speech, drafting replies or editing selected text; a live translation beta on phones speaks for two people in different languages. Dictation grows to 60 languages from 23 and voice mode to 50 from 15.
+tags:
+  - voice
+  - dictation
+  - translation
+source_url: https://claude.com/resources/articles/talk-instead-of-type
+source_type: primary
+secondary_sources:
+  - https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html
+verification: verified
+tools: [claude-desktop]
+notes: Quick write is on Free, Pro, Max and Ultra but not yet Team or Enterprise, and does not work in terminals or password fields; live translation is for Pro, Max and Ultra on iPhone and Android. Voice tasks let users keep talking while Claude makes slides or edits spreadsheets.

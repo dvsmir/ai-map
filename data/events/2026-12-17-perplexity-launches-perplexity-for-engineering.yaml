@@ -1,0 +1,21 @@
+date: 2026-12-17
+date_precision: day
+title: Perplexity launches Perplexity for Engineering
+label: "Perplexity for Engineering"
+organization: Perplexity
+product:
+  - Perplexity for Engineering
+  - Perplexity CLI
+category: cli_agent
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: A coding agent in the Perplexity Mac app and a new CLI for macOS and Linux that can switch frontier models mid-task or pair one model writing code with another reviewing it, run on connected laptops and remote GPU servers, and keep persistent "Teammates" working on long assignments. Perplexity says its CLI scores 60.2 on the Artificial Analysis Coding Agent Index and costs about 21% less than Codex and 28% less than Claude Code at similar Terminal-Bench 4.1 pass rates.
+tags:
+  - coding-agent
+  - cli
+  - multi-model
+source_url: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering
+source_type: primary
+verification: verified
+notes: Included in Pro and Max plans; enterprise through sales. Users can import chats, skills and remote MCP servers from Claude Code or Codex, and follow tasks and diffs from the web, Slack and mobile.

@@ -1,0 +1,20 @@
+date: 2026-12-18
+date_precision: day
+title: Anthropic will block LLM pretraining work from its next Opus model
+label: "Anthropic AI R&D safeguards"
+organization: Anthropic
+product:
+  - Claude
+category: safety_security
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: Starting with its next Opus model, Anthropic will refuse requests for language-model pretraining work (data, tokenizers, architectures, optimizers, scaling) for all users by default, visibly falling back to an earlier Claude model in its apps. It also says models since Claude Fable 5.2 were trained to know less about pretraining methods, architectures and kernels, and that it delayed its next major pretraining run by at least six weeks.
+tags:
+  - safety
+  - ai-rnd
+  - policy
+source_url: https://www.anthropic.com/news/expanding-safeguards-ai-research
+source_type: primary
+verification: verified
+notes: Most reinforcement-learning and kernel work stays allowed on the next Opus model, and non-LLM machine learning is not targeted; API developers can opt in to the fallback. Anthropic admits a June safeguard had silently weakened answers before it was changed to a visible fallback. It is testing a 14-day wait before using new frontier models for capabilities research and backs laws with 60-90 day waiting periods for all frontier developers. Internal research models are not restricted.

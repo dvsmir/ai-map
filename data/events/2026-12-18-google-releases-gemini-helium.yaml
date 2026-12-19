@@ -1,0 +1,23 @@
+date: 2026-12-18
+date_precision: day
+title: Google releases Gemini Helium
+label: "Gemini Helium"
+organization: Google DeepMind
+product:
+  - Gemini Helium
+category: frontier_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: A fast, low-cost Gemini model for high-volume work, coding and parallel subagents, priced like Gemini Hydrogen at $1.50/$7.50 per million tokens with a 1M-token context. Google says it reaches Hydrogen's top intelligence score with over 40% fewer output tokens and scores 55 against 50 on the Artificial Analysis Intelligence Index v5.1, 74.3% on Agents' Last Exam and 86.8% on GraphWalks at 256K-1M tokens.
+tags:
+  - coding
+  - agents
+  - pricing
+source_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+source_type: primary
+secondary_sources:
+  - https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/
+  - https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google
+verification: verified
+notes: Rolling out in the Gemini API, AI Studio, Antigravity, Gemini for business, the Gemini app (free users via automatic model selection) and AI Mode for AI Pro and Ultra subscribers; the minimal thinking level returns for API developers. The name drops the "4" used by earlier Gemini 4 models. GitHub made it generally available in Copilot the same day under usage-based billing.

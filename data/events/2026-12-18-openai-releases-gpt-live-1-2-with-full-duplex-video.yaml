@@ -1,0 +1,23 @@
+date: 2026-12-18
+date_precision: day
+title: OpenAI releases GPT-Live-1.2 with full-duplex video
+label: "GPT-Live-1.2"
+organization: OpenAI
+product:
+  - GPT-Live-1.2
+  - GPT-Live-1.2 Quip
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: OpenAI's new voice model can listen, talk and watch a live camera or shared phone screen at the same time, and becomes the default voice model in ChatGPT, Codex and Dots for paid plans, with a lighter Quip version for Free and Go users. OpenAI says it led or tied 4 of 5 video and topped 4 of 5 voice benchmarks it ran, and it is available with full-duplex video in the API.
+tags:
+  - voice
+  - video
+  - realtime
+source_url: https://openai.com/index/introducing-gpt-live-1-2/
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+verification: verified
+notes: Live video and screen sharing are on iOS and Android for Plus, Pro, Business and Enterprise. Adds 15 ChatGPT voices (41 in 11 languages) and 10 API voices, plus a speech_eagerness API parameter. No pricing in the post.

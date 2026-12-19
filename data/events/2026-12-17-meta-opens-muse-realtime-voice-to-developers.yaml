@@ -1,0 +1,20 @@
+date: 2026-12-17
+date_precision: day
+title: Meta opens Muse Realtime Voice to developers
+label: "Muse Realtime Voice"
+organization: Meta
+product:
+  - Muse Realtime Voice
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: A low-latency speech-to-speech model on the Meta Model API that fronts a developer's own agent or a Muse model with their tools, running delegated tasks in the background while the conversation continues. It costs $0.02 per minute of session time plus reasoning tokens, with over 200 voices in 11 languages and sessions of up to 60 minutes.
+tags:
+  - voice
+  - realtime
+  - api
+source_url: https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice
+source_type: primary
+verification: verified
+notes: Endpointing delay is adjustable from 200 to 1,000 ms and both sides are transcribed. Meta published cookbook recipes for a voice coding agent, a macOS voice computer-use app and a voice assistant with vision; API keys must stay server-side, with apps connecting through a relay.

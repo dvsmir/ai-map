@@ -1,0 +1,20 @@
+date: 2026-12-17
+date_precision: day
+title: FTC and DOJ say reverse acquihires must be reported before closing
+label: "Reverse acquihire rule"
+organization: US Government
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: A joint FTC and Justice Department policy statement says deals that license a company's technology non-exclusively and hire its key staff fall under the Hart-Scott-Rodino Act, so the parties must notify the agencies and wait 30 days before completing them. The agencies may end the wait early for deals unlikely to harm competition.
+tags:
+  - antitrust
+  - acquihire
+  - regulation
+source_url: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires
+source_type: primary
+secondary_sources:
+  - https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
+verification: verified
+notes: The release names no companies but describes a large technology firm that licensed a superintelligence startup's technology and hired many of its staff without filing; FTC staff recommended suing to block it until the parties filed, which they then did. Covered terms include waivers letting hired employees use the target's trade secrets.

@@ -1,0 +1,22 @@
+date: 2026-12-17
+date_precision: day
+title: Thinking Machines opens a preview of Inkling Interaction
+label: "Inkling Interaction"
+organization: Thinking Machines Lab
+product:
+  - Inkling Interaction
+category: frontier_model
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: An always-on real-time model that follows voice and video, decides when to speak or stay quiet, calls tools and forks parallel branches for agentic work, handing harder tasks to a backend model. It has about 410B total and 11.6B active parameters, and Thinking Machines reports 87.4 on the Artificial Analysis Speech to Speech Index with an Inkling 2 backend; a free US playground opened, while the API is limited to design partners.
+tags:
+  - voice
+  - realtime
+  - multimodal
+source_url: https://thinkingmachines.ai/news/inkling-interaction/
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+verification: verified
+notes: Follows a May research preview. The playground needs US users aged 18+ with a verified payment method and allows 15 sessions of up to 6 minutes a day; MCP tool calls work only in the API, which has a waitlist and is to open to everyone in the coming months.
