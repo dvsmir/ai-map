@@ -22,7 +22,8 @@ Cloudflare then runs `npm run build && npm test` again before deploying.
 
 - add `data/events/<YYYY-MM-DD>-<slug>.yaml` and `data/reports/<YYYY-MM-DD>-<slug>.yaml`;
 - add `data/tools/<id>.yaml` for a new model line or tool, at most 3 per run (step 8);
-- edit existing `data/tools/<id>.yaml` (numbers, pricing, current model, status) and `data/vendors.yaml`.
+- edit existing `data/tools/<id>.yaml` (numbers, pricing, the current model and its benchmarks, features, surfaces,
+  the models an agent runs on, status) and `data/vendors.yaml`.
 
 It never edits or deletes an existing event or report, never deletes a tool, never takes screenshots, and never
 touches `taxonomy.yaml`, `screenshots.json`, `public/`, code, docs or settings. Anything like that goes into the
@@ -77,8 +78,9 @@ These are the instructions for the scheduled task.
 3. **Sources**, in this order:
    - every tracked tool's `monitor.sources` in `data/tools/*.yaml` (GitHub releases, changelogs, RSS);
    - the vendors' own news pages for the labs and companies in `data/vendors.yaml`;
-   - web search for AI news in the window (model releases, coding tools, funding, policy, people moves),
-     to find what the first two miss. Search results are leads; the source is the page itself.
+   - web search for AI news in the window (model releases, decision models, coding tools, app builders,
+     always-on agents, funding, policy, people moves), to find what the first two miss. Search results are
+     leads; the source is the page itself.
 4. **Bar.** Add an event only if it would matter to someone following AI coding tools and the AI industry a
    year from now: a release, launch or GA, a major update, a funding round of $50M or more, an acquisition,
    a regulation, a leadership change at a major lab, a landmark result. Not: minor point releases, blog posts
@@ -100,27 +102,46 @@ These are the instructions for the scheduled task.
      and the facts; otherwise `candidate`.
    - `tools: [<id>]` when it is about a tracked tool, including one added in this run (step 8).
    - Every fact must come from a page you opened. If you cannot open a source, do not add the event.
-7. **Tracked tools.** When a tracked tool's pricing, current model or a number changed, edit its file. Every
-   number keeps `source` and `as_of` (today). A new version of a tracked model line (GPT-6.3 Astra for
-   `gpt-astra`) updates that profile's `model` block and benchmarks; it is not a new tool. When a vendor
-   announces a shutdown, set `status: sunsetting` and a `status_note`.
+7. **Tracked tools.** When something in this run changes a tracked tool, edit its file and set `reviewed` to
+   today. Every number keeps `source` and `as_of` (today). Find the profile through its `aliases`.
+   - **Models and decision models.** A new version of a tracked line (GPT-6.3 Astra for `gpt-astra`, Gemini
+     Decision 3 for `gemini-decision`) updates the `model` block and replaces the benchmarks with the new
+     version's; for a decision model also the `decision` block (new answer kinds or inputs) and the AA Decision
+     Index score. It is not a new tool. A new size of a tracked line (a Flash or Nano next to it) goes into
+     `features`.
+   - **Always-on agents.** A new default model updates `models`; new apps or messaging channels update
+     `surfaces`; new plans, countries or prices update `pricing` and `pricing_note`; leaving beta or a
+     research preview updates `status_note`. A notable new capability (payments, phone calls, team agents) goes
+     into `features`.
+   - **Every group.** Pricing exactly as the pricing page shows it, with today's date in `pricing_note`. A rename
+     changes `name` and adds the old name to `formerly` and `aliases`; the id stays. When a vendor announces a
+     shutdown, set `status: sunsetting` and a `status_note`.
 8. **New tools.** The tools page keeps up with the news: when something in this run passes the bar below, add a
    profile for it. At most **3 new tools per run** (the push check refuses a fourth); if there are more, add the
    most significant and propose the rest in the summary.
-   - **Bar.** It fits one of the groups in docs/tools.md (model, agent, ui, sdd, tracker, builder) and that
-     group's rules, people can use it now (not only announced or behind a waitlist), and:
+   - **Bar.** It fits one of the groups in docs/tools.md (model, decision, agent, ui, sdd, builder,
+     always_on, tracker) and that group's rules, people can use it now (a public beta or research preview
+     open to a paid plan counts; an announcement or a waitlist does not), and:
      - a model: a new model line, i.e. a new name the vendor offers next to its current models (Gemini Helium
        next to Gemini Hydrogen), with an event of significance 2 or more, or from a lab that already has a
        tracked model;
+     - a decision model: a vendor's first decision model or decision API that people can call or download
+       (Jev, Gemini Decision, Nemotron Decision), with an event about it; later versions and sizes update that
+       profile (step 7);
+     - an always-on agent: a vendor's own persistent agent product (docs/tools.md, "Always-on agents"), with an
+       event of significance 2 or more, or from a lab that already has a tracked model; a feature added to a chat
+       app (scheduled tasks, memory) is not one;
      - anything else: an event of significance 2 or more about it, or at least two events in `data/events`
        counting this run's.
      Not: a feature or plan of a tracked product (that goes into its `features`), a model that exists only
      inside one product, a product that fits no group (propose it; groups are code).
    - **Not tracked yet.** Search `data/tools` for the name, its old names and its vendor
-     (`grep -ril "<name>" data/tools`): products get renamed (Cursor is now Grok Build).
+     (`grep -ril "<name>" data/tools`): products get renamed (Cursor is now Grok Build, Microsoft Scout is now
+     Autopilot).
    - **Write it** with the Write tool, copying the field order of a profile in the same group (models
-     `gemini-helium.yaml`, agents `cline.yaml`, UIs `orca.yaml`, spec-driven `openspec.yaml`, trackers
-     `linear.yaml`, builders `lovable.yaml`), and follow docs/tools.md for that group:
+     `gemini-helium.yaml`, decision models `jev.yaml`, agents `cline.yaml`, UIs `orca.yaml`, spec-driven
+     `openspec.yaml`, app builders `lovable.yaml`, always-on agents `claude-duet.yaml`, trackers
+     `linear.yaml`), and follow docs/tools.md for that group:
      - id = file name = the page URL (`/tools/<id>/`), permanent: the product name in lowercase, words
        joined by `-` (`gemini-helium`, `v0`);
      - `group` from docs/tools.md, `category` from `data/taxonomy.yaml`;
@@ -130,6 +151,14 @@ These are the instructions for the scheduled task.
      - models: the `model` block from the announcement, and only benchmark results the vendor published for
        that model, named as in docs/tools.md ("Models") so the comparison table lines them up; a variant
        that is not comparable gets its own name;
+     - decision models: the `model` block (`api_price` as input / output, "free" when output costs nothing),
+       the `decision` block (`answers`, `inputs`, `api`), and the AA Decision Index score only when the
+       vendor published it, with the index version in the name (docs/tools.md, "Decision models");
+     - always-on agents: `models` it runs on as the vendor names them (or `agents`, for one that runs other
+       agents), `surfaces` where you reach it, and who can get it (plans, countries) in `pricing` and
+       `pricing_note`; an availability limit such as a beta goes in `status_note`;
+     - other groups: their block from docs/tools.md (`agents` for UIs and trackers, `spec` for spec-driven
+       frameworks, `builder` for app builders);
      - `aliases`: the names events use for it (their `product` field), so later runs find it;
      - `monitor`: `tier: watch`, with its changelog, RSS feed or GitHub releases when it has one;
      - `reviewed`: today;
