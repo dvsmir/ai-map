@@ -37,6 +37,16 @@ describe('events', () => {
     for (const e of events) for (const t of e.tools || []) expect(toolIds, e.id).toContain(t);
   });
 
+  // The daily collection picks categories from the table in docs/collection.md, so a new category
+  // must get a row there too.
+  it('lists every taxonomy category in the collection guide', () => {
+    const guide = fs.readFileSync(path.join(root, 'docs/collection.md'), 'utf8');
+    const start = guide.indexOf('## Which category');
+    expect(start, 'docs/collection.md has a "Which category" section').toBeGreaterThan(-1);
+    const table = guide.slice(start);
+    for (const c of Object.keys(taxonomy.categories)) expect(table, c).toContain(`\`${c}\``);
+  });
+
   it('has a source for every verified event', () => {
     for (const e of events.filter(x => x.verification === 'verified')) expect(e.source_url, e.id).toBeTruthy();
   });

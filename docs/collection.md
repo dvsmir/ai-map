@@ -99,9 +99,8 @@ These are the instructions for the scheduled task.
 6. **Write the event** with the Write tool, copying the field order of a recent event:
    - id = file name = `<date>-<slug>`, slug from the title, lowercase, words joined by `-`, at most ~60 characters;
    - `title` plain and factual; `label` (max 30 characters) when the product names are long or it is funding;
-   - `category`, `event_type` and `significance` from `data/taxonomy.yaml` (1 notable, 2 major, 3 landmark;
-     3 is rare); a gateway's own launches and releases go in `model_gateway`, its funding and deals in
-     `funding` and `m_and_a`, its security incidents in `safety_security`;
+   - `category` from "Which category" below; `event_type` and `significance` from `data/taxonomy.yaml`
+     (1 notable, 2 major, 3 landmark; 3 is rare);
    - `description`: one or two sentences, paraphrased, with the key numbers. Never copy text.
    - `source_url`: the vendor's own announcement (docs/sources.md); press only when the vendor published
      nothing. `source_type: primary` exactly when the URL is on the organization's sites in
@@ -156,7 +155,7 @@ These are the instructions for the scheduled task.
      follow docs/tools.md for that group:
      - id = file name = the page URL (`/tools/<id>/`), permanent: the product name in lowercase, words
        joined by `-` (`gemini-helium`, `v0`);
-     - `group` from docs/tools.md, `category` from `data/taxonomy.yaml`;
+     - `group` and `category` from "Which category" below (docs/tools.md has each group's rules);
      - every fact from the vendor's own pages opened in this run: `summary`, `links`, `features`, `pricing`
        exactly as the pricing page shows it (with `pricing_source`, and `pricing_note` with today's date),
        `numbers` with `source` and `as_of`. Leave out what you could not source;
@@ -196,3 +195,41 @@ These are the instructions for the scheduled task.
     and anything that needs a person (an existing event that looks wrong, a taxonomy gap).
 
 If the hook blocks a step, do not look for another way to do it. Report it in the summary.
+
+## Which category
+
+The category describes the event, not the company: OpenRouter's Auto router is `model_gateway`, its Series B
+`funding`, Stripe buying it `m_and_a`; a compromised LiteLLM release is `safety_security`. Pick the most
+specific row. The last column is the tools-page group for a profile of that kind (step 8); a dash means no group.
+
+| The news is about | Category | Tools group |
+|---|---|---|
+| A closed model | `frontier_model` | `model` |
+| A model with downloadable weights | `open_weights_model` | `model` |
+| A decision model or decision API (typed answers with probabilities) | `decision_model` | `decision` |
+| A coding agent in the terminal | `cli_agent` | `agent` |
+| A coding agent in an existing IDE | `ide_assistant` | `agent` or `ui` |
+| A background coding agent that turns issues into pull requests | `cloud_coding_agent` | `agent` |
+| An AI-native code editor | `ai_ide` | `ui` |
+| A workspace for running and reviewing several coding agents | `agent_dev_env` | `ui` |
+| A spec-driven development framework | `spec_framework` | `sdd` |
+| AI code review, code security or quality tooling | `code_review` | — |
+| A prompt-to-app builder | `app_builder` | `builder` |
+| A persistent agent with its own computer that works in the background | `always_on_agent` | `always_on` |
+| A chat assistant app or other product for end users | `consumer_ai` | — |
+| A developer API, agent framework or SDK, or managed agent runtime | `agent_platform` | `framework` (frameworks and SDKs) |
+| An API gateway or model router (OpenRouter, LiteLLM) | `model_gateway` | `gateway` |
+| An eval harness, or a tracing, evals or observability platform | `eval_observability` | `eval` |
+| An issue tracker or work platform that assigns work to agents | `agent_work_hub` | `tracker` |
+| An open protocol or convention (MCP, A2A, AGENTS.md) | `protocol_standard` | — |
+| A new benchmark or a new version of one, or a research result | `research_benchmark` | — (scores go into model profiles) |
+| Compute, chips, data centers, local inference | `infrastructure` | — |
+| A funding round or valuation | `funding` | — (link the tool through `tools`) |
+| An acquisition, acqui-hire or licensing deal | `m_and_a` | — (link the tool through `tools`) |
+| A security incident (compromised package, breach, misuse) or a safety measure | `safety_security` | — |
+| Regulation, government action, governance statements | `policy` | — |
+| Hires, departures, CEO and chief scientist changes | `people` | — |
+| Other corporate events: IPOs, revenue, adoption metrics | `industry` | — |
+
+If nothing fits, use the nearest row and propose a new category in the summary: categories live in
+`data/taxonomy.yaml`, which only a person edits. A test checks that every event's category is in it.
