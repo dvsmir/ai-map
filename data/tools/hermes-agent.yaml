@@ -1,7 +1,7 @@
 # One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
 name: Hermes Agent
 org: Nous Research
-group: agent
+group: always_on
 category: always_on_agent
 status: active
 summary: >-

@@ -22,3 +22,4 @@ secondary_sources:
   - https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/
 verification: partially_verified
 notes: The consumer counterpart of the business agent (October 8, opened worldwide December 9). Google's post by Josh Woodward shows no date; the day is from TechCrunch and The Decoder. More countries are due early next year; the Gemini Live upgrade rolls out globally except the UK and EEA, in 70+ languages. Business calling works in the US, Canada, Australia and New Zealand; Google Pay checkout is US-only.
+tools: [gemini-agent]

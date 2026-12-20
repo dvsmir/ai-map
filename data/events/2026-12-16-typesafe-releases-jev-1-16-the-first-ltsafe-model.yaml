@@ -1,0 +1,18 @@
+date: 2026-12-16
+date_precision: day
+title: TypeSafe releases Jev 1.16, the first LTSafe model
+label: "Jev 1.16"
+organization: TypeSafe AI
+product:
+  - Jev
+category: decision_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: The first Jev version under TypeSafe's LTSafe promise, a guaranteed 24-month lifespan with 12 months' notice before deprecation, so teams can build on a fixed model. It costs $0.042 per million input tokens with free output ($0.021 until December 31, 2026).
+source_url: https://typesafe.ai/blog/jev-1-16
+source_type: primary
+secondary_sources:
+  - https://typesafe.ai/pricing
+verification: verified
+tools: [jev]

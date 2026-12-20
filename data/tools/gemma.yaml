@@ -1,0 +1,36 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Gemma
+org: Google DeepMind
+group: model
+category: open_weights_model
+status: active
+summary: Google's open models. Gemma 4 comes in four sizes under Apache 2.0, from the on-device E2B to a 31B dense
+  model.
+links:
+  site: https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/
+  docs: https://ai.google.dev/gemma/docs/core/model_card_4
+license: Apache-2.0
+surfaces:
+  - Hugging Face
+  - Kaggle
+  - Ollama
+  - self-hosted
+features:
+  - "Four sizes: E2B and E4B for devices, a 26B mixture of experts (3.8B active) and a 31B dense model"
+  - 128K context on the edge models, up to 256K on the larger ones
+  - Base for other models, such as Microsoft-Decision-1.1 (built on Gemma 4 26B-A4B)
+model:
+  name: Gemma 4
+  version: "4"
+  released: 2026-04-02
+  announcement: https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/
+  open_weights: true
+  context: 256K tokens
+  params: E2B, E4B, 26B MoE (3.8B active), 31B dense
+aliases:
+  - Gemma
+  - Gemma 4
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

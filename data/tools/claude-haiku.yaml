@@ -1,0 +1,76 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Claude Haiku
+org: Anthropic
+group: model
+category: frontier_model
+status: active
+summary: Anthropic's smallest and fastest Claude, built for high-volume work and as a subagent next to Opus and Sonnet.
+  Haiku 5.5 cut the price by about 75% on average against Haiku 4.5 and is the first Haiku with an effort setting.
+links:
+  site: https://www.anthropic.com/news/claude-haiku-5-5
+  docs: https://platform.claude.com/docs/en/about-claude/models/overview
+  pricing: https://claude.com/pricing
+surfaces:
+  - Claude API
+  - Amazon Bedrock
+  - Google Cloud
+  - Microsoft Foundry
+  - claude.ai
+features:
+  - First Haiku-class model with an adjustable effort setting (default medium) and adaptive thinking
+  - Up to 128K output tokens; 300K through the Message Batches API beta
+  - Made for summaries, compaction, database queries and classification, and as a subagent for Opus and Sonnet
+  - Computer use and browser use in the SDK (beta)
+  - "Price for prompts over 100K tokens: $0.50 / $2.50 per million input / output tokens"
+  - Knowledge cutoff June 2026; not retired before October 7, 2027
+model:
+  name: Claude Haiku 5.5
+  version: "5.5"
+  released: 2026-10-07
+  announcement: https://www.anthropic.com/news/claude-haiku-5-5
+  context: 1M tokens
+  api_price: $0.10 / $0.50
+benchmarks:
+  - name: OSWorld 2.1 (offline subset)
+    value: 72.4%
+    source: https://www.anthropic.com/news/claude-haiku-5-5
+    as_of: 2026-10-07
+  - name: Terminal-Bench 4.0
+    value: 39.2%
+    note: pass@1
+    source: https://www.anthropic.com/news/claude-haiku-5-5
+    as_of: 2026-10-07
+  - name: HLE (no tools)
+    value: 45.9%
+    source: https://www.anthropic.com/news/claude-haiku-5-5
+    as_of: 2026-10-07
+  - name: HLE (with tools)
+    value: 57.4%
+    source: https://www.anthropic.com/news/claude-haiku-5-5
+    as_of: 2026-10-07
+  - name: Chartography (no tools)
+    value: 46.4%
+    source: https://www.anthropic.com/news/claude-haiku-5-5
+    as_of: 2026-10-07
+  - name: GDPval-AA v2.1
+    value: "1620"
+    note: Elo, as reported
+    source: https://www.anthropic.com/news/claude-haiku-5-5
+    as_of: 2026-10-07
+  - name: AA-Briefcase v1.1
+    value: "1578"
+    note: Elo
+    source: https://www.anthropic.com/news/claude-haiku-5-5
+    as_of: 2026-10-07
+  - name: FrontierCode 1.1
+    value: 46.4%
+    note: Main
+    source: https://www.anthropic.com/news/claude-haiku-5-5
+    as_of: 2026-10-07
+aliases:
+  - Claude Haiku
+  - Haiku
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

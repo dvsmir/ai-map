@@ -19,3 +19,4 @@ secondary_sources:
   - https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/
 verification: verified
 notes: Google cites more than 100 million knowledge-work seats sold across its AI services and says a consumer personal agent is coming.
+tools: [gemini-agent]

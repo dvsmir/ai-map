@@ -1,0 +1,31 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Muse Spark Open
+org: Meta
+group: model
+category: open_weights_model
+status: active
+summary: Open-weights version of Meta's Muse Spark, a mixture-of-experts model with 816B total and 42B active
+  parameters that Meta called the most capable US open-weight model to date.
+links:
+  site: https://research.meta.ai/blog/muse-spark-open
+license: Muse Model License (limited commercial terms)
+surfaces:
+  - self-hosted
+features:
+  - Mixture of experts with 42B active parameters per token
+  - 1M tokens of context
+  - Released under Meta's own Muse Model License, which limits commercial use
+model:
+  name: Muse Spark Open
+  version: Open
+  released: 2026-10-15
+  announcement: https://research.meta.ai/blog/muse-spark-open
+  open_weights: true
+  context: 1M tokens
+  params: 816B total, 42B active
+aliases:
+  - Muse Spark Open
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

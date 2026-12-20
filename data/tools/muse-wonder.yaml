@@ -1,0 +1,65 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Muse Wonder
+org: Meta
+group: model
+category: frontier_model
+status: active
+summary: Meta's most capable model line, built for agentic and knowledge work; Muse Wonder is on the Meta Model API in
+  preview, and the larger Muse Wonder Full only in Muse Code subscriptions.
+links:
+  site: https://about.fb.com/news/2026/10/introducing-muse-wonder-models/
+  docs: https://dev.meta.ai/models/muse-wonder
+  pricing: https://dev.meta.ai/docs/pricing-rate-limits
+surfaces:
+  - Meta Model API
+  - Muse Code
+features:
+  - "Two sizes: Muse Wonder (API, preview) and Muse Wonder Full (Muse Code subscriptions only)"
+  - Reasoning effort from minimal to max (default max)
+  - Trains the specialized models behind Muse's Active Memory and Active Focus
+  - Cached input at $0.20 per million tokens
+model:
+  name: Muse Wonder 1.0
+  version: "1.0"
+  released: 2026-10-12
+  announcement: https://about.fb.com/news/2026/10/introducing-muse-wonder-models/
+  context: 1M tokens
+  api_price: $4 / $20
+benchmarks:
+  - name: DeepSWE v1.1
+    value: 78.8%
+    note: max effort; Wonder Full 79.0%
+    source: https://dev.meta.ai/models/muse-wonder
+    as_of: 2026-12-20
+  - name: Terminal-Bench 4.0 (AA)
+    value: 52.0%
+    note: max effort; Wonder Full 57.1%
+    source: https://dev.meta.ai/models/muse-wonder
+    as_of: 2026-12-20
+  - name: AutomationBench (AA)
+    value: 39.1%
+    note: max effort; Wonder Full 45.4%
+    source: https://dev.meta.ai/models/muse-wonder
+    as_of: 2026-12-20
+  - name: OSWorld 2.1 (partial)
+    value: 72.6%
+    note: partial credit (34.3% binary); Wonder Full 78.4%
+    source: https://dev.meta.ai/models/muse-wonder
+    as_of: 2026-12-20
+  - name: JobBench
+    value: 70.5%
+    note: max effort; Wonder Full 75.3%
+    source: https://dev.meta.ai/models/muse-wonder
+    as_of: 2026-12-20
+  - name: ProgramBench
+    value: 50.0%
+    note: max effort; Wonder Full 59.0%
+    source: https://dev.meta.ai/models/muse-wonder
+    as_of: 2026-12-20
+aliases:
+  - Muse Wonder
+  - Muse Wonder Full
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

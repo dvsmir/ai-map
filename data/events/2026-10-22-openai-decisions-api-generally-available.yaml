@@ -16,3 +16,4 @@ source_type: primary
 secondary_sources:
   - https://emergent.sh/news/openai-decision-model-launches-compete-jev
 verification: verified
+tools: [openai-decisions]

@@ -1,0 +1,18 @@
+date: 2026-11-17
+date_precision: day
+title: Microsoft-Decision-1.1 is generally available in Foundry
+label: "Microsoft-Decision GA"
+organization: Microsoft
+product:
+  - Microsoft-Decision-1.1
+category: decision_model
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Microsoft's decision model leaves preview in Microsoft Foundry as version 1.1, now built on Google's open Gemma 4 26B-A4B with image input, at the same price as version 1. Microsoft reports 68 on the Artificial Analysis Decision Index v2.1, six points above Microsoft-Decision-1.
+source_url: https://commandline.microsoft.com/microsoft-decision-model-ga/
+source_type: primary
+secondary_sources:
+  - https://ai.azure.com/catalog/models/Microsoft-Decision-1.1
+verification: verified
+tools: [microsoft-decision, gemma]

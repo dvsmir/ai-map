@@ -19,3 +19,4 @@ secondary_sources:
   - https://fortune.com/2026/09/25/microsoft-unveils-copilot-super-app-targeting-business-users-with-ai-agents/
 verification: verified
 notes: Autopilot opened to Frontier customers at Ignite on 2026-11-17.
+tools: [microsoft-autopilot]

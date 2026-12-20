@@ -8,7 +8,10 @@ category: frontier_model
 event_type: release
 significance: 1
 is_developer_tooling: false
-description: Fastest small Claude.
-source_url: https://platform.claude.com/docs/en/release-notes/overview
+description: Anthropic's fastest and cheapest small model, at $0.10 / $0.50 per million input / output tokens (about 75% less than Haiku 4.5 on average) with a 1M-token context and, for the first time in a Haiku, an effort setting. Anthropic reports 72.4% on OSWorld 2.1 and 39.2% on Terminal-Bench 4.0.
+source_url: https://www.anthropic.com/news/claude-haiku-5-5
 source_type: primary
+secondary_sources:
+  - https://platform.claude.com/docs/en/release-notes/overview
 verification: verified
+tools: [claude-haiku]

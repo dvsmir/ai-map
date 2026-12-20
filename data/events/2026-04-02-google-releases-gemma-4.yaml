@@ -1,0 +1,18 @@
+date: 2026-04-02
+date_precision: day
+title: Google releases Gemma 4
+label: "Gemma 4"
+organization: Google DeepMind
+product:
+  - Gemma 4
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: Four open models under Apache 2.0, E2B and E4B for devices, a 26B mixture of experts with 3.8B active parameters and a 31B dense model, with 128K context on the small ones and up to 256K on the larger ones. Weights on Hugging Face, Kaggle and Ollama.
+tags:
+  - open-weights
+source_url: https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/
+source_type: primary
+verification: verified
+tools: [gemma]

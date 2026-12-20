@@ -53,8 +53,10 @@ const tools = defineCollection({
     // model: a model line (current version below); agent: the thing that does the coding work;
     // ui: an app or workspace for running and reviewing agents;
     // tracker: an issue tracker or work platform that assigns work to agents and reviews the result;
-    // builder: a prompt-to-app builder that writes, hosts and runs the whole app (Lovable, v0, Replit...)
-    group: z.enum(['model', 'agent', 'ui', 'sdd', 'tracker', 'builder']),
+    // builder: a prompt-to-app builder that writes, hosts and runs the whole app (Lovable, v0, Replit...);
+    // always_on: a persistent agent with its own computer that keeps working in the background (Muse, dots...);
+    // decision: a decision model that returns typed answers with probabilities instead of text (Jev...)
+    group: z.enum(['model', 'agent', 'ui', 'sdd', 'tracker', 'builder', 'always_on', 'decision']),
     category: z.enum(keys(taxonomy.categories)),
     status: z.enum(['active', 'sunsetting', 'sunset']),
     status_note: z.string().optional(),
@@ -104,6 +106,14 @@ const tools = defineCollection({
       stack: z.string(),
       backend: z.string(),
     }).optional(),
+    // decision models: the kinds of answer, the inputs they take and the API that serves them
+    decision: z.object({
+      answers: z.array(z.string()).default([]), // e.g. yes/no, choice, score
+      inputs: z.array(z.string()).min(1),
+      api: z.string(),
+    }).optional(),
+    // always-on agents: the models they run on, as the vendor names them
+    models: z.array(z.string()).default([]),
     // UIs: the agents they run; spec-driven frameworks: the agents they work with;
     // trackers: the agents work can be assigned to, their own and outside ones
     agents: z.array(z.string()).default([]),

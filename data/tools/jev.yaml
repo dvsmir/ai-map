@@ -1,0 +1,57 @@
+# Decision model: the current version, what it answers and how it is served.
+name: Jev
+org: TypeSafe AI
+group: decision
+category: decision_model
+status: active
+summary: The first "System One" decision model. Jev answers questions about a state with typed choices, scores and
+  yes/no answers plus a probability for each, instead of generating text; TypeSafe also wrote the System One API that
+  other vendors now serve their decision models through.
+links:
+  site: https://typesafe.ai
+  docs: https://docs.typesafe.ai/introduction
+  pricing: https://typesafe.ai/pricing
+decision:
+  answers:
+    - yes/no (noul)
+    - choice
+    - score
+    - box
+  inputs:
+    - text
+    - images
+  api: System One API (TypeSafe's own)
+surfaces:
+  - TypeSafe API
+  - OpenRouter
+  - Vercel AI Gateway
+features:
+  - Any number of questions per request, with the state billed once
+  - "LTSafe: Jev 1.16 is the first version with a guaranteed 24-month lifespan and 12 months' notice before deprecation"
+  - 64K tokens per request and 32K per question; a long-context header raises both to 262K
+  - US-only endpoint at 1.1x the price; zero data retention, HIPAA and SSO on enterprise plans
+  - "TypeSafe's comparison: 193.6x faster and 444.6x cheaper than LLMs on System One tasks"
+model:
+  name: Jev 1.16
+  version: "1.16"
+  released: 2026-12-16
+  announcement: https://typesafe.ai/blog/jev-1-16
+  context: 64K tokens (262K with long context)
+  api_price: $0.042 / free
+pricing:
+  - plan: API
+    price: $0.042 per million input tokens
+    note: output free; $0.021 for jev-1.16.0 until December 31, 2026
+pricing_source: https://typesafe.ai/pricing
+numbers:
+  - label: Valuation at the $870M Series A
+    value: $7.5B
+    source: https://typesafe.ai/blog/series-ai
+    as_of: 2026-10-09
+aliases:
+  - Jev
+  - TypeSafe
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

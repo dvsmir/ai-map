@@ -1,0 +1,63 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Muse Spark
+org: Meta
+group: model
+category: frontier_model
+status: active
+summary: Meta Superintelligence Labs' model that Meta calls its flagship built for its own products; it powers the Muse
+  agent and Meta AI. An open-weights sibling, Muse Spark Open, followed in October 2026.
+links:
+  site: https://research.meta.ai/blog/introducing-muse-spark-1-3
+  docs: https://dev.meta.ai/models/muse-spark
+  pricing: https://dev.meta.ai/docs/pricing-rate-limits
+surfaces:
+  - Meta Model API
+  - Muse
+  - Meta AI app
+features:
+  - Powers the Muse personal agent
+  - Cached input at $0.15 per million tokens
+  - First released on 2026-04-08; version 1.3 on 2026-09-02
+model:
+  name: Muse Spark 1.3
+  version: "1.3"
+  released: 2026-09-02
+  announcement: https://research.meta.ai/blog/introducing-muse-spark-1-3
+  context: 1M tokens
+  api_price: $1.25 / $4.25
+benchmarks:
+  - name: DeepSWE v1.1
+    value: 75.4%
+    note: max effort
+    source: https://dev.meta.ai/models/muse-spark
+    as_of: 2026-12-20
+  - name: AutomationBench
+    value: 49.6%
+    note: max effort
+    source: https://dev.meta.ai/models/muse-spark
+    as_of: 2026-12-20
+  - name: GDPval-AA v2
+    value: "1754"
+    note: Elo
+    source: https://dev.meta.ai/models/muse-spark
+    as_of: 2026-12-20
+  - name: OSWorld 2.0 (partial)
+    value: 66.9%
+    note: partial credit (32.0% binary)
+    source: https://dev.meta.ai/models/muse-spark
+    as_of: 2026-12-20
+  - name: JobBench
+    value: 64.9%
+    note: max effort
+    source: https://dev.meta.ai/models/muse-spark
+    as_of: 2026-12-20
+  - name: DeepSearchQA
+    value: 90.3%
+    source: https://dev.meta.ai/models/muse-spark
+    as_of: 2026-12-20
+aliases:
+  - Muse Spark
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

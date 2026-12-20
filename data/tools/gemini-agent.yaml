@@ -1,0 +1,52 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Gemini agent
+org: Google
+group: always_on
+category: always_on_agent
+status: active
+summary: Google's agent in two forms. For consumers, a free Agent tab in the Gemini app that runs errands and background
+  work in one ongoing conversation; for business, one agent for work in Workspace that creates sub-agents with their
+  own identities and coworker "minis".
+links:
+  site: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+models:
+  - Gemini models
+  - Claude Opus 5.5 and Sonnet 5.5 (business, opt-in)
+surfaces:
+  - Gemini app (Android, iOS, web, macOS, Windows)
+  - Gmail, Drive, Docs, Sheets, Calendar
+  - Microsoft 365
+  - Slack
+  - command line
+features:
+  - "Consumer: background web work in hardware-isolated virtual machines on Google Cloud's Agent Compute Engine"
+  - "Consumer: a morning rundown, calls to businesses on your behalf (US, Canada, Australia, New Zealand) and checkout
+    with Google Pay (US), each confirmed by voice or one tap"
+  - "Consumer: Gemini Live hand-off; work keeps going after you hang up"
+  - "Business: creates job-specific sub-agents with their own identity, inside an Agent Sandbox with its own network
+    boundary"
+  - "Business: coworker agents with their own Workspace accounts; personal and team \"minis\" (preview, December 2026)"
+  - "Business: connectors to Jira, Microsoft 365, Salesforce, ServiceNow and Slack; spend caps that pause a project's
+    agent"
+pricing:
+  - plan: Consumer
+    price: $0
+    note: free in the US, Canada, Australia and South Korea; more countries early 2027
+  - plan: Business
+    price: not published
+pricing_source: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+pricing_note: Google has not published business editions or prices for the agent (2026-12-20). Gemini Spark, a separate
+  24/7 agent for Google AI Ultra subscribers announced in May 2026, is not covered here.
+numbers:
+  - label: Gemini app users (Google)
+    value: 1B
+    source: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+    as_of: 2026-12-09
+aliases:
+  - Gemini agent
+  - Gemini agent for business
+  - Gemini for business
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

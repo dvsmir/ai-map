@@ -20,3 +20,4 @@ secondary_sources:
   - https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/
 verification: verified
 notes: Versions for financial services and legal are in preview. Opened worldwide on 2026-12-09 (separate event).
+tools: [gemini-agent]

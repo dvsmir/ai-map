@@ -1,0 +1,17 @@
+date: 2026-11-16
+date_precision: day
+title: Liquid AI releases d1.2 and d1.2-ultra with audio input
+label: "Liquid d1.2"
+organization: Liquid AI
+product:
+  - d1.2
+  - d1.2-ultra
+category: decision_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: New versions of Liquid's hosted decision models add audio input next to text and images. Liquid says d1.2-ultra scores 75 on the Artificial Analysis Decision Index v2.1, the highest on the index at release.
+source_url: https://www.liquid.ai/blog/d1-2
+source_type: primary
+verification: verified
+tools: [liquid-d1]

@@ -12,7 +12,11 @@ description: A team of always-on agents, each with its own cloud computer, that 
 tags:
   - agents
   - computer-use
-source_url: https://x.ai/news/introducing-grok-bot
+source_url: https://grok.com/news/introducing-grok-bot
 source_type: primary
+secondary_sources:
+  - https://grok.com/news/grok-bot-more-plans
+  - https://venturebeat.com/ai/spacexais-grok-bot-turns-agents-into-persistent-digital-coworkers-that-can-operate-your-apps-for-120-per-month/
 verification: verified
 notes: Extended to SuperGrok, Cursor Pro and Cursor Teams plans on 2026-08-26; enterprise controls 2026-09-03.
+tools: [grok-bot]

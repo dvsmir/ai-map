@@ -20,3 +20,4 @@ secondary_sources:
   - https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/
 verification: verified
 notes: Model id muse-ember-1.1. Meta reports 41 on the Artificial Analysis Intelligence Index (1.0 scored 36). Also offered through Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel and Box.
+tools: [muse-ember]

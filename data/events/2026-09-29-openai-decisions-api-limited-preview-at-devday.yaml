@@ -17,3 +17,4 @@ source_type: primary
 secondary_sources:
   - https://thenewstack.io/openai-decision-api-luna/
 verification: verified
+tools: [openai-decisions]

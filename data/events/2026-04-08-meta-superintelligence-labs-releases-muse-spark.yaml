@@ -12,3 +12,4 @@ description: First MSL model and a clean break from Llama; closed weights, priva
 source_url: https://ai.meta.com/blog/introducing-muse-spark-msl/
 source_type: primary
 verification: verified
+tools: [muse-spark]

@@ -109,6 +109,16 @@
       "height": 612
     }
   ],
+  "claude-duet": [
+    {
+      "file": "screenshots/claude-duet/1.jpg",
+      "url": "https://claude.com/static/duet/r1a-hero-plate.png",
+      "caption": "A Thursday morning brief from Duet (image from the product page)",
+      "captured": "2026-12-20",
+      "width": 940,
+      "height": 899
+    }
+  ],
   "clickup": [
     {
       "file": "screenshots/clickup/1.jpg",
@@ -307,6 +317,16 @@
       "captured": "2026-12-11",
       "width": 838,
       "height": 524
+    }
+  ],
+  "microsoft-autopilot": [
+    {
+      "file": "screenshots/microsoft-autopilot/1.jpg",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/",
+      "caption": "Autopilot overview page in Copilot with a prompt to run a supplier review",
+      "captured": "2026-12-20",
+      "width": 728,
+      "height": 410
     }
   ],
   "monday": [

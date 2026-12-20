@@ -2,7 +2,7 @@
 name: MausBot
 formerly: [OpenGrokBot]
 org: Supamaus
-group: ui
+group: always_on
 category: always_on_agent
 status: active
 summary: >-

@@ -1,0 +1,54 @@
+# Decision model: the current version, what it answers and how it is served.
+name: Gemini Decision
+org: Google
+group: decision
+category: decision_model
+status: active
+summary: Google's decision model behind the Gemini Decisions API. Version 2 takes text, images, audio, video and PDFs,
+  answers in 120 to 170 ms, and ties for first on the Artificial Analysis Decision Index.
+links:
+  site: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+  docs: https://aistudio.google.com/docs/decisions-api
+decision:
+  answers:
+    - yes/no (noul)
+    - choice (2-255 options)
+    - score (2-255 levels)
+  inputs:
+    - text
+    - images
+    - video
+    - audio
+    - PDF
+  api: Gemini Decisions API
+surfaces:
+  - Gemini API
+  - Google AI Studio
+  - Gemini for business (preview)
+  - OpenRouter
+features:
+  - 1 to 1,000 questions over one shared input per request
+  - Free tier in Google AI Studio for prototyping
+  - Inputs inline, from the Files API, public YouTube URLs or HTTPS links
+  - "Google: more than 30 billion decisions scored in the Decisions API's first month"
+model:
+  name: Gemini Decision 2
+  version: "2"
+  released: 2026-12-15
+  announcement: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+  context: 262K tokens
+  api_price: $0.10 / free
+benchmarks:
+  - name: AA Decision Index
+    value: "79"
+    note: ties for first; 13 points above Gemini Decision 1; index version not stated
+    source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+    as_of: 2026-12-15
+aliases:
+  - Gemini Decision
+  - Gemini Decision 2
+  - Gemini Decisions API
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

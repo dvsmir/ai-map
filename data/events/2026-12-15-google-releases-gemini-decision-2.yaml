@@ -18,3 +18,4 @@ source_url: https://blog.google/innovation-and-ai/models-and-research/gemini-mod
 source_type: primary
 verification: verified
 notes: Available in Google AI Studio (with a no-cost tier) and in public preview for enterprises through Gemini for business on Google Cloud; also usable through OpenRouter, LangChain, Vercel, LiteLLM, OpenCode and others. Google says users have scored more than 30 billion decisions since the Decisions API launched the month before; that launch and Gemini Decision 1 are not in the dataset yet.
+tools: [gemini-decision]

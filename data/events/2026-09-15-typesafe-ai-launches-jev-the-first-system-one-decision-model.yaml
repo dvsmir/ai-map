@@ -17,3 +17,4 @@ source_url: https://thenewstack.io/typesafe-jev-system-one/
 source_type: press
 verification: verified
 notes: "Record day-one adoption on Vercel AI Gateway; on OpenRouter as typesafe/jev-1.13. Simon Willison (2026-09-21) prefers the name 'decision models'. Funding: https://letsdatascience.com/news/typesafe-ai-launches-jev-decision-model-889a38c0"
+tools: [jev]

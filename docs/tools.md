@@ -1,15 +1,17 @@
 # Tools section
 
-The tools page (`/tools/`) has six groups. Each profile is one file in `data/tools/` with a `group`.
+The tools page (`/tools/`) has eight groups. Each profile is one file in `data/tools/` with a `group`.
 The daily collection may add profiles (docs/collection.md, step 8); a person adds the screenshots and videos.
 
 | Group | What it is | What the page shows |
 |---|---|---|
 | `model` | A model line (Claude Opus, GPT Sol, Gemini Carbon, Kimi, ...). One profile per line; the `model` block holds the **current** version. | Version, release date, open or closed weights, context, API price, parameters, and the vendor's benchmark results. |
+| `decision` | A decision model that answers with typed choices and a probability for each instead of text (Jev, OpenAI Decisions API, Gemini Decision, Liquid d1, ...). | The `model` block, the answers, inputs and API it serves (`decision`), AA Decision Index scores. |
 | `agent` | The harness that does the coding work: reads the repo, edits files, runs commands (Claude Code, Codex, Pi, OpenCode, Devin, ...). | Features, surfaces, licence, pricing, numbers from official materials (users, stars, releases). |
 | `sdd` | A spec-driven development framework: the agent writes a spec, plan and tasks before code (OpenSpec, Spec Kit, BMad Method, ...). | Approach, workflow steps, the files it keeps, the agents it works with, licence, stars. |
 | `ui` | An app or workspace for running, watching and reviewing agents (Orca, T3 Code, bb, Herdr, JetBrains Air, Kiro, the Claude and ChatGPT desktop apps, ...). | Screenshots of the UI, the agents it runs (`agents`), platforms, licence, features, pricing. |
 | `builder` | A prompt-to-app builder: describe an app in chat and it writes the code, adds a database and sign-in, and hosts it (Lovable, v0, Replit, Bolt, Base44). | What it builds, the code and the backend (`builder`), screenshots, features, pricing, numbers from official materials. |
+| `always_on` | A persistent agent with its own computer that keeps working in the background, watches your accounts and asks before acting (Muse, dots, Claude Duet, Gemini agent, Grok Bot, Microsoft Autopilot, Hermes Agent, ...). | The models it runs on (`models`) or the agents it runs (`agents`), where you reach it, features, pricing, numbers from official materials. |
 | `tracker` | An issue tracker or work platform that now assigns work to agents and reviews what comes back (Linear, Jira, Shortcut, ClickUp, Asana, Notion, monday.com). | The agents work can be assigned to (`agents`), features, pricing, numbers from official materials. |
 
 A product that is both (Antigravity is an agent and an app) goes in the group the user named or the
@@ -34,6 +36,19 @@ one its vendor leads with; the other side shows up in `surfaces`.
 - When a chart gives several effort levels, record the best one and put the level in `note`.
 - The comparison table shows benchmarks reported for at least two models (up to seven columns).
   Scores are the vendors' own, with their settings; the page says so.
+
+## Decision models
+
+- A decision model gets the same `model` block as a model (`api_price` is input / output; output is
+  free for all of them so far), plus `decision`: `answers` (the answer kinds, with the vendor's own
+  name in brackets when it has one: *yes/no (noul)*), `inputs`, `api` (the System One API, OpenAI's
+  Decisions API or another).
+- Benchmarks follow the model rules. The comparison column is `AA Decision Index`; keep the version in
+  the name when the vendor gives it (`AA Decision Index v2.1`) and say in `note` when it does not.
+  Hugging Face's index is `Decision Index 0.4.1 (Hugging Face)`.
+- A vendor that offers only an endpoint on another model (OpenAI's Decisions API on GPT-6 Luna) gets one
+  profile for the endpoint, named as the vendor names it.
+- Events go in the `decision_model` category (Models lane).
 
 ## Spec-driven development
 
@@ -75,6 +90,16 @@ one its vendor leads with; the other side shows up in `surfaces`.
   the currency the pricing page shows (Lovable shows euros).
 - Events go in the `app_builder` category (Coding tools lane). Funding and deals stay in their own
   categories and link the tool through `tools`.
+
+## Always-on agents
+
+- An always-on agent is listed when it keeps working without a prompt: it has its own computer or server,
+  watches accounts or channels, follows up and asks before sensitive actions. A chat assistant with
+  scheduled tasks is not one; neither is a coding agent that runs in the cloud only while on a task.
+- `models`: the models it runs on, as the vendor names them. Open-source agents that run other agents
+  (Mausbot, Synthetify OpenBot) list those in `agents` instead.
+- `surfaces` is where you reach it (apps, messaging, devices).
+- Events go in the `always_on_agent` category (Consumer lane).
 
 ## Trackers
 

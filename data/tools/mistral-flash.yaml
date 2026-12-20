@@ -1,0 +1,44 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Mistral Flash
+org: Mistral AI
+group: model
+category: open_weights_model
+status: active
+summary: The first Mistral 5 model, built with Nvidia and the Nemotron Coalition, a mixture of experts with open weights
+  released as a preview next to a smaller Mistral 5 Nano. Mistral says more Mistral 5 models will follow.
+links:
+  site: https://mistral.ai/news/mistral-5/
+  docs: https://docs.mistral.ai/models/mistral-5-flash
+license: Mistral Ecosystem Open-Weight 5 License (modified MIT)
+surfaces:
+  - Mistral API
+  - OpenRouter
+  - Hugging Face
+features:
+  - Public preview; Mistral nicknames the pair the "NemoChonks"
+  - "Mistral 5 Nano: 95B total, about 7B active, $0.105 / $0.30 per million tokens, runs on a single Hopper GPU"
+  - Up to 256K output tokens
+  - "On Mistral's internal monorepo PR tasks: 77%, against 60% for Mistral Large 4"
+model:
+  name: Mistral 5 Flash
+  version: 5 Flash (preview)
+  released: 2026-12-17
+  announcement: https://mistral.ai/news/mistral-5/
+  open_weights: true
+  context: 1M tokens
+  api_price: $0.21 / $0.60
+  params: 422B total, 24B active
+benchmarks:
+  - name: AA Intelligence Index v5
+    value: "40.4"
+    note: v5.0.2
+    source: https://mistral.ai/news/mistral-5/
+    as_of: 2026-12-17
+aliases:
+  - Mistral 5 Flash
+  - Mistral 5 Nano
+  - Mistral 5
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

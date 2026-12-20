@@ -1,0 +1,60 @@
+# Decision model: the current version, what it answers and how it is served.
+name: Liquid d1
+org: Liquid AI
+group: decision
+category: decision_model
+status: active
+status_note: Liquid's docs list d1.3 and d1.3-ultra as the latest release (text, images and audio; $0.02 and $0.042) but
+  give no date or scores, so the facts below are for d1.2-ultra.
+summary: Liquid AI's decision models, hosted (d1-ultra and d1 tiers) and as small open models that run on a laptop GPU or
+  a Jetson. d1.2-ultra topped the Artificial Analysis Decision Index at 75 in November 2026.
+links:
+  site: https://www.liquid.ai/blog/d1-2
+  docs: https://docs.liquid.ai/lfm/models/decision-models
+decision:
+  answers:
+    - yes/no (noul)
+    - choice
+    - multi-select choice
+    - score
+    - text
+    - number
+    - date
+    - spans
+    - boxes
+  inputs:
+    - text
+    - images
+    - audio
+  api: System One API (Liquid's endpoint)
+surfaces:
+  - Liquid API
+  - OpenRouter
+  - Vercel
+  - Hugging Face (open models)
+features:
+  - "Open small models: d1-3B (text and images, 8 ms on an RTX 4090) and d1-omni-600M, under the LFM Open License"
+  - Audio input since d1.2
+  - 65,536 input tokens per question
+  - Calibrated probabilities, no output tokens
+model:
+  name: d1.2-ultra
+  version: "1.2"
+  released: 2026-11-16
+  announcement: https://www.liquid.ai/blog/d1-2
+  context: 65K tokens per question
+  api_price: $0.042 / free
+benchmarks:
+  - name: AA Decision Index v2.1
+    value: "75"
+    note: highest on the index at release, per Liquid
+    source: https://www.liquid.ai/blog/d1-2
+    as_of: 2026-11-16
+aliases:
+  - d1
+  - d1-ultra
+  - Liquid d1
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

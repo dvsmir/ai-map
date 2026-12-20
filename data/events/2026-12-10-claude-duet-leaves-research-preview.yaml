@@ -18,3 +18,4 @@ source_url: https://claude.com/changelog/claude-duet-out-of-research-preview
 source_type: primary
 verification: verified
 notes: Not yet available in the EEA, the UK or Switzerland. Research preview started 2026-10-21. Anthropic says it now finishes more work, interrupts less and shows more of what it is doing.
+tools: [claude-duet]

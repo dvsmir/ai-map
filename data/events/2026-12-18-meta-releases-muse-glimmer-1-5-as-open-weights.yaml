@@ -20,3 +20,4 @@ source_url: https://research.meta.ai/blog/muse-glimmer-1-5
 source_type: primary
 verification: verified
 notes: Weights on dev.meta.ai and Hugging Face in full precision plus INT4 and NVFP4 checkpoints and DFlash-2 speculative-decoding drafters; reasoning effort runs from low to xhigh. Released with muse-inference, an open-source local server that existing AI apps can connect to. Meta's own benchmarks; Artificial Analysis Intelligence Index 34 per the post.
+tools: [muse-glimmer]

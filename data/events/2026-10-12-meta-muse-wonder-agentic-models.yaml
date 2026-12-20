@@ -8,9 +8,13 @@ category: frontier_model
 event_type: release
 significance: 1
 is_developer_tooling: true
-description: Meta's most capable models, built for agentic work.
+description: Meta's most capable models, built for agentic and knowledge work. Muse Wonder is on the Meta Model API in preview at $4 / $20 per million input / output tokens; the larger Muse Wonder Full is only in Muse Code subscriptions.
 tags:
   - agents
-source_url: https://tech-insider.org/?p=40050
-source_type: secondary
-verification: secondary
+source_url: https://about.fb.com/news/2026/10/introducing-muse-wonder-models/
+source_type: primary
+secondary_sources:
+  - https://research.meta.ai/blog/muse-wonder
+  - https://tech-insider.org/?p=40050
+verification: verified
+tools: [muse-wonder]

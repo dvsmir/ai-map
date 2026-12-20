@@ -1,0 +1,48 @@
+# Decision model: the current version, what it answers and how it is served.
+name: Microsoft-Decision
+org: Microsoft
+group: decision
+category: decision_model
+status: active
+summary: Microsoft's decision model in Microsoft Foundry, post-trained on an open base model and served through the System
+  One API. Version 1.1 moved to Gemma 4 26B-A4B, added image input and is one of the two decision models in GitHub
+  Copilot.
+links:
+  site: https://commandline.microsoft.com/microsoft-decision-model-ga/
+  docs: https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision
+decision:
+  answers: []
+  inputs:
+    - text
+    - images
+  api: System One API on Microsoft Foundry
+surfaces:
+  - Microsoft Foundry
+  - OpenRouter
+  - Vercel
+  - GitHub Copilot CLI and SDK
+features:
+  - "Built on Google's open Gemma 4 26B-A4B (version 1 was built on Qwen3.5-9B)"
+  - DataZone Standard in selected regions and Global Standard deployments
+  - Works with the Jev Python SDK through Foundry's /v1/systemone endpoint
+  - "Microsoft says 1.1 costs the same as version 1: $0.042 per million input tokens, output free"
+model:
+  name: Microsoft-Decision-1.1
+  version: "1.1"
+  released: 2026-11-17
+  announcement: https://commandline.microsoft.com/microsoft-decision-model-ga/
+  context: 32K tokens
+  api_price: $0.042 / free
+benchmarks:
+  - name: AA Decision Index v2.1
+    value: "68"
+    note: six points above Microsoft-Decision-1
+    source: https://commandline.microsoft.com/microsoft-decision-model-ga/
+    as_of: 2026-11-17
+aliases:
+  - Microsoft-Decision-1
+  - Microsoft-Decision-1.1
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

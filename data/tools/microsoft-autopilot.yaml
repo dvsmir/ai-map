@@ -1,0 +1,45 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Microsoft Autopilot
+formerly:
+  - Microsoft Scout
+org: Microsoft
+group: always_on
+category: always_on_agent
+status: active
+status_note: Rolling out in Microsoft's Frontier program since 2026-11-17; Microsoft says final pricing and packaging come
+  before general availability.
+summary: An always-on, cloud-hosted work agent in Microsoft Copilot with its own identity, memory, computer and
+  workspace in your tenant. You give it a name, a role and a goal, and @mention it in Teams and Outlook like a colleague.
+links:
+  site: https://www.microsoft.com/en-us/copilot/features/autopilot
+models:
+  - Auto routing across OpenAI and Anthropic models
+surfaces:
+  - Copilot app
+  - Microsoft Teams
+  - Outlook
+features:
+  - Works toward a goal you give it, and handles the prep, coordination and follow-through
+  - Watches channels, follows up on threads, runs recurring work and picks projects back up days later without a prompt
+  - Gets oriented on your last 30 days of email, meetings, chats and files without sending or changing anything
+  - Its own Microsoft Entra Agent ID and a named manager; IT scopes its access, can block it, and its actions are logged
+    under its own name
+  - Checks with you before key actions
+  - Governed through Agent 365
+pricing:
+  - plan: Usage-based
+    price: Copilot Credits
+    note: cost scales with the work; requires Microsoft Copilot, Agent 365 and a usage-based billing policy
+pricing_source: https://www.microsoft.com/en-us/copilot/features/autopilot
+aliases:
+  - Microsoft Autopilot
+  - Autopilot
+  - Microsoft Scout
+monitor:
+  tier: watch
+  sources: []
+screenshots:
+  - url: https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/
+    caption: Autopilot overview page in Copilot with a prompt to run a supplier review
+    selector: img[src*="OMB-Autopilot"]
+reviewed: 2026-12-20

@@ -1,0 +1,68 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Amazon Ergo
+org: Amazon
+group: model
+category: open_weights_model
+status: active
+summary: Amazon's first in-house open-weights model, a 1.1-trillion-parameter mixture of experts with 55B active
+  parameters, built for software engineering and agents; on Amazon Bedrock, in Kiro and on Hugging Face.
+links:
+  site: https://www.aboutamazon.com/amazon-ergo
+  docs: https://huggingface.co/Amazon-FMR/Ergo
+license: Amazon Ergo Open-Weights License
+surfaces:
+  - Amazon Bedrock
+  - Kiro
+  - Hugging Face
+features:
+  - 256 routed experts (8 active per token) plus a shared expert
+  - Always reasons; no adjustable effort
+  - Weights in MXFP4, MXFP8 and BF16; serves with vLLM or SGLang
+  - Over 400 output tokens per second on Bedrock; a Turbo mode at 2,200 is in limited preview
+  - Up to 128K output tokens
+model:
+  name: Amazon Ergo
+  version: "1.0"
+  released: 2026-12-01
+  announcement: https://www.aboutamazon.com/amazon-ergo
+  open_weights: true
+  context: 1M tokens
+  api_price: $1 / $3
+  params: 1.1T total, 55B active
+benchmarks:
+  - name: DeepSWE
+    value: 74.2%
+    note: pass@1; version not stated (Kimi K3.1 Pro 77.9% in the same table)
+    source: https://huggingface.co/Amazon-FMR/Ergo
+    as_of: 2026-12-01
+  - name: Terminal-Bench 4.0
+    value: 46.2%
+    note: pass@1
+    source: https://huggingface.co/Amazon-FMR/Ergo
+    as_of: 2026-12-01
+  - name: FrontierSWE v2
+    value: 31.5%
+    source: https://huggingface.co/Amazon-FMR/Ergo
+    as_of: 2026-12-01
+  - name: Terminal-Bench-Science 0.1
+    value: 21.3%
+    note: pass@1
+    source: https://huggingface.co/Amazon-FMR/Ergo
+    as_of: 2026-12-01
+  - name: AutomationBench (AA)
+    value: 70.0%
+    note: from Artificial Analysis's public leaderboard, as cited by Amazon
+    source: https://huggingface.co/Amazon-FMR/Ergo
+    as_of: 2026-12-01
+  - name: ProgramBench
+    value: 23.5%
+    note: almost resolved
+    source: https://huggingface.co/Amazon-FMR/Ergo
+    as_of: 2026-12-01
+aliases:
+  - Ergo
+  - Amazon Ergo
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

@@ -1,0 +1,57 @@
+# Decision model: the current version, what it answers and how it is served.
+name: Nemotron Decision
+org: Nvidia
+group: decision
+category: decision_model
+status: active
+summary: Nvidia's open 8B decision model. It picks among predefined answers and returns a probability for each in about
+  18 ms on one RTX PRO 6000, and runs locally or through NIM, vLLM and SGLang.
+links:
+  site: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+  docs: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4
+license: OpenMDW License Agreement v1.1
+decision:
+  answers:
+    - choice from a list
+    - yes/no
+    - rubric score
+  inputs:
+    - text
+    - JSON
+  api: System One API (/v1/systemone) via NIM, vLLM or SGLang
+surfaces:
+  - Hugging Face
+  - NVIDIA API Catalog
+  - OpenRouter
+  - self-hosted
+features:
+  - NVFP4 and BF16 checkpoints; an accurate and a throughput attention mode
+  - Post-trainable with NeMo AutoModel
+  - Several questions per request
+  - Nvidia calls it the fastest 5-10B model on the Hugging Face Decision Index
+model:
+  name: Nemotron 3.5 Decision 8B
+  version: "3.5"
+  released: 2026-12-15
+  announcement: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+  open_weights: true
+  context: 131K tokens
+  params: 8.5B
+benchmarks:
+  - name: AA Decision Index v2.1
+    value: "66"
+    note: NVFP4, throughput mode
+    source: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+    as_of: 2026-12-15
+  - name: Decision Index 0.4.1 (Hugging Face)
+    value: "56.53"
+    note: full score; NVFP4, throughput mode, one RTX PRO 6000
+    source: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+    as_of: 2026-12-15
+aliases:
+  - Nemotron 3.5 Decision
+  - Nemotron Decision
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

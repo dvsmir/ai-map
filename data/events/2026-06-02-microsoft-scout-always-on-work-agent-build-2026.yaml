@@ -18,3 +18,4 @@ secondary_sources:
   - https://techcommunity.microsoft.com/discussions/microsoft365copilot/microsoft-introduces-scout-the-always-on-personal-ai-agent/4525534
   - https://rcpmag.com/articles/2026/06/02/microsoft-puts-scout-at-the-center.aspx
 verification: verified
+tools: [microsoft-autopilot]

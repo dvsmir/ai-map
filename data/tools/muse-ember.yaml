@@ -1,0 +1,63 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Muse Ember
+org: Meta
+group: model
+category: frontier_model
+status: active
+summary: Meta's smallest and cheapest API model, for high-volume work such as coding subtasks, tool calls and document
+  extraction, with text, image, audio and video input.
+links:
+  site: https://research.meta.ai/blog/muse-ember-1-1
+  docs: https://dev.meta.ai/models/muse-ember
+  pricing: https://dev.meta.ai/docs/pricing-rate-limits
+surfaces:
+  - Meta Model API
+  - Muse Code
+features:
+  - Up to 512K output tokens
+  - No long-context premium since version 1.1 (1.0 charged more above 200K input tokens)
+  - Also offered through Google Cloud, Cloudflare, Oracle, OpenRouter and Vercel
+model:
+  name: Muse Ember 1.1
+  version: "1.1"
+  released: 2026-12-08
+  announcement: https://research.meta.ai/blog/muse-ember-1-1
+  context: 1M tokens
+  api_price: $0.07 / $0.35
+benchmarks:
+  - name: AA Intelligence Index v5
+    value: "41"
+    note: v5.0.2 (40.8 in Meta's chart)
+    source: https://research.meta.ai/blog/muse-ember-1-1
+    as_of: 2026-12-08
+  - name: Terminal-Bench 4.1 (AA)
+    value: 54.0%
+    note: max effort; 41.9% for Ember 1.0
+    source: https://research.meta.ai/blog/muse-ember-1-1
+    as_of: 2026-12-08
+  - name: AutomationBench (AA)
+    value: 42.2%
+    note: max effort
+    source: https://research.meta.ai/blog/muse-ember-1-1
+    as_of: 2026-12-08
+  - name: FrontierCode-AA 2.0.1
+    value: 29.7%
+    note: max effort
+    source: https://research.meta.ai/blog/muse-ember-1-1
+    as_of: 2026-12-08
+  - name: OSWorld 2.1 (partial)
+    value: 75.7%
+    note: partial credit (39.1% binary)
+    source: https://research.meta.ai/blog/muse-ember-1-1
+    as_of: 2026-12-08
+  - name: Agents' Last Exam
+    value: 66.4%
+    note: version not printed
+    source: https://research.meta.ai/blog/muse-ember-1-1
+    as_of: 2026-12-08
+aliases:
+  - Muse Ember
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

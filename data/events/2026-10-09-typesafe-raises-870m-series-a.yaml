@@ -1,0 +1,14 @@
+date: 2026-10-09
+date_precision: day
+title: TypeSafe AI raises an $870M Series A at a $7.5B valuation
+label: "TypeSafe $870M"
+organization: TypeSafe AI
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: false
+description: TypeSafe, maker of the Jev decision model and the System One API, raised $870M at a $7.5B valuation.
+source_url: https://typesafe.ai/blog/series-ai
+source_type: primary
+verification: verified
+tools: [jev]

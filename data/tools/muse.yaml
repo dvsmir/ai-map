@@ -1,0 +1,46 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Muse
+org: Meta
+group: always_on
+category: always_on_agent
+status: active
+summary: Meta's personal AI agent that does the work rather than only answering, across the apps people already use.
+  It runs on its own secure computer, with a separate Sentinel agent deciding what may reach the internet.
+links:
+  site: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
+models:
+  - Muse Spark
+  - Specialized models trained with Muse Wonder
+surfaces:
+  - iOS
+  - Android
+  - Web (muse.ai)
+  - WhatsApp
+  - Muse Charm
+features:
+  - "Muse Secure VM: its own computer and browser; a separate Sentinel agent approves anything that reaches the
+    internet and asks you when needed"
+  - Credentials go to secure storage; Muse never sees passwords or payment methods and checks with you before sending
+    email or buying
+  - Keeps working on long goals after the app is closed and comes back when something changes or needs approval
+  - Checkout through Link (by Stripe) with one-time-use cards
+  - You choose which apps it connects to and how much access each gets (read-only or read-and-send for email)
+  - "Muse Charm: a $299 pocket device with a 2-inch screen, cameras and 5G for talking to Muse (US, December 2026)"
+  - Muse for Small Business connects to Meta Business Manager, Canva, HubSpot and QuickBooks
+pricing:
+  - plan: Free
+    price: $0
+    note: most of what people need
+  - plan: Subscription
+    price: not published
+    note: for people who want to do more
+pricing_source: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
+pricing_note: Meta says Muse is free for most of what people need, with subscription plans for more; it has not published
+  their prices (2026-12-20).
+aliases:
+  - Muse
+  - Muse Charm
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

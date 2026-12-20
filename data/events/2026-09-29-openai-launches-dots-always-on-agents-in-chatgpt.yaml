@@ -18,3 +18,4 @@ secondary_sources:
   - https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/
 verification: verified
 notes: Announced at DevDay 2026. Can be launched from Codex or ChatGPT; specialist dots for Microsoft Agent 365.
+tools: [dots]

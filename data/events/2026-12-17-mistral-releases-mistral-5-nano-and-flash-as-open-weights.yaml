@@ -19,3 +19,4 @@ source_url: https://mistral.ai/news/mistral-5/
 source_type: primary
 verification: verified
 notes: Released under the Mistral Ecosystem Open-Weight 5 license, a modified MIT license that is free unless the user earns a lot from the models. Mistral says Nano runs on a single Nvidia Hopper GPU and that more Mistral 5 models will follow; it nicknames the pair the "NemoChonks".
+tools: [mistral-flash]

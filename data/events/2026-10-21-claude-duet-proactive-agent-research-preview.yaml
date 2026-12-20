@@ -17,3 +17,4 @@ source_type: primary
 secondary_sources:
   - https://betanews.com/article/proactive-ai-agent-claude-duet/
 verification: verified
+tools: [claude-duet]

@@ -1,0 +1,35 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: gpt-oss
+org: OpenAI
+group: model
+category: open_weights_model
+status: active
+summary: OpenAI's open-weights reasoning models under Apache 2.0; as of December 2026 still its newest open-weights
+  language models (the gpt-oss-safeguard models are safety variants of them).
+links:
+  site: https://openai.com/index/introducing-gpt-oss/
+  docs: https://huggingface.co/openai
+license: Apache-2.0
+surfaces:
+  - Hugging Face
+  - self-hosted
+features:
+  - "Two sizes: gpt-oss-120b (117B total, 5.1B active) and gpt-oss-20b (21B total, 3.6B active)"
+  - Not sold through OpenAI's API; run them yourself or through other providers
+  - gpt-oss-safeguard-120b and -20b are safety reasoning models built on them
+model:
+  name: gpt-oss-120b
+  version: 120b
+  released: 2025-08-05
+  announcement: https://openai.com/index/introducing-gpt-oss/
+  open_weights: true
+  context: 128K tokens
+  params: 117B total, 5.1B active
+aliases:
+  - gpt-oss
+  - gpt-oss-120b
+  - gpt-oss-20b
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

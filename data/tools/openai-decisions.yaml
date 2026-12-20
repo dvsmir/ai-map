@@ -1,0 +1,45 @@
+# Decision model: the current version, what it answers and how it is served.
+name: OpenAI Decisions API
+org: OpenAI
+group: decision
+category: decision_model
+status: active
+summary: OpenAI's decision-model endpoint, served on GPT-6 Luna. It returns typed answers with probabilities in one pass,
+  up to about 10x faster than asking GPT-6 Luna through the Responses API, with no charge for output.
+links:
+  site: https://openai.com/index/decisions-api/
+  docs: https://developers.openai.com/api/docs/guides/decisions
+decision:
+  answers:
+    - yes/no (predicate)
+    - choice
+    - score
+  inputs:
+    - text
+    - images
+    - JSON
+  api: OpenAI Decisions API (/v1/decisions)
+surfaces:
+  - OpenAI API
+  - GitHub Copilot CLI and SDK
+features:
+  - 1 to 400 questions per request
+  - Images in the input and in question instructions
+  - Cached input at $0.01 per million tokens
+  - Data residency in all supported regions; regional processing in the US and Europe; zero data retention and HIPAA for
+    eligible customers
+  - "Customer results OpenAI quotes: Sierra under 280 ms p95, Datadog 40x faster p95"
+model:
+  name: GPT-6 Luna (Decisions)
+  version: gpt-6-luna
+  released: 2026-10-22
+  announcement: https://openai.com/index/decisions-api/
+  api_price: $0.10 / free
+aliases:
+  - Decisions API
+  - OpenAI Decisions API
+  - GPT-6 Luna Decisions
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20

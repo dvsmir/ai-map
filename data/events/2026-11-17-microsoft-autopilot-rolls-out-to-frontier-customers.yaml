@@ -1,0 +1,19 @@
+date: 2026-11-17
+date_precision: day
+title: Microsoft Autopilot rolls out to Frontier customers
+label: "Autopilot rollout"
+organization: Microsoft
+product:
+  - Microsoft Autopilot
+category: always_on_agent
+event_type: preview
+significance: 1
+is_developer_tooling: false
+description: At Ignite, Microsoft began rolling out its always-on work agent to customers in its Frontier program. Each Autopilot gets its own Microsoft Entra Agent ID and a named manager, IT can scope or block its access, and it checks with its user before key actions; it is billed through Copilot Credits.
+tags:
+  - agents
+source_url: https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/
+source_type: primary
+verification: verified
+notes: Requires Microsoft Copilot, Agent 365 and a usage-based billing policy; Microsoft says final pricing and packaging come before general availability.
+tools: [microsoft-autopilot]

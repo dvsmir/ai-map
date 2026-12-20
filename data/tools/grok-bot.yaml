@@ -1,0 +1,65 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Grok Bot
+org: SpaceXAI
+group: always_on
+category: always_on_agent
+status: active
+status_note: Launched in beta on 2026-08-11. An independent guide (flaviocopes.com/grok-bot) says it left beta with
+  version 1.0 in November 2026; SpaceXAI's own pages read on 2026-12-21 do not say so.
+summary: SpaceXAI's team of always-on agents, "AI teammates that get work done". Each Bot has a job, signs into your
+  tools and keeps working 24/7 on a cloud computer it shares with your other Bots, and comes back when something needs
+  your approval. It began as an internal prototype at the company.
+links:
+  site: https://grok.com/product/bot
+  docs: https://docs.grok.com/grok-bot/overview
+  pricing: https://grok.com/pricing
+models:
+  - Chosen automatically (no model picker)
+surfaces:
+  - macOS
+  - Windows
+  - iOS and iPadOS
+  - Android
+  - Apple Watch
+  - Slack
+  - Microsoft Teams
+  - X
+features:
+  - "One persistent cloud computer per person, with a browser, filesystem and terminal, in its own Firecracker microVM in
+    Grok Build's cloud; all of a person's Bots share it, and their screens are not separate security boundaries"
+  - Signs into the tools you use and works in apps and sites, including ones with no clean API or MCP; plugins for
+    Gmail, Google Drive and Calendar, Slack, Notion, Linear, Asana, Stripe, Outlook, Salesforce and more, plus any MCP
+    server or API
+  - You choose which actions need a yes (sending, spending, deleting, publishing); an independent review model, Auto
+    Review, checks sensitive actions
+  - Logins, 2FA codes and payment details stay in a Vault the Bot uses without seeing them
+  - Learns a workflow you show it and saves it as a routine; routines can start on events such as a new pull request or
+    a Sentry alert in Slack
+  - Bots message each other in threads and group chats; Team Bots can be shared across a team or the whole organization
+  - Joins Google Meet, Zoom and Microsoft Teams calls, transcribes them and reports back (Super, Ultra, Team and
+    Enterprise plans)
+  - Its own email address (at mail.grokbot.com), and you can call your Bot by voice
+pricing:
+  - plan: Premium
+    price: $30 per month
+    note: The X Subscription; Grok Bot included, 4x the usage of Plus
+  - plan: Super
+    price: $100 per month
+    note: 15x the usage of Plus; adds meetings
+  - plan: Ultra
+    price: $200 per month
+    note: 50x the usage of Plus
+  - plan: Teams and Enterprise
+    price: Grok Business plans
+    note: Team Bots, Slack and Microsoft Teams admin controls, Auto Review rules, network controls
+pricing_source: https://grok.com/pricing
+pricing_note: Free and Plus ($8) on The X Subscription do not include Grok Bot. Legacy SuperGrok, SuperGrok Plus,
+  SuperGrok Heavy and Cursor plans still do (docs.grok.com/grok-bot/mobile, 2026-12-21).
+aliases:
+  - Grok Bot
+  - Grok Bots
+monitor:
+  tier: watch
+  sources:
+    - { type: changelog_page, url: "https://grok.com/product/changelog" }
+reviewed: 2026-12-21

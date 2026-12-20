@@ -18,3 +18,4 @@ source_url: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-bring
 source_type: primary
 verification: verified
 notes: Announced with Nemotron 4 on 2026-12-01 as due later in December. Also on OpenRouter, Amazon SageMaker JumpStart, Google Cloud, Microsoft Foundry and several GPU clouds, and runs locally with vLLM, SGLang or llama.cpp. The blog post does not name the license. Partner figures (CrowdStrike, Thoughtworks, SAP, Docusign) use different data and are not comparable.
+tools: [nemotron-decision]

@@ -1,0 +1,18 @@
+date: 2026-11-12
+date_precision: day
+title: Perplexity releases pplx-decider v1.3 and a 4B flash model
+label: "pplx-decider v1.3"
+organization: Perplexity
+product:
+  - pplx-decider-v1.3
+  - pplx-decider-flash-v1.3
+category: decision_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: A new 27B pplx-decider at $0.02 per million input tokens and a 4B flash model at $0.01, both with a 256K-token context, text and image input and no charge for output, behind Perplexity's Decisions API with optional web grounding.
+source_url: https://www.perplexity.ai/hub/blog/perplexity-decider
+source_type: primary
+verification: verified
+notes: Perplexity says the weights are on Hugging Face under Apache 2.0; on 2026-12-20 both repositories required an access token.
+tools: [perplexity-decider]

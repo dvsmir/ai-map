@@ -1,0 +1,63 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Claude Duet
+org: Anthropic
+group: always_on
+category: always_on_agent
+status: active
+summary: Anthropic's proactive agent for work. It sends a brief each morning, prepares you for meetings, catches what you
+  might have missed and starts first drafts, working from its own computer and browser in the cloud.
+links:
+  site: https://claude.com/product/claude-duet
+  docs: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+  pricing: https://claude.com/pricing
+models:
+  - Claude Opus 5.5 (default)
+  - Claude Fable 5.2 (Max, Ultra, Team Premium)
+surfaces:
+  - iOS
+  - Android
+  - macOS
+  - Web (claude.ai/duet)
+features:
+  - Morning brief with priorities, quick decisions and prep for each meeting
+  - Its own virtual machine and browser in the cloud, so your laptop and phone can be off; you can take over its browser
+  - Checks your connected accounts every few hours and keeps long jobs going in the background
+  - Asks before sensitive actions such as sending a sensitive message or making a payment
+  - Gmail, Google Calendar, Drive, Slack, QuickBooks, HubSpot, Docusign, Calendly, Stripe and 15,000+ other tools
+  - Channels for each work stream and a shared Tasks list
+  - Purchases through Link and Shop Pay, with your approval
+pricing:
+  - plan: Pro
+    price: Claude Pro
+    note: included at no extra cost; no model choice
+  - plan: Max
+    price: Claude Max
+    note: included; model and effort choice
+  - plan: Team
+    price: Claude Team
+    note: on by default from 2026-12-17 in supported countries
+  - plan: Enterprise
+    price: Custom
+    note: private beta on request
+pricing_source: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+pricing_note: Duet uses the plan's usage limits. Not yet available in the EEA, UK or Switzerland (2026-12-20).
+numbers:
+  - label: Countries where it is available
+    value: "153"
+    source: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+    as_of: 2026-12-20
+  - label: Connectors and plugins it works with
+    value: 15,000+
+    source: https://claude.com/resources/articles/claude-duet-waitlist-lifted
+    as_of: 2026-12-10
+aliases:
+  - Claude Duet
+  - Duet
+monitor:
+  tier: watch
+  sources: []
+screenshots:
+  - url: https://claude.com/static/duet/r1a-hero-plate.png
+    caption: A Thursday morning brief from Duet (image from the product page)
+    selector: img
+reviewed: 2026-12-20

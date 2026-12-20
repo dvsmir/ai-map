@@ -17,5 +17,5 @@ tags:
 source_url: https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/
 source_type: primary
 verification: verified
-tools: [github-copilot]
+tools: [github-copilot, openai-decisions, microsoft-decision]
 notes: For programmatic and headless use only; the models do not appear in interactive model pickers. The CLI uses copilot -p with a --decision option and can emit JSONL. No pricing given.

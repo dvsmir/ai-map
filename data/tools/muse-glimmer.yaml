@@ -1,0 +1,76 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Muse Glimmer
+org: Meta
+group: model
+category: open_weights_model
+status: active
+summary: Meta's small open-weights model, a dense 30B multimodal model under Apache 2.0 that runs on a single consumer
+  GPU or a 32 GB Mac; self-hosted only, not on Meta's API.
+links:
+  site: https://research.meta.ai/blog/muse-glimmer-1-5
+  docs: https://dev.meta.ai/docs/muse-glimmer
+license: Apache-2.0
+surfaces:
+  - Hugging Face
+  - self-hosted
+features:
+  - Text, image and video input (1.0 took text and images)
+  - Up to 1M tokens of context with a quantized KV cache
+  - Full-precision, INT4 and NVFP4 checkpoints, with DFlash-2 speculative-decoding drafters
+  - Reasoning effort from low to xhigh
+  - Released with muse-inference, an open-source local server that existing AI apps can connect to
+model:
+  name: Muse Glimmer 1.5
+  version: "1.5"
+  released: 2026-12-18
+  announcement: https://research.meta.ai/blog/muse-glimmer-1-5
+  open_weights: true
+  context: 1M tokens
+  params: 30B dense
+benchmarks:
+  - name: AA Intelligence Index v5
+    value: "34"
+    note: v5.0.2, xhigh
+    source: https://research.meta.ai/blog/muse-glimmer-1-5
+    as_of: 2026-12-18
+  - name: DeepSWE v1.1
+    value: 74.1%
+    note: xhigh
+    source: https://research.meta.ai/blog/muse-glimmer-1-5
+    as_of: 2026-12-18
+  - name: AutomationBench (AA)
+    value: 65.0%
+    note: xhigh
+    source: https://research.meta.ai/blog/muse-glimmer-1-5
+    as_of: 2026-12-18
+  - name: FrontierCode-AA 2.0
+    value: 26.2%
+    note: xhigh
+    source: https://research.meta.ai/blog/muse-glimmer-1-5
+    as_of: 2026-12-18
+  - name: Terminal-Bench 4.1 (AA)
+    value: 34.9%
+    note: xhigh
+    source: https://research.meta.ai/blog/muse-glimmer-1-5
+    as_of: 2026-12-18
+  - name: Agents' Last Exam v1.1
+    value: 39.7%
+    note: xhigh
+    source: https://research.meta.ai/blog/muse-glimmer-1-5
+    as_of: 2026-12-18
+  - name: Chartography (no tools)
+    value: 29.8%
+    note: 78.0% with Python
+    source: https://research.meta.ai/blog/muse-glimmer-1-5
+    as_of: 2026-12-18
+  - name: AA-Briefcase v1.1
+    value: "1547"
+    note: Elo; 480 for Glimmer 1.0
+    source: https://research.meta.ai/blog/muse-glimmer-1-5
+    as_of: 2026-12-18
+aliases:
+  - Muse Glimmer
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-20
