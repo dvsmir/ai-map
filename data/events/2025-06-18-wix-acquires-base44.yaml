@@ -1,0 +1,21 @@
+date: 2025-06-18
+date_precision: day
+title: Wix acquires Base44
+label: "Wix buys Base44"
+organization: Wix
+product:
+  - Base44
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: true
+description: Wix buys the prompt-to-app builder for about $80 million up front plus earn-outs through 2029, and keeps it as a separate product. Base44 had more than 20,000 users in March 2025 and was profitable.
+tags:
+  - vibe-coding
+source_url: https://www.wix.com/press-room/home/post/wix-further-expands-into-vibe-coding-with-acquisition-of-base44-a-hyper-growth-startup-that-simplif
+source_type: primary
+secondary_sources:
+  - https://siliconangle.com/2025-06-18/base44-joins-wix-80m-deal-support-natural-language-software-development
+verification: candidate
+notes: Wix also expected about $25 million in retention bonuses for Base44 staff in 2025. By November 2026 Wix put Base44's ARR near $250 million (Q3 2026 results).
+tools: [base44]

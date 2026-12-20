@@ -1,0 +1,72 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Base44
+org: Wix
+group: builder
+category: app_builder
+status: active
+summary: No-code AI platform for full-stack apps, websites and AI agents, with backend, database, sign-in and hosting
+  built in. Wix bought it in June 2025 and runs it as a separate product; by November 2026 Wix put its ARR near $250M.
+links:
+  site: https://base44.com
+  docs: https://docs.base44.com
+  pricing: https://base44.com/pricing
+  changelog: https://docs.base44.com/changelog/product
+builder:
+  builds:
+    - Web apps
+    - Mobile apps
+    - AI agents
+  stack: No-code; the code can be edited in the app on paid plans
+  backend: Built-in backend, database, storage, auth and backend functions
+surfaces:
+  - Web
+  - Mobile app
+features:
+  - Backend, database, cloud storage, auth and user management on every plan
+  - Built-in hosting; connect a domain on paid plans
+  - Integrations with Google Calendar, Gmail, Slack, Notion, HubSpot and Salesforce, or any API
+  - Superagents and AI agents inside the apps it builds
+  - Payments through Wix Payments
+  - Model choice on Builder and up, including Wix's own Base 1 model
+  - App Store upload from the dashboard without a Mac (December 2026)
+pricing:
+  - plan: Free
+    price: $0
+    note: 25 message and 100 integration credits a month; up to 5 apps
+  - plan: Starter
+    price: $16 per month
+    note: billed yearly; 100 message credits, in-app code edits, custom domain
+  - plan: Builder
+    price: $40 per month
+    note: billed yearly; 250 message credits, model choice, GitHub
+  - plan: Pro
+    price: $80 per month
+    note: billed yearly; 500 message credits
+  - plan: Elite
+    price: $160 per month
+    note: billed yearly; 1,200 message credits, premium support
+  - plan: Enterprise
+    price: Custom
+pricing_source: https://base44.com/pricing
+pricing_note: Yearly prices as shown on the pricing page on 2026-12-20; monthly billing costs 20% more.
+numbers:
+  - label: Annual recurring revenue (Wix, "nearing")
+    value: ~$250M
+    source: https://www.wix.com/press-room/home/post/wix-reports-third-quarter-2026-results
+    as_of: 2026-11-10
+  - label: Non-GAAP gross margin in Q3 2026 (near zero in Q1)
+    value: 58%
+    source: https://www.wix.com/press-room/home/post/wix-reports-third-quarter-2026-results
+    as_of: 2026-11-10
+aliases:
+  - Base44
+monitor:
+  tier: watch
+  sources:
+    - type: rss
+      url: https://docs.base44.com/changelog/product/rss.xml
+screenshots:
+  - url: https://docs.base44.com/Building-your-app/Design
+    caption: App editor with the AI chat asking which layout to build (from the docs)
+    selector: img[alt^="The app editor with the AI chat"]
+reviewed: 2026-12-20

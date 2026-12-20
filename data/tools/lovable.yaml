@@ -1,0 +1,73 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Lovable
+formerly:
+  - GPT Engineer
+org: Lovable
+group: builder
+category: app_builder
+status: active
+summary: Chat-to-app builder that writes full-stack web apps, and since December 2026 native iOS and Android apps,
+  with a built-in backend and hosting. Everything it makes is editable code that syncs to Git.
+links:
+  site: https://lovable.dev
+  docs: https://docs.lovable.dev
+  pricing: https://lovable.dev/pricing
+  changelog: https://docs.lovable.dev/changelog
+builder:
+  builds:
+    - Web apps
+    - iOS and Android apps (beta)
+  stack: TanStack Start for new apps (React + Vite before May 2026)
+  backend: Lovable Cloud (built on Supabase) or your own Supabase project
+surfaces:
+  - Web
+  - iOS app
+features:
+  - "Chat builds the whole app: frontend, backend, database, sign-in and integrations, all as editable code"
+  - "Built-in backend: database, auth, storage, realtime, edge functions and AI, on Supabase's open-source base"
+  - Two-way sync with GitHub, GitLab, Bitbucket or Azure DevOps
+  - Code tab to browse, edit and download the source; every change saved in version history
+  - "Native iOS and Android apps with Expo and React Native: cloud device previews, store listings and review
+    tracking (beta, December 2026)"
+  - Connectors for Stripe, Shopify, Slack, Figma, Salesforce, Gmail, Google Drive and more
+  - Publishing to a lovable.app address or a custom domain, with security scanning
+pricing:
+  - plan: Free
+    price: €0
+    note: 5 build credits a day (up to 30 a month) plus 20 Cloud credits a month
+  - plan: Pro
+    price: €25 per month
+    note: 100 monthly credits, rollover, custom domains
+  - plan: Business
+    price: €50 per month
+    note: 100 monthly credits, team workspace, role-based access, security center
+  - plan: Enterprise
+    price: Custom
+pricing_source: https://lovable.dev/pricing
+pricing_note: Prices in euros as shown on the pricing page on 2026-12-20; yearly billing gives two months free. The
+  changelog lists bigger packs (up to 800 credits a month on Pro). Mobile builds use the same credits.
+numbers:
+  - label: Projects built since the November 2024 launch
+    value: 60M+
+    source: https://lovable.dev/blog/series-c
+    as_of: 2026-08-12
+  - label: Monthly visits to apps built with Lovable
+    value: 900M+
+    source: https://lovable.dev/blog/series-c
+    as_of: 2026-08-12
+  - label: Valuation at the $400M Series C
+    value: $13.3B
+    source: https://lovable.dev/blog/series-c
+    as_of: 2026-08-12
+aliases:
+  - Lovable
+monitor:
+  tier: watch
+  sources:
+    - type: changelog_page
+      url: https://docs.lovable.dev/changelog
+screenshots:
+  - url: https://docs.lovable.dev/features/cloud
+    caption: Project chat offering to turn on the built-in backend (from the docs)
+    selector: img[alt^="The Enable cloud services card"]
+reviewed: 2026-12-20

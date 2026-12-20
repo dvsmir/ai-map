@@ -21,3 +21,4 @@ secondary_sources:
   - https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google
 verification: verified
 notes: Rolling out in the Gemini API, AI Studio, Antigravity, Gemini for business, the Gemini app (free users via automatic model selection) and AI Mode for AI Pro and Ultra subscribers; the minimal thinking level returns for API developers. The name drops the "4" used by earlier Gemini 4 models. GitHub made it generally available in Copilot the same day under usage-based billing.
+tools: [gemini-helium]

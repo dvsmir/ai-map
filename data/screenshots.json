@@ -39,6 +39,16 @@
       "height": 441
     }
   ],
+  "base44": [
+    {
+      "file": "screenshots/base44/1.jpg",
+      "url": "https://docs.base44.com/Building-your-app/Design",
+      "caption": "App editor with the AI chat asking which layout to build (from the docs)",
+      "captured": "2026-12-20",
+      "width": 663,
+      "height": 330
+    }
+  ],
   "bb": [
     {
       "file": "screenshots/bb/1.jpg",
@@ -57,6 +67,16 @@
       "captured": "2026-12-09",
       "width": 838,
       "height": 367
+    }
+  ],
+  "bolt": [
+    {
+      "file": "screenshots/bolt/1.jpg",
+      "url": "https://support.bolt.new/building/agents",
+      "caption": "A Bolt project with the agent picker open (from the docs)",
+      "captured": "2026-12-20",
+      "width": 632,
+      "height": 332
     }
   ],
   "cc-sdd": [
@@ -269,6 +289,16 @@
       "height": 374
     }
   ],
+  "lovable": [
+    {
+      "file": "screenshots/lovable/1.jpg",
+      "url": "https://docs.lovable.dev/features/cloud",
+      "caption": "Project chat offering to turn on the built-in backend (from the docs)",
+      "captured": "2026-12-20",
+      "width": 540,
+      "height": 576
+    }
+  ],
   "mausbot": [
     {
       "file": "screenshots/mausbot/1.jpg",
@@ -375,6 +405,16 @@
       "captured": "2026-12-09",
       "width": 640,
       "height": 410
+    }
+  ],
+  "v0": [
+    {
+      "file": "screenshots/v0/1.jpg",
+      "url": "https://v0.app/changelog",
+      "caption": "Code tab next to the app preview (from the changelog)",
+      "captured": "2026-12-20",
+      "width": 684,
+      "height": 424
     }
   ],
   "viktor": []

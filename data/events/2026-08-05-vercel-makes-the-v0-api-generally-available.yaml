@@ -1,0 +1,21 @@
+date: 2026-08-05
+date_precision: day
+title: Vercel makes the v0 API generally available
+label: "v0 API GA"
+organization: Vercel
+product:
+  - v0 API
+category: app_builder
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: The API gives other products v0's app-building agent; a prompt returns generated and edited files, the app running in a Vercel Sandbox and a preview URL.
+tags:
+  - api
+  - vibe-coding
+source_url: https://vercel.com/blog/introducing-the-new-v0-api
+source_type: primary
+secondary_sources:
+  - https://infoq.com/news/2026/08/vercel-v0-api
+verification: verified
+tools: [v0]

@@ -1,0 +1,21 @@
+date: 2026-12-16
+date_precision: day
+title: Replit acquires Cline
+label: "Replit buys Cline"
+organization: Replit
+product:
+  - Cline
+  - Replit
+category: m_and_a
+event_type: acquisition
+significance: 2
+is_developer_tooling: true
+description: Replit's fourth and largest acquisition brings the open-source coding agent and its whole team into Replit; Cline stays under Apache 2.0 and adds on-premises deployment to Replit's cloud platform. Replit cites more than 15 million downloads and over 100,000 daily active users.
+tags:
+  - coding
+  - open-source
+source_url: https://replit.com/news/replit-acquires-cline
+source_type: primary
+verification: verified
+notes: No price was disclosed. Cline runs in the command line, VS Code, JetBrains IDEs and desktop apps; customers named include Samsung, SAP and Oracle. Cline's own blog had no post on the deal as of 2026-12-20.
+tools: [replit, cline]

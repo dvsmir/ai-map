@@ -1,0 +1,21 @@
+date: 2026-11-17
+date_precision: day
+title: Replit launches Missions
+label: "Replit Missions"
+organization: Replit
+product:
+  - Replit Missions
+category: app_builder
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: A Mission takes an outcome, a budget and boundaries, and a swarm of agents plans, builds, tests and iterates toward it, asking for approval before steps such as contacting prospects. Replit's example built and open-sourced a data tool, DataCat, in two days on a $3,000 budget.
+tags:
+  - agents
+  - multi-agent
+  - vibe-coding
+source_url: https://replit.com/blog/introducing-replit-missions
+source_type: primary
+verification: verified
+notes: Started from "New" > "Mission" in the sidebar; organizations go through sales. On a NumPy benchmark Replit reports up to 17x speedups with a 16-agent swarm against up to 4x with one agent.
+tools: [replit]

@@ -1,6 +1,6 @@
 # Tools section
 
-The tools page (`/tools/`) has five groups. Each profile is one file in `data/tools/` with a `group`.
+The tools page (`/tools/`) has six groups. Each profile is one file in `data/tools/` with a `group`.
 
 | Group | What it is | What the page shows |
 |---|---|---|
@@ -8,6 +8,7 @@ The tools page (`/tools/`) has five groups. Each profile is one file in `data/to
 | `agent` | The harness that does the coding work: reads the repo, edits files, runs commands (Claude Code, Codex, Pi, OpenCode, Devin, ...). | Features, surfaces, licence, pricing, numbers from official materials (users, stars, releases). |
 | `sdd` | A spec-driven development framework: the agent writes a spec, plan and tasks before code (OpenSpec, Spec Kit, BMad Method, ...). | Approach, workflow steps, the files it keeps, the agents it works with, licence, stars. |
 | `ui` | An app or workspace for running, watching and reviewing agents (Orca, T3 Code, bb, Herdr, JetBrains Air, Kiro, the Claude and ChatGPT desktop apps, ...). | Screenshots of the UI, the agents it runs (`agents`), platforms, licence, features, pricing. |
+| `builder` | A prompt-to-app builder: describe an app in chat and it writes the code, adds a database and sign-in, and hosts it (Lovable, v0, Replit, Bolt, Base44). | What it builds, the code and the backend (`builder`), screenshots, features, pricing, numbers from official materials. |
 | `tracker` | An issue tracker or work platform that now assigns work to agents and reviews what comes back (Linear, Jira, Shortcut, ClickUp, Asana, Notion, monday.com). | The agents work can be assigned to (`agents`), features, pricing, numbers from official materials. |
 
 A product that is both (Antigravity is an agent and an app) goes in the group the user named or the
@@ -61,6 +62,18 @@ one its vendor leads with; the other side shows up in `surfaces`.
   the capture script then photographs only that element (for example the hero image in a GitHub
   README: `article img[alt^="Orca desktop app"]`). Pages that block headless browsers (openai.com)
   are skipped, so the ChatGPT desktop app has no screenshot.
+
+## App builders
+
+- A builder is listed when one chat produces a running app the builder also hosts, with a backend
+  (database, sign-in) it provides or sets up. Editors and agents that only write code into your repo are
+  UIs or agents, even when they can deploy.
+- `builder`: `builds` (web apps, iOS and Android apps, agents), `stack` (the code it writes, as the
+  vendor's docs name it), `backend` (the built-in backend or the integrations it relies on).
+- Pricing is credit- or token-based almost everywhere; keep the included credits in the plan `note` and
+  the currency the pricing page shows (Lovable shows euros).
+- Events go in the `app_builder` category (Coding tools lane). Funding and deals stay in their own
+  categories and link the tool through `tools`.
 
 ## Trackers
 

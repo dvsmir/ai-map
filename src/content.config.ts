@@ -52,8 +52,9 @@ const tools = defineCollection({
     org: z.string(),
     // model: a model line (current version below); agent: the thing that does the coding work;
     // ui: an app or workspace for running and reviewing agents;
-    // tracker: an issue tracker or work platform that assigns work to agents and reviews the result
-    group: z.enum(['model', 'agent', 'ui', 'sdd', 'tracker']),
+    // tracker: an issue tracker or work platform that assigns work to agents and reviews the result;
+    // builder: a prompt-to-app builder that writes, hosts and runs the whole app (Lovable, v0, Replit...)
+    group: z.enum(['model', 'agent', 'ui', 'sdd', 'tracker', 'builder']),
     category: z.enum(keys(taxonomy.categories)),
     status: z.enum(['active', 'sunsetting', 'sunset']),
     status_note: z.string().optional(),
@@ -96,6 +97,12 @@ const tools = defineCollection({
       workflow: z.array(z.string()).min(1),
       artifacts: z.array(z.string()).default([]),
       note: z.string().optional(),
+    }).optional(),
+    // app builders: what they build, the code they write and the backend that comes with it
+    builder: z.object({
+      builds: z.array(z.string()).min(1), // e.g. Web apps, iOS and Android apps
+      stack: z.string(),
+      backend: z.string(),
     }).optional(),
     // UIs: the agents they run; spec-driven frameworks: the agents they work with;
     // trackers: the agents work can be assigned to, their own and outside ones

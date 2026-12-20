@@ -1,0 +1,19 @@
+date: 2026-02-03
+date_precision: day
+title: Vercel launches the new v0 with Git workflows and database integrations
+label: "The new v0"
+organization: Vercel
+product:
+  - v0
+category: app_builder
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: v0 can import existing GitHub repositories, open a branch per chat and pull requests against main, and deploy on merge, and it connects to Snowflake and AWS databases. Vercel says more than 4 million people have used v0 since it became generally available in 2024.
+tags:
+  - vibe-coding
+  - git
+source_url: https://vercel.com/blog/introducing-the-new-v0
+source_type: primary
+verification: verified
+tools: [v0]

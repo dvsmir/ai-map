@@ -4,6 +4,8 @@ org: Cline Bot Inc.
 group: agent
 category: ide_assistant
 status: active
+status_note: Replit acquired Cline on 2026-12-16 (its largest deal so far). Cline stays open source under Apache 2.0, and the
+  whole team joined Replit.
 summary: Open-source coding agent with Plan and Act modes, available as an editor extension, a CLI, a desktop app and an
   SDK. Free for individuals, who pay only for model inference.
 links:
@@ -35,6 +37,10 @@ numbers:
     value: v4.1.28 (2026-11-26)
     source: https://github.com/cline/cline/releases
     as_of: 2026-12-08
+  - label: Downloads and daily active users (Replit, at the acquisition)
+    value: 15M+ / 100K+
+    source: https://replit.com/news/replit-acquires-cline
+    as_of: 2026-12-16
 aliases:
   - Cline
 monitor:

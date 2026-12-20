@@ -10,10 +10,11 @@ const eventsFor = (id: string) => events.filter(e => e.tools.includes(id));
 const hasFree = (t: Tool) => t.data.pricing.some(p => /^\$?0\b|free/i.test(p.price) || /^free$/i.test(p.plan));
 
 const GROUPS = [
-  // Same order as the timeline lanes: coding tools (UIs, agents, spec-driven) first, then trackers (platforms), then models.
+  // Same order as the timeline lanes: coding tools (UIs, agents, spec-driven, app builders) first, then trackers (platforms), then models.
   { id: 'uis', group: 'ui', name: 'UIs', lede: 'Apps and workspaces for running, watching and reviewing agents: editors, desktop apps and multi-agent orchestrators.' },
   { id: 'agents', group: 'agent', name: 'Agents', lede: 'Coding agents: the harness that reads a codebase, edits files and runs commands. Numbers from official materials.' },
   { id: 'sdd', group: 'sdd', name: 'Spec-driven development', lede: 'Frameworks that have the agent write a spec, a plan and tasks before code, and keep those files in the repo. Approach uses Birgitta Böckeler’s levels: spec-first (a spec per task), spec-anchored (specs kept and updated as the feature changes), spec-as-source (people edit only the spec).' },
+  { id: 'builders', group: 'builder', name: 'App builders', lede: 'Prompt-to-app builders: describe an app in chat and they write the code, add a database and sign-in, and host it. Made for people who do not code as much as for developers. Numbers from official materials.' },
   { id: 'trackers', group: 'tracker', name: 'Trackers', lede: 'Issue trackers and work platforms that now hand work to agents and review what comes back: an agent is an assignee, the board is the control plane. Numbers from official materials.' },
   { id: 'models', group: 'model', name: 'Models', lede: 'Frontier and open-weight models: the current version of each line, with benchmark results and numbers from the vendor’s announcement.' },
 ] as const;
@@ -34,7 +35,7 @@ const highlights = (t: Tool) => t.data.group === 'sdd'
   ? t.data.benchmarks.slice(0, 2).map(b => ({ value: b.value, label: b.name }))
   : t.data.numbers.slice(0, 2).map(n => ({ value: n.value, label: n.label }));
 ---
-<Base title="Tracked tools" section="tools" description="AI models, coding agents, agent UIs and agent-ready trackers on AI map: benchmarks, features, pricing, numbers with sources, screenshots and their timeline.">
+<Base title="Tracked tools" section="tools" description="AI models, coding agents, agent UIs, app builders and agent-ready trackers on AI map: benchmarks, features, pricing, numbers with sources, screenshots and their timeline.">
   <header class="page-head">
     <div class="eyebrow">{tools.length} profiles · reviewed {fmtDate(tools.map(t => t.data.reviewed).sort().at(-1)!)}</div>
     <h1>Tracked tools</h1>
@@ -145,6 +146,25 @@ const highlights = (t: Tool) => t.data.group === 'sdd'
                       <td><a href={url(`tools/${t.id}/`)}>{t.data.name}</a></td>
                       <td>{t.data.org}</td>
                       <td>{t.data.agents.join(', ') || '—'}</td>
+                      <td>{hasFree(t) ? 'yes' : '—'}</td>
+                      <td>{t.data.pricing.map(p => p.plan).join(' · ') || '—'}</td>
+                      <td class="n">{eventsFor(t.id).length}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+            {g.group === 'builder' && (
+              <table class="cmp">
+                <thead><tr><th>Builder</th><th>Org</th><th>Builds</th><th>Code</th><th>Backend</th><th>Free plan</th><th>Plans</th><th class="n">Events</th></tr></thead>
+                <tbody>
+                  {list.map(t => (
+                    <tr>
+                      <td><a href={url(`tools/${t.id}/`)}>{t.data.name}</a></td>
+                      <td>{t.data.org}</td>
+                      <td>{t.data.builder?.builds.join(', ') ?? '—'}</td>
+                      <td>{t.data.builder?.stack ?? '—'}</td>
+                      <td>{t.data.builder?.backend ?? '—'}</td>
                       <td>{hasFree(t) ? 'yes' : '—'}</td>
                       <td>{t.data.pricing.map(p => p.plan).join(' · ') || '—'}</td>
                       <td class="n">{eventsFor(t.id).length}</td>

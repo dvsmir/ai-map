@@ -1,0 +1,58 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Replit
+org: Replit
+group: builder
+category: app_builder
+status: active
+summary: Browser workspace where Replit Agent builds, tests and deploys apps from a prompt, with auth, database and
+  hosting built in. Late 2026 added Missions (agent swarms toward a goal), Cloud Agents that review pull requests, and
+  the acquisition of Cline.
+links:
+  site: https://replit.com
+  docs: https://docs.replit.com
+  pricing: https://replit.com/pricing
+  changelog: https://docs.replit.com/updates
+builder:
+  builds:
+    - Web apps
+    - iOS and Android apps
+  stack: Editable code in a Replit cloud workspace
+  backend: Built-in database, auth (Replit Auth or Clerk), hosting and monitoring
+surfaces:
+  - Web
+features:
+  - Agent builds from a prompt, then tests its work in a browser and fixes it in a loop
+  - Full build mode works longer on its own (Core and Pro); several agents can work on one project
+  - "Missions (November 2026): a swarm of agents plans, builds, tests and iterates toward an outcome within a budget"
+  - Auth, database, hosting with custom domains, and monitoring with no setup
+  - Native iOS and Android apps from a single prompt
+  - Design canvas and a visual editor for direct edits
+  - 100+ integrations, plus MCP and Skills
+  - "Code Review (December 2026, Enterprise): Cloud Agents review GitHub pull requests and fix what they flag"
+pricing:
+  - plan: Core
+    price: $20 per month
+    note: $18 billed yearly; $20 of credits for stronger models
+  - plan: Pro
+    price: $100 per month
+    note: $90 billed yearly; $100 of credits, up to 15 collaborators, 28-day database rollback
+  - plan: Enterprise
+    price: Custom
+    note: SSO, SCIM, audit logs, bring your own cloud
+pricing_source: https://replit.com/pricing
+pricing_note: The free Starter plan closed to new sign-ups in November 2026; eligible new users get a 3-day Core trial
+  instead (docs.replit.com). From the pricing page on 2026-12-20.
+numbers:
+  - label: Fortune 500 companies with Replit builders
+    value: 85%
+    source: https://replit.com/news
+    as_of: 2026-11-04
+aliases:
+  - Replit
+  - Replit Agent
+monitor:
+  tier: watch
+  sources:
+    - type: changelog_page
+      url: https://docs.replit.com/updates
+reviewed: 2026-12-20

@@ -1,0 +1,21 @@
+date: 2026-12-16
+date_precision: day
+title: Replit Cloud Agents review pull requests
+label: "Replit Code Review"
+organization: Replit
+product:
+  - Replit Code Review
+  - Replit Cloud Agents
+category: code_review
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Replit's Cloud Agents can now review GitHub pull requests, including ones written outside Replit, and fix what they flag on pull requests they opened. Replit reports 94% precision and 65% recall of high-severity issues on its ReviewBench set of 217 pull requests, at under two minutes per review.
+tags:
+  - code-review
+  - coding
+source_url: https://replit.com/blog/cloud-agents-code-review
+source_type: primary
+verification: verified
+notes: Enterprise only, through the Replit GitHub App; an admin turns it on under Repos.
+tools: [replit]

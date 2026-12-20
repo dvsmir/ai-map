@@ -1,0 +1,65 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: v0
+org: Vercel
+group: builder
+category: app_builder
+status: active
+summary: Vercel's agent that builds full-stack Next.js apps and agents from chat, lets you edit them visually and
+  deploys them on Vercel, with a branch and pull request per chat. The v0 API offers the same agent to other products.
+links:
+  site: https://v0.app
+  docs: https://v0.app/docs
+  pricing: https://v0.app/pricing
+  changelog: https://v0.app/changelog
+builder:
+  builds:
+    - Web apps
+    - Agents
+  stack: Next.js, React, Tailwind and shadcn/ui
+  backend: Vercel hosting; databases through integrations such as AWS and Snowflake
+surfaces:
+  - Web
+  - iOS app
+  - API
+features:
+  - Agent with web search, site inspection, error fixing and outside tools
+  - Design Mode for visual edits, and an annotations mode to point at what to change
+  - "Git panel: a branch per chat, pull requests against main, deploy on merge; one-step publish merges and deploys"
+  - "v0 API (generally available August 2026): send a prompt, get the files, a running sandbox and a preview URL"
+  - Model tiers v0 Mini, Pro, Max and Max Fast, billed per token from credits
+  - Integrations with Shopify, Figma, Slack (MCP) and the Vercel AI Gateway for the apps it builds
+pricing:
+  - plan: Free
+    price: $0
+    note: 7 messages a day; deploy to Vercel, Design Mode, GitHub sync
+  - plan: Plus
+    price: $30 per user/month
+    note: $30 of monthly credits plus $2 a day on login; all models
+  - plan: Business
+    price: $100 per user/month
+    note: same credits; training opt-out by default
+  - plan: Enterprise
+    price: Custom
+    note: SAML SSO, role-based access, data never used for training
+pricing_source: https://v0.app/pricing
+pricing_note: Usage beyond the included credits is billed per million tokens at each model tier's rate. The Team plan
+  was renamed Plus in July 2026. From the pricing page on 2026-12-20.
+numbers:
+  - label: People who have used v0 since it became generally available in 2024
+    value: 4M+
+    source: https://vercel.com/blog/introducing-the-new-v0
+    as_of: 2026-02-03
+aliases:
+  - v0
+  - v0.dev
+  - v0.app
+monitor:
+  tier: watch
+  sources:
+    - type: changelog_page
+      url: https://v0.app/changelog
+screenshots:
+  - url: https://v0.app/changelog
+    caption: Code tab next to the app preview (from the changelog)
+    selector: img[src*="code-viewer"]
+reviewed: 2026-12-20

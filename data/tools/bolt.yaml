@@ -1,0 +1,60 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Bolt
+org: StackBlitz
+group: builder
+category: app_builder
+status: active
+status_note: From October 7, 2026 Bolt uses new content for model training by default, except for accounts in the EU,
+  UK or Switzerland and organization-managed accounts; the setting is in account settings (release notes, privacy
+  policy).
+summary: StackBlitz's chat-to-app builder for web and mobile apps in JavaScript, with Bolt Cloud for databases,
+  auth, storage and hosting. Two agents, Standard and Max; Bolt picks the models.
+links:
+  site: https://bolt.new
+  docs: https://support.bolt.new
+  pricing: https://bolt.new/pricing
+  changelog: https://support.bolt.new/release-notes
+builder:
+  builds:
+    - Web apps
+    - iOS and Android apps (Expo)
+  stack: JavaScript web stack with Node.js backends (no PHP or Python)
+  backend: Bolt Cloud (databases, auth, file storage, hosting), or Supabase on Pro and Teams
+surfaces:
+  - Web
+features:
+  - "Two agents: Standard (fast, token-efficient) and Max; Bolt chooses the models behind them"
+  - Plan Mode to reason through a change before building it
+  - "Bolt Cloud: unlimited databases, auth, file storage, hosting with analytics and custom domains"
+  - Mobile apps with Expo, published to the App Store and Google Play
+  - Integrations with GitHub, Figma, Supabase, Stripe, Netlify and MCP connectors
+  - Real-time collaboration, design systems and Bolt Slides
+pricing:
+  - plan: Free
+    price: $0
+    note: 1M tokens a month, 300K a day; hosting and unlimited databases
+  - plan: Pro
+    price: $25 per month
+    note: 10M tokens a month with rollover; custom domains, connectors and MCPs
+  - plan: Teams
+    price: $30 per seat/month
+    note: 10M tokens per paid seat; private npm registries, design system tools
+  - plan: Enterprise
+    price: Custom
+    note: usage-based
+pricing_source: https://bolt.new/pricing
+pricing_note: The page does not say which billing period the prices are for; yearly billing saves up to 28%. The $9
+  Lite plan is closed to new subscribers. From the pricing page on 2026-12-20.
+aliases:
+  - Bolt
+  - Bolt.new
+monitor:
+  tier: watch
+  sources:
+    - type: changelog_page
+      url: https://support.bolt.new/release-notes
+screenshots:
+  - url: https://support.bolt.new/building/agents
+    caption: A Bolt project with the agent picker open (from the docs)
+    selector: img[src*="choose-agent-project"]
+reviewed: 2026-12-20
