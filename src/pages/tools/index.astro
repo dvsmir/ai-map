@@ -10,13 +10,13 @@ const eventsFor = (id: string) => events.filter(e => e.tools.includes(id));
 const hasFree = (t: Tool) => t.data.pricing.some(p => /^\$?0\b|free/i.test(p.price) || /^free$/i.test(p.plan));
 
 const GROUPS = [
-  // Same order as the timeline lanes: coding tools (UIs, agents, spec-driven, app builders) first, then always-on agents
-  // (assistants), the platforms (trackers, agent frameworks, API gateways, evals), then models and decision models.
+  // Coding tools first (UIs, agents, always-on agents next to them, spec-driven, app builders), then the platforms
+  // (trackers, agent frameworks, API gateways, evals), then models and decision models.
   { id: 'uis', group: 'ui', name: 'UIs', lede: 'Apps and workspaces for running, watching and reviewing agents: editors, desktop apps and multi-agent orchestrators.' },
   { id: 'agents', group: 'agent', name: 'Agents', lede: 'Coding agents: the harness that reads a codebase, edits files and runs commands. Numbers from official materials.' },
+  { id: 'always-on', group: 'always_on', name: 'Always-on agents', lede: 'Persistent agents with their own computer and browser that keep working in the background: they watch your accounts, follow up and ask before acting. From the big labs’ consumer agents to open-source ones you host yourself.' },
   { id: 'sdd', group: 'sdd', name: 'Spec-driven development', lede: 'Frameworks that have the agent write a spec, a plan and tasks before code, and keep those files in the repo. Approach uses Birgitta Böckeler’s levels: spec-first (a spec per task), spec-anchored (specs kept and updated as the feature changes), spec-as-source (people edit only the spec).' },
   { id: 'builders', group: 'builder', name: 'App builders', lede: 'Prompt-to-app builders: describe an app in chat and they write the code, add a database and sign-in, and host it. Made for people who do not code as much as for developers. Numbers from official materials.' },
-  { id: 'always-on', group: 'always_on', name: 'Always-on agents', lede: 'Persistent agents with their own computer and browser that keep working in the background: they watch your accounts, follow up and ask before acting. From the big labs’ consumer agents to open-source ones you host yourself.' },
   { id: 'trackers', group: 'tracker', name: 'Trackers', lede: 'Issue trackers and work platforms that now hand work to agents and review what comes back: an agent is an assignee, the board is the control plane. Numbers from official materials.' },
   { id: 'frameworks', group: 'framework', name: 'Agent frameworks', lede: 'Open-source frameworks and SDKs for building your own agents in code: the loop, tools, memory, orchestration and handoffs between agents. Stars and releases from GitHub.' },
   { id: 'gateways', group: 'gateway', name: 'API gateways', lede: 'Gateways that put many models behind one API and key: they route between providers, fall back when one fails, track cost and enforce budgets. The fee column is what the gateway itself charges on top of the providers’ prices.' },

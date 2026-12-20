@@ -59,6 +59,7 @@ string as it changes (`history.replaceState`, so no history entries), and a link
 | Parameter | Values | Default (left out) |
 |---|---|---|
 | `lanes` | lane ids from `data/taxonomy.yaml`, comma-separated: `devtools,models` | all lanes |
+| `cat` | one category id from `data/taxonomy.yaml`: `model_gateway`; it selects that category's lane, and `lanes` is left out | all categories |
 | `sig` | `major` (Major+), `landmark` (Landmarks) | All |
 | `q` | the search text, spaces as `+` | empty |
 | `show` | `all`, `4y`, `2y`, `12m`, `3m`, `1m` (ids in `src/scripts/timeline-widths.js`) | `6m` |
@@ -77,10 +78,10 @@ Nine lanes, each a categorical color token (`--s1`…`--s9` in `src/styles/globa
 
 | Lane | Token | Covers |
 |---|---|---|
-| Coding tools | s2 | AI IDEs, IDE assistants, CLI and cloud coding agents, agent dev environments, code review |
-| Assistants & agents | s3 | consumer assistants and agents |
-| Platforms & protocols | s4 | APIs, SDKs, protocols (MCP, A2A, ...) |
-| Models | s1 | frontier and open-weights models |
+| Coding tools | s2 | AI IDEs, IDE assistants, CLI and cloud coding agents, agent dev environments, spec-driven frameworks, code review, app builders |
+| Assistants & agents | s3 | consumer assistants and always-on agents |
+| Platforms & protocols | s4 | APIs, SDKs and agent frameworks, trackers as agent hubs, protocols (MCP, A2A, ...), API gateways, evals and observability, infrastructure |
+| Models | s1 | frontier, open-weights and decision models |
 | Policy & safety | s5 | regulation, government action, safety and security incidents |
 | Industry | s6 | company and market events |
 | Research | s7 | papers, benchmarks, results |
@@ -105,13 +106,17 @@ Zoph's returns, the Nvidia board reinstating Jensen Huang. Same sourcing rules a
 - **Lane chips**: a click shows only that lane; clicking it again (while it is the only one) shows all lanes.
   Ctrl+click (⌘+click on Mac) adds a lane to the selection or removes it; removing the last one shows all
   lanes again, and Ctrl+clicking while all are shown starts a selection with that lane.
-- Significance (All / Major+ / Landmarks) and text search combine with the lane selection.
+- **Category menu**: every category from `data/taxonomy.yaml`, grouped by lane, with its event count. A lane
+  holds several categories (Platforms & protocols has six), so this is how to see only gateways or evals.
+  Picking one shows that category and selects its lane chip; "All categories" or any lane click goes back to
+  filtering by lanes.
+- Significance (All / Major+ / Landmarks) and text search combine with the lane or category selection.
 
 ## Nothing moves on opening
 
 The page is laid out in its final shape before the script runs, so nothing jumps when it does (until
 2026-12-10 the filters dropped a row and the event log flashed up and was pushed away, a layout shift of
-0.6 to 0.7). The lane chips with their counts, the "Show" menu (`src/scripts/timeline-widths.js`, shared
+0.6 to 0.7). The lane chips with their counts, the category menu, the "Show" menu (`src/scripts/timeline-widths.js`, shared
 with the script) and the default "One plot" layout are rendered by `index.astro`; `timeline.js` wires
 them up and refreshes the counts. Until the first draw the plot holds a screen's height
 (`.plot-wrap:not(.drawn)`), so the event log starts below the fold. Fonts are preloaded and block

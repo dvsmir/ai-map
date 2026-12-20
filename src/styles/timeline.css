@@ -15,6 +15,11 @@
 .seg button { border: 0; background: transparent; padding: 5px 11px; cursor: pointer; font-size: 13px; color: var(--ink-2); }
 .seg button + button { border-left: 1px solid var(--rule); }
 .seg button[aria-pressed="true"] { background: var(--focus); color: var(--bg); }
+.cat-sel {
+  max-width: 240px; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--rule);
+  background: var(--surface); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer;
+}
+.cat-sel:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
 .search {
   flex: 1 1 200px; max-width: 300px; min-width: 0;
   padding: 6px 11px; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface); font-size: 13px; font-family: var(--font-mono);

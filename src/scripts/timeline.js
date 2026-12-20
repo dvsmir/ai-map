@@ -29,6 +29,9 @@ function applyTaxonomy(data) {
   // and if none is left, every lane is shown.
   const ids = LANES.map(l => l.id), asked = [...state.lanes].filter(id => ids.includes(id));
   state.lanes = new Set(asked.length ? asked : ids);
+  // A category from the URL wins over the lanes: it shows that category in its own lane.
+  if (state.cat && !tx.categories[state.cat]) state.cat = '';
+  if (state.cat) state.lanes = new Set([CAT_LANE[state.cat].id]);
 }
 
 const parse = d3.timeParse('%Y-%m-%d');
@@ -40,7 +43,7 @@ let FULL;
 
 let ALL = [], META = {};
 const state = {
-  lanes: new Set(), minSig: 1, q: '',
+  lanes: new Set(), cat: '', minSig: 1, q: '',
   range: null, win: DEFAULT_MONTHS, selected: null, layout: 'single',
 };
 
@@ -50,9 +53,10 @@ const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls)
 // ---------- URL: the filters and view settings that differ from the defaults ----------
 // They are kept in the query string, so a copied link opens the same view, e.g.
 //   ?lanes=devtools,models&sig=major&q=claude+code&show=3m&layout=lanes#<event id>
+// or, for one category, ?cat=model_gateway (it selects that category's lane).
 // The hash stays the selected event. A value the page does not know is ignored, and that setting keeps its
 // default. Other parameters (utm_… and the like) are left as they are.
-const URL_KEYS = ['lanes', 'sig', 'q', 'show', 'layout'];
+const URL_KEYS = ['lanes', 'cat', 'sig', 'q', 'show', 'layout'];
 const SIG_KEY = { 2: 'major', 3: 'landmark' };
 
 function readUrl() {
@@ -65,12 +69,14 @@ function readUrl() {
   const q = (p.get('q') || '').trim();
   $('search').value = q; state.q = q.toLowerCase();
   state.lanes = new Set((p.get('lanes') || '').split(',').filter(Boolean)); // checked in applyTaxonomy
+  state.cat = p.get('cat') || ''; // checked in applyTaxonomy
 }
 
 function writeUrl() {
   const w = WIDTHS.find(x => x.months === state.win);
   const ours = {
-    lanes: state.lanes.size < LANES.length ? LANES.filter(l => state.lanes.has(l.id)).map(l => l.id).join(',') : '',
+    lanes: !state.cat && state.lanes.size < LANES.length ? LANES.filter(l => state.lanes.has(l.id)).map(l => l.id).join(',') : '',
+    cat: state.cat,
     sig: SIG_KEY[state.minSig] || '',
     q: state.q ? $('search').value.trim() : '',
     show: w && state.win !== DEFAULT_MONTHS ? w.id : '',
@@ -90,6 +96,7 @@ function syncControls() {
   const chips = [...$('laneChips').querySelectorAll('.chip')], lane = b => b.id.replace(/^lane-/, '');
   const any = chips.some(b => state.lanes.has(lane(b)));
   chips.forEach(b => b.setAttribute('aria-pressed', !any || state.lanes.has(lane(b))));
+  $('catSel').value = state.cat;
   $('sigSeg').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.sig === state.minSig));
   $('layoutSeg').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.layout === state.layout));
   const rs = $('rangeSel');
@@ -163,6 +170,7 @@ function init(data) {
 // ---------- filtering ----------
 function passes(e) {
   if (!state.lanes.has(e.lane.id)) return false;
+  if (state.cat && e.category !== state.cat) return false;
   if (e.significance < state.minSig) return false;
   if (state.q) { for (const w of state.q.split(/\s+/)) if (w && !e.search.includes(w)) return false; }
   return true;
@@ -186,6 +194,12 @@ function buildControls() {
     }
     b.querySelector('.n').textContent = n;
     b.addEventListener('click', ev => { pickLane(l.id, ev.ctrlKey || ev.metaKey); renderAll(); });
+  });
+  // Category menu: one category, shown in its lane; "All categories" goes back to every lane.
+  $('catSel').addEventListener('change', ev => {
+    state.cat = ev.target.value;
+    state.lanes = new Set(state.cat ? [CAT_LANE[state.cat].id] : LANES.map(l => l.id));
+    syncControls(); renderAll();
   });
   $('sigSeg').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
     state.minSig = +b.dataset.sig;
@@ -228,6 +242,7 @@ function buildControls() {
 // Lane chips: a click shows only that lane, and clicking the sole selected lane again shows all lanes.
 // Ctrl/⌘+click adds the lane to the selection or removes it; removing the last one shows all lanes.
 function pickLane(id, additive) {
+  state.cat = ''; // a lane click leaves the category menu
   const all = LANES.map(l => l.id), s = state.lanes;
   const isAll = s.size === all.length;
   if (additive) {
