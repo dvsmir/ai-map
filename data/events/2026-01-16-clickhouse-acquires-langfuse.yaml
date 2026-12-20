@@ -1,0 +1,19 @@
+date: 2026-01-16
+date_precision: day
+title: ClickHouse acquires Langfuse
+label: "ClickHouse × Langfuse"
+organization: ClickHouse
+product:
+  - Langfuse
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: true
+description: The open-source LLM observability platform, which had term sheets for a Series A, joins the database company with its whole team. Langfuse stays open source and self-hostable with no planned licensing changes, and Langfuse Cloud keeps running. Terms were not disclosed.
+tags:
+  - open-source
+source_url: https://langfuse.com/blog/joining-clickhouse
+source_type: primary
+verification: verified
+notes: ClickHouse raised its Series D at a $15B valuation the same month and a $500M Series E at $25B in December 2026, naming Langfuse among its product lines (clickhouse.com/blog/clickhouse-raises-500-million-series-e).
+tools: [langfuse]

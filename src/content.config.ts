@@ -55,8 +55,11 @@ const tools = defineCollection({
     // tracker: an issue tracker or work platform that assigns work to agents and reviews the result;
     // builder: a prompt-to-app builder that writes, hosts and runs the whole app (Lovable, v0, Replit...);
     // always_on: a persistent agent with its own computer that keeps working in the background (Muse, dots...);
-    // decision: a decision model that returns typed answers with probabilities instead of text (Jev...)
-    group: z.enum(['model', 'agent', 'ui', 'sdd', 'tracker', 'builder', 'always_on', 'decision']),
+    // decision: a decision model that returns typed answers with probabilities instead of text (Jev...);
+    // framework: an agent framework or SDK for building agents in code (LangChain, OpenAI Agents SDK...);
+    // gateway: an API gateway that puts many models behind one API (OpenRouter, LiteLLM...);
+    // eval: an evaluation or observability tool for models and agents (Harbor, Langfuse, LangSmith...)
+    group: z.enum(['model', 'agent', 'ui', 'sdd', 'tracker', 'builder', 'always_on', 'decision', 'framework', 'gateway', 'eval']),
     category: z.enum(keys(taxonomy.categories)),
     status: z.enum(['active', 'sunsetting', 'sunset']),
     status_note: z.string().optional(),
@@ -111,6 +114,21 @@ const tools = defineCollection({
       answers: z.array(z.string()).default([]), // e.g. yes/no, choice, score
       inputs: z.array(z.string()).min(1),
       api: z.string(),
+    }).optional(),
+    // API gateways: how many models, what the gateway itself charges, and how it is offered
+    gateway: z.object({
+      models: z.string(), // e.g. 700+ models from 100+ providers
+      fee: z.string(), // the gateway's own fee or markup, not the providers' prices
+      deploy: z.string(), // hosted, self-hosted, open source
+    }).optional(),
+    // evaluation and observability tools: what they do and how they are offered
+    evaluation: z.object({
+      does: z.array(z.string()).min(1), // e.g. tracing, evals, prompt management, benchmarks
+      deploy: z.string(),
+    }).optional(),
+    // agent frameworks: the languages they come in
+    framework: z.object({
+      languages: z.array(z.string()).min(1),
     }).optional(),
     // always-on agents: the models they run on, as the vendor names them
     models: z.array(z.string()).default([]),

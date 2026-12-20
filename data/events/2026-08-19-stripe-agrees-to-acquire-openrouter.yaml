@@ -1,0 +1,22 @@
+date: 2026-08-19
+date_precision: day
+title: Stripe agrees to acquire OpenRouter
+label: "Stripe × OpenRouter"
+organization: Stripe
+product:
+  - OpenRouter
+category: m_and_a
+event_type: acquisition
+significance: 2
+is_developer_tooling: true
+description: Stripe is buying the model gateway and router, which serves 400+ models from 80+ providers and, by its own count, more than 10 trillion tokens a day for over 10 million developers and companies. OpenRouter keeps its name, product and model-neutral roadmap; Stripe pitches it as routing requests and token spend for businesses building with AI.
+tags:
+  - acquisition
+source_url: https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter
+source_type: primary
+secondary_sources:
+  - https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe/
+  - https://thenextweb.com/news/stripe-openrouter-acquisition-confirmed
+verification: verified
+notes: Neither company disclosed a price; The New York Times reported $7.5B and Axios more than $8B, mostly in stock. Expected to close "in the coming weeks"; no closing was announced as of 2026-12-21.
+tools: [openrouter]

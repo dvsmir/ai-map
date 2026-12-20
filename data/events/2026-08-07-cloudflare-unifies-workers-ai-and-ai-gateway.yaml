@@ -1,0 +1,19 @@
+date: 2026-08-07
+date_precision: day
+title: Cloudflare unifies Workers AI and AI Gateway into one control plane
+label: "Workers AI + AI Gateway"
+organization: Cloudflare
+product:
+  - Cloudflare AI Gateway
+  - Workers AI
+category: model_gateway
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: One path for Cloudflare's own GPUs and outside providers, with shared observability, billing and dynamic routing; prepaid AI Gateway credits now pay for Workers AI inference, at higher rate limits than standard Workers AI billing.
+source_url: https://blog.cloudflare.com/workers-ai-gateway-unification/
+source_type: primary
+secondary_sources:
+  - https://developers.cloudflare.com/ai-gateway/changelog/
+verification: verified
+tools: [cloudflare-ai-gateway]

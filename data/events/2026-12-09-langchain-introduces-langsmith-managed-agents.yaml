@@ -1,0 +1,18 @@
+date: 2026-12-09
+date_precision: day
+title: LangChain introduces LangSmith Managed Agents
+label: "LangSmith Managed Agents"
+organization: LangChain
+product:
+  - LangSmith
+category: agent_platform
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Managed agents come to LangSmith, LangChain's tracing and evals platform, a month after LangChain rebuilt it around the agent and added a Tool Gateway for governed tool use. New users can build for free until December 31.
+source_url: https://www.langchain.com/blog/langsmith-managed-agents
+source_type: primary
+secondary_sources:
+  - https://www.langchain.com/blog/we-rebuilt-langsmith-around-the-agent
+verification: verified
+tools: [langsmith]

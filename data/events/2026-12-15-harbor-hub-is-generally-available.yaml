@@ -1,0 +1,16 @@
+date: 2026-12-15
+date_precision: day
+title: Harbor Hub is generally available
+label: "Harbor Hub GA"
+organization: Terminal-Bench
+product:
+  - Harbor Hub
+category: eval_observability
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: Harbor Hub, the registry of benchmarks and datasets that Harbor runs (Terminal-Bench 4.1 among them), is generally available; Harbor 0.29 added CLI commands for collections on the Hub.
+source_url: https://docs.harborframework.com/news
+source_type: primary
+verification: verified
+tools: [harbor]

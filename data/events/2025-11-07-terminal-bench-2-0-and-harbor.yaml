@@ -1,0 +1,20 @@
+date: 2025-11-07
+date_precision: day
+title: Terminal-Bench 2.0 launches with Harbor, a framework for agent evals
+label: "Terminal-Bench 2.0 + Harbor"
+organization: Terminal-Bench
+product:
+  - Terminal-Bench 2.0
+  - Harbor
+category: eval_observability
+event_type: release
+significance: 2
+is_developer_tooling: true
+description: A harder Terminal-Bench, and Harbor, a new package that rebuilds its harness to run agents in cloud containers at scale and to produce rollouts for RL and fine-tuning. Harbor has run Terminal-Bench since.
+tags:
+  - benchmarks
+  - open-source
+source_url: https://www.tbench.ai/news/announcement-2-0
+source_type: primary
+verification: verified
+tools: [harbor]

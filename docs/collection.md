@@ -79,12 +79,19 @@ These are the instructions for the scheduled task.
    - every tracked tool's `monitor.sources` in `data/tools/*.yaml` (GitHub releases, changelogs, RSS);
    - the vendors' own news pages for the labs and companies in `data/vendors.yaml`;
    - web search for AI news in the window (model releases, decision models, coding tools, app builders,
-     always-on agents, funding, policy, people moves), to find what the first two miss. Search results are
-     leads; the source is the page itself.
+     always-on agents, agent frameworks, model gateways, eval and observability tools, funding, policy, people
+     moves), to find what the first two miss.
+     Search results are leads; the source is the page itself.
+   Developer infrastructure rarely shows up in model news, so search for it by name every run: gateways
+   (OpenRouter, Vercel AI Gateway, Cloudflare AI Gateway, LiteLLM), agent frameworks (LangChain, OpenAI Agents SDK,
+   Claude Agent SDK, Google ADK) and eval and observability tools (Harbor, Langfuse, LangSmith, Braintrust,
+   Arize). Their changelogs are in the profiles' `monitor.sources`.
 4. **Bar.** Add an event only if it would matter to someone following AI coding tools and the AI industry a
    year from now: a release, launch or GA, a major update, a funding round of $50M or more, an acquisition,
-   a regulation, a leadership change at a major lab, a landmark result. Not: minor point releases, blog posts
-   without news, rumours, opinion pieces. Recent events in `data/events` show the level.
+   a regulation, a leadership change at a major lab, a landmark result, a security incident in a widely used
+   AI tool or package. Not: minor point releases, blog posts without news, rumours, opinion pieces, a model
+   becoming available on a gateway or cloud (every new model reaches OpenRouter within days). Recent events in
+   `data/events` show the level.
    At most **15 new events** per run; if there are more, keep the most significant.
 5. **No duplicates.** Before writing an event, search `data/events` for the product and organization
    (`grep -ril "<product>" data/events`) and look at events within ±7 days. If the event is already there,
@@ -93,7 +100,8 @@ These are the instructions for the scheduled task.
    - id = file name = `<date>-<slug>`, slug from the title, lowercase, words joined by `-`, at most ~60 characters;
    - `title` plain and factual; `label` (max 30 characters) when the product names are long or it is funding;
    - `category`, `event_type` and `significance` from `data/taxonomy.yaml` (1 notable, 2 major, 3 landmark;
-     3 is rare);
+     3 is rare); a gateway's own launches and releases go in `model_gateway`, its funding and deals in
+     `funding` and `m_and_a`, its security incidents in `safety_security`;
    - `description`: one or two sentences, paraphrased, with the key numbers. Never copy text.
    - `source_url`: the vendor's own announcement (docs/sources.md); press only when the vendor published
      nothing. `source_type: primary` exactly when the URL is on the organization's sites in
@@ -113,6 +121,9 @@ These are the instructions for the scheduled task.
      `surfaces`; new plans, countries or prices update `pricing` and `pricing_note`; leaving beta or a
      research preview updates `status_note`. A notable new capability (payments, phone calls, team agents) goes
      into `features`.
+   - **Frameworks, gateways and eval tools.** GitHub stars, model counts and usage numbers get a new value with
+     today's `as_of` when the run reads them; a changed gateway fee updates `gateway.fee` and `pricing`; an
+     acquisition goes in `status_note` and `org` (Langfuse (ClickHouse)).
    - **Every group.** Pricing exactly as the pricing page shows it, with today's date in `pricing_note`. A rename
      changes `name` and adds the old name to `formerly` and `aliases`; the id stays. When a vendor announces a
      shutdown, set `status: sunsetting` and a `status_note`.
@@ -120,8 +131,8 @@ These are the instructions for the scheduled task.
    profile for it. At most **3 new tools per run** (the push check refuses a fourth); if there are more, add the
    most significant and propose the rest in the summary.
    - **Bar.** It fits one of the groups in docs/tools.md (model, decision, agent, ui, sdd, builder,
-     always_on, tracker) and that group's rules, people can use it now (a public beta or research preview
-     open to a paid plan counts; an announcement or a waitlist does not), and:
+     always_on, tracker, framework, gateway, eval) and that group's rules, people can use it now (a public
+     beta or research preview open to a paid plan counts; an announcement or a waitlist does not), and:
      - a model: a new model line, i.e. a new name the vendor offers next to its current models (Gemini Helium
        next to Gemini Hydrogen), with an event of significance 2 or more, or from a lab that already has a
        tracked model;
@@ -141,7 +152,8 @@ These are the instructions for the scheduled task.
    - **Write it** with the Write tool, copying the field order of a profile in the same group (models
      `gemini-helium.yaml`, decision models `jev.yaml`, agents `cline.yaml`, UIs `orca.yaml`, spec-driven
      `openspec.yaml`, app builders `lovable.yaml`, always-on agents `claude-duet.yaml`, trackers
-     `linear.yaml`), and follow docs/tools.md for that group:
+     `linear.yaml`, frameworks `langchain.yaml`, gateways `openrouter.yaml`, eval tools `langfuse.yaml`), and
+     follow docs/tools.md for that group:
      - id = file name = the page URL (`/tools/<id>/`), permanent: the product name in lowercase, words
        joined by `-` (`gemini-helium`, `v0`);
      - `group` from docs/tools.md, `category` from `data/taxonomy.yaml`;
@@ -158,7 +170,8 @@ These are the instructions for the scheduled task.
        agents), `surfaces` where you reach it, and who can get it (plans, countries) in `pricing` and
        `pricing_note`; an availability limit such as a beta goes in `status_note`;
      - other groups: their block from docs/tools.md (`agents` for UIs and trackers, `spec` for spec-driven
-       frameworks, `builder` for app builders);
+       frameworks, `builder` for app builders, `framework` for agent frameworks, `gateway` for gateways,
+       `evaluation` for eval tools);
      - `aliases`: the names events use for it (their `product` field), so later runs find it;
      - `monitor`: `tier: watch`, with its changelog, RSS feed or GitHub releases when it has one;
      - `reviewed`: today;

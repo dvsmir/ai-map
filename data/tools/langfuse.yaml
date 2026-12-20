@@ -1,0 +1,76 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Langfuse
+org: Langfuse (ClickHouse)
+group: eval
+category: eval_observability
+status: active
+status_note: Part of ClickHouse since 2026-01-16; Langfuse says it stays open source and self-hostable with no planned
+  licensing changes.
+summary: An open-source AI engineering platform built on OpenTelemetry. It traces every LLM call and agent step, runs
+  evals, manages prompts and tracks cost, in Langfuse Cloud or self-hosted under the MIT license.
+links:
+  site: https://langfuse.com/
+  docs: https://langfuse.com/docs
+  pricing: https://langfuse.com/pricing
+  repo: langfuse/langfuse
+license: MIT (except the ee folders)
+evaluation:
+  does:
+    - Tracing
+    - Evals
+    - Prompt management
+    - Datasets and experiments
+    - Cost tracking
+  deploy: Cloud (US, EU, Japan, HIPAA) or self-hosted (Docker, Kubernetes, Terraform)
+surfaces:
+  - Web app
+  - Python and TypeScript SDKs
+  - OpenTelemetry
+features:
+  - Hierarchical traces of every LLM call, tool call and retrieval step, with dashboards and alerts
+  - Evals with LLM-as-a-judge, heuristic functions or human review, and annotation queues
+  - Prompt management with one-click deployments and rollbacks, and a playground on production inputs
+  - An AI gateway (new) with gateway keys, budgets and cost per user
+  - 100+ integrations, among them LangChain and LangGraph, the OpenAI SDK, LiteLLM, OpenRouter, the Vercel AI SDK,
+    Pydantic AI, the OpenAI Agents SDK and the Claude Agent SDK
+  - Self-hosting is free with unlimited usage
+pricing:
+  - plan: Hobby
+    price: $0
+    note: 50k units a month, 30 days of data, 2 users
+  - plan: Core
+    price: $29 per month
+    note: 100k units, then $8 per 100k; 90 days of data
+  - plan: Pro
+    price: $199 per month
+    note: 3 years of data, SOC 2 and ISO 27001 reports, HIPAA BAA
+  - plan: Enterprise
+    price: $2,499 per month
+    note: audit logs, SCIM, SLAs
+pricing_source: https://langfuse.com/pricing
+pricing_note: Each trace, observation, score and facet result counts as one unit; volume pricing goes down to $6 per
+  100k (2026-12-21).
+numbers:
+  - label: GitHub stars
+    value: 38.9k
+    source: https://github.com/langfuse/langfuse
+    as_of: 2026-12-21
+  - label: SDK installs a month (Langfuse)
+    value: 65M+
+    source: https://langfuse.com/
+    as_of: 2026-12-21
+  - label: Observations processed a month (Langfuse)
+    value: 110B+
+    source: https://langfuse.com/
+    as_of: 2026-12-21
+aliases:
+  - Langfuse
+monitor:
+  tier: watch
+  sources:
+    - { type: github_releases, repo: langfuse/langfuse }
+screenshots:
+  - url: https://langfuse.com/
+    caption: A trace in Langfuse with nested observations (image from langfuse.com)
+    selector: img[alt^="Langfuse observability trace detail view"]
+reviewed: 2026-12-21

@@ -1,0 +1,45 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Cloudflare AI Gateway
+org: Cloudflare
+group: gateway
+category: model_gateway
+status: active
+summary: Cloudflare's gateway in front of model providers. It adds analytics, logging, caching, rate limiting, retries
+  and model fallback to AI apps with one line of code, free on all plans; since August 2026 it shares billing and
+  routing with Workers AI as one control plane.
+links:
+  site: https://developers.cloudflare.com/ai-gateway/
+  pricing: https://developers.cloudflare.com/ai-gateway/reference/pricing/
+  changelog: https://developers.cloudflare.com/ai-gateway/changelog/
+gateway:
+  models: 24 providers natively (Workers AI, OpenAI, Anthropic, Google, Amazon Bedrock and others)
+  fee: Free core features; 5% on credits bought through Unified Billing
+  deploy: Hosted on Cloudflare
+surfaces:
+  - REST API
+  - Cloudflare Workers
+features:
+  - Dashboard analytics, caching and rate limiting, free on all plans
+  - Request retries, model fallback, model aliases and dynamic routes; an Auto Router (September 2026)
+  - "Unified Billing: one Cloudflare bill for third-party models, passed through with no markup; prepaid credits also
+    pay for Workers AI"
+  - Data loss prevention scanning (free) and guardrails with Llama Guard 3 8B
+  - Spend alerts and policies, user insights and identity-aware analytics
+  - A web search API through the gateway (October 2026)
+pricing:
+  - plan: All Cloudflare plans
+    price: $0
+    note: analytics, caching, rate limiting; 100,000 logs on Workers Free, 10M per gateway on Workers Paid
+  - plan: Unified Billing
+    price: 5% fee on credits
+    note: provider inference at list price
+pricing_source: https://developers.cloudflare.com/ai-gateway/reference/pricing/
+pricing_note: Guardrails are billed as Workers AI inference and Logpush under its own pricing (2026-12-21).
+aliases:
+  - Cloudflare AI Gateway
+  - AI Gateway (Cloudflare)
+monitor:
+  tier: watch
+  sources:
+    - { type: changelog_page, url: "https://developers.cloudflare.com/ai-gateway/changelog/" }
+reviewed: 2026-12-21

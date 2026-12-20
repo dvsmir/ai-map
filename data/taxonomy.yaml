@@ -128,6 +128,16 @@ categories:
     name: Infrastructure
     lane: platform
     description: Compute, chips, data centers, local inference
+  eval_observability:
+    name: Evals & observability
+    lane: platform
+    description: Tools that evaluate, trace and monitor models and agents, from benchmark harnesses to LLM
+      observability platforms (Harbor, Langfuse, LangSmith, Braintrust, Arize...)
+  model_gateway:
+    name: Model gateway
+    lane: platform
+    description: API gateways and routers that put many models behind one API, route between them and bill
+      for them (OpenRouter, Vercel AI Gateway, Cloudflare AI Gateway, LiteLLM, Portkey...)
 event_types:
   - acquisition
   - announcement

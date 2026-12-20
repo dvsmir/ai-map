@@ -289,6 +289,26 @@
       "height": 413
     }
   ],
+  "langfuse": [
+    {
+      "file": "screenshots/langfuse/1.jpg",
+      "url": "https://langfuse.com/",
+      "caption": "A trace in Langfuse with nested observations (image from langfuse.com)",
+      "captured": "2026-12-20",
+      "width": 806,
+      "height": 472
+    }
+  ],
+  "langsmith": [
+    {
+      "file": "screenshots/langsmith/1.jpg",
+      "url": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/69a5c46ca3220abe59789f08_Observ_hero%20-%20default.avif",
+      "caption": "LangSmith monitoring dashboard with an online eval (image from langchain.com/langsmith/observability)",
+      "captured": "2026-12-20",
+      "width": 1100,
+      "height": 900
+    }
+  ],
   "linear": [
     {
       "file": "screenshots/linear/1.jpg",

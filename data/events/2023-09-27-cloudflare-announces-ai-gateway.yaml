@@ -1,0 +1,16 @@
+date: 2023-09-27
+date_precision: day
+title: Cloudflare announces AI Gateway in beta
+label: "Cloudflare AI Gateway"
+organization: Cloudflare
+product:
+  - Cloudflare AI Gateway
+category: model_gateway
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: A gateway in front of model providers that caches responses, limits and retries requests and adds analytics with one line of code, starting with OpenAI, Hugging Face and Replicate, with fallback models through a universal endpoint.
+source_url: https://blog.cloudflare.com/announcing-ai-gateway/
+source_type: primary
+verification: verified
+tools: [cloudflare-ai-gateway]

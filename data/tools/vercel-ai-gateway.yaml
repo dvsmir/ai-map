@@ -1,0 +1,46 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Vercel AI Gateway
+org: Vercel
+group: gateway
+category: model_gateway
+status: active
+summary: A hosted AI gateway for any cloud or language. One key for hundreds of models, with request logs, cost
+  tracking, budgets, prompt caching and provider failover, at the providers' prices with no markup.
+links:
+  site: https://vercel.com/ai-gateway
+  docs: https://vercel.com/docs/ai-gateway
+  pricing: https://vercel.com/docs/ai-gateway/pricing
+gateway:
+  models: 400+ models
+  fee: No markup or platform fee on tokens
+  deploy: Hosted
+surfaces:
+  - API (ai-gateway.vercel.sh)
+  - AI SDK
+features:
+  - Routes a model across healthy providers and fails over when one is down
+  - Budgets at the team, project, API key and user level
+  - Audited zero data retention and regional inference in the US, EU, Australia and Japan (the regional endpoint costs
+    5% of inference)
+  - Request logs, OpenTelemetry trace drains and a custom reporting API
+  - Bring your own provider keys with no platform fee
+  - "Token Pass: a monthly plan for featured open-weight models, served by Wafer, from $5 per team"
+pricing:
+  - plan: Pay as you go
+    price: Provider prices
+    note: monthly free credits for a subset of models
+  - plan: Token Pass
+    price: $5 per team per month
+    note: featured open-weight models
+  - plan: Token Pass Plus
+    price: $20 per team per month
+pricing_source: https://vercel.com/docs/ai-gateway/pricing
+pricing_note: Bring-your-own-key requests with fallback to Vercel's keys switched off cost $0.20 per 1,000 requests
+  (2026-12-21).
+aliases:
+  - Vercel AI Gateway
+  - AI Gateway (Vercel)
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2026-12-21

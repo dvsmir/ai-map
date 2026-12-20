@@ -1,0 +1,53 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: LangChain
+org: LangChain
+group: framework
+category: agent_platform
+status: active
+summary: Open-source frameworks for building agents. LangChain covers agents and LLM apps, LangGraph is low-level
+  orchestration for stateful agents, and Deep Agents is for long-running agents that plan, use subagents and a file
+  system. LangSmith, the company's platform, is tracked separately.
+links:
+  site: https://www.langchain.com/
+  docs: https://docs.langchain.com/
+  repo: langchain-ai/langchain
+framework:
+  languages:
+    - Python
+    - TypeScript
+license: MIT
+surfaces:
+  - Python
+  - JavaScript and TypeScript (LangChain.js, LangGraph.js)
+features:
+  - One interface across model providers, with integration packages such as langchain-openai
+  - "LangGraph: durable execution, human-in-the-loop, memory and production deployment"
+  - "Deep Agents: planning, subagents and file systems for complex, long-running tasks"
+  - Tracing and debugging through LangSmith
+pricing:
+  - plan: Open source
+    price: $0
+pricing_source: https://github.com/langchain-ai/langchain
+numbers:
+  - label: GitHub stars
+    value: 151k
+    source: https://github.com/langchain-ai/langchain
+    as_of: 2026-12-21
+  - label: GitHub stars (LangGraph)
+    value: 46.6k
+    source: https://github.com/langchain-ai/langgraph
+    as_of: 2026-12-21
+  - label: Monthly open-source downloads (LangChain, all packages)
+    value: 350M+
+    source: https://www.langchain.com/
+    as_of: 2026-12-21
+aliases:
+  - LangChain
+  - LangGraph
+  - Deep Agents
+monitor:
+  tier: watch
+  sources:
+    - { type: github_releases, repo: langchain-ai/langchain }
+    - { type: github_releases, repo: langchain-ai/langgraph }
+reviewed: 2026-12-21

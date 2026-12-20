@@ -1,0 +1,16 @@
+date: 2026-11-16
+date_precision: day
+title: OpenRouter becomes an inference provider on Hugging Face
+label: "OpenRouter on Hugging Face"
+organization: OpenRouter
+product:
+  - OpenRouter
+category: model_gateway
+event_type: partnership
+significance: 1
+is_developer_tooling: true
+description: Hugging Face's Inference Providers can now run requests through OpenRouter, making 160 models from 38 labs available through Hugging Face's API.
+source_url: https://openrouter.ai/blog/announcements/hugging-face-inference-providers/
+source_type: primary
+verification: verified
+tools: [openrouter]

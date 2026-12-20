@@ -1,0 +1,16 @@
+date: 2026-11-13
+date_precision: day
+title: LangChain raises a $300M Series C at a $3B valuation
+label: "LangChain $300M"
+organization: LangChain
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: true
+description: CapitalG led again, with GIC and DFJ Growth new and IVP, Sapphire, Sequoia, Benchmark and Amplify returning. LangChain said more than 7,000 organizations use LangSmith, its platform for tracing, evaluating and running agents.
+tags:
+  - funding
+source_url: https://www.langchain.com/blog/series-c
+source_type: primary
+verification: verified
+tools: [langchain, langsmith]

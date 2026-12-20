@@ -1,0 +1,19 @@
+date: 2026-05-29
+date_precision: day
+title: Palo Alto Networks acquires the AI gateway Portkey
+label: "PANW × Portkey"
+organization: Palo Alto Networks
+product:
+  - Portkey
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: true
+description: Palo Alto Networks closed its acquisition of Portkey, whose gateway becomes the AI gateway of its Prisma AIRS security platform for AI agents. Prisma AIRS AI Gateway became generally available on July 16, 2026; the price was not disclosed.
+tags:
+  - security
+source_url: https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents
+source_type: primary
+secondary_sources:
+  - https://www.paloaltonetworks.com/blog/2026/07/announcing-general-availability-of-prisma-airs-ai-gateway/
+verification: verified

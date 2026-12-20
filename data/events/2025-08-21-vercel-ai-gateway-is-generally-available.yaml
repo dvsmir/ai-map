@@ -1,0 +1,18 @@
+date: 2025-08-21
+date_precision: day
+title: Vercel AI Gateway is generally available
+label: "Vercel AI Gateway GA"
+organization: Vercel
+product:
+  - Vercel AI Gateway
+category: model_gateway
+event_type: ga
+significance: 1
+is_developer_tooling: true
+description: One API for hundreds of models from many providers, with under 20 ms of added latency and no markup on tokens, including bring-your-own-key, plus $5 of free credits every 30 days.
+source_url: https://vercel.com/blog/ai-gateway-is-now-generally-available
+source_type: primary
+secondary_sources:
+  - https://vercel.com/changelog/ai-gateway-is-now-generally-available
+verification: verified
+tools: [vercel-ai-gateway]

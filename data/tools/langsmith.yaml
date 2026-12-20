@@ -1,0 +1,62 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: LangSmith
+org: LangChain
+group: eval
+category: eval_observability
+status: active
+summary: LangChain's platform to run, improve and govern agents. It traces and monitors agents built with any
+  framework, runs online and offline evals, and runs agents for you with Agent Server, Fleet and Managed Agents.
+links:
+  site: https://www.langchain.com/langsmith/observability
+  docs: https://docs.langchain.com/langsmith
+  pricing: https://www.langchain.com/pricing
+  changelog: https://docs.langchain.com/langsmith/changelog
+evaluation:
+  does:
+    - Tracing
+    - Monitoring and alerts
+    - Online and offline evals
+    - Datasets and annotation
+    - Prompt playground
+    - Agent deployment
+  deploy: Cloud, hybrid or self-hosted (Enterprise)
+surfaces:
+  - Web app
+  - Python, TypeScript, Go and Java SDKs
+  - OpenTelemetry
+features:
+  - Tracing from any framework through its SDKs or OpenTelemetry
+  - Monitoring with cost tracking, online LLM-as-judge and code evals, and webhook and PagerDuty alerts
+  - Insights that cluster traces by topic without labels
+  - Prompt Hub and Playground on every plan
+  - Agent Server, Sandboxes, Fleet and Managed Agents (December 2026) for running agents
+  - LLM Gateway and Tool Gateway for governed model and tool access
+pricing:
+  - plan: Developer
+    price: $0 per seat per month
+    note: 1 seat, 5k base traces a month, then pay as you go
+  - plan: Plus
+    price: $39 per seat per month
+    note: 10k base traces a month, Agent Server and Engine, then pay as you go
+  - plan: Enterprise
+    price: Custom
+    note: self-hosted and hybrid deployment, SSO, support SLA
+pricing_source: https://www.langchain.com/pricing
+pricing_note: Fleet, sandboxes and Agent Server use LangChain Standard Units at $1.00 each; base traces are kept 14
+  days, extended traces 180 (2026-12-21).
+numbers:
+  - label: Organizations using LangSmith (LangChain)
+    value: 7,000+
+    source: https://www.langchain.com/blog/series-c
+    as_of: 2026-11-13
+aliases:
+  - LangSmith
+monitor:
+  tier: watch
+  sources:
+    - { type: changelog_page, url: "https://docs.langchain.com/langsmith/changelog" }
+screenshots:
+  - url: https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/69a5c46ca3220abe59789f08_Observ_hero%20-%20default.avif
+    caption: LangSmith monitoring dashboard with an online eval (image from langchain.com/langsmith/observability)
+    selector: img
+reviewed: 2026-12-21

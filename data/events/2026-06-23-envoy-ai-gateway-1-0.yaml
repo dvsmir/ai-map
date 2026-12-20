@@ -1,0 +1,18 @@
+date: 2026-06-23
+date_precision: day
+title: Envoy AI Gateway reaches 1.0
+label: "Envoy AI Gateway 1.0"
+organization: Envoy AI Gateway
+product:
+  - Envoy AI Gateway
+category: model_gateway
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: The open-source gateway built on Envoy Proxy declares its core APIs stable, with one OpenAI-compatible API across 16 providers and routing for MCP. Apache 2.0; the project was later renamed Agent Router.
+tags:
+  - open-source
+source_url: https://github.com/theagentrouter/agent-router/releases/tag/v1.0.0
+source_type: primary
+verification: partially_verified
+notes: The release page gives 23 June without the year; 2026 follows from the page footer and the later releases.

@@ -1,0 +1,50 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Braintrust
+org: Braintrust
+group: eval
+category: eval_observability
+status: active
+summary: An observability and evals platform for AI products and agents. It finds issues and opportunities in agent
+  traces and app logs, runs evals, and turns production data into improvements, on its own database for traces,
+  Brainstore.
+links:
+  site: https://www.braintrust.dev/
+  pricing: https://www.braintrust.dev/pricing
+  changelog: https://www.braintrust.dev/blog
+evaluation:
+  does:
+    - Tracing and logs
+    - Evals
+    - Datasets and playgrounds
+    - Topic and pattern discovery
+  deploy: Cloud; on-premises or hosted on Enterprise
+surfaces:
+  - Web app
+  - SDKs
+  - MCP server
+features:
+  - Brainstore, a database built for AI traces (on by default since March 2025)
+  - Loop, for turning production data into better AI (November 2025)
+  - Topics and Patterns, which find what matters in production traces (both GA in 2026)
+  - Behavior specs, an open standard for supervising long-horizon agents (July 2026)
+  - Unlimited users, projects, datasets, playgrounds and experiments, also on the free plan
+pricing:
+  - plan: Starter
+    price: $0 per month
+    note: 1 GB of processed data, 10k scores, 14 days of retention
+  - plan: Pro
+    price: $249 per month
+    note: 5 GB, 50k scores, 30 days of retention, RBAC
+  - plan: Enterprise
+    price: Custom
+    note: on-premises or hosted, SLA, BAA
+pricing_source: https://www.braintrust.dev/pricing
+pricing_note: Extra processed data $3 to $4 per GB and extra scores $1.50 to $2.50 per 1,000, depending on the plan
+  (2026-12-21).
+aliases:
+  - Braintrust
+monitor:
+  tier: watch
+  sources:
+    - { type: changelog_page, url: "https://www.braintrust.dev/blog" }
+reviewed: 2026-12-21

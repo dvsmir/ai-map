@@ -1,0 +1,17 @@
+date: 2025-02-20
+date_precision: day
+title: Arize AI raises a $70M Series C for AI observability
+label: "Arize $70M"
+organization: Arize AI
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: true
+description: Adams Street Partners led what Arize called the largest investment yet in AI observability, with M12, Datadog and PagerDuty among the investors. Its open-source Phoenix had over two million monthly downloads; a month later Arize bought the AI gateway startup Velvet.
+tags:
+  - funding
+source_url: https://arize.com/press/arize-ai-secures-70m-series-c-to-fix-ais-biggest-problem/
+source_type: primary
+secondary_sources:
+  - https://arize.com/press/arize-ai-acquires-velvet/
+verification: verified

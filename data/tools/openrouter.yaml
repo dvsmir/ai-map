@@ -1,0 +1,64 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: OpenRouter
+org: OpenRouter
+group: gateway
+category: model_gateway
+status: active
+status_note: Stripe agreed to acquire OpenRouter on 2026-08-19; OpenRouter keeps its name, product and roadmap. No
+  closing had been announced as of 2026-12-21.
+summary: One API for text, image, video and audio models. Hundreds of models from many providers behind one key, with
+  routing, fallbacks and cost tracking. It publishes rankings of weekly token use by model.
+links:
+  site: https://openrouter.ai
+  docs: https://openrouter.ai/docs
+  pricing: https://openrouter.ai/pricing
+  changelog: https://openrouter.ai/blog/announcements/
+gateway:
+  models: 789 models from 100+ providers
+  fee: 5.5% on credit purchases (8% on Business); inference at providers' list prices
+  deploy: Hosted
+surfaces:
+  - OpenAI-compatible API
+features:
+  - "Auto router (openrouter/auto) picks a model per request from what users chose over the past week, at no extra fee"
+  - Provider routing with automatic fallback, plus :nitro (fastest), :floor (cheapest) and :exacto (quality) variants
+  - Bring your own provider keys; $25,000 of list-price inference a month free, then a 5% fee
+  - In-region routing in the EU and US on Business and Enterprise
+  - Workspaces, guardrails, management API keys and an activity dashboard per agent and model
+  - Batch API at half price, and a Decisions API for decision models
+pricing:
+  - plan: Free
+    price: $0
+    note: 25+ free models, 50 requests a day
+  - plan: Standard
+    price: 5.5% platform fee
+    note: pay as you go; 700+ models, 100+ providers
+  - plan: Business
+    price: 8% platform fee
+    note: adds EU and US in-region routing
+  - plan: Enterprise
+    price: Custom
+    note: fee discounts, SSO, SLAs, private endpoints
+pricing_source: https://openrouter.ai/pricing
+pricing_note: The fee is charged when buying credits (5% for crypto; $0.80 minimum on cards); inference is billed at
+  each provider's list price on every plan (2026-12-21).
+numbers:
+  - label: Models listed
+    value: "789"
+    source: https://openrouter.ai/models
+    as_of: 2026-12-21
+  - label: Tokens in the week of November 23, 2026
+    value: 250T
+    source: https://openrouter.ai/state-of-ai
+    as_of: 2026-11-30
+  - label: Developers and companies using it (OpenRouter)
+    value: 10M+
+    source: https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe/
+    as_of: 2026-08-19
+aliases:
+  - OpenRouter
+monitor:
+  tier: watch
+  sources:
+    - { type: changelog_page, url: "https://openrouter.ai/blog/announcements/" }
+reviewed: 2026-12-21

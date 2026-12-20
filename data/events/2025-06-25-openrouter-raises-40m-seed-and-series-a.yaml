@@ -1,0 +1,19 @@
+date: 2025-06-25
+date_precision: day
+title: OpenRouter raises $40M in seed and Series A funding
+label: "OpenRouter $40M"
+organization: OpenRouter
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: true
+description: The model gateway raised $40M across its seed and Series A, led by Andreessen Horowitz and Menlo Ventures with Sequoia. OpenRouter said more than 1 million developers used its API and annualized inference spend through it had passed $100M, up from $10M in late 2024.
+tags:
+  - funding
+source_url: https://a16z.com/announcement/investing-in-openrouter/
+source_type: secondary
+secondary_sources:
+  - https://www.theblock.co/news/deals/2025-06-27-opensea-co-founder-alex-atallah-raises-40-million-for-ai-startup-openrouter-360093
+verification: partially_verified
+notes: The date is that of OpenRouter's press release as cited by The Block; a16z's post is dated June 26. The Wall Street Journal reported a $500M valuation (PitchBook estimates $547M post-money).
+tools: [openrouter]

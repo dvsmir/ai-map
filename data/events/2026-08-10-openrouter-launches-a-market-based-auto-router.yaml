@@ -1,0 +1,16 @@
+date: 2026-08-10
+date_precision: day
+title: OpenRouter launches an Auto router based on what users pick
+label: "OpenRouter Auto router"
+organization: OpenRouter
+product:
+  - OpenRouter Auto Router
+category: model_gateway
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: The new Auto router chooses a model for each request from the past seven days of spend across OpenRouter, with a cost tier setting. OpenRouter says it ran MMLU-Pro for $140.93 against $393.34 with its old router.
+source_url: https://openrouter.ai/blog/announcements/introducing-the-new-auto-router/
+source_type: primary
+verification: verified
+tools: [openrouter]

@@ -1,0 +1,19 @@
+date: 2026-10-21
+date_precision: day
+title: LiteLLM 1.107.0 release compromised through its release pipeline
+label: "LiteLLM 1.107.0"
+organization: LiteLLM
+product:
+  - LiteLLM
+category: safety_security
+event_type: incident
+significance: 1
+is_developer_tooling: true
+description: The second supply-chain attack on LiteLLM in 2026. Malicious 1.107.0 packages on PyPI and Docker images tagged latest and main-stable stole credentials and loaded remote-code tools for under two hours; LiteLLM told users to pin 1.106.2 or earlier and rotate secrets.
+tags:
+  - security
+  - open-source
+source_url: https://docs.litellm.ai/blog/security-incident-oct-21-2026
+source_type: primary
+verification: verified
+tools: [litellm]

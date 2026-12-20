@@ -1,0 +1,54 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: LiteLLM
+org: LiteLLM (BerriAI)
+group: gateway
+category: model_gateway
+status: active
+summary: An open-source AI gateway with a Rust core and a Python SDK. It calls 100+ LLM APIs in the OpenAI format, with
+  virtual keys, budgets, cost tracking, guardrails, load balancing and logging; you run it yourself, and an
+  enterprise license adds SSO and audit logs. Its PyPI releases were compromised twice in 2026.
+links:
+  site: https://www.litellm.ai/
+  docs: https://docs.litellm.ai/
+  repo: BerriAI/litellm
+license: MIT (enterprise features need a license key)
+gateway:
+  models: 140+ providers
+  fee: None (open source)
+  deploy: Self-hosted proxy or Python SDK; enterprise license
+surfaces:
+  - Python SDK
+  - Proxy server (Docker)
+features:
+  - Virtual keys with budgets and rate limits
+  - Routing, load balancing and fallbacks across deployments
+  - Guardrails, including PII masking with Presidio and prompt-injection checks with Lakera
+  - An MCP gateway and an A2A agent gateway
+  - Spend tracking and logging to Langfuse, Arize Phoenix, LangSmith and OpenTelemetry
+  - "Enterprise: SSO, SCIM, audit logs and admin roles"
+pricing:
+  - plan: Open source
+    price: $0
+  - plan: Enterprise
+    price: On request
+pricing_source: https://www.litellm.ai/
+numbers:
+  - label: GitHub stars
+    value: 65.4k
+    source: https://github.com/BerriAI/litellm
+    as_of: 2026-12-21
+  - label: PyPI downloads in the last month
+    value: 126.6M
+    source: https://docs.litellm.ai/
+    as_of: 2026-12-20
+  - label: Container image pulls
+    value: 542M
+    source: https://docs.litellm.ai/
+    as_of: 2026-12-20
+aliases:
+  - LiteLLM
+monitor:
+  tier: watch
+  sources:
+    - { type: github_releases, repo: BerriAI/litellm }
+reviewed: 2026-12-21

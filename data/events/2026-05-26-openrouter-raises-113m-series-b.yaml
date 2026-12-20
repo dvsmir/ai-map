@@ -1,0 +1,19 @@
+date: 2026-05-26
+date_precision: day
+title: OpenRouter raises a $113M Series B led by CapitalG
+label: "OpenRouter $113M"
+organization: OpenRouter
+category: funding
+event_type: funding
+significance: 2
+is_developer_tooling: true
+description: Alphabet's CapitalG led the round, with Nvidia's NVentures and the venture arms of ServiceNow, MongoDB, Snowflake and Databricks joining Andreessen Horowitz and Menlo Ventures. OpenRouter said weekly volume grew from 5 trillion to 25 trillion tokens in six months, across 400+ models and 8M+ developers.
+tags:
+  - funding
+source_url: https://openrouter.ai/blog/announcements/series-b/
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year/
+verification: verified
+notes: OpenRouter's post is dated May 28; the round was reported on May 26. The New York Times reported a valuation of about $1.3B; OpenRouter did not disclose one.
+tools: [openrouter]

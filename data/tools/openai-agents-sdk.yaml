@@ -1,0 +1,39 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: OpenAI Agents SDK
+org: OpenAI
+group: framework
+category: agent_platform
+status: active
+summary: OpenAI's open-source, lightweight framework for multi-agent workflows, released in March 2025 together with
+  the Responses API and its built-in tools.
+links:
+  site: https://openai.github.io/openai-agents-python/
+  repo: openai/openai-agents-python
+framework:
+  languages:
+    - Python
+license: MIT
+surfaces:
+  - Python (pip install openai-agents)
+features:
+  - Lightweight framework for multi-agent workflows
+  - Released with the Responses API and its built-in tools (March 2025)
+  - "Latest release v0.28.0 (2026-12-18); Python 3.10+"
+pricing:
+  - plan: Open source
+    price: $0
+    note: model usage billed by the provider
+pricing_source: https://github.com/openai/openai-agents-python
+numbers:
+  - label: GitHub stars
+    value: 31.4k
+    source: https://github.com/openai/openai-agents-python
+    as_of: 2026-12-21
+aliases:
+  - OpenAI Agents SDK
+  - Agents SDK
+monitor:
+  tier: watch
+  sources:
+    - { type: github_releases, repo: openai/openai-agents-python }
+reviewed: 2026-12-21

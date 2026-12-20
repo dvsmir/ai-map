@@ -1,6 +1,6 @@
 # Tools section
 
-The tools page (`/tools/`) has eight groups. Each profile is one file in `data/tools/` with a `group`.
+The tools page (`/tools/`) has eleven groups. Each profile is one file in `data/tools/` with a `group`.
 The daily collection may add profiles (docs/collection.md, step 8); a person adds the screenshots and videos.
 
 | Group | What it is | What the page shows |
@@ -12,6 +12,9 @@ The daily collection may add profiles (docs/collection.md, step 8); a person add
 | `ui` | An app or workspace for running, watching and reviewing agents (Orca, T3 Code, bb, Herdr, JetBrains Air, Kiro, the Claude and ChatGPT desktop apps, ...). | Screenshots of the UI, the agents it runs (`agents`), platforms, licence, features, pricing. |
 | `builder` | A prompt-to-app builder: describe an app in chat and it writes the code, adds a database and sign-in, and hosts it (Lovable, v0, Replit, Bolt, Base44). | What it builds, the code and the backend (`builder`), screenshots, features, pricing, numbers from official materials. |
 | `always_on` | A persistent agent with its own computer that keeps working in the background, watches your accounts and asks before acting (Muse, dots, Claude Duet, Gemini agent, Grok Bot, Microsoft Autopilot, Hermes Agent, ...). | The models it runs on (`models`) or the agents it runs (`agents`), where you reach it, features, pricing, numbers from official materials. |
+| `framework` | An open-source framework or SDK for building agents in code (LangChain, OpenAI Agents SDK, Claude Agent SDK, ...). | Languages (`framework`), licence, GitHub stars, features. |
+| `gateway` | An API gateway that puts many models behind one API and key, routes between providers and tracks cost (OpenRouter, Vercel AI Gateway, Cloudflare AI Gateway, LiteLLM). | Models, the gateway's own fee and how it is offered (`gateway`), features, pricing, numbers. |
+| `eval` | An evaluation or observability tool for models and agents: a benchmark harness or a tracing and evals platform (Harbor, Langfuse, LangSmith, Braintrust). | What it does and how it is offered (`evaluation`), the agents a harness runs (`agents`), pricing, numbers. |
 | `tracker` | An issue tracker or work platform that now assigns work to agents and reviews what comes back (Linear, Jira, Shortcut, ClickUp, Asana, Notion, monday.com). | The agents work can be assigned to (`agents`), features, pricing, numbers from official materials. |
 
 A product that is both (Antigravity is an agent and an app) goes in the group the user named or the
@@ -100,6 +103,35 @@ one its vendor leads with; the other side shows up in `surfaces`.
   (Mausbot, Synthetify OpenBot) list those in `agents` instead.
 - `surfaces` is where you reach it (apps, messaging, devices).
 - Events go in the `always_on_agent` category (Consumer lane).
+
+## Agent frameworks
+
+- A framework is listed when it is a library or SDK people use to build their own agents in code, with a public
+  repository. Coding agents with an SDK on the side (Claude Code) stay agents; the SDK gets its own profile when
+  the vendor ships it as a separate product (Claude Agent SDK).
+- `framework`: `languages`. `license` and a `GitHub stars` number (from the repository, with `as_of`) are
+  expected; the table shows them. A latest release goes in `features` only with its date.
+- `monitor`: the GitHub releases of the main repositories.
+- Events go in the `agent_platform` category (Platforms lane).
+
+## API gateways
+
+- A gateway is listed when it gives one API to models from several providers and does at least one of routing,
+  fallback, cost tracking or budgets. A model provider's own API is not a gateway, nor is a cloud's model
+  catalogue (Bedrock, Vertex AI).
+- `gateway`: `models` (as the vendor counts them, providers too when it says), `fee` (what the gateway
+  itself charges on top of the providers' prices, or "None"), `deploy` (hosted, self-hosted, open source).
+- A model becoming available on a gateway is not an event. Launches, funding, deals and security incidents are;
+  gateway launches and releases go in the `model_gateway` category (Platforms lane).
+
+## Evaluation & observability
+
+- Two kinds share the group: benchmark harnesses that run agents on tasks in sandboxes (Harbor) and platforms
+  that trace calls, score them with evals and track cost in production (Langfuse, LangSmith, Braintrust).
+- `evaluation`: `does` (tracing, evals, prompt management, datasets, benchmarks, RL rollouts...) and
+  `deploy`. A harness lists the agents it runs out of the box in `agents`.
+- A benchmark itself (Terminal-Bench 4.1) is not a tool; its releases are `research_benchmark` events, and
+  model scores on it go into model profiles. Events about the tools go in `eval_observability` (Platforms lane).
 
 ## Trackers
 

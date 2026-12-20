@@ -1,0 +1,38 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Claude Agent SDK
+org: Anthropic
+group: framework
+category: agent_platform
+status: active
+summary: Claude Code's agent harness as an SDK for anyone building agents, released with Claude Sonnet 4.5 and Claude
+  Code 2.0 in September 2025.
+links:
+  site: https://platform.claude.com/docs/en/agent-sdk/python
+  repo: anthropics/claude-agent-sdk-python
+framework:
+  languages:
+    - Python
+license: MIT (use governed by Anthropic's Commercial Terms of Service)
+surfaces:
+  - Python (pip install claude-agent-sdk)
+features:
+  - The harness that runs Claude Code, opened to all agent builders
+  - Python 3.10+; latest Python release v0.2.200
+pricing:
+  - plan: Open source
+    price: $0
+    note: Claude usage billed through the Claude API
+pricing_source: https://github.com/anthropics/claude-agent-sdk-python
+numbers:
+  - label: GitHub stars (Python SDK)
+    value: 8.8k
+    source: https://github.com/anthropics/claude-agent-sdk-python
+    as_of: 2026-12-21
+aliases:
+  - Claude Agent SDK
+  - Claude Code SDK
+monitor:
+  tier: watch
+  sources:
+    - { type: github_releases, repo: anthropics/claude-agent-sdk-python }
+reviewed: 2026-12-21

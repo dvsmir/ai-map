@@ -1,0 +1,65 @@
+# One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
+name: Harbor
+org: Terminal-Bench team
+group: eval
+category: eval_observability
+status: active
+summary: A framework from the creators of Terminal-Bench for evaluating and improving agents and models. Tasks run in
+  sandboxes, locally or in thousands of cloud containers in parallel, and it generates rollouts for RL. It has been
+  the official harness for Terminal-Bench since version 2.0.
+links:
+  site: https://harborframework.com/
+  docs: https://docs.harborframework.com/
+  changelog: https://docs.harborframework.com/news
+  repo: harbor-framework/harbor
+license: Apache-2.0
+evaluation:
+  does:
+    - Agent benchmarks
+    - Custom tasks and environments
+    - RL rollouts
+  deploy: Open-source CLI; datasets on Harbor Hub
+agents:
+  - Claude Code
+  - Codex CLI
+  - OpenHands
+  - Goose
+  - Kiro
+  - Junie
+  - OpenCode
+  - Pi
+  - Mini-SWE-Agent
+  - GitHub Copilot SDK
+  - Kimi CLI
+  - Antigravity
+  - ACP agents
+surfaces:
+  - CLI (uv tool install harbor)
+  - Harbor Hub
+features:
+  - "One command runs a benchmark on an agent and model: harbor run --dataset terminal-bench@2.0 --agent claude-code"
+  - Runs thousands of environments in parallel on Daytona, Modal, LangSmith, Blaxel, Novita, Tensorlake, Runta, Sail
+    and Thunder Compute
+  - "Benchmarks on Harbor Hub (GA December 2026): Terminal-Bench 2.0 to 4.1, Terminal-Bench-Science, Harbor-Index,
+    SWE-Bench, Aider Polyglot and others"
+  - Any agent on the ACP registry (36 at the time) since June 2026
+  - Separate verifier sandboxes and checks against reward hacking
+  - Harbor Server, record and replay of trial workspaces, and the ATIF trajectory format (v2 final in December 2026)
+pricing:
+  - plan: Open source
+    price: $0
+pricing_source: https://github.com/harbor-framework/harbor
+numbers:
+  - label: GitHub stars
+    value: 8.2k
+    source: https://github.com/harbor-framework/harbor
+    as_of: 2026-12-21
+aliases:
+  - Harbor
+  - Harbor framework
+monitor:
+  tier: watch
+  sources:
+    - { type: github_releases, repo: harbor-framework/harbor }
+    - { type: changelog_page, url: "https://docs.harborframework.com/news" }
+reviewed: 2026-12-21

@@ -1,0 +1,16 @@
+date: 2026-02-17
+date_precision: day
+title: Braintrust raises an $80M Series B led by ICONIQ
+label: "Braintrust $80M"
+organization: Braintrust
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: true
+description: The AI observability and evals platform raised $80M led by ICONIQ, with Andreessen Horowitz, Greylock and Elad Gil returning; its Series A had been $36M in October 2024.
+tags:
+  - funding
+source_url: https://www.braintrust.dev/blog/announcing-series-b
+source_type: primary
+verification: verified
+tools: [braintrust]
