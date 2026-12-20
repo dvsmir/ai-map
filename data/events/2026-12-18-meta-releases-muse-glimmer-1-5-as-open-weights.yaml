@@ -1,0 +1,22 @@
+date: 2026-12-18
+date_precision: day
+title: Meta releases Muse Glimmer 1.5 as open weights
+label: "Muse Glimmer 1.5"
+organization: Meta
+product:
+  - Muse Glimmer 1.5
+  - muse-inference
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: A dense 30B multimodal model under Apache 2.0 that runs on a single consumer GPU or a 32 GB Mac, now with image and video input and up to a million tokens of context with a quantized KV cache. Meta reports 74.1 on DeepSWE v1.1 against 63.0 for Qwen4-35B-A3B and an AA-Briefcase Elo of 1,547, up from 480 for Muse Glimmer 1.0.
+tags:
+  - open-weights
+  - local
+  - coding
+  - agents
+source_url: https://research.meta.ai/blog/muse-glimmer-1-5
+source_type: primary
+verification: verified
+notes: Weights on dev.meta.ai and Hugging Face in full precision plus INT4 and NVFP4 checkpoints and DFlash-2 speculative-decoding drafters; reasoning effort runs from low to xhigh. Released with muse-inference, an open-source local server that existing AI apps can connect to. Meta's own benchmarks; Artificial Analysis Intelligence Index 34 per the post.

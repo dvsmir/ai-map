@@ -1,0 +1,21 @@
+date: 2026-12-17
+date_precision: day
+title: Lovable adds native iOS and Android app building
+label: "Lovable mobile apps"
+organization: Lovable
+product:
+  - Lovable
+category: app_builder
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Lovable can now build native iPhone and Android apps from chat, from scratch or alongside an existing web app with a shared backend and login, using Expo and React Native. It adds cloud device previews, drafts store listings, checks store guidelines and tracks App Store and Google Play review, with submission through the user's own developer accounts.
+tags:
+  - vibe-coding
+  - mobile
+source_url: https://lovable.dev/mobile-apps
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
+verification: verified
+notes: Available on all plans; mobile builds use regular credits, and the first mobile-app message is free (up to 20 credits) from December 17 to 31. Cloud device previews include 10 free credits a week except on Enterprise. TechCrunch notes Replit added native mobile apps in January.

@@ -1,0 +1,21 @@
+date: 2026-12-17
+date_precision: day
+title: Cohere launches North Code, an enterprise AI coding platform
+label: "Cohere North Code"
+organization: Cohere
+product:
+  - North Code
+category: cloud_coding_agent
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Cohere's first coding product bundles coding agents for building, pull-request review with an optional security scan, and scheduled or event-triggered automations under central admin policies for models, tools, shell commands, MCP servers and budgets. It works with any model provider, including Cohere and Nvidia Nemotron models, open weights on customer GPUs and existing Bedrock, Azure or Vertex AI contracts.
+tags:
+  - coding-agent
+  - code-review
+  - enterprise
+  - governance
+source_url: https://cohere.com/blog/introducing-north-code
+source_type: primary
+verification: verified
+notes: Built on the open-source OpenCode and T3 Code projects; review builds on cubic, which Cohere acquired in November 2026. Available now for enterprise deployments on dedicated Cohere infrastructure or the customer's cloud, on-premises planned for 2027; no public pricing. Cohere says internal use reached more than three times its previous most-used coding tool.

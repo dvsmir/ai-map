@@ -1,0 +1,19 @@
+date: 2026-12-17
+date_precision: day
+title: Ellipsis Health raises $70M Series B for its AI care manager
+label: "Ellipsis Health $70M"
+organization: Ellipsis Health
+product:
+  - Sage
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: CVS Health Ventures and Salesforce co-led a $70 million Series B for the maker of Sage, an AI voice and text agent that calls patients to close care gaps and hand issues to clinicians. The money extends Sage into care management, post-discharge follow-up, patient access and chronic care, and funds new agents for clinicians.
+tags:
+  - healthcare
+  - voice-agent
+source_url: https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/
+source_type: press
+verification: verified
+notes: No company post found (the announcement went out as a wire release). Khosla Ventures, Green Sands Equity, AME Cloud Ventures, E12, Mitsui and Nemours Children's Hospital also joined; total funding is over $140 million and no valuation was given. The company claims 8x growth in a year and names CVS Health and Duke Health as customers.

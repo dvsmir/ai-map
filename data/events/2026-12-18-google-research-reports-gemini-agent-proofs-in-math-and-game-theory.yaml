@@ -1,0 +1,20 @@
+date: 2026-12-18
+date_precision: day
+title: Google Research reports Gemini agent proofs in math and game theory
+label: "Google Cogentic proofs"
+organization: Google
+product:
+  - Cogentic
+category: research_benchmark
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: Cogentic, a multi-agent system built on Gemini, produced results with mathematicians that were checked by experts or machine-checked in Lean 4, including a polynomial-time 1/5-approximate Nash equilibrium for two-player games (improving the 1/3 bound), the Erdős–Hajnal conjecture for all paths, the first proven factoring algorithm matching the heuristic L[1/3] exponent, and the first new exact Cohen–Lenstra case since 1971.
+tags:
+  - math
+  - research
+  - agents
+source_url: https://research.google/blog/mathematical-proof-discovery-with-gemini
+source_type: primary
+verification: verified
+notes: Several results improve bounds or settle partial cases rather than closing the original problems (the log-rank bound breaks the square-root barrier without proving the conjecture); Tung H. Nguyen reached the Erdős–Hajnal result for paths independently at the same time. The new factoring algorithm is far slower than existing methods in practice. Follows OpenAI's unreviewed proof claims earlier in December.

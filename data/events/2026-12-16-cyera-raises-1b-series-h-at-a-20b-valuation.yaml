@@ -1,0 +1,19 @@
+date: 2026-12-16
+date_precision: day
+title: Cyera raises $1B Series H at a $20B valuation
+label: "Cyera $1B"
+organization: Cyera
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: The data security company raised $1 billion in a Series H at a $20 billion valuation, led by its first backer Cyberstarts with Accel, Blackstone, Coatue, Goldman Sachs, Morgan Stanley Investment Management, Sequoia and Temasek. It pitches the money at securing enterprises' AI agents and plans to spend it on R&D, international expansion and acquisitions.
+tags:
+  - security
+  - agents
+source_url: https://www.cyera.com/blog/building-agentic-enterprise-security-brain
+source_type: primary
+secondary_sources:
+  - https://techfundingnews.com/cyera-1b-series-h-20b-valuation-ai-agent-security/
+verification: verified
+notes: The CEO's post (Yotam Segev) says more than 40% of the Fortune 50 work with Cyera and names Tom Schmit as president; it gives no revenue. Press puts the previous valuation at $12 billion in June and says part of the round is a share sale, so not all of it is new money.
