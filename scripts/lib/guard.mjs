@@ -55,7 +55,7 @@ function checkRemove(file, cwd, ctx) {
   if (!inside(ctx.root, abs)) return `rm ${file}: only files in /tmp or new data files from this run`;
   const rel = relOf(abs, ctx);
   if (isNewDataPath(rel) && !ctx.inMain(rel)) return null;
-  return `rm ${file}: only new event or report files from this run may be removed`;
+  return `rm ${file}: only new event, report or tool files from this run may be removed`;
 }
 
 // ---------- shell parsing ----------

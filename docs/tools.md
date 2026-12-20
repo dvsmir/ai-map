@@ -1,6 +1,7 @@
 # Tools section
 
 The tools page (`/tools/`) has six groups. Each profile is one file in `data/tools/` with a `group`.
+The daily collection may add profiles (docs/collection.md, step 8); a person adds the screenshots and videos.
 
 | Group | What it is | What the page shows |
 |---|---|---|

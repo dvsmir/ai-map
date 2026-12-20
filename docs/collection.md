@@ -12,7 +12,7 @@ The hook (`.claude/hooks/guard.mjs`, registered in `.claude/settings.json`) runs
 | While working | On `git push origin main` (the push check) |
 |---|---|
 | Writes only to the allowed data files (below) and `/tmp`, through the Write/Edit tools or shell redirects | `git status` must be clean |
-| Bash runs only an allowlist (read-only tools, `npm ci/test/run build`, two scripts, `git` on `main`, `curl` for plain GETs); anything it cannot parse is refused. Options that run a program or write or upload a file are refused (`rg`, `git grep` and `tree` are not allowed at all) | Every commit since `origin/main` may touch only the allowed data files: no other file, no deletes or renames, at most 40 files |
+| Bash runs only an allowlist (read-only tools, `npm ci/test/run build`, two scripts, `git` on `main`, `curl` for plain GETs); anything it cannot parse is refused. Options that run a program or write or upload a file are refused (`rg`, `git grep` and `tree` are not allowed at all) | Every commit since `origin/main` may touch only the allowed data files: no other file, no deletes or renames, at most 40 files and 3 new tools |
 | `git push` only as `git push origin main`, never force; no branches, resets or rebases except `git pull --rebase origin main` | `npm run build` and `npm test` pass |
 | No connectors, notebooks, PowerShell or other tools beyond reading, searching and the web | |
 
@@ -21,10 +21,16 @@ Cloudflare then runs `npm run build && npm test` again before deploying.
 **What the collection may change**
 
 - add `data/events/<YYYY-MM-DD>-<slug>.yaml` and `data/reports/<YYYY-MM-DD>-<slug>.yaml`;
+- add `data/tools/<id>.yaml` for a new model line or tool, at most 3 per run (step 8);
 - edit existing `data/tools/<id>.yaml` (numbers, pricing, current model, status) and `data/vendors.yaml`.
 
-It never edits or deletes an existing event or report, never adds a tool, and never touches `taxonomy.yaml`,
-`screenshots.json`, code, docs or settings. Anything like that goes into the run summary for a person.
+It never edits or deletes an existing event or report, never deletes a tool, never takes screenshots, and never
+touches `taxonomy.yaml`, `screenshots.json`, `public/`, code, docs or settings. Anything like that goes into the
+run summary for a person.
+
+**After a run adds a tool**, a person finishes it locally: `npm run screenshots -- --tool <id>` (the run lists a
+vendor page with a product image, if it found one), add `tools: [<id>]` to the older events the summary names,
+add videos (docs/tools.md), commit and push. Until then the page shows the name instead of an image.
 
 **The hook is on unless `AI_MAP_DEV=1`**, so a run with missing settings is still guarded. For your own
 sessions on this repo put `{ "env": { "AI_MAP_DEV": "1" } }` in `.claude/settings.local.json` (git-ignored).
@@ -92,22 +98,59 @@ These are the instructions for the scheduled task.
      `data/vendors.yaml`; if a vendor's domain is missing there, add it.
    - `verification: verified` only when you opened the source page in this run and it confirms the date
      and the facts; otherwise `candidate`.
-   - `tools: [<id>]` when it is about a tracked tool.
+   - `tools: [<id>]` when it is about a tracked tool, including one added in this run (step 8).
    - Every fact must come from a page you opened. If you cannot open a source, do not add the event.
-7. **Tools.** When a tracked tool's pricing, current model or a number changed, edit its file. Every number
-   keeps `source` and `as_of` (today). Tools that are not tracked yet go into the summary, not into `data/`.
-8. **Reports.** New "State of" reports go into `data/reports/` (rules in README, "Adding things").
-9. **Check.** `npm run build && npm test`, then `npm run audit:sources`. Fix what fails; if an event cannot be
-   fixed, remove its file (`rm data/events/<id>.yaml`).
-10. **Commit.** `git add data/...` (name the files, or `data`). Write the message to `/tmp/commit-msg.txt`
+7. **Tracked tools.** When a tracked tool's pricing, current model or a number changed, edit its file. Every
+   number keeps `source` and `as_of` (today). A new version of a tracked model line (GPT-6.3 Astra for
+   `gpt-astra`) updates that profile's `model` block and benchmarks; it is not a new tool. When a vendor
+   announces a shutdown, set `status: sunsetting` and a `status_note`.
+8. **New tools.** The tools page keeps up with the news: when something in this run passes the bar below, add a
+   profile for it. At most **3 new tools per run** (the push check refuses a fourth); if there are more, add the
+   most significant and propose the rest in the summary.
+   - **Bar.** It fits one of the groups in docs/tools.md (model, agent, ui, sdd, tracker, builder) and that
+     group's rules, people can use it now (not only announced or behind a waitlist), and:
+     - a model: a new model line, i.e. a new name the vendor offers next to its current models (Gemini Helium
+       next to Gemini Hydrogen), with an event of significance 2 or more, or from a lab that already has a
+       tracked model;
+     - anything else: an event of significance 2 or more about it, or at least two events in `data/events`
+       counting this run's.
+     Not: a feature or plan of a tracked product (that goes into its `features`), a model that exists only
+     inside one product, a product that fits no group (propose it; groups are code).
+   - **Not tracked yet.** Search `data/tools` for the name, its old names and its vendor
+     (`grep -ril "<name>" data/tools`): products get renamed (Cursor is now Grok Build).
+   - **Write it** with the Write tool, copying the field order of a profile in the same group (models
+     `gemini-helium.yaml`, agents `cline.yaml`, UIs `orca.yaml`, spec-driven `openspec.yaml`, trackers
+     `linear.yaml`, builders `lovable.yaml`), and follow docs/tools.md for that group:
+     - id = file name = the page URL (`/tools/<id>/`), permanent: the product name in lowercase, words
+       joined by `-` (`gemini-helium`, `v0`);
+     - `group` from docs/tools.md, `category` from `data/taxonomy.yaml`;
+     - every fact from the vendor's own pages opened in this run: `summary`, `links`, `features`, `pricing`
+       exactly as the pricing page shows it (with `pricing_source`, and `pricing_note` with today's date),
+       `numbers` with `source` and `as_of`. Leave out what you could not source;
+     - models: the `model` block from the announcement, and only benchmark results the vendor published for
+       that model, named as in docs/tools.md ("Models") so the comparison table lines them up; a variant
+       that is not comparable gets its own name;
+     - `aliases`: the names events use for it (their `product` field), so later runs find it;
+     - `monitor`: `tier: watch`, with its changelog, RSS feed or GitHub releases when it has one;
+     - `reviewed`: today;
+     - no `videos`; under `screenshots`, only an entry for a person to capture (a vendor page with a product
+       image, a `caption`, and a `selector` when you can tell it). The run cannot take screenshots.
+   - **Link it.** A test requires `tools: [<id>]` in at least one event: this run's event about it. The run
+     does not edit older events about it; list their ids in the summary so a person links them.
+9. **Reports.** New "State of" reports go into `data/reports/` (rules in README, "Adding things").
+10. **Check.** `npm run build && npm test`, then `npm run audit:sources`. Fix what fails; if an event or a new
+    tool cannot be fixed, remove its file (`rm data/events/<id>.yaml`, `rm data/tools/<id>.yaml`, then take
+    `<id>` out of the run's events).
+11. **Commit.** `git add data/...` (name the files, or `data`). Write the message to `/tmp/commit-msg.txt`
     with the Write tool and run `git commit -F /tmp/commit-msg.txt` (here-documents are refused). Message:
-    `Daily collection <date>: N events, M tool updates`, then one line per file. If nothing passed the
-    bar, do not commit; the run is done.
-11. **Push.** `git push origin main`. The hook runs the push check first; if it refuses, fix what it names, or
+    `Daily collection <date>: N events, M tool updates`, plus `, K new tools` when there are any, then one
+    line per file. If nothing passed the bar, do not commit; the run is done.
+12. **Push.** `git push origin main`. The hook runs the push check first; if it refuses, fix what it names, or
     drop the file that breaks it (`rm data/events/<id>.yaml`, `git add data`, `git commit -m "..."`), and push
     again. If `main` moved meanwhile, `git pull --rebase origin main` and push again.
-12. **Summary** (the task's final message): what was added and pushed, what was skipped as a duplicate or
-    below the bar, sources that failed, proposed new tools, and anything that needs a person (an existing
-    event that looks wrong, a taxonomy gap).
+13. **Summary** (the task's final message): what was added and pushed; for each new tool, what a person still
+    has to do (the screenshot page, the older events to link); tools that passed the bar but were not added
+    (over the limit, no group), and why; what was skipped as a duplicate or below the bar; sources that failed;
+    and anything that needs a person (an existing event that looks wrong, a taxonomy gap).
 
 If the hook blocks a step, do not look for another way to do it. Report it in the summary.
