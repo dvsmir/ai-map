@@ -1,0 +1,22 @@
+date: 2026-12-18
+date_precision: day
+title: OpenAI models write inference kernels for Etched's Sohu chip
+label: "OpenAI × Etched kernels"
+organization: OpenAI
+product:
+  - Etched Sohu
+category: research_benchmark
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: Working from Etched's hardware documentation, which was not in their training data, OpenAI's models built a Kimi-K3 attention kernel for Etched's transformer ASIC and tuned it to 97% of the roofline in 28 hours. Starting from expert-tuned code, they raised Kimi-K3-2.8T prefill throughput per chip by 14.2% in 30 hours and DeepSeek-V3.1 decode speed by 27% to 116% depending on concurrency.
+tags:
+  - research
+  - inference
+  - ai-rnd
+source_url: https://openai.com/index/faster-inference-with-etched/
+source_type: primary
+secondary_sources:
+  - https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/
+verification: verified
+notes: Outputs stayed nearly identical to the originals (cosine similarity above 0.999). Published the same day Anthropic said it would block LLM pretraining work on its next Opus model; coverage framed it as AI speeding up work on AI itself.

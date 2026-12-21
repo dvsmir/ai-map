@@ -16,6 +16,7 @@ surfaces:
   - Slack
   - Microsoft Teams
   - Apple CarPlay
+  - Apple Watch (messages and voice calls with your dot)
   - iMessage and RCS (Pro)
 features:
   - Its own cloud computer and browser, plus the apps you connect; it can reach your laptop if you allow it
@@ -46,4 +47,4 @@ aliases:
 monitor:
   tier: watch
   sources: []
-reviewed: 2026-12-20
+reviewed: 2026-12-21

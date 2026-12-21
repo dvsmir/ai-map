@@ -1,0 +1,19 @@
+date: 2026-12-19
+date_precision: day
+title: OpenAI claims a proof of the Birch and Swinnerton-Dyer rank conjecture
+label: "OpenAI BSD rank claim"
+organization: OpenAI
+category: research_benchmark
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: A model-generated preprint in OpenAI's math repository claims that for every elliptic curve over the rationals the rank equals the order of vanishing of its L-function at s=1, the rank half of a Millennium Prize problem, proved as two separate inequalities. It leaves the leading coefficient of the full formula open, and nothing has been peer reviewed.
+tags:
+  - math
+  - research
+source_url: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026
+source_type: primary
+secondary_sources:
+  - https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/
+verification: verified
+notes: The proof relies on companion preprints on symmetric powers and Tate-Shafarevich groups. Per Unite.AI, a Lean formalization covers the rank identity but not the extension to higher symmetric powers; the repository calls its manuscripts raw research data and says about 42% of top-line results are formalized. Follows OpenAI's abc, Riemann (2026-12-12) and Beal (2026-12-14) claims.

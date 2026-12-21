@@ -1,0 +1,24 @@
+date: 2026-12-20
+date_precision: day
+title: US Senate passes AI chip export control bills
+label: "Senate chip export bills"
+organization: US Congress
+product:
+  - AI OVERWATCH Act
+  - Chip Security Act
+  - MATCH Act
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: The Senate passed three export control bills together - the AI OVERWATCH Act, restricting advanced AI chip exports to China and other countries of concern, the Chip Security Act, requiring security mechanisms in advanced AI chips to prevent diversion, and the MATCH Act, aligning controls on chokepoint chipmaking equipment with allies. The package goes to the House.
+tags:
+  - export-controls
+  - chips
+  - china
+source_url: https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/
+source_type: primary
+secondary_sources:
+  - https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
+verification: verified
+notes: Passed early on December 20 per Senator Warren's statement. Per CNBC, it passed by unanimous consent after the annual defense bill the bills had been attached to failed for the first time in over six decades, the package also included the Blade and ECRA Penalty Increase Acts, the Chip Security Act would require location verification of chips, and the House could take it up the following week.

@@ -1,0 +1,23 @@
+date: 2026-12-17
+date_precision: day
+title: Palo Alto Networks to acquire Clutch Security
+label: "PANW × Clutch"
+organization: Palo Alto Networks
+product:
+  - Clutch Security
+  - Prisma AIRS
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: Palo Alto Networks agreed to buy Clutch Security, which finds the AI agents running across a company and maps them to the non-human identities, API keys and tokens they use and the resources they can reach. Clutch will be built into the Prisma AIRS AI security platform and the Idira identity platform; the price was not disclosed.
+tags:
+  - security
+  - agents
+  - identity
+source_url: https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise
+source_type: primary
+secondary_sources:
+  - https://ai.info/news/palo-alto-networks-clutch-security-acquisition-ai-agents
+verification: verified
+notes: Expected to close in Palo Alto Networks' fiscal third quarter of 2027. AI.info, citing SecurityWeek, says talks had been reported at about $500 million. Palo Alto Networks bought the AI gateway Portkey earlier in 2026 for the same platform.

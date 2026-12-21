@@ -1,0 +1,24 @@
+date: 2026-12-16
+date_precision: day
+title: ByteDance launches Seedance 2.6 and Seed 2.2 Turbo at FORCE
+label: "Seedance 2.6, Seed 2.2"
+organization: ByteDance
+product:
+  - Seedance 2.6
+  - Seed 2.2 Turbo
+  - Volcano Managed Agents
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: At its Volcano Engine FORCE conference in Shanghai, ByteDance released the Seedance 2.6 video model in flagship and Flash versions, the Seed 2.2 Turbo language model with audio input, Seed3D 3.0 and a preview of the Seed-World 1.0 world model, and put its Volcano Managed Agents platform in public beta. It said Doubao handles over 400 trillion tokens a day, six times a year earlier, and its model business passed 50 billion yuan in annual recurring revenue at the end of November.
+tags:
+  - china
+  - video
+  - agents
+source_url: https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh
+source_type: primary
+secondary_sources:
+  - https://news.10jqka.com.cn/20261216/c682939308.shtml
+verification: verified
+notes: The source is Volcano Engine's official summary of the keynote, not a transcript. Seedance 3.0 was announced as coming soon. Volcano Engine says it held 45.1% of China's model-as-a-service market in the first half, Managed Agents served over 10,000 customers during the beta, and Doubao Work passed 12 million daily users in under four months. No pricing or benchmarks were given.

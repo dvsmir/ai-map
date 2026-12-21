@@ -1,0 +1,23 @@
+date: 2026-12-17
+date_precision: day
+title: Character.ai wins court approval to sell its platform to Smirks and Pangs
+label: "Character.ai sale approved"
+organization: Character.AI
+product:
+  - Character.ai
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: The US Bankruptcy Court in Delaware approved the sale of Character.ai's consumer platform (brand, apps, website and AI models) to Smirks and Pangs Acquisition LLC for over $32 million in cash and other consideration, plus a separate $20 million perpetual, non-exclusive license of some of its IP to Disney. Under-18 accounts and their data do not transfer, and the under-18 experience winds down.
+tags:
+  - bankruptcy
+  - consumer
+  - privacy
+source_url: https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/
+source_type: primary
+secondary_sources:
+  - https://oag.ca.gov/node/634605
+  - https://www.kqed.org/news/12114814/judge-approves-character-ai-sale-after-bonta-ags-resolve-privacy-concerns
+verification: verified
+notes: The same day, 48 attorneys general announced terms binding the buyer, covering about 190 million accounts worldwide (at least 21 million in the US, 2.1 million registered to minors) - adult chat histories are kept apart until users opt in and deleted after three years without a reply, chats with bots posing as licensed professionals do not transfer, and the buyer must run crisis protocols and ongoing safety testing. The AGs say the sale order still needs final court approval.
