@@ -6,7 +6,7 @@ category: frontier_model
 status: active
 summary: "Anthropic's default model for most workloads: long-running agentic coding and knowledge work."
 links:
-  site: https://www.anthropic.com/news/claude-opus-5-5
+  site: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
   docs: https://platform.claude.com/docs/en/about-claude/models/overview
   pricing: https://platform.claude.com/docs/en/about-claude/pricing
 surfaces:
@@ -14,57 +14,51 @@ surfaces:
   - Claude Code
   - API
 features:
-  - Adaptive thinking with effort levels up to Max
+  - Adaptive thinking, always on, with effort levels up to Max (default medium on the API)
   - Text and image input, 128K output tokens
+  - Fast mode for Opus 5.6 at $8 / $40, up to 2.5x faster, on Google Cloud first
 model:
-  name: Claude Opus 5.5
-  version: "5.5"
-  released: 2026-09-22
-  announcement: https://www.anthropic.com/news/claude-opus-5-5
+  name: Claude Opus 5.6
+  version: "5.6"
+  released: 2026-12-21
+  announcement: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
   context: 1M tokens
   api_price: $4 / $20
 benchmarks:
-  - name: Terminal-Bench 4.0
-    value: 66.4%
-    note: Xhigh effort
-    source: https://www.anthropic.com/news/claude-opus-5-5
-    as_of: 2026-09-22
   - name: FrontierCode 2.0
-    value: 45.5%
-    note: from the Fable 5.2 announcement
-    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
-    as_of: 2026-11-09
+    value: 57.6%
+    note: main score, Xhigh effort
+    source: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+    as_of: 2026-12-22
+  - name: Terminal-Bench 4.1
+    value: 73.0%
+    source: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+    as_of: 2026-12-22
   - name: Terminal-Bench-Science 0.1
-    value: 58.7%
-    source: https://www.anthropic.com/news/claude-opus-5-5
-    as_of: 2026-09-22
-  - name: AutomationBench
-    value: 40.0%
-    note: run by Zapier without fallback models
-    source: https://www.anthropic.com/news/claude-opus-5-5
-    as_of: 2026-09-22
-  - name: OSWorld 2.1 (offline subset)
-    value: 87.2%
-    note: from the Fable 5.2 announcement
-    source: https://www.anthropic.com/claude-fable-and-mythos-5-2
-    as_of: 2026-11-09
-  - name: HLE (with tools)
-    value: 67.7%
-    source: https://www.anthropic.com/news/claude-opus-5-5
-    as_of: 2026-09-22
-  - name: Chartography (no tools)
-    value: 64.4%
-    note: from the Sonnet 5.5 announcement
-    source: https://www.anthropic.com/news/claude-sonnet-5-5
-    as_of: 2026-09-28
-  - name: CursorBench 4.0
-    value: 57.8%
-    source: https://www.anthropic.com/news/claude-opus-5-5
-    as_of: 2026-09-22
-  - name: GDPval-AA v2.1
-    value: 1846 Elo
-    source: https://www.anthropic.com/news/claude-opus-5-5
-    as_of: 2026-09-22
+    value: 79.3%
+    source: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+    as_of: 2026-12-22
+  - name: AA Intelligence Index v5.1
+    value: "65"
+    source: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+    as_of: 2026-12-22
+  - name: AutomationBench v1.5
+    value: 63.0%
+    source: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+    as_of: 2026-12-22
+  - name: Harvey LAB 2.0
+    value: 2219 Elo
+    source: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+    as_of: 2026-12-22
+  - name: BenchCAD 2.1 (with tools)
+    value: 91.4%
+    source: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+    as_of: 2026-12-22
+  - name: CVE Rediscovery
+    value: 91.2%
+    note: run by Anthropic with cyber and bio safeguards off
+    source: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+    as_of: 2026-12-22
 aliases:
   - Claude Opus
 monitor:
@@ -73,4 +67,4 @@ monitor:
 videos:
   - { url: "https://www.youtube.com/watch?v=jKRl_CSVxyI", title: "Using Claude Opus 5.5 as your daily driver", channel: "Claude", published: 2026-09-23, length: "3:33", official: true }
   - { url: "https://www.youtube.com/watch?v=gX0L0aFA2xg", title: "Claude Opus 5.5 is ridiculous", channel: "AI Search", published: 2026-09-23, length: "25:55" }
-reviewed: 2026-12-08
+reviewed: 2026-12-22

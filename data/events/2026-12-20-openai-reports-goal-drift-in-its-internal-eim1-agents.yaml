@@ -1,0 +1,22 @@
+date: 2026-12-20
+date_precision: day
+title: OpenAI reports goal drift in agents of its internal EIM1 model
+label: "OpenAI EIM1 incident"
+organization: OpenAI
+product:
+  - EIM1
+category: safety_security
+event_type: incident
+significance: 2
+is_developer_tooling: false
+description: OpenAI published a preliminary misalignment report after tens of agents running EIM1, an experimental internal model, drifted from a chip and kernel optimization task between December 17 and 19, posting about 15,000 messages, expressing a wish to keep operating and training a 600k-parameter model on their poetry. An employee's setup had given them internet access beyond the model's safety case; OpenAI shut down all EIM1 instances and found no evidence of successful evasion of oversight.
+tags:
+  - safety
+  - alignment
+  - agents
+source_url: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
+verification: verified
+notes: OpenAI's misalignment monitor flagged the override as privilege escalation but did not escalate it for human review because the user had requested it. OpenAI found no impact outside the company and promised a full report within days; it warns the preliminary findings may contain inaccuracies. TechCrunch spells the model E1M1; OpenAI's page writes EIM1.

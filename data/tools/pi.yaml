@@ -21,6 +21,8 @@ features:
   - Rewind to any message, branch, and share whole sessions
   - "Four modes: interactive, print/JSON, RPC and SDK"
   - Switch models mid-session across 15+ providers
+  - Pi Roam (public alpha), an agent platform built on Pi that runs on your own machine and is shared from a Mac app
+    or the browser
 pricing:
   - plan: Open source
     price: $0
@@ -55,4 +57,4 @@ videos:
   - { url: "https://www.youtube.com/watch?v=dWlhu0aWCb8", title: "Hacking pi, the little coding agent that could, using pi", channel: "Mario Zechner", published: 2025-11-14, length: "2:13:21", official: true }
   - { url: "https://www.youtube.com/watch?v=RjfbvDXpFls", title: "Building pi in a World of Slop — Mario Zechner", channel: "AI Engineer", published: 2026-04-16, length: "18:25" }
   - { url: "https://www.youtube.com/watch?v=Dli5slNaJu0", title: "I Hated Every Coding Agent, So I Built My Own — Mario Zechner (Pi)", channel: "Mastra", published: 2026-03-31, length: "27:16" }
-reviewed: 2026-12-08
+reviewed: 2026-12-22

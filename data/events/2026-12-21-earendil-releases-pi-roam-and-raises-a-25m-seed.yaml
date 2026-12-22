@@ -1,0 +1,25 @@
+date: 2026-12-21
+date_precision: day
+title: Earendil releases Pi Roam and raises a $25M seed round
+label: "Pi Roam"
+organization: Earendil
+product:
+  - Pi Roam
+category: agent_platform
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: The makers of the Pi coding agent released Pi Roam as a public alpha, a small operating system for agents built on Pi that runs on a machine you control, ships as a coding agent with plugins, and can be shared with others from a Mac app or the browser. Earendil also announced a $25M seed round led by USV, Accel and Balderton.
+tags:
+  - agents
+  - open-source
+  - funding
+source_url: https://earendil.com/posts/pi-roam/
+source_type: primary
+secondary_sources:
+  - https://pi.dev/roam
+  - https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
+  - https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/
+verification: verified
+tools: [pi]
+notes: Earendil's post does not mention the funding; the round is from TechCrunch and SiliconANGLE. Sandboxing is not available yet, so agents have full access to the machine; the Windows build is experimental and Linux has the web app only. Radius, Earendil's optional paid service, connects users to their machines. Earendil, based in Vienna, is a public benefit corporation; Pi Durable for long-running agents launched in October.

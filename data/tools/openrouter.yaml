@@ -26,6 +26,8 @@ features:
   - In-region routing in the EU and US on Business and Enterprise
   - Workspaces, guardrails, management API keys and an activity dashboard per agent and model
   - Batch API at half price, and a Decisions API for decision models
+  - Verified ZDR tier for audited providers (free on every plan), :tee routing to trusted execution environments,
+    and canary tests and model fingerprinting on every endpoint
 pricing:
   - plan: Free
     price: $0
@@ -61,4 +63,4 @@ monitor:
   tier: watch
   sources:
     - { type: changelog_page, url: "https://openrouter.ai/blog/announcements/" }
-reviewed: 2026-12-21
+reviewed: 2026-12-22

@@ -1,0 +1,23 @@
+date: 2026-12-21
+date_precision: day
+title: OpenAI releases GPT-6.2 Cyber for vetted security teams
+label: "GPT-6.2 Cyber"
+organization: OpenAI
+product:
+  - GPT-6.2 Cyber
+  - Daybreak
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: A cybersecurity model built on GPT-6.2 Astra that finds exploits, writes patches and tests them, offered to select customers of OpenAI's Daybreak Red program, including through Amazon Bedrock. OpenAI reports 82.7% arbitrary code execution on ExploitBench Plus against 63.5% for Gemini Titanium, and 100% on RemoteExploitBench at maximum effort.
+tags:
+  - cybersecurity
+  - restricted-access
+source_url: https://openai.com/index/introducing-gpt-6-2-cyber/
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
+verification: verified
+tools: [gpt-astra]
+notes: All Daybreak Red customers also get GPT-6.3 Astra with fewer refusals; a larger Daybreak Blue group gets a preview of GPT-6 Astra and GPT-6.1 Sol with fewer refusals ahead of wider access in the new year. OpenAI says it tightened account security and misuse monitoring for approved users. All results are OpenAI's own.

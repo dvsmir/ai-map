@@ -1,0 +1,24 @@
+date: 2026-12-21
+date_precision: day
+title: OpenRouter adds Verified ZDR and TEE encrypted inference
+label: "OpenRouter Verified ZDR"
+organization: OpenRouter
+product:
+  - OpenRouter
+category: model_gateway
+event_type: update
+significance: 1
+is_developer_tooling: true
+description: OpenRouter now probes all 1,436 endpoints from 88 providers with canary tests and model fingerprinting, adds a free Verified ZDR tier for independently audited providers, and routes requests with a :tee suffix only to providers running models in trusted execution environments (16 models at launch).
+tags:
+  - privacy
+  - security
+source_url: https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/
+source_type: primary
+secondary_sources:
+  - https://openrouter.ai/blog/announcements/verified-zdr/
+  - https://openrouter.ai/blog/announcements/tee-encrypted-inference/
+  - https://openrouter.ai/blog/announcements/provider-canary-testing/
+verification: verified
+tools: [openrouter]
+notes: Four provider tiers (Provisional, Safety Retention, Standard ZDR, Verified ZDR) take effect December 24. Modal is the first audited Verified ZDR provider; Google Vertex, Amazon Bedrock and OpenAI qualify through a third-party risk review. TEE endpoints come from NEAR AI, Cohere, Tinfoil and Chutes, and a TEE request fails rather than falling back. The providers page now lists regions, pen-test dates and SOC 2 and ISO 27001 status.

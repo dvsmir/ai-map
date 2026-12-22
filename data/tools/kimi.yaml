@@ -17,6 +17,8 @@ features:
   - "Mixture of experts: 896 experts, 16 per token"
   - MXFP4 weights from quantization-aware training
   - Gated DeepSeek Sparse Attention for long context
+  - Kimi K3.2 Flash, a smaller and faster model with 1M context and image and video input, in Kimi's apps and Kimi
+    Code; API ($0.30 / $1.20) and open weights promised in the coming weeks (2026-12-21)
 model:
   name: Kimi K3.1 Pro
   version: K3.1 Pro
@@ -66,4 +68,4 @@ videos:
   - { url: "https://www.youtube.com/watch?v=DIyHTpfWctU", title: "Meet Kimi K3.1 Pro", channel: "Kimi AI", published: 2026-10-23, length: "1:34", official: true }
   - { url: "https://www.youtube.com/watch?v=rD20wJkPUB4", title: "Kimi K3 explained in 13min..", channel: "Caleb Writes Code", published: 2026-07-21, length: "13:20" }
   - { url: "https://www.youtube.com/watch?v=Q4LoxsIwriA", title: "Kimi K3 is the best model ever made (sometimes)", channel: "Theo - t3․gg", published: 2026-07-17, length: "41:35" }
-reviewed: 2026-12-08
+reviewed: 2026-12-22

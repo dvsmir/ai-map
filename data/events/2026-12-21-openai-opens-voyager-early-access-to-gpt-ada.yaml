@@ -1,0 +1,27 @@
+date: 2026-12-21
+date_precision: day
+title: OpenAI opens Voyager, an early-access program for its GPT-Ada model
+label: "OpenAI Voyager / GPT-Ada"
+organization: OpenAI
+product:
+  - OpenAI Voyager
+  - GPT-Ada
+category: frontier_model
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: OpenAI's Voyager program gives a small group of invited or approved companies and research groups early access to GPT-Ada, an unreleased model, in Codex, the OpenAI API and partner platforms. OpenAI says GPT-Ada meets its Preparedness Framework's Critical threshold for cybersecurity and High for biology and AI self-improvement, and that agents using it raised GPT-6.3 Astra's serving throughput in Codex by more than 30%.
+tags:
+  - restricted-access
+  - coding
+  - science
+  - safety
+source_url: https://openai.com/index/voyager/
+source_type: primary
+secondary_sources:
+  - https://openai.com/index/gpt-ada-physics/
+  - https://deploymentsafety.openai.com/gpt-ada
+  - https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/
+  - https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/
+verification: verified
+notes: The Voyager page itself carries no date; the date comes from the OpenAI news listing, the same-day GPT-Ada physics post and the GPT-6.3 Astra system card addendum for GPT-Ada. Target areas include chip design, kernel optimization, robotics, physical engineering, forecasting and software engineering; OpenAI reports 37.1 on GDPx against 15.6 for Claude Fable 5.2. A same-day post describes GPT-Ada's help with two physics preprints (M-theory cosmology and a lattice formulation of chiral gauge theories). GitHub put GPT-Ada in private preview in Copilot the same day. All results are OpenAI's own.

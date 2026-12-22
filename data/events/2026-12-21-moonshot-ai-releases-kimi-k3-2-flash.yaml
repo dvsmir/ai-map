@@ -1,0 +1,22 @@
+date: 2026-12-21
+date_precision: day
+title: Moonshot AI releases Kimi K3.2 Flash
+label: "Kimi K3.2 Flash"
+organization: Moonshot AI
+product:
+  - Kimi K3.2 Flash
+category: frontier_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Moonshot's first Flash model, a smaller and faster tier next to Kimi K3.1 Pro with a 1M-token context and native image and video input, live in Kimi.com, the Kimi app, Kimi Work and Kimi Code. API access at a planned $0.30/$1.20 per million tokens and open weights are promised in the coming weeks.
+tags:
+  - coding
+  - pricing
+source_url: https://www.kimi.com/en/blog/kimi-k3-2-flash
+source_type: primary
+secondary_sources:
+  - https://www.unite.ai/moonshot-ai-launches-kimi-k3-2-flash-for-high-volume-workloads/
+verification: candidate
+tools: [kimi]
+notes: Moonshot's post carries no date; the date is from Unite.AI. Moonshot says K3.1 Pro stays stronger on demanding tasks and a gap to other frontier models remains; benchmark scores appear only in a chart image. Optimized for Huawei Ascend 950DT and T-Head Zhenwu M890 chips. Cached input is planned at $0.006 per million tokens.
