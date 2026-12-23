@@ -1,0 +1,21 @@
+date: 2026-12-22
+date_precision: day
+title: SAP to acquire AI planning startup Pigment
+label: "SAP × Pigment"
+organization: SAP
+product:
+  - Pigment
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: SAP entered exclusive negotiations to buy Pigment, a Paris-based enterprise planning platform whose AI agents build financial models, forecast, flag anomalies and write reports, to make it SAP's main planning platform. SAP did not disclose terms; CNBC reports a price of about $3 billion, which would be SAP's largest deal since Qualtrics in 2019.
+tags:
+  - agents
+  - enterprise
+source_url: https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html
+source_type: primary
+secondary_sources:
+  - https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html
+verification: verified
+notes: Not yet signed; the deal depends on consultation with Pigment's works council and regulatory approvals and is expected to close in the first half of 2027. Pigment's co-CEOs would keep running the business inside SAP, and SAP Analytics Cloud and SAP Integrated Business Planning stay. Per CNBC, Pigment raised $250 million at a $2.3 billion valuation in October. Pigment lists Anthropic, ElevenLabs and Uber among its customers.

@@ -1,0 +1,23 @@
+date: 2026-12-22
+date_precision: day
+title: Cognition brings Devin to iPhone and iPad
+label: "Devin for iOS"
+organization: Cognition
+product:
+  - Devin
+category: cloud_coding_agent
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Cognition's Devin iOS app left its waitlisted beta and is on the App Store, letting users start cloud sessions from a phone, get notified when Devin needs input, review and merge pull requests and talk to Devin in live voice sessions. An Android app is in open testing on Google Play.
+tags:
+  - coding
+  - agents
+  - mobile
+source_url: https://devin.ai/ios
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
+verification: candidate
+tools: [devin]
+notes: Cognition's page carries no date; the date and the Android app are from TechCrunch. Per TechCrunch, the beta waitlist opened September 28, the app is free with in-app subscriptions (Pro $25.99 and Max $259.99 a month, above the website prices), and Devin's bots built the Android app.

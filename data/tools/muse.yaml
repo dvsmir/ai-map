@@ -27,6 +27,8 @@ features:
   - You choose which apps it connects to and how much access each gets (read-only or read-and-send for email)
   - "Muse Charm: a $299 pocket device with a 2-inch screen, cameras and 5G for talking to Muse (US, December 2026)"
   - Muse for Small Business connects to Meta Business Manager, Canva, HubSpot and QuickBooks
+  - "Muse Network: your Muse coordinates with the Muses of people you trust over an encrypted channel, within the
+    sharing limits you set for each connection, plus shared spaces for group plans (December 2026)"
 pricing:
   - plan: Free
     price: $0
@@ -43,4 +45,4 @@ aliases:
 monitor:
   tier: watch
   sources: []
-reviewed: 2026-12-20
+reviewed: 2026-12-23

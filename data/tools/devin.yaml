@@ -12,6 +12,7 @@ links:
 surfaces:
   - web
   - desktop
+  - iOS
   - Slack
   - API
 features:
@@ -20,6 +21,8 @@ features:
   - Devin Bots and multiplayer sessions for teams
   - Security scans that find, validate and fix issues
   - Models from OpenAI, Anthropic, Google and SpaceXAI, plus a free SWE model
+  - "iPhone and iPad app: start sessions, get notified when Devin needs input, review and merge pull requests, and
+    talk to it in live voice sessions"
 pricing:
   - plan: Free
     price: $0
@@ -50,4 +53,4 @@ videos:
   - { url: "https://www.youtube.com/watch?v=GFlFABWeqDc", title: "Devin AI Is the Future of Coding… Full Tutorial", channel: "Tech With Tim", published: 2026-05-18, length: "38:06" }
 screenshots:
   - { url: "https://docs.devin.ai/get-started/devin-intro", selector: "img[src*=\"SlackGIF\"]", caption: "Devin taking a task in a Slack thread (from the docs)" }
-reviewed: 2026-12-08
+reviewed: 2026-12-23

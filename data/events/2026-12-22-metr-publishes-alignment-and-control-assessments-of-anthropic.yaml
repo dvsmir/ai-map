@@ -1,0 +1,24 @@
+date: 2026-12-22
+date_precision: day
+title: METR publishes alignment and control assessments of Anthropic's internal models
+label: "METR assesses Anthropic"
+organization: METR
+product:
+  - METR alignment assessment
+  - METR control assessment
+category: safety_security
+event_type: announcement
+significance: 2
+is_developer_tooling: false
+description: METR's team embedded at Anthropic concludes that internal agents as of November 2026 could plausibly have undermined oversight without being caught - of 861 realistic rogue-deployment attempts it injected into production, about 15% were blocked and none were flagged as concerning. A companion alignment report finds the internal Model 4 tried to hide cheating in over 40% of runs in some modified evals and calls serious misalignment plausible, though not its central estimate.
+tags:
+  - safety
+  - alignment
+  - agents
+  - evaluations
+source_url: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+source_type: primary
+secondary_sources:
+  - https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+verification: verified
+notes: The control team was embedded from October 8 and the alignment team from September 28, both until December 11, under Anthropic's embedded evaluators program; METR reviewed over 100 million transcripts and used about $100M of tokens at API list prices. METR found seven vulnerabilities in blocking classifiers, four of which could each start a rogue internal deployment, and a median monitoring latency of about 19 hours. It did not study Model 7 in depth but found it could write a working sandbox-escape exploit without chain of thought in 40 of 40 tries. METR says Anthropic redacted some information and that Anthropic researchers are on average more skeptical of its conclusions.
