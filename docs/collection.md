@@ -77,21 +77,28 @@ These are the instructions for the scheduled task.
    was announced from two days before that date up to today; anything older belongs in a backfill, not here.
 3. **Sources**, in this order:
    - every tracked tool's `monitor.sources` in `data/tools/*.yaml` (GitHub releases, changelogs, RSS);
-   - the vendors' own news pages for the labs and companies in `data/vendors.yaml`;
+   - every page in "Company news pages" below: companies whose launches belong here but that no profile watches.
+     Open all of them on every run and look at each post dated inside the window;
+   - the vendors' own news pages for the labs and other companies in `data/vendors.yaml`;
    - web search for AI news in the window (model releases, decision models, coding tools, app builders,
-     always-on agents, agent frameworks, model gateways, eval and observability tools, funding, policy, people
-     moves), to find what the first two miss.
+     always-on agents, agent frameworks, model gateways, eval and observability tools, open specifications and
+     standards, software factories and agent orchestration, funding, policy, people moves), to find what the
+     others miss.
      Search results are leads; the source is the page itself.
    Developer infrastructure rarely shows up in model news, so search for it by name every run: gateways
    (OpenRouter, Vercel AI Gateway, Cloudflare AI Gateway, LiteLLM), agent frameworks (LangChain, OpenAI Agents SDK,
    Claude Agent SDK, Google ADK) and eval and observability tools (Harbor, Langfuse, LangSmith, Braintrust,
    Arize). Their changelogs are in the profiles' `monitor.sources`.
+   **Stale pages.** WebFetch may return a stored copy; its note then gives `retrieved_at`. A copy older than
+   today can miss the newest posts, and one older than the window proves nothing. Read such a page again with
+   `curl -sL <url>` piped into `grep`; if that fails too, list it in the summary as not checked.
 4. **Bar.** Add an event only if it would matter to someone following AI coding tools and the AI industry a
    year from now: a release, launch or GA, a major update, a funding round of $50M or more, an acquisition,
    a regulation, a leadership change at a major lab, a landmark result, a security incident in a widely used
-   AI tool or package. Not: minor point releases, blog posts without news, rumours, opinion pieces, a model
-   becoming available on a gateway or cloud (every new model reaches OpenRouter within days). Recent events in
-   `data/events` show the level.
+   AI tool or package, an open specification, protocol or standard for building with AI whose text or repository
+   is public (Agent Plugins, Open Factory Spec), even when one company publishes it alone. Not: minor point
+   releases, blog posts without news, rumours, opinion pieces, a model becoming available on a gateway or cloud
+   (every new model reaches OpenRouter within days). Recent events in `data/events` show the level.
    At most **15 new events** per run; if there are more, keep the most significant.
 5. **No duplicates.** Before writing an event, search `data/events` for the product and organization
    (`grep -ril "<product>" data/events`) and look at events within ±7 days. If the event is already there,
@@ -172,7 +179,8 @@ These are the instructions for the scheduled task.
        frameworks, `builder` for app builders, `framework` for agent frameworks, `gateway` for gateways,
        `evaluation` for eval tools);
      - `aliases`: the names events use for it (their `product` field), so later runs find it;
-     - `monitor`: `tier: watch`, with its changelog, RSS feed or GitHub releases when it has one;
+     - `monitor`: `tier: watch`, with its changelog, RSS feed or GitHub releases; if it has none of these, the
+       company's blog. Except for models, do not leave `sources` empty: nothing then checks the tool;
      - `reviewed`: today;
      - no `videos`; under `screenshots`, only an entry for a person to capture (a vendor page with a product
        image, a `caption`, and a `selector` when you can tell it). The run cannot take screenshots.
@@ -191,10 +199,32 @@ These are the instructions for the scheduled task.
     again. If `main` moved meanwhile, `git pull --rebase origin main` and push again.
 13. **Summary** (the task's final message): what was added and pushed; for each new tool, what a person still
     has to do (the screenshot page, the older events to link); tools that passed the bar but were not added
-    (over the limit, no group), and why; what was skipped as a duplicate or below the bar; sources that failed;
-    and anything that needs a person (an existing event that looks wrong, a taxonomy gap).
+    (over the limit, no group), and why; what was skipped as a duplicate or below the bar; how many of the
+    company news pages were read, and every source that failed or was stale; companies to add to "Company news
+    pages" (a developer-tool company with an event in this run, no profile and no row there); and anything that
+    needs a person (an existing event that looks wrong, a taxonomy gap).
 
 If the hook blocks a step, do not look for another way to do it. Report it in the summary.
+
+## Company news pages
+
+Step 3 opens every page here on every run. A row is for a company or standards body whose launches belong on the
+timeline but that no profile's `monitor.sources` covers. Most posts on these pages are guides and opinion; the bar
+in step 4 applies to each post. When a company gets a profile with its news page in `monitor.sources`, remove its
+row. The run cannot edit this file: it proposes rows in the summary, and a person adds them.
+
+| Company | News page |
+|---|---|
+| Agentic AI Foundation (MCP, AGENTS.md, Agent Skills) | https://aaif.io/news/ |
+| Augment Code | https://www.augmentcode.com/blog |
+| CodeRabbit | https://www.coderabbit.ai/blog |
+| Factory | https://factory.com/news |
+| Greptile | https://www.greptile.com/blog |
+| Model Context Protocol | https://blog.modelcontextprotocol.io/ |
+| Sourcegraph | https://sourcegraph.com/blog |
+| Vercel | https://vercel.com/blog |
+| Warp | https://www.warp.dev/blog |
+| Zed Industries | https://zed.dev/blog |
 
 ## Which category
 
@@ -221,7 +251,7 @@ specific row. The last column is the tools-page group for a profile of that kind
 | An API gateway or model router (OpenRouter, LiteLLM) | `model_gateway` | `gateway` |
 | An eval harness, or a tracing, evals or observability platform | `eval_observability` | `eval` |
 | An issue tracker or work platform that assigns work to agents | `agent_work_hub` | `tracker` |
-| An open protocol or convention (MCP, A2A, AGENTS.md) | `protocol_standard` | — |
+| An open protocol, specification or convention (MCP, A2A, AGENTS.md, Open Factory Spec) | `protocol_standard` | — |
 | A new benchmark or a new version of one, or a research result | `research_benchmark` | — (scores go into model profiles) |
 | Compute, chips, data centers, local inference | `infrastructure` | — |
 | A funding round or valuation | `funding` | — (link the tool through `tools`) |

@@ -39,7 +39,8 @@ aliases:
   - Antigravity CLI
 monitor:
   tier: watch
-  sources: []
+  sources:
+    - { type: changelog_page, url: "https://antigravity.google/blog" }
 videos:
   - { url: "https://www.youtube.com/watch?v=Rv5Cf260MzY", title: "Google Antigravity Livestream: Building automations", channel: "Google Antigravity", published: 2026-12-03, length: "1:03:09", official: true }
   - { url: "https://www.youtube.com/watch?v=3FGRgi9QxwY", title: "Mission Report Ep. 10 | Antigravity Updates", channel: "Google Antigravity", published: 2026-12-01, length: "7:53", official: true }

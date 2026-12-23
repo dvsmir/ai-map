@@ -1,0 +1,22 @@
+date: 2026-12-10
+date_precision: day
+title: Warp publishes the Open Factory Spec for defining software factories as code
+label: "Open Factory Spec"
+organization: Warp
+product:
+  - Open Factory Spec
+category: protocol_standard
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: An MIT-licensed specification that describes a team's coding agents, workflows, triggers, approval rules and evaluations as YAML and Markdown files in a repository, separate from the infrastructure that runs them. Any runtime can implement it; Warp Factories is one.
+tags:
+  - agents
+  - standards
+  - open-source
+source_url: https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories
+source_type: primary
+secondary_sources:
+  - https://github.com/warpdotdev/open-factory-spec
+verification: verified
+notes: Warp maintains the specification at first and plans to open its development to the community. The repository started at v0.1 on 2026-12-09 and defined v0.2.0 on 2026-12-14.

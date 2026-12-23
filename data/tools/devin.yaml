@@ -45,7 +45,8 @@ aliases:
   - Devin
 monitor:
   tier: watch
-  sources: []
+  sources:
+    - { type: changelog_page, url: "https://cognition.com/blog" }
 videos:
   - { url: "https://www.youtube.com/watch?v=Iic1tklofWE", title: "Meet Devin Bots", channel: "Cognition", published: 2026-11-17, length: "1:34", official: true }
   - { url: "https://www.youtube.com/watch?v=jaI4qdVKTKU", title: "Introduction to Devin - Overview", channel: "Cognition", published: 2026-06-11, length: "1:29", official: true }

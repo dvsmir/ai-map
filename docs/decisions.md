@@ -185,3 +185,20 @@ pass). Cloudflare runs the build and tests again before deploying. Unchecked eve
 them, and nothing else does. A bad day is undone with `git revert`.
 
 **Revisit when** candidates pile up unreviewed, or a bad event reaches the site despite the checks.
+
+## 2026-12-23: A short list of company news pages next to the tool watchlist
+
+**Decision.** `docs/collection.md` has a table, "Company news pages", that the daily run opens in full every day.
+It holds companies and standards bodies that belong on the timeline but have no tool profile. Tracked tools keep
+their sources in `monitor.sources`; five that had none (Antigravity, Conductor, Devin, JetBrains Air, Kiro) got one.
+This amends "Tools are files that double as the watchlist": a company without a profile had no place to be watched.
+
+**Why.** The run missed Warp's Open Factory Spec (2026-12-10). Warp was only in `vendors.yaml`, which lists domains,
+not pages to open; the search topics named no specifications; and the bar did not mention them. The same gap hid
+Factory's acquisition of AutoComputer and the Antigravity mobile apps (both 2026-12-21).
+
+**Rules.**
+- Specifications and standards with a public text or repository pass the bar, even from a single company.
+- The summary says how many of the pages were read, so a skipped or stale source is visible.
+
+**Revisit when** the table passes about 25 rows. Then a script should fetch the pages and list new posts.

@@ -57,7 +57,8 @@ aliases:
   - Kiro Crew
 monitor:
   tier: watch
-  sources: []
+  sources:
+    - { type: changelog_page, url: "https://kiro.dev/blog/" }
 videos:
   - { url: "https://www.youtube.com/watch?v=w-fn-vELIEs", title: "AWS Tech Tales | Catching Up with Kiro", channel: "AWS Events", published: 2026-05-05, length: "59:44", official: true }
   - { url: "https://www.youtube.com/watch?v=CJoZWsvWals", title: "Kiro IDE em 15 minutos: tudo que você precisa saber", channel: "AWS Developers LATAM", published: 2026-04-10, length: "15:11", official: true }
