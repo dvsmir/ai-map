@@ -18,13 +18,19 @@ const cats = taxonomy.lanes.map(l => ({ ...l, cats: Object.entries(taxonomy.cate
   .map(([id, c]) => ({ id, name: c.name, n: events.filter(e => e.category === id).length })) }));
 ---
 <Base title="AI map" section="timeline" wide description="Timeline of AI model releases, coding tools, agent platforms, funding and policy since the ChatGPT launch, and profiles of AI coding tools.">
-  <div id="timeline" data-src={url('data/events.json')} data-tools={url('tools/')} style="display:grid;gap:18px">
+  <div id="timeline" data-src={url('data/events.json')} data-tools={url('tools/')}>
     <header class="page-head">
       <h1>AI landscape timeline</h1>
       <p class="updated">Updated daily · latest event <time datetime={updated}>{fmtDate(updated)}</time></p>
     </header>
 
-    <div class="controls" role="group" aria-label="Filters">
+    {/* Narrow screens only: the filters fold under this button, which names the active ones (timeline.css, syncSummary) */}
+    <div class="filters">
+    <button type="button" class="filter-toggle" id="filterToggle" aria-expanded="false" aria-controls="filterBody">
+      <span>Filters</span><span class="on" id="filterOn"></span>
+      <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+    <div class="controls" id="filterBody" role="group" aria-label="Filters">
       <div class="lanes" id="laneChips">
         {lanes.map(l => (
           <button type="button" class="chip" id={`lane-${l.id}`} style={`--c: var(--${l.color})`} aria-pressed="true"
@@ -45,6 +51,7 @@ const cats = taxonomy.lanes.map(l => ({ ...l, cats: Object.entries(taxonomy.cate
         ))}
       </select>
       <input class="search" id="search" type="search" placeholder="Search: Claude, Codex, MCP, funding…" aria-label="Search events">
+    </div>
     </div>
 
     <section class="panel chart-panel" id="chartPanel" aria-label="Timeline">
@@ -67,7 +74,7 @@ const cats = taxonomy.lanes.map(l => ({ ...l, cats: Object.entries(taxonomy.cate
     </section>
 
     <div class="lower">
-      <section class="panel detail" id="detail" aria-live="polite"></section>
+      <section class="panel detail" id="detail" aria-live="polite" hidden></section>
       <section class="log" aria-label="Event log">
         <div class="log-head"><h2>Event log · newest first</h2><span class="label" id="logCount"></span></div>
         <div id="log"></div>

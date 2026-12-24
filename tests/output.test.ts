@@ -43,5 +43,6 @@ describe('ai-map: build output', () => {
     for (const l of lanes) expect(page, l.id).toMatch(new RegExp(`<button[^>]*class="chip"[^>]*id="lane-${l.id}"[^>]*>.*?<span class="n">\\d+</span>`));
     expect(page).toMatch(/<option value="6" selected>6 months<\/option>/);
     expect(page).toContain('class="plot-wrap single"');
+    expect(page).toMatch(/<button[^>]*id="filterToggle"[^>]*aria-expanded="false"[^>]*aria-controls="filterBody"/); // folded on phones
   });
 });

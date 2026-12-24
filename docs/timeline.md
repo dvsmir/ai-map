@@ -30,6 +30,27 @@ The timeline is the home page (`/`; `/timeline/` forwards there). It is a time p
 - Axis: a "ChatGPT launch" marker; the first month's year label is skipped when the next January is too
   close, so axis labels never collide.
 
+## Narrow screens: folded filters, one line
+
+Up to 640 px wide the plot collapses into a single line (`renderLine` in `timeline.js`), because the full plot is
+some 5,800 px tall on a phone and pushed the event log seven screens down. The log is the main view there.
+
+- The line covers the whole timeline at the width of the screen, 60 px high, with year labels. Every event that passes
+  the filters is a dot in its lane color, radius 1.25 / 2 / 3.5 px by significance, landmarks on top. No labels, no popup.
+- It is pinned to the top of the screen while the log scrolls under it. A marker with the month shows where
+  the log is: the first row below the line, or the event card while it is open there. Over the last screen
+  the reading edge moves down to the bottom, so the marker reaches the oldest event.
+- A tap, or a sideways drag, scrolls the log to the event nearest that date. It selects nothing. The marker stays on
+  that event until the next scroll. A vertical swipe that starts on the line scrolls the page as usual.
+- The status line, the legend, the Show menu and the layout switch are hidden. `show` and `layout` stay in the URL and
+  apply again when the window gets wider.
+
+The filters (lanes, significance, category and search) fold under a "Filters" button, closed when the page opens. They
+took most of the first screen. The button names the active filters ("Models · Landmarks · “claude”"), so a filtered
+link does not look like the full list. It stays open while filters are changed, until it is tapped again.
+
+The 640 px limit is in both `timeline.js` (`NARROW`) and `timeline.css`, and so is the height of the line.
+
 ## Popup and event card
 
 Clicking a dot (or Enter/Space on a focused dot) dims the others and opens a popup next to it; hovering
@@ -121,7 +142,9 @@ with the script) and the default "One plot" layout are rendered by `index.astro`
 them up and refreshes the counts. Until the first draw the plot holds a screen's height
 (`.plot-wrap:not(.drawn)`), so the event log starts below the fold. Fonts are preloaded and block
 rather than swap (docs/style.md, "Font delivery"). Measured with the browser's layout-shift entries:
-0.000 on desktop, under 0.01 on a phone, where the status line grows from "Loading events…" to two lines.
+0.000 on a phone and at most 0.003 on desktop, where a font sometimes arrives a moment late (0.013 on a phone if the fonts
+come after the data). On a phone the log is on the first screen, so three things are held until the script runs: the
+height of the line, a screen's height for the empty log, and the event card is rendered `hidden`.
 
 ## Event log
 

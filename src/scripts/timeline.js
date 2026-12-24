@@ -101,6 +101,20 @@ function syncControls() {
   $('layoutSeg').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.layout === state.layout));
   const rs = $('rangeSel');
   if (rs.options.length) rs.value = String(state.win);
+  syncSummary();
+}
+
+// Narrow screens: the folded filters name what is active, so a filtered list does not look like the full one.
+// Read from the controls, which are in the page before the data is.
+function syncSummary() {
+  const chips = [...$('laneChips').querySelectorAll('.chip')], on = chips.filter(b => b.getAttribute('aria-pressed') === 'true');
+  const cat = $('catSel').value && $('catSel').selectedOptions[0].text.replace(/ \(\d+\)$/, '');
+  const q = $('search').value.trim();
+  $('filterOn').textContent = [
+    cat || (on.length < chips.length ? on.map(b => b.children[1].textContent).join(', ') : ''),
+    state.minSig > 1 ? $('sigSeg').querySelector('[aria-pressed="true"]').textContent : '',
+    q && `“${q}”`,
+  ].filter(Boolean).join(' · ');
 }
 
 
@@ -157,6 +171,7 @@ function init(data) {
   let raf = 0; $('chartScroll').addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(updateStatus); });
   if (document.fonts) document.fonts.ready.then(() => { textWidth.reset(); renderChart(); });
   initTip();
+  initLine();
   // renderAll has dropped the linked event if the link's own filters hide it (?sig=landmark#<a notable event>)
   if (state.selected) requestAnimationFrame(() => select(state.selected, { centerPlot: true, reveal: true }));
   addEventListener('hashchange', () => {
@@ -180,6 +195,11 @@ const filtered = () => ALL.filter(passes);
 // ---------- controls ----------
 function buildControls() {
   const chips = $('laneChips');
+  $('filterToggle').addEventListener('click', ev => {
+    const b = ev.currentTarget;
+    b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true');
+    markPlace(); // the log has moved
+  });
   // The chips come with the page (index.astro), so the filters do not move when this runs. A lane the page
   // does not have yet (the dataset is newer than the build) gets its chip here; the counts are refreshed.
   LANES.forEach(l => {
@@ -221,7 +241,7 @@ function buildControls() {
   // keeping the date under the pointer where it is. Small deltas add up, and steps are spaced out a little.
   let acc = 0, quietUntil = 0;
   $('plotWrap').addEventListener('wheel', ev => {
-    if (!ev.ctrlKey) return;
+    if (!ev.ctrlKey || !plot.x) return; // plot.x is null while the narrow-screen line is shown
     ev.preventDefault(); // stop the browser's own page zoom
     if (ev.timeStamp < quietUntil) return;
     acc += ev.deltaMode === 1 ? ev.deltaY * 33 : ev.deltaY;
@@ -257,7 +277,7 @@ function pickLane(id, additive) {
 function renderAll() {
   // The card belongs to a row in the log: when the filters hide that row, nothing is selected.
   if (state.selected && !passes(state.selected)) { state.selected = null; setHash(null); }
-  renderChart(); renderDetail(); renderList();
+  renderChart(); renderDetail(); renderList(); markPlace(); syncSummary();
   writeUrl();
 }
 
@@ -304,6 +324,7 @@ function pack(evts, x) {
 function renderChart() {
   if (!state.range) return;
   $('plotWrap').classList.add('drawn'); // drops the height held for the plot until its first draw (timeline.css)
+  if (NARROW.matches) { renderLine(); return; }
   const scroll = $('chartScroll');
   const avail = scroll.clientWidth || 1000;
   const months = monthsIn(state.range);
@@ -439,6 +460,78 @@ function updateStatus() {
   const d0 = d3.max([FULL[0], plot.x.invert(sc.scrollLeft)]), d1 = d3.min([last, plot.x.invert(sc.scrollLeft + sc.clientWidth)]);
   const visible = plot.evts.filter(e => e.d >= d0 && e.d <= d1).length;
   s.replaceChildren(el('strong', null, plot.evts.length), ` of ${ALL.length} events · showing ${fmtShort(d0)} – ${fmtShort(d1)} (${visible} in view)`);
+}
+
+// ---------- narrow screens: the plot collapses into one line ----------
+// The whole timeline on a single line, a dot per event, pinned to the top of the screen while the event log scrolls
+// under it. A marker shows the date the log is at; a tap or a sideways drag on the line moves the log to that date.
+const NARROW = matchMedia('(max-width: 640px)'); // same width as in timeline.css
+const LINE = { h: 60, y: 30, pad: 16, r: { 1: 1.25, 2: 2, 3: 3.5 } }; // h: also in timeline.css
+let lineX = null, listed = []; // listed: the events in the log, in the order of its rows
+let jumped = null; // the event last picked on the line, and the scroll position it gave
+
+function renderLine() {
+  hideTip();
+  plot.x = null; // the full plot is gone; if the window gets wider it opens at the most recent months again
+  const W = $('chartScroll').clientWidth, x = lineX = d3.scaleTime().domain(state.range).range([LINE.pad, W - LINE.pad]);
+  $('plotLanes').replaceChildren();
+  const svg = d3.select('#plot');
+  svg.selectAll('*').remove();
+  svg.attr('width', W).attr('height', LINE.h).attr('viewBox', `0 0 ${W} ${LINE.h}`);
+  svg.append('line').attr('class', 'ln').attr('x1', LINE.pad).attr('x2', W - LINE.pad).attr('y1', LINE.y).attr('y2', LINE.y);
+  // years; the first one, usually a part of a year, only if its label fits before the next
+  [state.range[0], ...d3.timeYear.range(d3.timeDay.offset(state.range[0], 1), state.range[1])].forEach((d, i, all) => {
+    if (i) svg.append('line').attr('class', 'ln').attr('x1', x(d)).attr('x2', x(d)).attr('y1', LINE.y).attr('y2', LINE.h - 6);
+    if (i || !all[1] || x(all[1]) - x(d) > 32) svg.append('text').attr('class', 'ln-y').attr('x', x(d) + (i ? 4 : 0)).attr('y', LINE.h - 7).text(fmtYear(d));
+  });
+  // small dots first, so landmarks end up on top
+  svg.append('g').selectAll('circle').data(d3.sort(filtered(), e => e.significance)).join('circle')
+    .attr('class', e => 'ln-pt s' + e.significance).attr('cx', e => x(e.d)).attr('cy', LINE.y).attr('r', e => LINE.r[e.significance])
+    .style('--c', e => e.lane.color);
+  const here = svg.append('g').attr('class', 'ln-here').attr('id', 'lineHere');
+  here.append('line').attr('y1', LINE.y - 11).attr('y2', LINE.y + 11);
+  here.append('text').attr('y', LINE.y - 16);
+  markPlace();
+}
+
+// Puts the marker at the date of the event being read: the first row below the line, or the open event card.
+function markPlace() {
+  const here = $('lineHere'); if (!here || !lineX) return;
+  here.style.display = listed.length ? '' : 'none';
+  if (!listed.length) return;
+  let edge = $('chartPanel').getBoundingClientRect().bottom + 8;
+  const card = $('detail');
+  let e = !card.hidden && card.getBoundingClientRect().bottom > edge ? state.selected : null;
+  if (!e && jumped && jumped.y === scrollY) e = jumped.e; // until the next scroll the marker stays under the finger
+  if (!e) {
+    // The last rows cannot scroll up to the line, so over the last screen the reading edge moves down to the bottom.
+    const left = document.documentElement.scrollHeight - innerHeight - scrollY;
+    edge += Math.max(0, innerHeight - edge - left);
+    const i = d3.bisector(v => document.getElementById('ev-' + v.id).getBoundingClientRect().bottom).right(listed, edge);
+    e = listed[Math.min(i, listed.length - 1)];
+  }
+  const cx = lineX(e.d), [x0, x1] = lineX.range();
+  d3.select(here).select('line').attr('x1', cx).attr('x2', cx);
+  d3.select(here).select('text').attr('x', Math.max(x0 + 28, Math.min(x1 - 28, cx))).text(fmtShort(e.d));
+}
+
+function initLine() {
+  const sc = $('chartScroll');
+  const go = ev => {
+    if (!listed.length) return;
+    const at = lineX.invert(ev.clientX - sc.getBoundingClientRect().left);
+    const e = d3.least(listed, v => Math.abs(v.d - at));
+    document.getElementById('ev-' + e.id).scrollIntoView({ block: 'start' });
+    jumped = { e, y: scrollY };
+    markPlace();
+  };
+  // A press alone does nothing: it may be the start of a vertical scroll of the page.
+  let from = 0;
+  sc.addEventListener('pointerdown', ev => { if (NARROW.matches) { from = ev.clientX; sc.setPointerCapture(ev.pointerId); } });
+  sc.addEventListener('pointermove', ev => { if (NARROW.matches && ev.buttons && Math.abs(ev.clientX - from) > 6) go(ev); });
+  sc.addEventListener('click', ev => { if (NARROW.matches) go(ev); });
+  let raf = 0;
+  addEventListener('scroll', () => { if (NARROW.matches) { cancelAnimationFrame(raf); raf = requestAnimationFrame(markPlace); } }, { passive: true });
 }
 
 // ---------- popup (opened by clicking a dot) ----------
@@ -611,6 +704,7 @@ function renderDetail() {
 function renderList() {
   const box = $('log'); box.replaceChildren();
   const ev = filtered();
+  listed = []; jumped = null;
   $('logCount').textContent = `${ev.length} event${ev.length === 1 ? '' : 's'}`;
   if (!ev.length) { box.append(el('div', 'empty', 'No events match these filters.')); return; }
   // Newest first: quarters and the events within them run from the latest down.
@@ -620,6 +714,7 @@ function renderList() {
     const h = el('div', 'q-head'); h.append(el('span', null, q.replace('-', ' ')), el('span', null, `${list.length}`));
     frag.append(h);
     list.forEach(e => {
+      listed.push(e);
       const r = el('button', 'row s' + e.significance); r.type = 'button'; r.id = 'ev-' + e.id;
       r.style.setProperty('--c', e.lane.color);
       if (state.selected === e) r.setAttribute('aria-current', 'true');
