@@ -5,18 +5,25 @@ The timeline is the home page (`/`; `/timeline/` forwards there). It is a time p
 
 ## Plot
 
-- **x** is the exact date (`d3.scaleTime`). The plot reads from bottom left to top right: months and years
-  on a bottom axis, months repeated at the top, rows stacking upward from the baseline.
+- **x** is the exact date (`d3.scaleTime`). The axis is at the top, years on its first line and months on its second,
+  and events hang from it in rows. A plot higher than about 640 px repeats the months at the bottom.
 - **One plot** (default): all events share one area, colored by lane. **By lane**: one band per lane, with
   lane names in a left column.
-- **Dot size = significance**, radius 4 / 6.5 / 10 px (diameters 8, 13, 20; area about 1 : 2.6 : 6), so the
+- **Dot size = significance**, radius 3.5 / 5 / 8 px (diameters 7, 10, 16; area about 1 : 2 : 5), so the
   levels are easy to tell apart. Open-weights models are drawn hollow.
 - **Labels**: each dot carries 2–3 words naming the key thing (model, tool, protocol, company). Taken from
   the event's `label` field (max 30 characters) if set, else the products joined if they fit in 24
-  characters, else the first product, else the title shortened. Font 12 px, 13 px for landmarks.
-- **Packing**: labels never overlap. Events are placed greedily, by lane in filter order (Coding tools first,
-  nearest the axis), then significance (landmarks first), then date, into the first row where the dot plus its
-  measured label fits. Row height 24 px.
+  characters, else the first product, else the title shortened. Font 12 px, 13 px for landmarks. Labels of notable
+  events are grey, those of major events and landmarks white and bolder, so the main events stand out in a full plot.
+- **Packing** (`pack`): labels never overlap. Events are placed greedily, by significance (landmarks first, nearest the
+  axis), then lane in filter order (Coding tools first), then date, into the first row where the dot plus its
+  measured label fits. The label goes to the right of the dot, or to the left where only that side is free. Row
+  height 20 px.
+- **One screen high** (`maxRows`): the rows stop where the window does, but there are at least 20; in By lane each lane
+  has at most 6. Events that get no label within that are **bare dots** under the rows, at their date, 8 px apart, at
+  most 9 deep; their name is in the tooltip and a click opens the same popup. **+N more** counts the events
+  without a label per month (per quarter or year when months are too narrow) and opens a closer view of that period. The
+  1-month view has no limit, so every event can be reached with its label.
 - **Show menu (view width)**: the plot always covers the whole timeline; the menu sets how many months fit
   in the visible width: Whole timeline, 4 years, 2 years, 12 months, 6 months (default), 3 months, 1 month. Zoomed in to
   3 months or less, the axis also gets faint day lines with day numbers (every Monday, or every day when a
@@ -27,8 +34,15 @@ The timeline is the home page (`/`; `/timeline/` forwards there). It is a time p
   or the window size keeps the date at the centre of the view. The status line shows the months in view and
   how many events they hold. (A monthly overview histogram with a brush, range presets and a Fit/Zoom
   control existed before and were removed.)
-- Axis: a "ChatGPT launch" marker; the first month's year label is skipped when the next January is too
-  close, so axis labels never collide.
+- Axis: a "ChatGPT launch" marker, its note left of the line and left out when there is no room; the first month's
+  year label is skipped when the next January is too close, so axis labels never collide.
+
+**Why it hangs from the top** (changed 2026-12-24). Rows used to stack up from an axis at the bottom, without a limit. The
+daily collection made December 2026 five to ten times denser than any month before it (164 events), the plot grew to
+3,600 px, and the first screen showed only the tip of the December column: 24 of the 309 events in range, none in the left
+half. What saved height, measured at 1440 px: rows of 20 px instead of 24 (−17%) and labels on either side of the
+dot (−17%, on Major+ −7%). An empty 150 px margin on the right, kept for labels, became
+12% more width for the dates.
 
 ## Narrow screens: folded filters, one line
 
@@ -132,6 +146,8 @@ Zoph's returns, the Nvidia board reinstating Jensen Huang. Same sourcing rules a
   Picking one shows that category and selects its lane chip; "All categories" or any lane click goes back to
   filtering by lanes.
 - Significance (All / Major+ / Landmarks) and text search combine with the lane or category selection.
+- The page opens on All. Major+ as the default was tried on 2026-12-24 and dropped: it hid too much. The size of the dots
+  and the grey labels of notable events already set the major ones apart.
 
 ## Nothing moves on opening
 
@@ -140,7 +156,7 @@ The page is laid out in its final shape before the script runs, so nothing jumps
 0.6 to 0.7). The lane chips with their counts, the category menu, the "Show" menu (`src/scripts/timeline-widths.js`, shared
 with the script) and the default "One plot" layout are rendered by `index.astro`; `timeline.js` wires
 them up and refreshes the counts. Until the first draw the plot holds a screen's height
-(`.plot-wrap:not(.drawn)`), so the event log starts below the fold. Fonts are preloaded and block
+(`.plot-wrap:not(.drawn)`), and because the drawn plot can be lower, the event log stays hidden until then. Fonts are preloaded and block
 rather than swap (docs/style.md, "Font delivery"). Measured with the browser's layout-shift entries:
 0.000 on a phone and at most 0.003 on desktop, where a font sometimes arrives a moment late (0.013 on a phone if the fonts
 come after the data). On a phone the log is on the first screen, so three things are held until the script runs: the

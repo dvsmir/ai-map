@@ -168,6 +168,9 @@ function init(data) {
   buildFooter();
   renderAll();
   new ResizeObserver(() => renderChart()).observe($('chartScroll'));
+  // The plot is as high as the window allows. clientHeight, not innerHeight: a phone's address bar must not redraw it.
+  let high = document.documentElement.clientHeight;
+  addEventListener('resize', () => { const h = document.documentElement.clientHeight; if (h !== high) { high = h; if (!NARROW.matches) renderChart(); } });
   let raf = 0; $('chartScroll').addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(updateStatus); });
   if (document.fonts) document.fonts.ready.then(() => { textWidth.reset(); renderChart(); });
   initTip();
@@ -281,12 +284,15 @@ function renderAll() {
   writeUrl();
 }
 
-// ---------- plot: time on x, one band per lane, a dot and a short label per event ----------
-// Events are packed into rows so that no two labels overlap. Rows start at the time axis at the bottom
-// and build upward; landmarks get the rows closest to the axis.
-const R = { 1: 4, 2: 6.5, 3: 10 }; // diameters 8, 13, 20 px: area roughly 1 : 2.6 : 6
+// ---------- plot: time on x, a dot and a short label per event ----------
+// The date axis is at the top and events hang from it in rows, the most significant nearest the axis. No two labels
+// overlap. The plot is about one screen high: events that get no label within it are bare dots under the rows,
+// and a "+N more" below them opens a closer view, where they have room.
+const R = { 1: 3.5, 2: 5, 3: 8 }; // diameters 7, 10, 16 px: area roughly 1 : 2 : 5
 const FONT = { 1: 12, 2: 12, 3: 13 };
-const ROW = 24, PAD = 10, AXIS = 40, FOOT = 46, LEFT = 14, RIGHT = 150, LABEL_GAP = 6;
+const ROW = 20, PAD = 8, AXIS = 44, LEFT = 14, RIGHT = 24, LABEL_GAP = 5;
+const MIN_ROWS = 20, LANE_ROWS = 6;      // rows of labels: at least, on a low window; at most, per lane in "By lane"
+const DOT = 8, DOT_ROWS = 9, MORE = 24;  // bare dots: their pitch and most rows; height of the "+N more" line
 const plot = { x: null, evts: [] };
 let tipFor = null, tipNode = null;
 const monthsIn = r => d3.timeMonth.range(r[0], r[1]);
@@ -307,18 +313,36 @@ const textWidth = (() => {
   return fn;
 })();
 
-// Rows are filled from the axis up in lane order (Coding tools nearest the axis), then by significance.
-function pack(evts, x) {
-  const rows = [];
-  evts.slice().sort((a, b) => a.rank - b.rank || b.significance - a.significance || a.d - b.d).forEach(e => {
-    const cx = x(e.d), r = R[e.significance];
-    const x0 = cx - r - 4, x1 = cx + r + LABEL_GAP + textWidth(e.label, e.significance) + 10;
-    let j = 0;
-    while (rows[j] && rows[j].some(([a, b]) => x0 < b && x1 > a)) j++;
-    (rows[j] ||= []).push([x0, x1]);
-    e._x = cx; e._row = j; e._x0 = x0 - cx; e._w = x1 - x0;
+// Places events in rows from the axis down: by significance, then in lane order (Coding tools first), then by date.
+// A label goes to the right of its dot, or to the left where only that side is free. What does not fit in `max` rows
+// is returned in `rest`, placed as bare dots; a dot without room even there has no _y and is only counted.
+function pack(evts, x, W, max) {
+  const rows = [], rest = [];
+  evts.slice().sort((a, b) => b.significance - a.significance || a.rank - b.rank || a.d - b.d).forEach(e => {
+    const cx = e._x = x(e.d), r = R[e.significance], w = LABEL_GAP + textWidth(e.label, e.significance) + 10;
+    const right = [cx - r - 4, cx + r + w], left = [cx - r - w, cx + r + 4];
+    const sides = right[1] > W ? [left] : left[0] < 0 ? [right] : [right, left];
+    for (let j = 0; j < max; j++) {
+      const row = rows[j] ||= [], box = sides.find(([a, b]) => !row.some(([c, d]) => a < d && b > c));
+      if (box) { row.push(box); e._y = j; e._box = box; e._side = box === left ? -1 : 1; return; }
+    }
+    rest.push(e);
   });
-  return Math.max(1, rows.length);
+  const ends = []; // of each row of bare dots
+  rest.sort((a, b) => a.d - b.d || b.significance - a.significance).forEach(e => {
+    let j = 0; while (j < DOT_ROWS && ends[j] > e._x - DOT) j++;
+    e._side = 0; e._y = j < DOT_ROWS ? j : null;
+    if (e._y != null) ends[j] = e._x;
+  });
+  return { rows: rows.length, rest, dots: ends.length, h: PAD * 2 + rows.length * ROW + (rest.length ? ends.length * DOT + MORE : 0) };
+}
+
+// Rows of labels that fit in the window below the filters; the 1-month view shows them all, however high it gets.
+function maxRows() {
+  if (state.win === 1) return Infinity;
+  if (state.layout !== 'single') return LANE_ROWS;
+  const top = $('plotWrap').getBoundingClientRect().top + scrollY;
+  return Math.max(MIN_ROWS, Math.floor((document.documentElement.clientHeight - top - AXIS - PAD * 2 - 10) / ROW));
 }
 
 function renderChart() {
@@ -326,6 +350,8 @@ function renderChart() {
   $('plotWrap').classList.add('drawn'); // drops the height held for the plot until its first draw (timeline.css)
   if (NARROW.matches) { renderLine(); return; }
   const scroll = $('chartScroll');
+  const single = state.layout === 'single';
+  $('plotWrap').classList.toggle('single', single); // before measuring: the lane column takes width
   const avail = scroll.clientWidth || 1000;
   const months = monthsIn(state.range);
   // the chosen number of months fills the visible width; the rest of the timeline is reached by scrolling
@@ -340,30 +366,23 @@ function renderChart() {
   plot.x = x; plot.evts = evts;
   const lanes = LANES.filter(l => state.lanes.has(l.id));
 
-
   hideTip();
   const svg = d3.select('#plot'), side = $('plotLanes');
   svg.selectAll('*').remove(); side.replaceChildren();
-  if (!lanes.length) {
-    svg.attr('width', 0).attr('height', 0);
-    side.append(el('div', 'empty', 'All lanes are hidden. Turn one on in the filters above.'));
-    return;
-  }
 
   // geometry: one shared area (single), or one band per lane
-  const single = state.layout === 'single';
-  $('plotWrap').classList.toggle('single', single);
-  const byLane = d3.group(evts, e => e.lane.id);
+  const max = maxRows(), byLane = d3.group(evts, e => e.lane.id);
   let y = AXIS;
-  const geo = single ? [{ l: null, i: 1, list: evts, y0: y, h: PAD * 2 + pack(evts, x) * ROW }] : lanes.map((l, i) => {
-    const list = byLane.get(l.id) || [];
-    const rows = pack(list, x);
-    const g = { l, i, list, y0: y, h: PAD * 2 + rows * ROW };
+  const geo = (single ? [null] : lanes).map((l, i) => {
+    const list = l ? byLane.get(l.id) || [] : evts;
+    let p = pack(list, x, W, max);
+    // the bare dots and "+N more" need height too: in one plot they take it from the rows of labels
+    if (single && p.rest.length) p = pack(list, x, W, Math.max(MIN_ROWS, max - Math.ceil((DOT_ROWS * DOT + MORE) / ROW)));
+    const g = { ...p, h: Math.max(p.h, single ? 40 : 66), l, i: single ? 1 : i, list, y0: y }; // 66: a lane name on two lines and its count
     y += g.h;
     return g;
   });
-  if (single) y += geo[0].h;
-  const H = y + FOOT;
+  const tall = y - AXIS > 640, H = y + (tall ? 24 : 1); // a high plot repeats the months at the bottom
   svg.attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`);
   side.style.height = H + 'px';
 
@@ -371,11 +390,11 @@ function renderChart() {
   const bands = svg.append('g').attr('class', 'bands');
   geo.forEach(g => {
     if (g.i % 2 === 0) bands.append('rect').attr('x', 0).attr('width', W).attr('y', g.y0).attr('height', g.h).attr('class', 'band');
-    bands.append('line').attr('x1', 0).attr('x2', W).attr('y1', g.y0 + .5).attr('y2', g.y0 + .5).attr('class', 'lane-rule');
+    bands.append('line').attr('x1', 0).attr('x2', W).attr('y1', g.y0 + .5).attr('y2', g.y0 + .5).attr('class', g === geo[0] ? 'baseline' : 'lane-rule');
   });
-  bands.append('line').attr('x1', 0).attr('x2', W).attr('y1', y + .5).attr('y2', y + .5).attr('class', 'baseline');
+  if (tall) bands.append('line').attr('x1', 0).attr('x2', W).attr('y1', y + .5).attr('y2', y + .5).attr('class', 'lane-rule');
 
-  // month and year grid + axes (top and bottom)
+  // month and year grid + axis: years on the first line, months on the second
   const grid = svg.append('g').attr('class', 'grid');
   // zoomed in far enough, days get faint lines and numbers: every day from ~28 px a day, else every Monday
   const pxd = pxm / 30.4, dayMode = pxd >= 8;
@@ -394,62 +413,91 @@ function renderChart() {
   const monthFmt = pxm >= 44 ? d3.timeFormat('%b') : pxm >= 16 ? (d => d3.timeFormat('%b')(d)[0]) : null;
   ticks.forEach((m, i) => {
     const xx = Math.round(x(m)) + .5, jan = m.getMonth() === 0;
-    grid.append('line').attr('x1', xx).attr('x2', xx).attr('y1', AXIS - 6).attr('y2', jan ? y + 24 : y)
-      .attr('class', jan ? 'yr' : 'mo');
+    grid.append('line').attr('x1', xx).attr('x2', xx).attr('y1', jan ? 4 : AXIS - 6).attr('y2', y).attr('class', jan ? 'yr' : 'mo');
     if (i === months.length) return;
     const mid = (x(m) + x(d3.timeMonth.offset(m, 1))) / 2;
     const quarterly = !monthFmt && m.getMonth() % 3 === 0, atStart = quarterly || dayMode;
     if (monthFmt || quarterly) {
       const t = quarterly ? d3.timeFormat('%b')(m) : monthFmt(m);
-      grid.append('text').attr('x', atStart ? x(m) + 3 : mid).attr('y', AXIS - 10).attr('class', 'ax-m' + (atStart ? ' start' : '')).text(t);
-      grid.append('text').attr('x', atStart ? x(m) + 3 : mid).attr('y', y + 16).attr('class', 'ax-m' + (atStart ? ' start' : '')).text(t);
+      [AXIS - 10, ...(tall ? [y + 16] : [])].forEach(ty =>
+        grid.append('text').attr('x', atStart ? x(m) + 3 : mid).attr('y', ty).attr('class', 'ax-m' + (atStart ? ' start' : '')).text(t));
     }
     // the first month gets a year label only if the next January is not right next to it
     const nextJan = d3.timeYear.ceil(d3.timeDay.offset(m, 1));
-    if (jan || (i === 0 && (nextJan >= state.range[1] || x(nextJan) - x(m) > 44))) grid.append('text').attr('x', x(m) + 4).attr('y', y + 36).attr('class', 'ax-y').text(fmtYear(m));
+    if (jan || (i === 0 && (nextJan >= state.range[1] || x(nextJan) - x(m) > 44))) grid.append('text').attr('x', x(m) + 4).attr('y', 15).attr('class', 'ax-y').text(fmtYear(m));
   });
   if (CHATGPT >= state.range[0] && CHATGPT < state.range[1]) {
     const cx = Math.round(x(CHATGPT)) + .5;
-    grid.append('line').attr('x1', cx).attr('x2', cx).attr('y1', AXIS - 26).attr('y2', y).attr('class', 'marker');
-    grid.append('text').attr('x', cx + 4).attr('y', 12).attr('class', 'ax-note').text('ChatGPT launch');
+    grid.append('line').attr('x1', cx).attr('x2', cx).attr('y1', 4).attr('y2', y).attr('class', 'marker');
+    // left of its line, clear of the year label on either side; left out when the year before is too narrow for it
+    if (pxm * 11 > 140) grid.append('text').attr('x', cx - 4).attr('y', 14).attr('text-anchor', 'end').attr('class', 'ax-note').text('ChatGPT launch');
   }
 
   // lane names, in the sticky column on the left
   if (!single) {
-  const corner = el('div', 'pl-corner label', 'Lane'); corner.style.height = AXIS + 'px'; side.append(corner);
-  geo.forEach(g => {
-    const n = el('div', 'pl-lane' + (g.i % 2 === 0 ? ' alt' : ''));
-    n.style.top = g.y0 + 'px'; n.style.height = g.h + 'px'; n.style.setProperty('--c', g.l.color);
-    const nm = el('div', 'nm'); nm.append(el('i'), el('span', null, g.l.name));
-    n.append(nm, el('div', 'ct', `${g.list.length} event${g.list.length === 1 ? '' : 's'}`));
-    side.append(n);
-  });
+    const corner = el('div', 'pl-corner label', 'Lane'); corner.style.height = AXIS + 'px'; side.append(corner);
+    geo.forEach(g => {
+      const n = el('div', 'pl-lane' + (g.i % 2 === 0 ? ' alt' : ''));
+      n.style.top = g.y0 + 'px'; n.style.height = g.h + 'px'; n.style.setProperty('--c', g.l.color);
+      const nm = el('div', 'nm'); nm.append(el('i'), el('span', null, g.l.name));
+      n.append(nm, el('div', 'ct', `${g.list.length} event${g.list.length === 1 ? '' : 's'}`));
+      side.append(n);
+    });
   }
 
   // events
   const pts = svg.append('g').attr('class', 'pts');
-  geo.forEach(g => g.list.forEach(e => {
-    // rows build upward from the bottom of the area, so busy periods rise like columns
-    const cy = g.y0 + g.h - PAD - e._row * ROW - ROW / 2;
-    const r = R[e.significance];
-    const ow = e.category === 'open_weights_model' || e.open_weights === true;
-    const p = pts.append('g').attr('class', `pt s${e.significance}`).attr('id', 'p-' + e.id)
-      .attr('transform', `translate(${e._x},${cy})`).attr('tabindex', 0).attr('role', 'button')
-      .attr('aria-label', `${e.title}, ${fmtDate(e)}`).style('--c', e.lane.color);
-    if (state.selected === e) p.attr('aria-current', 'true');
-    p.append('rect').attr('class', 'hit').attr('x', e._x0).attr('y', -ROW / 2).attr('width', e._w).attr('height', ROW).attr('rx', 4);
-    p.append('circle').attr('class', 'ring').attr('r', r + 3);
-    p.append('circle').attr('class', 'mk' + (ow ? ' ow' : '')).attr('r', ow ? r - 1 : r);
-    p.append('text').attr('x', r + LABEL_GAP).attr('dy', '.35em').text(e.label);
-    const node = p.node();
-    // A click opens the popup (a second click on the same dot closes it); it does not change the selection.
-    node.addEventListener('click', () => (tipFor === e ? hideTip() : showTip(e, node)));
-    node.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); node.click(); } });
-  }));
+  geo.forEach(g => {
+    const dotsTop = g.y0 + PAD + g.rows * ROW;
+    g.list.forEach(e => {
+      if (e._y == null) return;
+      const bare = !e._side, r = bare ? (e.significance > 1 ? 3.5 : 2.75) : R[e.significance];
+      const cy = bare ? dotsTop + e._y * DOT + DOT / 2 : g.y0 + PAD + e._y * ROW + ROW / 2;
+      const ow = e.category === 'open_weights_model' || e.open_weights === true;
+      const p = pts.append('g').attr('class', `pt s${e.significance}${bare ? ' bare' : ''}`).attr('id', 'p-' + e.id)
+        .attr('transform', `translate(${e._x},${cy})`).attr('tabindex', 0).attr('role', 'button')
+        .attr('aria-label', `${e.title}, ${fmtDate(e)}`).style('--c', e.lane.color);
+      if (state.selected === e) p.attr('aria-current', 'true');
+      const [x0, x1] = bare ? [e._x - DOT / 2, e._x + DOT / 2] : e._box, h = bare ? DOT : ROW;
+      p.append('rect').attr('class', 'hit').attr('x', x0 - e._x).attr('y', -h / 2).attr('width', x1 - x0).attr('height', h).attr('rx', bare ? 2 : 4);
+      p.append('circle').attr('class', 'ring').attr('r', r + (bare ? 1.5 : 3));
+      p.append('circle').attr('class', 'mk' + (ow ? ' ow' : '')).attr('r', ow ? r - 1 : r);
+      if (bare) p.append('title').text(e.label);
+      else p.append('text').attr('x', e._side * (r + LABEL_GAP)).attr('text-anchor', e._side < 0 ? 'end' : 'start').attr('dy', '.35em').text(e.label);
+      const node = p.node();
+      // A click opens the popup (a second click on the same dot closes it); it does not change the selection.
+      node.addEventListener('click', () => (tipFor === e ? hideTip() : showTip(e, node)));
+      onKey(node);
+    });
+    if (g.rest.length) drawMore(svg, g.rest, x, pxm, dotsTop + g.dots * DOT + 16);
+  });
 
   // first render: show the most recent months
   scroll.scrollLeft = centre ? x(centre) - scroll.clientWidth / 2 : scroll.scrollWidth;
+  if (!evts.length) svg.append('text').attr('class', 'ax-note').attr('x', scroll.scrollLeft + avail / 2).attr('y', AXIS + 24).attr('text-anchor', 'middle').text('No events match these filters.');
   updateStatus();
+}
+function onKey(node) {
+  node.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); node.dispatchEvent(new MouseEvent('click', { bubbles: true })); } });
+}
+
+// "+N more": the events without a label, counted per month, or per quarter or year when months are too narrow for it.
+// A click shows that period across the width of the plot, where more labels fit; one month always fits them all.
+function drawMore(svg, rest, x, pxm, y) {
+  const [unit, n] = pxm >= 40 ? [d3.timeMonth, 1] : pxm * 3 >= 40 ? [d3.timeMonth.every(3), 3] : [d3.timeYear, 12];
+  d3.rollups(rest, v => v.length, e => +unit.floor(e.d)).forEach(([t, count]) => {
+    const from = new Date(t), to = d3.timeMonth.offset(from, n);
+    const g = svg.append('g').attr('class', 'more').attr('tabindex', 0).attr('role', 'button')
+      .attr('aria-label', `${count} more in ${n === 12 ? fmtYear(from) : fmtMon(from)}: show this period closer`);
+    g.append('text').attr('x', (x(from) + x(to)) / 2).attr('y', y).text(`+${count}${pxm * n >= 76 ? ' more' : ''}`);
+    g.node().addEventListener('click', () => {
+      state.win = n === 1 || state.win === 3 ? 1 : n;
+      syncControls(); renderChart(); writeUrl();
+      $('chartScroll').scrollLeft = plot.x(from) - LEFT;
+      $('rangeSel').focus({ preventScroll: true }); // the button is gone; this menu is the way back out
+    });
+    onKey(g.node());
+  });
 }
 
 // Status line: events matching the filters, and the months currently visible.
@@ -459,7 +507,7 @@ function updateStatus() {
   const last = d3.timeDay.offset(FULL[1], -1);
   const d0 = d3.max([FULL[0], plot.x.invert(sc.scrollLeft)]), d1 = d3.min([last, plot.x.invert(sc.scrollLeft + sc.clientWidth)]);
   const visible = plot.evts.filter(e => e.d >= d0 && e.d <= d1).length;
-  s.replaceChildren(el('strong', null, plot.evts.length), ` of ${ALL.length} events · showing ${fmtShort(d0)} – ${fmtShort(d1)} (${visible} in view)`);
+  s.replaceChildren(el('strong', null, plot.evts.length), ` of ${ALL.length} events · showing ${fmtShort(d0) === fmtShort(d1) ? '' : `${fmtShort(d0)} – `}${fmtShort(d1)} (${visible} in view)`);
 }
 
 // ---------- narrow screens: the plot collapses into one line ----------
@@ -642,8 +690,8 @@ function select(e, { centerPlot = false, reveal = false } = {}) {
   if (!e) return;
   hideTip();
   if (centerPlot) {
-    const it = document.getElementById('p-' + e.id), sc = $('chartScroll');
-    if (it) sc.scrollLeft += it.getBoundingClientRect().left - sc.getBoundingClientRect().left - sc.clientWidth / 2;
+    const sc = $('chartScroll');
+    if (plot.x) sc.scrollLeft = plot.x(e.d) - sc.clientWidth / 2;
   }
   const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
   // Wide screens: the card is sticky beside the log, so the row is what needs to be in view.

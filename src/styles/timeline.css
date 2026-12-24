@@ -57,9 +57,10 @@
 .chart-scroll { overflow-x: auto; overscroll-behavior-x: contain; min-width: 0; }
 
 /* Plot: sticky lane names on the left, scrollable time plot on the right */
-/* Until the script draws the plot, hold a screen's height for it, so the event log and footer start below the fold
-   instead of showing for a moment and being pushed down. The drawn plot is taller than that (1,800px and up). */
+/* Until the script draws the plot, hold a screen's height for it. The drawn plot can be lower, so what is below stays
+   hidden until then instead of moving up in view. */
 .plot-wrap:not(.drawn) { min-height: 100vh; }
+@media (min-width: 641px) { #timeline:has(.plot-wrap:not(.drawn)) .lower { visibility: hidden; } }
 .plot-wrap { display: grid; grid-template-columns: 158px minmax(0, 1fr); margin-top: 8px; border-top: 1px solid var(--rule); }
 .plot-wrap.single { grid-template-columns: minmax(0, 1fr); }
 .plot-wrap.single .plot-lanes { display: none; }
@@ -90,6 +91,12 @@
 #plot .pt .mk { fill: var(--c); stroke: var(--surface); stroke-width: 3; paint-order: stroke; }
 #plot .pt .mk.ow { fill: var(--surface); stroke: var(--c); stroke-width: 2; }
 #plot .pt .ring { fill: none; stroke: none; stroke-width: 1.5; }
+#plot .pt.bare .mk { stroke: none; }
+#plot .pt.bare .mk.ow { stroke: var(--c); stroke-width: 1.5; }
+#plot .pt.bare:hover .mk { stroke: var(--ink); stroke-width: 1.5; }
+#plot .more { cursor: pointer; outline: none; }
+#plot .more text { font: 11px var(--font-mono); fill: var(--focus); text-anchor: middle; }
+#plot .more:hover text, #plot .more:focus-visible text { text-decoration: underline; text-underline-offset: 3px; }
 #plot .pt text { fill: var(--ink-2); font-weight: 400; }
 #plot .pt.s2 text { fill: var(--ink); font-weight: 500; }
 #plot .pt.s3 text { fill: var(--ink); font-weight: 600; font-size: 13px; }
