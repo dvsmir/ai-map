@@ -1,0 +1,21 @@
+date: 2026-12-21
+date_precision: day
+title: Google Antigravity launches on Android and iOS
+label: "Antigravity mobile"
+organization: Google
+product:
+  - Google Antigravity
+category: agent_dev_env
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: Google's native Antigravity app for Android and iOS lets users start agents in Google-managed cloud environments or steer runs on their desktop app or CLI, get notified only when an agent is blocked or done, answer questions, approve actions and review diffs and test results from a phone. It is available for personal Google accounts and eligible Workspace accounts, but not in the EEA, the UK or Switzerland.
+tags:
+  - coding
+  - agents
+  - mobile
+source_url: https://antigravity.google/blog/antigravity-mobile
+source_type: primary
+verification: verified
+tools: [antigravity]
+notes: Gemini Enterprise accounts are not eligible. Remote agents can connect GitHub repositories, and the connection to desktop and CLI sessions is encrypted. Tablets and foldables get a side-by-side view of parallel runs. A plugin marketplace connects agents to Gmail, Docs, Sheets and Slides, and a Google Cloud plugin deploys apps. The post gives no pricing.

@@ -1,0 +1,24 @@
+date: 2026-12-22
+date_precision: day
+title: Google DeepMind rolls out a security oversight agent that checks agents' actions
+label: "Security oversight agent"
+organization: Google DeepMind
+product:
+  - Security oversight agent
+  - Google Antigravity
+category: safety_security
+event_type: launch
+significance: 1
+is_developer_tooling: true
+description: A built-in safeguard that checks an AI agent's actions before they run, mostly with deterministic code and security rules and AI only where needed, letting routine actions pass, blocking detected threats and pausing high-stakes ones for approval. It already covers tens of millions of internal developer actions at Google and is rolling out to Google Antigravity's Auto mode and to code execution in the Gemini app.
+tags:
+  - security
+  - agents
+  - prompt-injection
+source_url: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+source_type: primary
+secondary_sources:
+  - https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/
+verification: verified
+tools: [antigravity]
+notes: The date is from the DeepMind and Google blog feeds (December 22, UTC); the page itself shows December 21. Google reports 4x fewer successful attacks than a purely AI-based monitor, nearly 3x fewer successful prompt injections in Gray Swan AI's evaluation of a Gemini 3.8 Flash agent, and about 99% of internal actions passing without interruption. In Antigravity it starts with running commands and opening web links. A white paper describes the design; Google calls the results an early assessment.

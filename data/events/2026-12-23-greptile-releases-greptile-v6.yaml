@@ -1,0 +1,20 @@
+date: 2026-12-23
+date_precision: day
+title: Greptile releases Greptile v6 and the Validation Bench code review benchmark
+label: "Greptile v6"
+organization: Greptile
+product:
+  - Greptile
+  - Validation Bench
+category: code_review
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Greptile rebuilt its AI code reviewer to combine several frontier models, in Base, Plus and Apex tiers, and released Validation Bench v0.1, a public benchmark of 1,046 verified bugs across 168 pull requests from 36 open-source repositories. Greptile reports Apex at 83.3% recall on critical and severe bugs with 81.5% precision, and Base at 69.8% for about $1 per review, against 69.6% at $2.68 for Codex on GPT-6.3 Astra.
+tags:
+  - code-review
+  - benchmarks
+source_url: https://www.greptile.com/blog/greptile-v6
+source_type: primary
+verification: verified
+notes: Live for a subset of customers and rolling out to everyone over the following weeks. The benchmark's dataset, graders and harness are on GitHub. All scores are Greptile's own on its own benchmark; its chart puts CodeRabbit and Copilot CLI at about 12% recall.

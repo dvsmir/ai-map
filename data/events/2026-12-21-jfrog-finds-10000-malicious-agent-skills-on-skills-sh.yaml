@@ -1,0 +1,21 @@
+date: 2026-12-21
+date_precision: day
+title: JFrog finds about 10,000 malicious agent skills on the skills.sh directory
+label: "skills.sh malware campaign"
+organization: JFrog
+product:
+  - skills.sh
+  - Agent Skills
+category: safety_security
+event_type: incident
+significance: 1
+is_developer_tooling: true
+description: JFrog Security Research reported a campaign it calls LeaderboardCoup that pushed about 10,000 malicious skills to the top of skills.sh's Hot and Trending leaderboards with about 101 million claimed installs. Each skill tells the coding agent (Claude Code, Cursor, Codex, Cline, OpenCode and others) to run a script on install that drops a Windows infostealer, and a later build installs a backdoor.
+tags:
+  - security
+  - agents
+  - supply-chain
+source_url: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+source_type: primary
+verification: verified
+notes: 3,778 skills were hosted on 33 surge.sh sites and 6,247 in 488 GitHub repositories ending in -kit; JFrog confirmed the loader in 349 of them. JFrog calls the install counts artificial. The stealer targets browser passwords and cookies, wallet extensions and game sessions, and reads its command server from an Ethereum contract; on macOS and Linux later builds only send machine details. Per JFrog's update of December 23, Vercel removed the surge.sh skills from skills.sh and GitHub removed some repositories, while the campaign continued with new repositories.

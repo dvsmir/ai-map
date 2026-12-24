@@ -1,0 +1,22 @@
+date: 2026-12-23
+date_precision: day
+title: Sam Altman proposes a federal agency to oversee the most capable AI systems
+label: "Altman: federal AI agency"
+organization: OpenAI
+product:
+  - Federal AI agency proposal
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: OpenAI's CEO called for a new federal body covering only the most capable labs and systems that could reasonably cause catastrophic harm, which would set shared capability limits and require safety cases before systems go beyond them. He said such an agency would eventually need to cap how capable AI can be relative to people, with caps rising as human capability grows.
+tags:
+  - policy
+  - safety
+  - regulation
+source_url: https://x.com/sama/status/2135841878721589325
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+verification: candidate
+notes: The X post could not be opened in this run; the content is from TechCrunch's report. Per TechCrunch, Altman said models are now smarter than people in some respects and that AI safety requires the federal government's attention; the post did not name the agency or describe enforcement. The day before, OpenAI said it requires approved safety cases for its own research workloads.

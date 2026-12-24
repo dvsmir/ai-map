@@ -1,0 +1,25 @@
+date: 2026-12-21
+date_precision: day
+title: House passes the Export Controls Modernization Act, sending AI chip controls to the President
+label: "House passes chip export act"
+organization: US Congress
+product:
+  - Export Controls Modernization Act of 2026
+  - AI OVERWATCH Act
+  - Chip Security Act
+  - MATCH Act
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: The House passed the export control package 331-0 a day after the Senate, sending it to President Trump. It bundles the OVERWATCH Act (keeping chips like Nvidia's Blackwell out of China, with congressional review of licenses), the Remote Access Security, Chip Security, MATCH and BLADE Acts, and doubles civil penalties under the Export Control Reform Act to 4x the transaction value.
+tags:
+  - export-controls
+  - chips
+  - china
+source_url: https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026
+source_type: primary
+secondary_sources:
+  - https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
+verification: verified
+notes: Follows the Senate passage on December 20 (2026-12-20-us-senate-passes-ai-chip-export-control-bills). Per CNBC, it passed under suspension of the rules on the last day in session for this Congress, after the provisions were stripped from the failed NDAA. Under the MATCH Act, if allies do not align their controls on chipmaking tools within 150 days, the Administration imposes aligned controls on tools using US technology. The statute of limitations grows from five to ten years.

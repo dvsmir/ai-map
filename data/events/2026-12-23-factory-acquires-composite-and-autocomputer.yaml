@@ -1,0 +1,24 @@
+date: 2026-12-23
+date_precision: day
+title: Factory acquires Composite and AutoComputer
+label: "Factory × Composite"
+organization: Factory
+product:
+  - Droid
+  - Composite
+  - AutoComputer
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: true
+description: Factory bought Composite, whose computer-use harness lets models click and type in applications like a human analyst, to let its Droid agents work across the whole computer and not just the codebase. Two days earlier it bought AutoComputer (YC F24), which builds data, evaluation and post-training infrastructure, to help enterprises own and post-train their models; terms of neither deal were disclosed.
+tags:
+  - agents
+  - computer-use
+  - acquisition
+source_url: https://www.factory.com/news/composite
+source_type: primary
+secondary_sources:
+  - https://www.factory.com/news/autocomputer
+verification: verified
+notes: The AutoComputer deal was announced on December 21. Composite co-founder Charlie Deane and AutoComputer co-founder and CEO Madhav Singhal join Factory with their teams. Factory says Droids can already open applications in a browser through its desktop app to reproduce bugs and verify fixes; it pitches AutoComputer's work as "sovereign intelligence" for areas such as cyber defense, aiming at 90-95% of frontier capability at a fraction of the cost.

@@ -1,0 +1,23 @@
+date: 2026-12-22
+date_precision: day
+title: OWASP releases AIVSS 1.0 for scoring vulnerabilities in agentic AI
+label: "OWASP AIVSS 1.0"
+organization: OWASP
+product:
+  - AIVSS
+category: protocol_standard
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Version 1.0 of the AI Vulnerability Scoring System rates the severity of vulnerabilities in agentic AI systems. Assessors keep an unmodified CVSS v4.0 score and publish an AIVSS score next to it, adding five agentic properties (such as context persistence, reward hacking and extension binding surface) that CVSS does not measure; the AIVSS score is never lower than the CVSS score.
+tags:
+  - security
+  - agents
+  - standards
+source_url: https://aivss.owasp.org/
+source_type: primary
+secondary_sources:
+  - https://aivss.owasp.org/assets/OWASP-AIVSS-v1.0.pdf
+  - https://kenhuangus.substack.com/p/owasp-aivss-v10-is-available-two
+verification: verified
+notes: Published jointly by OWASP AIVSS, AIUC-1, OWASP AI Exchange and OWASP Citizen Development Top 10; Ken Huang leads the project. Lookup tables replace the arithmetic of earlier drafts, missing evidence is recorded as X with a provisional score range, and threat context draws on KEV, EPSS and SSVC. A calculator and the specification (a Google Doc is the source of truth) are on the project site.

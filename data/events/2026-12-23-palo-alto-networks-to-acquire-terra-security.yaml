@@ -1,0 +1,22 @@
+date: 2026-12-23
+date_precision: day
+title: Palo Alto Networks to acquire Terra Security
+label: "PANW × Terra Security"
+organization: Palo Alto Networks
+product:
+  - Terra Security
+  - Cortex
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: Palo Alto Networks agreed to buy Terra Security, whose swarms of AI agents test web, API, AI, cloud, identity and network surfaces the way attackers would, under human supervision, to find exploitable vulnerabilities, apply virtual patches and retest. Terra will be built into the Cortex platform; the price was not disclosed, and TechCrunch cites a Calcalist report of $550 million.
+tags:
+  - security
+  - agents
+source_url: https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+verification: verified
+notes: Expected to close in Palo Alto Networks' fiscal third quarter of 2027. Terra is already offered through Unit 42's Continuous Frontier AI Defense service and can be deployed alone, with Cortex, or managed by Unit 42. Terra, an Israeli startup, is led by co-founder and CEO Shahar Peled. Palo Alto Networks announced the Clutch Security acquisition six days earlier.

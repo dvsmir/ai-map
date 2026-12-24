@@ -1,0 +1,19 @@
+date: 2026-12-22
+date_precision: day
+title: Anthropic reports early results of OSS Scanner, its vulnerability scanner for open source
+label: "OSS Scanner results"
+organization: Anthropic
+product:
+  - OSS Scanner
+category: safety_security
+event_type: milestone
+significance: 1
+is_developer_tooling: true
+description: OSS Scanner, Anthropic's free opt-in service that uses its most capable models to find vulnerabilities in open-source projects and suggest patches, had sent 85,077 reports to 594 enrolled projects by December 15, and maintainers had patched 21,337 issues, including about 36% of the 12,253 rated high or critical. Anthropic puts its API cost so far at about $8.7 million.
+tags:
+  - security
+  - open-source
+source_url: https://www.anthropic.com/research/oss-scanner-dec-2026
+source_type: primary
+verification: verified
+notes: Published by Anthropic's Frontier Red Team. The median time to a fix was 6.6 days overall and 4.7 days for high and critical findings. Maintainers sign up at red.anthropic.com/oss-scanner and configure GitHub Security Advisory reports, severity cutoffs and custom guidelines through a pull request to Anthropic's public repository; Anthropic may pause scans of a project until most reported issues are addressed.

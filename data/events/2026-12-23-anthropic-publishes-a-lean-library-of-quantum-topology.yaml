@@ -1,0 +1,23 @@
+date: 2026-12-23
+date_precision: day
+title: Anthropic and a mathematician publish a 77-million-line Lean library of quantum topology built with Claude agents
+label: "Quantum topology in Lean"
+organization: Anthropic
+product:
+  - Claude
+  - Lean
+category: research_benchmark
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Quantum topologist David Jordan (University of Edinburgh) and Anthropic engineers used Claude Opus 5.5, Opus 5.6 and Fable 5.2 agents to build a machine-checked Lean library covering much of quantum topology - 385 landmark theorems and statements of 36 conjectures, resting on 24,957 definitions in about 77 million lines of Lean - published on GitHub with a wiki of 421 articles.
+tags:
+  - math
+  - formal-verification
+  - agents
+source_url: https://www.anthropic.com/research/tools-for-a-golden-library
+source_type: primary
+secondary_sources:
+  - https://github.com/formal-math-library/quantum-topology/tree/4934c65
+verification: verified
+notes: A guest essay in Anthropic's Science section. The agents worked in cataloger, author, referee and auditor roles; they were told not to attempt open conjectures. The introduction mentions proofs of the cobordism hypothesis and geometric Langlands, but an appendix treats the cobordism hypothesis as an open conjecture with a referee report of Lurie's proof, so the scope of those claims is unclear. Anthropic's own audit found no confirmed critical or major errors, which it says to take with a grain of salt; spot checks of six outside AI-generated libraries found about 1% of items with critical or major errors. No license is stated.

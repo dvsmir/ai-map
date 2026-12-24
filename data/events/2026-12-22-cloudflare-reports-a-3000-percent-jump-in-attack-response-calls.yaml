@@ -1,0 +1,22 @@
+date: 2026-12-22
+date_precision: day
+title: Cloudflare reports a 3,000% jump in incident response calls as AI-powered attacks spread
+label: "Cloudflare AI attack surge"
+organization: Cloudflare
+product:
+  - Cloudflare REACT
+  - Cloudflare Autonomous WAF
+category: safety_security
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Calls to Cloudflare's REACT incident response team rose 3,000% since December 1 as attackers use autonomous AI tools that go for the weakest defenses first, such as staging, test and preview sites. Cloudflare also put its Autonomous WAF, which compares each zone's traffic with its own baseline about every 10 minutes instead of matching static signatures, into closed beta for Enterprise customers.
+tags:
+  - cybersecurity
+  - agents
+source_url: https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+verification: verified
+notes: The post's metadata dates it December 22 (modified December 23); TechCrunch covered it on December 23. In one anonymized case an attacker guessed pull-request preview URLs to pull over 4,200 test reports and used a single read-only token to take more than 28 GB of data in about 10 hours. TechCrunch notes Cloudflare does not disclose how many customers use REACT.
