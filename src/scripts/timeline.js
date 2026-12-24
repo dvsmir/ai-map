@@ -175,6 +175,7 @@ function init(data) {
   if (document.fonts) document.fonts.ready.then(() => { textWidth.reset(); renderChart(); });
   initTip();
   initLine();
+  BESIDE.addEventListener('change', placeDetail);
   // renderAll has dropped the linked event if the link's own filters hide it (?sig=landmark#<a notable event>)
   if (state.selected) requestAnimationFrame(() => select(state.selected, { centerPlot: true, reveal: true }));
   addEventListener('hashchange', () => {
@@ -280,7 +281,7 @@ function pickLane(id, additive) {
 function renderAll() {
   // The card belongs to a row in the log: when the filters hide that row, nothing is selected.
   if (state.selected && !passes(state.selected)) { state.selected = null; setHash(null); }
-  renderChart(); renderDetail(); renderList(); markPlace(); syncSummary();
+  renderChart(); renderDetail(); renderList(); placeDetail(); markPlace(); syncSummary();
   writeUrl();
 }
 
@@ -542,14 +543,14 @@ function renderLine() {
   markPlace();
 }
 
-// Puts the marker at the date of the event being read: the first row below the line, or the open event card.
+// Puts the marker at the date of the event being read: the first row below the line, or the event card under the line.
 function markPlace() {
   const here = $('lineHere'); if (!here || !lineX) return;
   here.style.display = listed.length ? '' : 'none';
   if (!listed.length) return;
   let edge = $('chartPanel').getBoundingClientRect().bottom + 8;
-  const card = $('detail');
-  let e = !card.hidden && card.getBoundingClientRect().bottom > edge ? state.selected : null;
+  const card = $('detail').getBoundingClientRect(); // all zeros while it is hidden
+  let e = card.top <= edge && card.bottom > edge ? state.selected : null;
   if (!e && jumped && jumped.y === scrollY) e = jumped.e; // until the next scroll the marker stays under the finger
   if (!e) {
     // The last rows cannot scroll up to the line, so over the last screen the reading edge moves down to the bottom.
@@ -684,9 +685,10 @@ function setHash(e) {
 //   centerPlot: scroll the plot sideways to the event's dot (a click in the log, a deep link);
 //   reveal:     bring the selection into view (the popup's "Full record", a deep link).
 function select(e, { centerPlot = false, reveal = false } = {}) {
+  const row = e && document.getElementById('ev-' + e.id), was = row ? row.getBoundingClientRect().top : 0;
   state.selected = e;
   setHash(e);
-  renderDetail(); markSelected();
+  renderDetail(); placeDetail(); markSelected();
   if (!e) return;
   hideTip();
   if (centerPlot) {
@@ -694,13 +696,25 @@ function select(e, { centerPlot = false, reveal = false } = {}) {
     if (plot.x) sc.scrollLeft = plot.x(e.d) - sc.clientWidth / 2;
   }
   const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  if (!row) return;
   // Wide screens: the card is sticky beside the log, so the row is what needs to be in view.
-  // Narrow screens: the card sits above the log, so show the card.
-  if (matchMedia('(min-width: 1100px)').matches) {
-    if (reveal) document.getElementById('ev-' + e.id)?.scrollIntoView({ behavior, block: 'center' });
-  } else {
-    $('detail').scrollIntoView({ behavior, block: 'start' });
-  }
+  if (BESIDE.matches) { if (reveal) row.scrollIntoView({ behavior, block: 'center' }); return; }
+  // Narrower ones: the card opens under its row. From elsewhere, go to the row at once: it can be hundreds of rows away.
+  if (reveal) { row.scrollIntoView({ block: 'start' }); return; }
+  // A tap: a card that was open above has closed, so first put the row back where it was tapped. Then, if the card
+  // ends below the window, scroll just enough to show it, but keep its row in view.
+  scrollBy(0, row.getBoundingClientRect().top - was);
+  const below = $('detail').getBoundingClientRect().bottom + 8 - innerHeight;
+  if (below > 0) scrollBy({ top: Math.min(below, row.getBoundingClientRect().top - parseFloat(getComputedStyle(row).scrollMarginTop)), behavior });
+}
+
+// The event card sits beside the log on wide screens. On narrower ones it opens inside the log, right under the row it
+// belongs to, so opening an event does not lose your place.
+const BESIDE = matchMedia('(min-width: 1100px)'); // same width as in timeline.css
+function placeDetail() {
+  const box = $('detail'), side = document.querySelector('.lower');
+  const row = !BESIDE.matches && state.selected && document.getElementById('ev-' + state.selected.id);
+  if (row) row.after(box); else if (box.parentElement !== side) side.prepend(box);
 }
 
 // ---------- detail ----------
@@ -750,7 +764,9 @@ function renderDetail() {
 
 // ---------- event log ----------
 function renderList() {
-  const box = $('log'); box.replaceChildren();
+  const box = $('log');
+  if (box.contains($('detail'))) box.before($('detail')); // the card may be open inside the log: keep it (placeDetail)
+  box.replaceChildren();
   const ev = filtered();
   listed = []; jumped = null;
   $('logCount').textContent = `${ev.length} event${ev.length === 1 ? '' : 's'}`;

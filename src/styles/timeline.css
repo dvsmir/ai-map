@@ -158,7 +158,8 @@
 .ver.secondary, .ver.knowledge { border-style: dashed; color: var(--ink-3); }
 
 /* Event log */
-/* Below the plot: the selected event's card, then the log; on wide screens the card sits beside the log (sticky) */
+/* The selected event's card sits beside the log on wide screens (sticky), and under its row in the log on narrower ones
+   (placeDetail), where the row already shows the title and the date */
 .lower { display: grid; gap: 18px; align-items: start; }
 @media (min-width: 1100px) {
   /* the log takes a third of the width (its rows are one or two lines), the card two thirds */
@@ -166,6 +167,9 @@
   .lower .log { grid-column: 1; grid-row: 1; }
   .lower .detail { grid-column: 2; grid-row: 1; position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; }
 }
+#log .detail { margin: 4px 0 12px; padding: 14px 16px; }
+#log .detail .detail-top { display: none; }
+@media (max-width: 1099.98px) { .row { scroll-margin-top: 8px; } }
 .log { display: grid; gap: 4px; min-width: 0; }
 .log-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; padding: 6px 2px; }
 .log-head h2 { font-family: var(--font-mono); font-weight: 500; font-size: 12px; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-2); margin: 0; }
@@ -213,7 +217,8 @@
   .chart-scroll { overflow: hidden; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: pointer; }
   #plot { pointer-events: none; } /* or Chrome moves a tap onto the nearest dot, which can be a month away */
   #log:empty { min-height: 100vh; } /* until the rows are in, keeps the footer below the fold */
-  .detail, .row { scroll-margin-top: 66px; } /* scrolled to, they stop below the line */
+  .row { scroll-margin-top: 66px; } /* scrolled to, it stops below the line */
+  #log .facts { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); } /* two columns in the event card */
 }
 #plot .ln { stroke: var(--rule); }
 #plot .ln-y { font: 10.5px var(--font-mono); fill: var(--ink-3); }

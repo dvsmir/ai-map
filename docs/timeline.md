@@ -82,8 +82,8 @@ does not change the selection. It shows:
 The event card (the full record) belongs to the log: it shows the event selected there and is hidden when
 nothing is selected, which is the state on page load. Clicking a row selects it and scrolls the plot to its
 dot; clicking the selected row again clears the selection. When the filters hide the selected row, the
-selection is cleared. Wide screens keep the card sticky beside the log; narrow screens scroll to the card,
-which sits above the log.
+selection is cleared. Wide screens keep the card sticky beside the log; below 1100 px it opens in the log, right under
+its row (see Event log).
 
 Deep links: `/#<event id>` selects the event in the log and scrolls to it; selecting a row updates the hash. Old `/timeline/#<event id>` links still
 work: that page forwards to `/` with the same query and `#<event id>`. Ids are permanent.
@@ -170,6 +170,9 @@ selects it and shows its event card. Each row has the lane dot, the title and a 
 organization · category, plus "Landmark"). The description, verification and sources are shown
 only in the event card, not in the log.
 
-The event card (`#detail`) comes before the log. From 1100 px wide it sits beside the log, sticky,
+The event card (`#detail`). From 1100 px wide it sits beside the log, sticky,
 the log taking a third of the width and the card two thirds, and clicking a row updates it without scrolling
-the page; on narrower screens it stacks above the log and a click scrolls to the card.
+the page. On narrower screens it opens inside the log, right under its row (`placeDetail`), without the title and date the
+row already shows. The tapped row stays where it was, also when a card further up closes, and the page
+scrolls only if the card would end below the window. (Until 2026-12-24 it stacked above the log and a tap jumped up
+to it, which lost your place among hundreds of rows.)
