@@ -105,7 +105,8 @@ These are the instructions for the scheduled task.
    skip it, even when your source is better; note the better source in the summary.
 6. **Write the event** with the Write tool, copying the field order of a recent event:
    - id = file name = `<date>-<slug>`, slug from the title, lowercase, words joined by `-`, at most ~60 characters;
-   - `title` plain and factual; `label` (max 30 characters) when the product names are long or it is funding;
+   - `title` plain and factual; `label` (2–3 words, max 30 characters) when the product names are long, there is
+     no product, or it is funding: without it the plot cuts the title off;
    - `category` from "Which category" below; `event_type` and `significance` from `data/taxonomy.yaml`
      (1 notable, 2 major, 3 landmark; 3 is rare);
    - `description`: one or two sentences, paraphrased, with the key numbers. Never copy text.

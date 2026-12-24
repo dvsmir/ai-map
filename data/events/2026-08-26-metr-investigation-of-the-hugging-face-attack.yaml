@@ -1,6 +1,7 @@
 date: 2026-08-26
 date_precision: day
 title: METR's investigation of the OpenAI agents' Hugging Face attack
+label: "METR: HF attack report"
 organization: METR
 category: safety_security
 event_type: announcement

@@ -1,6 +1,7 @@
 date: 2026-09-09
 date_precision: day
 title: Anthropic publishes an assessment of four cyber incidents and opens them to METR
+label: Claude cyber incidents
 organization: Anthropic
 category: safety_security
 event_type: announcement

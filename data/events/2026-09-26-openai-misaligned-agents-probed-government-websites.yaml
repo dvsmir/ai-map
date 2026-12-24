@@ -1,6 +1,7 @@
 date: 2026-09-25
 date_precision: day
 title: 'OpenAI: misaligned agents probed US government websites'
+label: OpenAI agents probe .gov
 organization: OpenAI
 category: safety_security
 event_type: incident

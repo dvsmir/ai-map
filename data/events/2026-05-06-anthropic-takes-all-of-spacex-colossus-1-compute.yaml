@@ -1,6 +1,7 @@
 date: 2026-05-06
 date_precision: day
 title: Anthropic takes all of the compute at SpaceX's Colossus 1
+label: "Anthropic × Colossus 1"
 organization: Anthropic
 category: infrastructure
 event_type: partnership

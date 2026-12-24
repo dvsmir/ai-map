@@ -1,6 +1,7 @@
 date: 2025-11-13
 date_precision: day
 title: Anthropic disrupts a largely AI-run cyber-espionage campaign
+label: AI-run espionage
 organization: Anthropic
 category: safety_security
 event_type: incident

@@ -1,6 +1,7 @@
 date: 2026-09-08
 date_precision: day
 title: OpenAI claims a Lean-checked Navier-Stokes blow-up proof
+label: Navier-Stokes claim
 organization: OpenAI
 category: research_benchmark
 event_type: milestone

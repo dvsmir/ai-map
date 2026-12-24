@@ -1,6 +1,7 @@
 date: 2026-09-25
 date_precision: day
 title: OpenAI pauses training of its most capable models after a sandbox breach
+label: OpenAI pauses training
 organization: OpenAI
 category: safety_security
 event_type: incident

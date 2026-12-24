@@ -1,6 +1,7 @@
 date: 2026-09-04
 date_precision: day
 title: Claude agents produce a complete Lean proof of Fermat's Last Theorem
+label: Fermat proof in Lean
 organization: Anthropic
 category: research_benchmark
 event_type: milestone
