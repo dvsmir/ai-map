@@ -1,0 +1,23 @@
+date: 2026-12-23
+date_precision: day
+title: Cohere completes its combination with Aleph Alpha
+label: "Cohere × Aleph Alpha"
+organization: Cohere
+product:
+  - Cohere
+  - Aleph Alpha
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: Cohere closed its business combination with the German sovereign-AI company Aleph Alpha after all regulatory approvals; the combined company operates worldwide under the Cohere name, with Canada and Germany as strategic hubs. Aleph Alpha's Ilhan Scheer becomes COO and Samuel Weinbach Chief Research Officer, and its research, engineering and product staff move into Cohere.
+tags:
+  - sovereign-ai
+  - europe
+  - acquisition
+source_url: https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination
+source_type: primary
+secondary_sources:
+  - https://thenextweb.com/news/cohere-aleph-alpha-definitive-agreement-transatlantic-sovereign-ai
+verification: verified
+notes: The plan was first announced in April 2026 and the definitive agreement signed on September 16, 2026, with headquarters in Toronto and Berlin and Aleph Alpha's Heidelberg office kept as a research centre. Neither Cohere's post nor TNW gives the deal value. Cohere says work with Schwarz Digits and STACKIT will expand.

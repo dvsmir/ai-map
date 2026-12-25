@@ -1,0 +1,21 @@
+date: 2026-12-21
+date_precision: day
+title: micro1 agrees to acquire OpenHands for more than $100M
+label: "micro1 × OpenHands"
+organization: micro1
+product:
+  - OpenHands
+  - Cortex
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: true
+description: AI training-data company micro1 agreed to buy OpenHands, the open-source platform for building and running coding agents, in a deal it values at over $100 million including retention packages. Co-founders Robert Brennan and Graham Neubig join with about 25 staff; OpenHands is to be combined with micro1's Cortex into one enterprise platform for building, evaluating and improving agents.
+tags:
+  - agents
+  - open-source
+  - acquisition
+source_url: https://www.micro1.ai/blog/micro1-acquires-openhands
+source_type: primary
+verification: verified
+notes: Neubig becomes micro1's VP of Research and Brennan leads the combined platform. micro1 says nothing changes for current OpenHands users and plans free credits for developers who build with open-source agents and share data for training future models. The post cites more than 95,000 GitHub stars and over 60 million downloads for OpenHands. It gives no split of cash and stock.

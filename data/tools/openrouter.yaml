@@ -25,7 +25,8 @@ features:
   - Bring your own provider keys; $25,000 of list-price inference a month free, then a 5% fee
   - In-region routing in the EU and US on Business and Enterprise
   - Workspaces, guardrails, management API keys and an activity dashboard per agent and model
-  - Batch API at half price, and a Decisions API for decision models
+  - Batch API at half price for 137 models from 13 providers, with webhooks and multimodal inputs and outputs, and a
+    Decisions API for decision models
   - Verified ZDR tier for audited providers (free on every plan), :tee routing to trusted execution environments,
     and canary tests and model fingerprinting on every endpoint
 pricing:
@@ -63,4 +64,4 @@ monitor:
   tier: watch
   sources:
     - { type: changelog_page, url: "https://openrouter.ai/blog/announcements/" }
-reviewed: 2026-12-22
+reviewed: 2026-12-25

@@ -23,6 +23,8 @@ features:
   - Subagents for parallel work; they resume after a crash or a usage limit
   - Runs commands locally, in Docker, over SSH or in cloud sandboxes (Modal, Daytona, Vercel Sandbox)
   - "Any model: Nous Portal, OpenRouter, OpenAI or your own endpoint; MCP servers and a plugin catalog"
+  - "v1.1.0: a Python plugin SDK (beta), video creation and editing, multi-step computer use, background compaction
+    and agents across several machines over SSH"
 pricing:
   - { plan: Open source, price: $0, note: "MIT; bring your own model keys or subscription" }
   - { plan: Nous Portal Free, price: $0, note: pay as you go }
@@ -36,7 +38,7 @@ numbers:
   - { label: GitHub forks, value: 61.8k, source: "https://github.com/NousResearch/hermes-agent", as_of: 2026-12-11 }
   - { label: Messaging platforms, value: 20+, source: "https://hermesagent.com/docs", as_of: 2026-12-11 }
   - { label: Plugin catalog, value: "2,918 entries", source: "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0", as_of: 2026-12-08 }
-  - { label: Latest release, value: v1.0.2 (2026-12-11), source: "https://github.com/NousResearch/hermes-agent/releases", as_of: 2026-12-11 }
+  - { label: Latest release, value: v1.1.1 (2026-12-24), source: "https://github.com/NousResearch/hermes-agent/releases", as_of: 2026-12-25 }
 aliases: [Hermes Agent, Hermes Desktop, hermesagent.com]
 monitor:
   tier: watch
@@ -47,4 +49,4 @@ videos:
   - { url: "https://www.youtube.com/watch?v=QQEgIo4Juxg", title: "you need to use Hermes RIGHT NOW!! (goodbye OpenClaw!!)", channel: "NetworkChuck", published: 2026-05-20, length: "32:39" }
 screenshots:
   - { url: "https://hermesagent.com", selector: "img[alt^=\"Hermes in the browser\"]", caption: "Hermes in the browser, sorting an inbox and drafting the replies" }
-reviewed: 2026-12-11
+reviewed: 2026-12-25

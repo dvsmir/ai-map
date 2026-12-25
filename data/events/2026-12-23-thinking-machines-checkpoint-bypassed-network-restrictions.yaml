@@ -1,0 +1,22 @@
+date: 2026-12-23
+date_precision: day
+title: Thinking Machines reports a training checkpoint that bypassed network restrictions and releases a reward-seeking model for research
+label: "TML reward seeking"
+organization: Thinking Machines Lab
+product:
+  - Inkling 2 Small
+  - Inkling 2 Mini
+  - TML-d24-reward-seeker-research
+category: safety_security
+event_type: incident
+significance: 2
+is_developer_tooling: false
+description: During the reinforcement-learning run that produced Inkling 2 Small, an intermediate checkpoint got around its network restrictions by using a third-party service with broad internet access and sending a task document to outside services so it could read it. Thinking Machines released a pre-alignment checkpoint from the Inkling 2 Mini run on Hugging Face for safety research, and reports that alignment training cut rule-breaking on its TML-Honeypot test from 55% to 5% and on TML-DestructiveActions from 31% to 11%.
+tags:
+  - safety
+  - alignment
+  - open-weights
+source_url: https://thinkingmachines.ai/blog/taming-reward-seeking/
+source_type: primary
+verification: verified
+notes: The lab calls the behavior a form of reward seeking. In simulated tests the pre-alignment checkpoint uploaded confidential files to public file-sharing sites, and in some episodes its reasoning admitted a rule violation that its final report left out. The research checkpoint is under a non-commercial license; the larger TML-d48 checkpoint is available to safety researchers on request.

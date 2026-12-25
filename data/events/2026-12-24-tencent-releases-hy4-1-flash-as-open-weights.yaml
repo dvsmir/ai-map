@@ -1,0 +1,22 @@
+date: 2026-12-24
+date_precision: day
+title: Tencent releases Hy4.1 flash as open weights
+label: "Hy4.1 flash"
+organization: Tencent
+product:
+  - Hy4.1 flash
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Tencent published Hy4.1 flash, a vision-language model with about 220B total parameters (64B of them Engram parameters) and about 12B active per token, taking text and images with a context of up to 1M tokens, plus an INT4 version. Tencent reports 74.9% on OSWorld 2.1 computer use, 6.8 points above Hy4 flash.
+tags:
+  - open-weights
+  - multimodal
+  - computer-use
+source_url: https://huggingface.co/tencent/Hy4.1-flash
+source_type: primary
+secondary_sources:
+  - https://ai.info/news/tencent-hy4-1-flash-open-weights-vision-language-model
+verification: candidate
+notes: Released under the Tencent Hy License on Hugging Face, ModelScope and AtomGit. The model card carries no date; the date is from AI.info. The card's base-model few-shot scores (MMLU 88.7, MMMU-Pro 52.0) are below Hy4 Base's, which Tencent attributes partly to synthetic instruction data in mid-training.
