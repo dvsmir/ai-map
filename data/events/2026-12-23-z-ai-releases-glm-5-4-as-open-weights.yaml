@@ -1,0 +1,24 @@
+date: 2026-12-23
+date_precision: day
+title: Z.ai releases GLM-5.4 as open weights
+label: "GLM-5.4 weights"
+organization: Zhipu AI (Z.ai)
+product:
+  - GLM-5.4
+category: open_weights_model
+event_type: release
+significance: 2
+is_developer_tooling: true
+open_weights: true
+description: Z.ai put the weights of GLM-5.4, its first flagship built on a Loop Transformer architecture, on Hugging Face, at about 754B parameters stored mostly in FP8. Z.ai says the model reaches the level of 2T-3T parameter models; on its API it takes text, images, video and files with a 1M-token context and up to 128K tokens of output.
+tags:
+  - open-weights
+  - coding
+  - china
+source_url: https://huggingface.co/zai-org/GLM-5.4
+source_type: primary
+secondary_sources:
+  - https://letsdatascience.com/news/zai-releases-glm-54-weights-its-first-loop-transformer-flags-f32a3505
+verification: verified
+notes: The date is the first commit of the Hugging Face repository. GLM-5.4 was already on Z.ai's API and GLM Coding Plan before the weights came out; that launch is not on the timeline yet. The GLM-5.4 License is MIT-style, except that a company running a model-as-a-service business with more than $1B in yearly revenue must pass Z.ai's security review before commercial use. The model card has no benchmark table.
+tools: [glm]
