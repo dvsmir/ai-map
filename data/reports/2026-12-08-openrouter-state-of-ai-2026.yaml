@@ -1,0 +1,15 @@
+date: 2026-12-08
+date_note: The report page says only December 2026; the day is that of Stripe's announcement.
+title: State of AI 2026
+publisher: OpenRouter
+url: https://openrouter.ai/state-of-ai/2026
+kind: usage
+basis: About 3.13 quadrillion tokens and 209 billion requests routed through OpenRouter, December 2025 to November 2026.
+findings:
+  - text: Agents sent 79% of tokens in November 2026, up from 19% in December 2025.
+  - text: Open-weight models handled 78% of tokens in the week of November 23, up from 31% a year earlier, but closed models still took nearly three quarters of spend.
+  - text: The average price per million paid tokens fell 84% between January and late November, from $0.88 to $0.14, mostly through prompt caching, the move to open-weight models and input-heavy traffic rather than list-price cuts.
+  - text: Paid tokens grew 52x from early January to late November while paid spend grew 8.4x.
+secondary_sources:
+  - https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026
+notes: OpenRouter traffic only, not all AI use. Agents are identified by a classifier that scores how each API key behaves. Stripe owns OpenRouter.

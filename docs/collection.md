@@ -75,6 +75,7 @@ These are the instructions for the scheduled task.
 1. **Start.** `git switch main` and `git pull --rebase origin main`.
 2. **Window.** Find the newest event date in `data/events` (file names start with the date). Collect what
    was announced from two days before that date up to today; anything older belongs in a backfill, not here.
+   Reports have a longer window (step 9).
 3. **Sources**, in this order:
    - every tracked tool's `monitor.sources` in `data/tools/*.yaml` (GitHub releases, changelogs, RSS);
    - every page in "Company news pages" below: companies whose launches belong here but that no profile watches.
@@ -187,7 +188,20 @@ These are the instructions for the scheduled task.
        image, a `caption`, and a `selector` when you can tell it). The run cannot take screenshots.
    - **Link it.** A test requires `tools: [<id>]` in at least one event: this run's event about it. The run
      does not edit older events about it; list their ids in the summary so a person links them.
-9. **Reports.** New "State of" reports go into `data/reports/` (rules in README, "Adding things").
+9. **Reports.** Look for new "State of" reports on every run; the news search in step 3 does not find them reliably.
+   - **Window:** published in the last **30 days**, not the window of step 2. Reports are listed by their own date,
+     and coverage often follows days later.
+   - **Known publishers:** go through "Recurring reports" below and check every row that is due.
+   - **Search** the web for others, with the current month and year: "State of AI" report, AI adoption survey, AI
+     developer survey, AI usage data report.
+   - **Bar:** a survey, a platform's own usage or spending data, or a yearly review, about how AI or AI coding tools
+     are built, used or paid for, with its sample or data stated. Not: vendor e-books, forecasts without data,
+     opinion pieces, a blog post about someone else's report.
+   - **No duplicates:** search `data/reports` for the publisher (`grep -ril "<publisher>" data/reports`)
+     and compare title and edition. Each report has its own `url`.
+   - **Write it** by the rules in README, "Adding things", from the report page opened in this run. When the page
+     gives no exact day, take it from the publisher's own announcement (in `secondary_sources`) and say so in
+     `date_note`; if there is none, use `date_precision: month`.
 10. **Check.** `npm run build && npm test`, then `npm run audit:sources`. Fix what fails; if an event or a new
     tool cannot be fixed, remove its file (`rm data/events/<id>.yaml`, `rm data/tools/<id>.yaml`, then take
     `<id>` out of the run's events).
@@ -201,9 +215,10 @@ These are the instructions for the scheduled task.
 13. **Summary** (the task's final message): what was added and pushed; for each new tool, what a person still
     has to do (the screenshot page, the older events to link); tools that passed the bar but were not added
     (over the limit, no group), and why; what was skipped as a duplicate or below the bar; how many of the
-    company news pages were read, and every source that failed or was stale; companies to add to "Company news
-    pages" (a developer-tool company with an event in this run, no profile and no row there); and anything that
-    needs a person (an existing event that looks wrong, a taxonomy gap).
+    company news pages were read, which recurring reports were due and what was found for each, and every source
+    that failed or was stale; companies to add to "Company news pages" (a developer-tool company with an event in
+    this run, no profile and no row there); and anything that needs a person (an existing event that looks wrong,
+    a taxonomy gap).
 
 If the hook blocks a step, do not look for another way to do it. Report it in the summary.
 
@@ -226,6 +241,41 @@ row. The run cannot edit this file: it proposes rows in the summary, and a perso
 | Vercel | https://vercel.com/blog |
 | Warp | https://www.warp.dev/blog |
 | Zed Industries | https://zed.dev/blog |
+
+## Recurring reports
+
+Step 9 checks these on every run, but only the rows that are due. The newest file for that report in
+`data/reports/` tells when the last edition came out. A row is due again after 9 months (yearly), 4 months (twice a
+year), 2 months (quarterly) or 3 weeks (monthly), and stays due until the new edition is in. A row whose report has no
+file yet is always due. Open the page; where there is none, search for the publisher and the report name. The cadence
+is approximate. The run cannot edit this file: it proposes rows and corrections in the summary, and a person adds them.
+
+| Publisher | Report | Cadence | Page |
+|---|---|---|---|
+| Air Street Capital | State of AI Report | yearly | https://www.stateof.ai/ |
+| Amplify Partners | AI Engineering Report | yearly | search |
+| Andreessen Horowitz | Top 100 Gen AI Consumer Apps | twice a year | search |
+| Andreessen Horowitz | State of Markets | yearly | search |
+| Anthropic | Economic Index report | quarterly | search |
+| Atlassian | State of Developer Experience | yearly | search |
+| Bain & Company | Technology Report | yearly | https://www.bain.com/insights/topics/technology-report/ |
+| Cloudflare | Radar Year in Review | yearly | https://radar.cloudflare.com/year-in-review/2026 (the year is in the address) |
+| Datadog | State of Java and its other "State of" reports | yearly | search |
+| GitHub | Octoverse | yearly | https://github.blog/news-insights/octoverse/ |
+| Hugging Face | State of Open Source | twice a year | search |
+| ICONIQ | State of AI | yearly | search |
+| JetBrains | State of Developer Ecosystem | yearly | https://devecosystem.jetbrains.com/ |
+| McKinsey | The state of AI | yearly | https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai |
+| Menlo Ventures | State of Enterprise AI and its other "State of" reports | yearly | https://menlovc.com/perspective/ |
+| Microsoft AI Economy Institute | Global AI Diffusion Report | quarterly | search |
+| OpenRouter | State of AI | yearly | https://openrouter.ai/state-of-ai (always the newest edition; the entry links to `/state-of-ai/<year>`) |
+| Postman | State of the API | yearly | search |
+| Ramp Economics Lab | Ramp AI Index | monthly | https://ramp.com/data/ai-index |
+| Sensor Tower | State of AI | yearly | search |
+| Sonar | State of Code | yearly | https://www.sonarsource.com/the-state-of-code/developer-survey-report/ |
+| Stack Overflow | Developer Survey | yearly | search |
+| Temporal | State of Development | yearly | search |
+| Vercel | The State of Production AI | yearly | search |
 
 ## Which category
 

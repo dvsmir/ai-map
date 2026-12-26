@@ -202,3 +202,19 @@ Factory's acquisition of AutoComputer and the Antigravity mobile apps (both 2026
 - The summary says how many of the pages were read, so a skipped or stale source is visible.
 
 **Revisit when** the table passes about 25 rows. Then a script should fetch the pages and list new posts.
+
+## 2026-12-26: The daily run looks for reports by name, with a 30-day window
+
+**Decision.** Step 9 of `docs/collection.md` now searches for "State of" reports on every run and checks a table of
+publishers that issue them regularly ("Recurring reports"), opening only the rows that are due. Reports published in the
+last 30 days count; events keep their window of about two days.
+
+**Why.** The run missed OpenRouter's State of AI 2026 (2026-12-08). The instructions said where a report goes but not to
+look for one, OpenRouter had no profile until 2026-12-21, and its announcements blog, the page the profile watches, does
+not list the report. Once the two-day window had passed, no later run could add it.
+
+**Rules.**
+- Whether a row is due comes from the newest file in `data/reports/`, so the table needs no dates.
+- The summary names the reports that were due and what was found.
+
+**Revisit when** the same report is missed twice, or the check takes a noticeable share of the run.
