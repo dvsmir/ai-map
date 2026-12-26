@@ -17,6 +17,7 @@ source_type: primary
 secondary_sources:
   - https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe/
   - https://thenextweb.com/news/stripe-openrouter-acquisition-confirmed
+  - https://shiftdelete.net/en/openrouter-joins-stripe
 verification: verified
-notes: Neither company disclosed a price; The New York Times reported $7.5B and Axios more than $8B, mostly in stock. Expected to close "in the coming weeks"; no closing was announced as of 2026-12-21.
+notes: Neither company disclosed a price; The New York Times reported $7.5B and Axios more than $8B, mostly in stock. The deal closed on 2026-11-10, when Stripe said OpenRouter was now part of the company.
 tools: [openrouter]

@@ -266,7 +266,7 @@ is approximate. The run cannot edit this file: it proposes rows and corrections 
 | ICONIQ | State of AI | yearly | search |
 | JetBrains | State of Developer Ecosystem | yearly | https://devecosystem.jetbrains.com/ |
 | McKinsey | The state of AI | yearly | https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai |
-| Menlo Ventures | State of Enterprise AI and its other "State of" reports | yearly | https://menlovc.com/perspective/ |
+| Menlo Ventures | State of Enterprise AI, State of AI in Healthcare, State of Consumer AI | yearly | https://menlovc.com/perspective/ |
 | Microsoft AI Economy Institute | Global AI Diffusion Report | quarterly | search |
 | OpenRouter | State of AI | yearly | https://openrouter.ai/state-of-ai (always the newest edition; the entry links to `/state-of-ai/<year>`) |
 | Postman | State of the API | yearly | search |

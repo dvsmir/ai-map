@@ -1,0 +1,16 @@
+date: 2026-12-16
+title: Cloudflare Radar 2026 Year in Review
+publisher: Cloudflare
+url: https://radar.cloudflare.com/year-in-review/2026
+kind: usage
+basis: Traffic across Cloudflare's network and its AI Gateway in 2026; several figures run through November.
+findings:
+  - text: Bots sent about 60% of requests for web pages (HTML). On sites with steady traffic, automated requests grew 94% and human requests 27%.
+    source: https://blog.cloudflare.com/radar-2026-year-in-review/
+  - text: Claude overtook ChatGPT in September as the AI agent sending the most requests, and averaged 50% of AI agent requests in the fourth quarter.
+    source: https://blog.cloudflare.com/radar-2026-year-in-review/
+  - text: AI training crawlers made up 18% of verified bot requests in November, just behind search crawlers at 19%.
+    source: https://blog.cloudflare.com/radar-2026-year-in-review/
+  - text: OpenAI's models received 41% of requests on Cloudflare's AI Gateway and Google's 29%.
+    source: https://blog.cloudflare.com/radar-2026-year-in-review/
+notes: The review covers the whole internet; only its AI findings are listed here. Cloudflare traffic only.

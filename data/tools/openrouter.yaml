@@ -1,11 +1,11 @@
 # One file per tracked tool. Facts need a source; numbers carry `source` and `as_of`.
 name: OpenRouter
-org: OpenRouter
+org: OpenRouter (Stripe)
 group: gateway
 category: model_gateway
 status: active
-status_note: Stripe agreed to acquire OpenRouter on 2026-08-19; OpenRouter keeps its name, product and roadmap. No
-  closing had been announced as of 2026-12-21.
+status_note: Part of Stripe since 2026-11-10 (the deal was announced on 2026-08-19); OpenRouter keeps its name, product
+  and roadmap.
 summary: One API for text, image, video and audio models. Hundreds of models from many providers behind one key, with
   routing, fallbacks and cost tracking. It publishes rankings of weekly token use by model.
 links:
@@ -64,4 +64,4 @@ monitor:
   tier: watch
   sources:
     - { type: changelog_page, url: "https://openrouter.ai/blog/announcements/" }
-reviewed: 2026-12-25
+reviewed: 2026-12-26
