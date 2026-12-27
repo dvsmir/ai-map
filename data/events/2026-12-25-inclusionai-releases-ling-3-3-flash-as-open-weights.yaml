@@ -1,0 +1,23 @@
+date: 2026-12-25
+date_precision: day
+title: inclusionAI releases Ling-3.3-flash as open weights
+label: "Ling-3.3-flash"
+organization: inclusionAI
+product:
+  - Ling-3.3-flash
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: inclusionAI published Ling-3.3-flash under the MIT license, a natively multimodal mixture-of-experts model with 560B total and 25B active parameters that reads text, images and video with a 1M-token context. It reports 41 on the Artificial Analysis Intelligence Index v5.1.1 against 30 for Ling-3.2-flash, and 39.0% on Terminal-Bench-Science 0.1 against 19.1%.
+tags:
+  - open-weights
+  - multimodal
+  - china
+source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+source_type: primary
+secondary_sources:
+  - https://ai.info/news/inclusionai-ling-3-3-flash-multimodal-model
+  - https://theindependentai.com/news/2026-12-26
+verification: candidate
+notes: The model card carries no date. The weights were uploaded on December 24 (UTC) and the card was finished on December 25; the date is from AI.info's report. The card's architecture table gives 564B total parameters. inclusionAI says it changed 32 of 87 SkillsBench tasks and 28 of 108 Toolathlon tasks, so those scores are not comparable. Coverage describes inclusionAI as Ant Group's model team; the card does not say so.

@@ -23,6 +23,7 @@ features:
   - Sign in with ChatGPT or use an API key
   - Open-source CLI (Apache-2.0), installed via npm or Homebrew
   - Usage dashboard, and /status in the CLI
+  - Sound generation on paid plans (sound effects, ambience, instrumental music and speech from a text description)
 pricing:
   - { plan: Free, price: $0, note: limited Codex access }
   - { plan: Plus, price: €23/month (EU price shown), note: expanded usage; desktop app }
@@ -49,4 +50,4 @@ videos:
   - { url: "https://www.youtube.com/watch?v=0TitiOk7hbI", title: "The Ultimate Codex Tutorial: How To Use Codex For Beginners 2026", channel: "Charlie Chang", published: 2026-05-24, length: "13:50" }
 screenshots:
   - { url: "https://github.com/openai/codex", selector: "article img[src*=\"codex-cli-splash\"]", caption: "Codex CLI in the terminal" }
-reviewed: 2026-12-07
+reviewed: 2026-12-27

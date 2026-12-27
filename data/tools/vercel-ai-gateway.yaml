@@ -27,6 +27,8 @@ features:
   - "Token Pass: a monthly plan for featured open-weight models, served by Wafer, from $5 per team"
   - Batch processing (beta) for OpenAI and Anthropic models at the providers' batch rates with no markup, finished
     within 24 hours
+  - "Auto Routing (public beta): the vercel/auto model rates each request with Vercel's vercel/decision model and picks
+    a model by capability, then cache-adjusted price, with no routing surcharge"
 pricing:
   - plan: Pay as you go
     price: Provider prices
@@ -45,4 +47,4 @@ aliases:
 monitor:
   tier: watch
   sources: []
-reviewed: 2026-12-25
+reviewed: 2026-12-27

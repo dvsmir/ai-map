@@ -1,0 +1,24 @@
+date: 2026-12-22
+date_precision: day
+title: SenseNova releases SenseNova-Decision-4B as open weights
+label: "SenseNova-Decision-4B"
+organization: SenseNova
+product:
+  - SenseNova-Decision-4B
+category: decision_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: A 4B decision model built on a Qwen3.5 vision-language backbone with task-specific heads, under Apache 2.0. It reads text, images or one video of up to an hour with a 256K-token context and answers with probabilities over 1-255 choices, true/false, 1-10 scores, bounding boxes and video time spans; SenseNova reports 79.02 on the public vision part of the Decision Index 0.4.1 and 75.80 on the public text part.
+tags:
+  - decision-model
+  - open-weights
+  - multimodal
+source_url: https://github.com/OpenSenseNova/SenseNova-Decision
+source_type: primary
+secondary_sources:
+  - https://huggingface.co/sensenova/SenseNova-Decision-4B
+  - https://ai.info/news/sensenova-decision-4b-open-multimodal-model
+verification: verified
+notes: The GitHub news list dates the release December 22; the Hugging Face card says December 23. GGUF Q8 and Q4 versions followed on December 24; SenseNova says the Q8 version needs just over 6 GB of video memory. It runs locally through a Python script, a local HTTP service or a Gradio app and is not on Hugging Face inference providers. SenseNova calls its vision score the best among 4B-scale models. Neither page names SenseTime.
+tools: [sensenova-decision]

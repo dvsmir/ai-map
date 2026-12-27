@@ -1,0 +1,20 @@
+date: 2026-12-26
+date_precision: day
+title: Vercel AI Gateway adds Auto Routing in public beta
+label: "Vercel Auto Routing"
+organization: Vercel
+product:
+  - Vercel AI Gateway
+category: model_gateway
+event_type: preview
+significance: 1
+is_developer_tooling: true
+description: Requests to the new vercel/auto model are first rated by Vercel's own vercel/decision model into one of four difficulty tiers (Light, Standard, Advanced, Frontier); AI Gateway then drops models and providers that cannot serve the request and ranks the rest by capability first and cache-adjusted price second. There is no routing surcharge beyond the served model's tokens and the decision call.
+tags:
+  - routing
+  - decision-model
+source_url: https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway
+source_type: primary
+verification: verified
+notes: Price weighs less as the probability of the Frontier tier rises and not at all at 100%. Caching and session affinity are on by default, so a conversation stays on one model while its cache is warm, and users can steer the router in plain language ("use your smartest model"). vercel/decision runs only on zero-data-retention, no-training providers; bring-your-own-key is not supported yet.
+tools: [vercel-ai-gateway]

@@ -1,0 +1,22 @@
+date: 2026-12-24
+date_precision: day
+title: New York extends its pause on hyperscale data centers and sets new rules for them
+label: "NY data-center law"
+organization: State of New York
+product:
+  - Responsible Data Center Development Act
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: Governor Hochul signed the Responsible Data Center Development Act, which extends the statewide moratorium on new data centers of 36 MW or more by six months after the state's environmental review, to the end of 2027 by its sponsor's account. Data centers of 20 MW or more must get 70% of their energy from renewables by 2040 and lose state sales-tax breaks and discounted hydropower; hyperscale ones must hold public hearings, sign binding community-benefit agreements and pay at least $1 million per megawatt into a community fund.
+tags:
+  - data-centers
+  - energy
+  - us-states
+source_url: https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law
+source_type: primary
+secondary_sources:
+  - https://ai.info/news/new-york-data-center-rules-moratorium-community-funds
+verification: verified
+notes: Bill S.10642/A.11560. NYSERDA and the Department of Public Service will set efficiency standards, and local tax incentives for new construction require project labor agreements. Some lawmakers and environmental groups objected that facilities under 36 MW get no guaranteed community contribution; a further amendment is expected next session.

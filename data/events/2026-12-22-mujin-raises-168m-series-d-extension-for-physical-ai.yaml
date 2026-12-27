@@ -1,0 +1,22 @@
+date: 2026-12-22
+date_precision: day
+title: Mujin raises $168M in a Series D extension for industrial physical AI
+label: "Mujin $168M"
+organization: Mujin
+product:
+  - MujinOS
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: The Tokyo robotics software company raised $70M in equity from investors including Denso, Hulic, Mizuho Capital and Tokyo Century plus $98M in debt from Japanese banks, bringing its total financing to about $579M. The money goes to MujinOS, which plans robot motions in a digital twin of factories and warehouses, and to its physical AI work and international expansion.
+tags:
+  - robotics
+  - physical-ai
+  - japan
+source_url: https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation
+source_type: primary
+secondary_sources:
+  - https://ai.info/news/mujin-168-million-series-d-extension-factory-ai
+verification: verified
+notes: No valuation was disclosed. The Series D first close in December 2025 was led by NTT Group with Qatar Investment Authority as co-lead. TGC Square (backed by SK Square), Artemis Ventures and Sumitomo Mitsui Trust Bank also joined the equity part; Mizuho Securities and Nomura Securities arranged the debt.
