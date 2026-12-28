@@ -1,0 +1,23 @@
+date: 2026-12-24
+date_precision: day
+title: Dutch court bars Meta from selling its camera glasses in the Netherlands
+label: "Meta glasses ban (NL)"
+organization: Amsterdam District Court
+product:
+  - Meta glasses
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: In interim proceedings brought by the Consumentenbond and the foundations Offlimits and Firewall, the Amsterdam District Court banned Meta from offering its camera glasses in the Netherlands with immediate effect and barred it from processing recordings of Dutch residents made with them, including for training AI models. Meta faces penalties of €100,000 a day, up to €10 million, if it does not comply from January 18, 2027.
+tags:
+  - wearables
+  - privacy
+  - gdpr
+  - eu
+source_url: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden
+source_type: primary
+secondary_sources:
+  - https://nos.nl/artikel/2645268-mag-je-nog-op-straat-filmen-met-een-meta-bril-zes-vragen-over-het-verbod
+verification: verified
+notes: Judgments ECLI:NL:RBAMS:2026:12601 and ECLI:NL:RBAMS:2026:12602. The court found that the discreet design and the weak recording light make covert filming easy, and that Meta did not explain a legal basis under the GDPR for processing uploaded recordings and data from the glasses' AI assistant. Claims against Luxottica were rejected as insufficiently substantiated. Per NOS, Meta will appeal, the ban stays in force meanwhile, glasses already sold may still be used, and the request to disable recording on them was rejected.
