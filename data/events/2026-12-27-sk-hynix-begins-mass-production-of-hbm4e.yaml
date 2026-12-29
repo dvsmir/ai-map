@@ -1,0 +1,22 @@
+date: 2026-12-27
+date_precision: day
+title: SK hynix begins mass production of HBM4E memory
+label: "SK hynix HBM4E"
+organization: SK hynix
+product:
+  - HBM4E
+category: infrastructure
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: SK hynix finished developing HBM4E, the next generation of high-bandwidth memory for AI accelerators, and started mass production with an 8-high, 32GB stack of 32Gb DRAM dies, running at over 16Gbps per pin with more than 20% better power efficiency than HBM4. It moved production ahead of schedule because customer demand shifted toward 8-high stacks.
+tags:
+  - memory
+  - chips
+  - korea
+source_url: https://news.skhynix.com/en/mass-production-hbm4e/
+source_type: primary
+secondary_sources:
+  - https://www.morningstar.com/news/pr-newswire/20261226cn26747/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e
+verification: verified
+notes: Built on SK hynix's sixth-generation 10nm-class (1c) DRAM with a 12nm base die and MR-MUF packaging; the 8-high part has been qualified with major Big Tech customers. A 12-high, 48GB HBM4E has been sampling since June 2026 without a mass production date. Samsung is reported to target HBM4E mass production in the first half of 2027.

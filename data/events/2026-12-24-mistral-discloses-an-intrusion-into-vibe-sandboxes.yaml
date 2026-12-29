@@ -1,0 +1,22 @@
+date: 2026-12-24
+date_precision: day
+title: Mistral discloses an intrusion into Mistral Vibe sandboxes
+label: "Mistral Vibe intrusion"
+organization: Mistral AI
+product:
+  - Mistral Vibe
+category: safety_security
+event_type: incident
+significance: 1
+is_developer_tooling: true
+description: Mistral told affected customers that an unidentified third party had reached a limited number of Vibe sandboxes, the temporary cloud workspaces where its agents run, in November; sandboxes created on November 3 and 4 were among them. Code from connected GitHub repositories, uploaded files, session history and any secrets left in those sandboxes may have been exposed, and Mistral could not say what, if anything, was copied.
+tags:
+  - security
+  - coding-agents
+  - breach
+source_url: https://www.lalibre.be/dernieres-depeches/2026/12/27/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-RZYPTXRLSBCMHHQGRK4VVK7GBQ/
+source_type: press
+secondary_sources:
+  - https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/
+verification: verified
+notes: The date is that of Mistral's email to affected users, as reported by AFP (via La Libre, December 27) and ActuIA. Mistral confirmed the incident to AFP, saying the access was contained within a few hours, the stolen credentials were revoked, the affected sandboxes were decommissioned and customers were notified directly; it did not say how many users were affected or how the intruder got in. It asked users to rotate passwords and keys that may have been in a sandbox. As of December 27 the incident was not on Mistral's security advisories page (docs.mistral.ai/resources/security-advisories), and Mistral issued no press release. The report was first published by cyberattaque.org. Unrelated to the May 2026 TanStack supply-chain attack on Mistral's SDK packages.

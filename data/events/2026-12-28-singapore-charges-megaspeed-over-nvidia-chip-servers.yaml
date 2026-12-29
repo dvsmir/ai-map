@@ -1,0 +1,22 @@
+date: 2026-12-28
+date_precision: day
+title: Singapore charges Megaspeed over servers containing Nvidia chips
+label: "Megaspeed charged (SG)"
+organization: Singapore Police Force
+product:
+  - Megaspeed
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: Singapore charged Megaspeed International, the cloud firm at the centre of the Nvidia chip-diversion investigations, with two offences under its law on the benefits of serious crimes, for conspiring with Aperia International to illegally transfer 576 servers containing Nvidia chips, worth about US$161.84 million, to Superphi. It is the seventh company charged in the case, alongside five individuals.
+tags:
+  - chips
+  - export-controls
+  - nvidia
+source_url: https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct
+source_type: primary
+secondary_sources:
+  - https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
+verification: verified
+notes: The charges are under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992, read with the Penal Code. Investigations are ongoing; Megaspeed has denied wrongdoing and Nvidia is not a defendant. Per TechCrunch, the Singapore case is separate from the US export investigation.

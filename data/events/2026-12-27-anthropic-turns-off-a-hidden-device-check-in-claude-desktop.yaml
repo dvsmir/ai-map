@@ -1,0 +1,24 @@
+date: 2026-12-27
+date_precision: day
+title: Anthropic turns off a hidden device check in Claude Desktop after researchers find it
+label: "Claude Desktop device check"
+organization: Anthropic
+product:
+  - Claude Desktop
+category: safety_security
+event_type: incident
+significance: 1
+is_developer_tooling: false
+description: A fraud-prevention test that ran in Claude Desktop from December 15 to 27 collected hashed device identifiers, hardware details, security and network settings (including VPN or proxy use) and whether the machine was managed or remotely accessed, on fewer than 10% of Free, Pro, Max and Ultra accounts using the app. Anthropic switched it off after a researcher published what the module, called Umber Finch, queried; it says the check did not read chats, documents or typing and that it is deleting the data.
+tags:
+  - privacy
+  - security
+  - desktop-app
+source_url: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+source_type: primary
+secondary_sources:
+  - https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/
+  - https://blog.gridinsoft.com/umber-finch-claude-desktop/
+verification: verified
+tools: [claude-desktop]
+notes: Anthropic says the test targeted bulk-created fake accounts resold to banned users or people in unsupported regions. It did not run on Team, Enterprise, API or Claude for Government accounts, or in Claude Code in the terminal; related code in the iOS and Android apps is off, with removal updates to follow. Anthropic acknowledges the code was broader than the test needed. Fixed builds are 20.3155.2 (Stable), 20.9373.0 (Latest) and 19.39161.8 (Staggered). Per Gridinsoft, a LiteLoaderCC researcher saw the check run on December 25 and found 153 system queries producing a 136-field report; an Anthropic engineer, Addy Osmani, said on X on December 27 that the test was off.

@@ -1,0 +1,20 @@
+date: 2026-12-25
+date_precision: day
+title: OpenAI claims a proof of the full Birch and Swinnerton-Dyer conjecture
+label: "OpenAI full BSD claim"
+organization: OpenAI
+category: research_benchmark
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Eight model-generated preprints added to OpenAI's math repository claim the strong form of the Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field, the order of vanishing of its L-function at 1 equals its rank and the leading coefficient matches the predicted formula, which covers the Millennium Prize problem. A Lean formalization covers the headline statement; no outside mathematician has confirmed the proof.
+tags:
+  - math
+  - research
+  - lean
+source_url: https://github.com/openai/math/tree/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026
+source_type: primary
+secondary_sources:
+  - https://github.com/openai/math/blob/main/lean/docs/387.md
+verification: verified
+notes: Listed as family 387 in the repository's history under December 25, 2026, with a separate paper on the strong conjecture for elliptic curves over Q, four papers on a new "synthetic arithmetic cohomology", one on Artin holomorphy and one on the equivariant conjecture for Artin twists. Per the Lean scope page, the formalization proves the full formula for elliptic curves over Q and the Formal Conjectures statement, and the Artin-twisted result gives the order but not the leading coefficient. Extends the rank-only claim of December 19 (2026-12-19-openai-claims-a-proof-of-the-birch-swinnerton-dyer-rank-conjecture), which left the leading coefficient open. Clay rules require publication and two years of scrutiny before a prize can be considered.

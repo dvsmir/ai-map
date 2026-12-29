@@ -1,0 +1,20 @@
+date: 2026-12-29
+date_precision: day
+title: Ant Group-founded Robbyant raises $840M Series A for robot foundation models
+label: "Robbyant $840M"
+organization: Robbyant
+category: funding
+event_type: funding
+significance: 1
+is_developer_tooling: false
+description: Robbyant, the embodied AI company founded by Ant Group in December 2024, raised 6 billion yuan (about $840 million) in a Series A from more than 20 strategic and financial investors, mainly to develop its embodied-native foundation models for robots and speed up their commercial deployment. No valuation was disclosed.
+tags:
+  - robotics
+  - physical-ai
+  - china
+source_url: https://kfgo.com/2026/12/28/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round/
+source_type: press
+secondary_sources:
+  - https://www.techinasia.com/news/chinese-robot-ai-startup-robbyant-raises-840m-series
+verification: verified
+notes: Reuters story datelined Hong Kong, December 29, republished by KFGO; Robbyant announced the round in a statement, which was not found on robbyant.com. Per Tech in Asia, Robbyant aims at "one brain for all robots" and works with robot makers Ti5 and Leju Robotics on loading, sorting and service tasks. Earlier reports had Robbyant targeting about 1.5 billion yuan in its first external round.

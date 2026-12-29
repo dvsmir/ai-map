@@ -1,0 +1,24 @@
+date: 2026-12-27
+date_precision: day
+title: Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon
+label: "Gemini crypto safeguards"
+organization: Google DeepMind
+product:
+  - Gemini Carbon
+  - Gemini Neon
+category: safety_security
+event_type: update
+significance: 1
+is_developer_tooling: false
+description: Google DeepMind began rolling out model-level safeguards on its latest Gemini models, Carbon and Neon, that refuse help with breaking widely used cryptographic schemes, weakening the hardness assumptions behind them, or narrowing complexity-class gaps in ways that affect cryptography. Google is also updating its Generative AI Prohibited Use Policy to ban using its models to reduce the security of widely used cryptography.
+tags:
+  - cybersecurity
+  - cryptography
+  - safety
+source_url: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+source_type: primary
+secondary_sources:
+  - https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/
+verification: verified
+tools: [gemini-carbon, gemini-neon]
+notes: Follows the December 2 advisory from the NSA, CISA and the Office of the National Cyber Director urging a faster move to post-quantum cryptography (2026-12-02-nsa-and-eight-tech-firms-urge-faster-move-to-post-quantum-cr) and Anthropic's similar ban (2026-12-08-anthropic-bars-using-claude-to-break-cryptography). Porting code to post-quantum cryptography, security reviews, defensive operations, textbook study of cryptanalysis and generating and checking proofs stay allowed; Google acknowledges the guardrails can cause unnecessary refusals.
