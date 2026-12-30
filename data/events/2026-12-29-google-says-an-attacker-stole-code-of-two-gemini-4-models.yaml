@@ -1,0 +1,25 @@
+date: 2026-12-29
+date_precision: day
+title: Google says an attacker stole code of its Gemini 4 Hydrogen and Carbon models
+label: "Gemini code theft"
+organization: Google
+product:
+  - Gemini Carbon
+  - Gemini Hydrogen
+category: safety_security
+event_type: incident
+significance: 2
+is_developer_tooling: false
+description: Google disclosed that on December 24 and 25 an attacker used a vulnerability involving an employee credential to get into a standalone cloud testing environment that hosts Gemini models, and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google found no model tampering, insider involvement or access to customer, user or training data, and no sign that other models, including unreleased ones, were reached.
+tags:
+  - security
+  - breach
+  - model-theft
+source_url: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+source_type: primary
+secondary_sources:
+  - https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach
+  - https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models
+verification: verified
+tools: [gemini-carbon, gemini-hydrogen]
+notes: Written by Heather Adkins (VP, Security Engineering) and Chris Betz (CISO, Google Cloud). Google blocked the access, is working with law enforcement to identify the attacker, and says it sees many attempts to access, distill or exfiltrate model code at Google and other labs. Per TNW, Alphabet reported the theft to the SEC as a material cybersecurity incident, and Google did not say whether weights were taken; SiliconANGLE cites Reuters that it is the first theft of LLM code from a major AI lab.

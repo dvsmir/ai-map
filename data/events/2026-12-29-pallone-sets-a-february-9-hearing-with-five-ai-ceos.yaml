@@ -1,0 +1,20 @@
+date: 2026-12-29
+date_precision: day
+title: Incoming House Energy and Commerce chair sets a February 9 hearing with five AI CEOs
+label: "AI CEOs hearing set"
+organization: US Congress
+category: policy
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Frank Pallone, incoming chair of the House Energy and Commerce Committee, scheduled a February 9, 2027 hearing with Dario Amodei (Anthropic), Sundar Pichai (Google and Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI) and Elon Musk (SpaceX), saying Americans want Congress to set rules of the road for AI.
+tags:
+  - congress
+  - regulation
+source_url: https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos
+source_type: primary
+secondary_sources:
+  - https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html
+  - https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-ai-ceos-hearing
+verification: verified
+notes: Pallone first announced a hearing with frontier AI CEOs on December 16, to be held once Democrats take control of the House; this release names the date and the five CEOs. Per CNBC, Senator Bernie Sanders separately asked tech leaders by letter to testify publicly.

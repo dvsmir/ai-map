@@ -1,0 +1,23 @@
+date: 2026-12-29
+date_precision: day
+title: Entrust acquires PlainID to build an authorization layer for AI agents
+label: "Entrust × PlainID"
+organization: Entrust / PlainID
+product:
+  - PlainID
+category: m_and_a
+event_type: acquisition
+significance: 1
+is_developer_tooling: false
+description: Identity security company Entrust bought PlainID, whose policy-based runtime authorization decides in real time what human, machine and AI agent identities may access and do, to build an Agentic Trust Layer that combines it with Entrust's identity and cryptographic security. PlainID secures more than 35 million identities and handles billions of authorization decisions a day; terms were not disclosed.
+tags:
+  - security
+  - agents
+  - identity
+source_url: https://www.plainid.com/news/entrust-acquires-plainid-to-build-the-agentic-trust-layer/
+source_type: primary
+secondary_sources:
+  - https://www.entrust.com/company/newsroom/entrust-acquires-plainid
+  - https://insight.tmcnet.com/insight/ai-agent-security-drives-entrusts-acquisition-of-plainid-bd87b9
+verification: verified
+notes: The deal has closed. PlainID, founded in 2014, has about 100 employees in Israel, the US and the UK, who join Entrust to lead the work; it builds on the Agentic AI Trust Accelerator Entrust started in July. Calcalist estimated the price at about $250 million (per TMCnet), unconfirmed by either company. Advisers were Moelis, Latham & Watkins and Herzog for Entrust, and Piper Sandler and Meitar for PlainID. Entrust's own newsroom page refused automated access in this run.

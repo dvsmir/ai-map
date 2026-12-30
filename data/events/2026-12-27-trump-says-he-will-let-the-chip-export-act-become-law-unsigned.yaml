@@ -1,0 +1,23 @@
+date: 2026-12-27
+date_precision: day
+title: Trump says he will not sign the chip export bill but will let it become law
+label: "Trump won't sign chip act"
+organization: US Government
+product:
+  - Export Controls Modernization Act of 2026
+category: policy
+event_type: regulation
+significance: 1
+is_developer_tooling: false
+description: In a social media post, President Trump reversed his Christmas Eve pledge and said he will neither sign nor veto the Export Controls Modernization Act, which Congress passed unanimously in the Senate and 331-0 in the House, so it takes effect without his signature. He called it unnecessary and said it would damage relations with China, hurt American farmers and push China to speed up its own chip production.
+tags:
+  - export-controls
+  - chips
+  - china
+source_url: https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507
+source_type: press
+secondary_sources:
+  - https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china
+  - https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846
+verification: verified
+notes: Follows 2026-12-21-house-passes-the-export-controls-modernization-act. The statement was a post on Truth Social, which was not opened in this run. Per ABC, the act bars licenses for "restricted" chips such as Nvidia's Blackwell to Chinese companies, allows "covered" chips such as the H200 with 15 days' notice to Congress, limits Chinese access through cloud providers and requires tracking of advanced data center chips shipped abroad. Gizmodo, from the bill reaching the President on December 22, puts the date it becomes law at January 2.

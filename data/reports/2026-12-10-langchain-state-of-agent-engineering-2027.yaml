@@ -1,0 +1,15 @@
+date: 2026-12-10
+date_note: The report page gives no publication date; LangChain's December newsletter, dated December 10, announced it as out. The survey closed December 7.
+title: 2027 State of Agent Engineering
+publisher: LangChain
+url: https://www.langchain.com/state-of-agent-engineering
+secondary_sources:
+  - https://langchain.com/blog/december-2026-langchain-newsletter
+kind: survey
+basis: Survey of 1,106 professionals building agents, fielded November 3 to December 7, 2026; compared with the previous edition (1,340 responses, November 18 to December 2, 2025).
+findings:
+  - text: 33% name security and compliance as the top blocker to putting agents in production, up from 16% a year earlier, making it the most common blocker.
+  - text: 87% of teams run evals, up from 71%, and 70% use LLM judges, more than use human review.
+  - text: Only 31% use production data to catch regressions and 23% to build online evals; just 12% are very confident they would quickly notice a meaningful quality drop in production, and 36% are not confident.
+  - text: 41% say business logic takes the most engineering time before launch; after launch, evals and observability take the most, and 56% bring subject-matter experts into eval workflows.
+notes: LangChain sells the LangSmith tracing and eval platform, so its respondents lean towards teams that already build agents with its tools.
