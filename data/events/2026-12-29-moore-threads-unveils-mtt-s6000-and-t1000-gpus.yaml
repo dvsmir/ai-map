@@ -1,0 +1,24 @@
+date: 2026-12-29
+date_precision: day
+title: Moore Threads unveils its MTT S6000 training GPU and MTT T1000 inference card
+label: "Moore Threads S6000"
+organization: Moore Threads
+product:
+  - MTT S6000
+  - MTT T1000
+category: infrastructure
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: Chinese GPU maker Moore Threads showed the MTT S6000, successor to its S5000 flagship with three times its AI compute and FP4 to FP64 support, and the MTT T1000 PCIe inference card, whose 32-card C32 supernode offers 28 PFLOPS and 6TB of unified memory. It also described a 16-GPU SGX6000H server, a 256-GPU C256 supernode and a design for a 100,000-GPU cluster it says could train models of about 10 trillion parameters.
+tags:
+  - chips
+  - gpu
+  - china
+source_url: https://ysk.hk/en/news/2753/moore-threads-filing-on-29-december-the-company-released-its-next-flagship-gpu-the-mtt-s6000-and-its-data-centre-inference-gpu-the-mtt-t1000-the-filing-says-the-new-products-are-st
+source_type: press
+secondary_sources:
+  - https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF
+  - https://ai.info/news/moore-threads-s6000-t1000-training-inference-gpus
+verification: verified
+notes: Announced at the 2026 MUSA Developer Conference and in a voluntary stock-exchange disclosure (No. 2026-048, the cninfo PDF, which could not be read as text in this run). The disclosure says the products are still in technical alignment and order talks with key customers, have produced no sales revenue, and that the cluster design awaits commercial validation. Performance claims come from the company with test models and comparison products it chose, such as 106% of an unnamed international flagship supernode's throughput training Kimi K3.1 Pro. The MTT S180 and MTT X500 cards were also shown; no prices or ship dates were given.

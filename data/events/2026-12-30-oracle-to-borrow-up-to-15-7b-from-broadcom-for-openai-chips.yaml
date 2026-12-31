@@ -1,0 +1,20 @@
+date: 2026-12-30
+date_precision: day
+title: Oracle arranges to borrow up to $15.7B from Broadcom for OpenAI's Jalapeño chips
+label: "Oracle $15.7B chip loan"
+organization: Oracle / Broadcom / OpenAI
+product:
+  - Jalapeño
+category: infrastructure
+event_type: partnership
+significance: 1
+is_developer_tooling: false
+description: Oracle and Broadcom disclosed matching terms in SEC filings for a loan of up to $15.7 billion from Broadcom, which The Information reported is to buy OpenAI's custom Jalapeño inference chips that Oracle would lease to OpenAI. Oracle can draw on it through March 2029 at a fixed 5.5% a year, repaying each draw over five years.
+tags:
+  - chips
+  - financing
+  - data-centers
+source_url: https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html
+source_type: press
+verification: verified
+notes: Neither filing names the counterparty or the chips; the link to OpenAI's Jalapeño chip is from The Information, citing two people familiar with the deal, as reported by CNBC. Oracle reported no borrowings under the facility as of November 30, and the total chip purchase could exceed the loan. OpenAI and Broadcom unveiled Jalapeño, OpenAI's first custom chip, in June 2026. Separately, The Information reported OpenAI is in talks with SB Energy to deploy about 300 MW of Jalapeño chips.

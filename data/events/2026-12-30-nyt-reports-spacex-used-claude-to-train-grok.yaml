@@ -1,0 +1,24 @@
+date: 2026-12-30
+date_precision: day
+title: New York Times reports that SpaceX used Claude to help train Grok
+label: "Claude used to train Grok"
+organization: SpaceX / Anthropic
+product:
+  - Grok
+  - Claude
+category: safety_security
+event_type: incident
+significance: 1
+is_developer_tooling: false
+description: The New York Times, citing more than a dozen current and former employees and internal memos, reported that SpaceX teams compared Grok with Claude for over a year and at times used Claude's answers as training data, which Anthropic's terms forbid, including a project to collect a million step-by-step Claude coding examples that stopped at about 100,000. After Anthropic complained, the Grok training team lost access and Anthropic gained the right to audit SpaceX's use of its models.
+tags:
+  - distillation
+  - terms-of-service
+  - spacex
+source_url: https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation
+source_type: press
+secondary_sources:
+  - https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
+  - https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/
+verification: verified
+notes: The NYT article itself (paywalled) was not opened; facts are from TNW and The Decoder, which summarize it. Per the report, engineers kept using Claude through personal accounts and third-party providers after access was cut, and SpaceX shut the projects down in November; Tesla staff and some SpaceX engineers regained access days later. Anthropic declined to comment. Elon Musk disputed the account on X, saying he cut off Claude himself over "tainted data" and that the amount used was "microscopic" next to about 130 trillion training tokens, without denying the use. SpaceX is also a major compute supplier to Anthropic.

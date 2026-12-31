@@ -1,0 +1,22 @@
+date: 2026-12-29
+date_precision: day
+title: 1X begins its first NEO humanoid robot deliveries, to friends and family
+label: "1X NEO deliveries"
+organization: 1X
+product:
+  - NEO
+category: consumer_ai
+event_type: milestone
+significance: 1
+is_developer_tooling: false
+description: 1X said it has started delivering its NEO home humanoid to pre-order holders who are friends of the 1X team in the San Francisco Bay Area, with SDK access, and that NEO now runs fully autonomously on its onboard computer without remote operation. Developer units, which need an approved application, follow in 2027 starting in the Bay Area and then Los Angeles; there is no date yet for deliveries to everyone.
+tags:
+  - robotics
+  - humanoid
+  - consumer
+source_url: https://www.1x.tech/discover/1x-delivery-update
+source_type: primary
+secondary_sources:
+  - https://ai.info/news/1x-neo-limited-deliveries-friends-family
+verification: verified
+notes: Within each phase, deliveries go first to buyers near an active 1X service center, then by pre-order number and Early Access status; deposits stay refundable. 1X plans a yearly developer conference from 2027 and a Los Angeles service center in 2027. Per AI.info, 1X has dropped the Expert Mode teleoperation feature, and NEO was listed at $20,000 or $499 a month at its October 2025 launch. 1X says task success still varies with complexity and environment.

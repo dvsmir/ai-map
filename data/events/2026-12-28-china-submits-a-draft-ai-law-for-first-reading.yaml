@@ -1,0 +1,24 @@
+date: 2026-12-28
+date_precision: day
+title: China submits its first comprehensive draft AI law for a first reading
+label: "China draft AI law"
+organization: National People's Congress
+product:
+  - Artificial Intelligence Law (draft)
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: A draft artificial intelligence law with six chapters and 81 articles went to the National People's Congress Standing Committee for its first reading at the committee's 26th session, which runs through December 31. It would set up a national coordination body, manage AI safety risks across the full life cycle with tiered and categorized oversight, set ethics and safety rules for key technologies and define liability.
+tags:
+  - china
+  - regulation
+  - legislation
+source_url: https://english.news.cn/20261228/4bca4c36ca1e419ea215b8d95c5b98c7/c.html
+source_type: press
+secondary_sources:
+  - https://global.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html
+  - https://scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law
+  - https://ai.info/news/china-draft-ai-law-first-legislative-review
+verification: verified
+notes: Source is Xinhua, China's state news agency; the NPC's own site was not checked in this run. The draft also covers support for innovation across the industrial chain, assessment of AI's social impact and international cooperation on AI rules. Chinese draft laws usually go through public consultation and more readings before a vote, so the law is not in force. China's earlier AI rules were narrower, on generative AI services (2023) and labeling of AI-generated content (2025).

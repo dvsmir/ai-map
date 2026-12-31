@@ -1,0 +1,24 @@
+date: 2026-12-29
+date_precision: day
+title: OpenBMB releases MiniCPM-o 5.5, a full-duplex omni model, as open weights
+label: "MiniCPM-o 5.5"
+organization: OpenBMB
+product:
+  - MiniCPM-o 5.5
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: OpenBMB published the weights and code of MiniCPM-o 5.5 under Apache 2.0, a mixture-of-experts model with about 35B total and 3B active parameters that takes text, images, audio and video and answers in text and speech, listening while it speaks and calling tools. OpenBMB says new expert scheduling cuts memory use by 82% (42.4 to 7.58 GiB) so it runs in real time on an M4 iPad, and reports 86.4 on FDB v1.5 and 76.6 on Omni-StreamingEval.
+tags:
+  - open-weights
+  - multimodal
+  - speech
+  - china
+source_url: https://github.com/OpenBMB/MiniCPM-o
+source_type: primary
+secondary_sources:
+  - https://huggingface.co/openbmb/MiniCPM-o-5_5
+  - https://ai.info/news/openbmb-minicpm-o-5-5-open-weights
+verification: verified
+notes: The repository's news list dates the open-source release (weights, blog and deployment guides) December 29 and the API release December 23. Quantized GGUF, AWQ and GPTQ versions are provided, with support in Transformers, vLLM-Omni, SGLang-Omni and llama.cpp-omni. The model card's comparison wording does not fully match its own table (its FDB v3 score of 60.0 is below the 61.5 it lists for Doubao-Seed-Realtime-1.0).
