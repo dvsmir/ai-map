@@ -34,9 +34,9 @@ pricing:
 pricing_source: https://www.litellm.ai/
 numbers:
   - label: GitHub stars
-    value: 65.4k
+    value: 66.5k
     source: https://github.com/BerriAI/litellm
-    as_of: 2026-12-21
+    as_of: 2027-01-01
   - label: PyPI downloads in the last month
     value: 126.6M
     source: https://docs.litellm.ai/
@@ -51,4 +51,4 @@ monitor:
   tier: watch
   sources:
     - { type: github_releases, repo: BerriAI/litellm }
-reviewed: 2026-12-21
+reviewed: 2027-01-01

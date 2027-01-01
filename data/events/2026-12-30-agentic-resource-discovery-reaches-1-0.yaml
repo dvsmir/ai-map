@@ -1,0 +1,25 @@
+date: 2026-12-30
+date_precision: day
+title: Agentic Resource Discovery reaches 1.0, with Hugging Face's Banyan data index built on it
+label: "ARD 1.0"
+organization: Hugging Face
+product:
+  - Agentic Resource Discovery
+  - Banyan
+category: protocol_standard
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: Version 1.0 of Agentic Resource Discovery (ARD), an Apache-2.0 protocol that lets an agent search at runtime for MCP servers, A2A agents, skills, APIs and now datasets, settles on AI Catalog entries with publisher-bound identifiers and trust metadata, typed JSON-LD metadata and federation over a plain HTTP search endpoint. Hugging Face also hosts Banyan, an ARD discovery service that indexes more than 125,000 public statistical variables and is reachable over MCP without an API key.
+tags:
+  - agents
+  - standards
+  - mcp
+  - open-data
+source_url: https://huggingface.co/blog/agentic-resource-discovery
+source_type: primary
+secondary_sources:
+  - https://agenticresourcediscovery.org
+  - https://github.com/ards-project/ard-spec
+verification: verified
+notes: ARD first appeared in June 2026 together with Hugging Face's hf discover (https://huggingface.co/blog/agentic-resource-discovery-launch); the repository keeps the earlier v0.9 text. The project site lists a working group with participants from Microsoft, Google, Hugging Face and GoDaddy, among others. Banyan indexes descriptions of data sources in the Open Knowledge Format rather than copies of the tables, including 48,299 US Census and 8,000+ SEC EDGAR variables; in the post's test of 18 multi-step questions it cut average wall time by 65% and inference cost by 50%. The post is by Shaun Smith and Ramanathan V. Guha.

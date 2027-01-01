@@ -51,9 +51,9 @@ pricing:
 pricing_source: https://github.com/harbor-framework/harbor
 numbers:
   - label: GitHub stars
-    value: 8.2k
+    value: 8.6k
     source: https://github.com/harbor-framework/harbor
-    as_of: 2026-12-21
+    as_of: 2027-01-01
 aliases:
   - Harbor
   - Harbor framework
@@ -62,4 +62,4 @@ monitor:
   sources:
     - { type: github_releases, repo: harbor-framework/harbor }
     - { type: changelog_page, url: "https://docs.harborframework.com/news" }
-reviewed: 2026-12-21
+reviewed: 2027-01-01

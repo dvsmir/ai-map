@@ -25,9 +25,9 @@ pricing:
 pricing_source: https://github.com/anthropics/claude-agent-sdk-python
 numbers:
   - label: GitHub stars (Python SDK)
-    value: 8.8k
+    value: 8.9k
     source: https://github.com/anthropics/claude-agent-sdk-python
-    as_of: 2026-12-21
+    as_of: 2027-01-01
 aliases:
   - Claude Agent SDK
   - Claude Code SDK
@@ -35,4 +35,4 @@ monitor:
   tier: watch
   sources:
     - { type: github_releases, repo: anthropics/claude-agent-sdk-python }
-reviewed: 2026-12-21
+reviewed: 2027-01-01

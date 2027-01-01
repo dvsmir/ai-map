@@ -1,0 +1,24 @@
+date: 2026-12-28
+date_precision: day
+title: Anonymous Lean repository claims a proof of Langlands reciprocity for GL(n) over number fields
+label: "Langlands GL(n) claim"
+organization: constantterm
+product:
+  - gln
+category: research_benchmark
+event_type: announcement
+significance: 1
+is_developer_tooling: false
+description: An anonymous GitHub account, constantterm, published an Apache-2.0 Lean library of more than 18 million lines whose challenge file states Langlands reciprocity for GL(n) over number fields, along with the Ramanujan and Selberg conjectures for the same groups; only the GL(1) case had been proved before. An independent audit by MIT mathematician Andrew Sutherland passed six of eight checks on the 3,858 challenge theorems and rejected none, but it cannot show that the formal statements mean what their names say.
+tags:
+  - math
+  - lean
+  - formal-verification
+source_url: https://github.com/constantterm/gln
+source_type: primary
+secondary_sources:
+  - https://math.mit.edu/~drew/gln/
+  - https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/
+  - https://www.techtimes.com/articles/333168/20261230/anonymous-langlands-proof-clears-five-eight-mit-checks-math-terms-author-wrote.htm
+verification: candidate
+notes: The repository does not show its posting date; press reports say it appeared on December 29, but Sutherland's audit log records its first check on December 28 at 19:19 UTC, so the earlier date is used. The README is signed "anonymous", names no AI tool and has no accompanying paper; SiliconANGLE says the author reportedly used AI. Two checkers gave no verdict because the 99.7 GB export was too large. Speculation about Anthropic mathematician Levent Alpöge (2026-11-20-claude-assisted-proof-of-the-riemann-hypothesis) rests on a file comment and thousands of files matching his earlier release; he has not claimed the work, and Anthropic has not commented. Sutherland ran the audit with Claude Code.

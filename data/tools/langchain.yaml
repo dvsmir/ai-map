@@ -30,13 +30,13 @@ pricing:
 pricing_source: https://github.com/langchain-ai/langchain
 numbers:
   - label: GitHub stars
-    value: 151k
+    value: 151.4k
     source: https://github.com/langchain-ai/langchain
-    as_of: 2026-12-21
+    as_of: 2027-01-01
   - label: GitHub stars (LangGraph)
-    value: 46.6k
+    value: 47.1k
     source: https://github.com/langchain-ai/langgraph
-    as_of: 2026-12-21
+    as_of: 2027-01-01
   - label: Monthly open-source downloads (LangChain, all packages)
     value: 350M+
     source: https://www.langchain.com/
@@ -50,4 +50,4 @@ monitor:
   sources:
     - { type: github_releases, repo: langchain-ai/langchain }
     - { type: github_releases, repo: langchain-ai/langgraph }
-reviewed: 2026-12-21
+reviewed: 2027-01-01

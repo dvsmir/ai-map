@@ -1,0 +1,23 @@
+date: 2027-01-01
+date_precision: day
+title: New York's RAISE Act for frontier AI developers takes effect
+label: "NY RAISE Act in force"
+organization: State of New York
+product:
+  - RAISE Act
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: New York's Responsible AI Safety and Education Act now applies to developers that have trained a model with more than 10^26 operations, who must report critical safety incidents within 72 hours (24 hours when there is imminent risk of death or serious injury). Those with over $500 million in annual revenue must also publish a safety framework, file a disclosure statement and pay assessments to develop, deploy or operate a frontier model in the state.
+tags:
+  - regulation
+  - new-york
+  - frontier-ai
+source_url: https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20260921
+source_type: primary
+secondary_sources:
+  - https://www.dfs.ny.gov/digit/Frontier-Developers
+  - https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027
+verification: verified
+notes: The law is overseen by the Office of Digital Innovation, Governance, Integrity and Trust (DIGIT) within the Department of Financial Services, which receives incident reports and quarterly summaries of catastrophic-risk assessments, publishes a yearly report and can make rules; registration of large developers began in November 2026 (DFS release of September 21, 2026). Per Wiley, the original law was signed on December 19, 2025 and the final version as a chapter amendment on March 27, 2026; the Attorney General can seek up to $1 million for a first violation and $3 million for later ones, DIGIT can fine $1,000 a day for a missing disclosure statement, and there is no private right of action.
