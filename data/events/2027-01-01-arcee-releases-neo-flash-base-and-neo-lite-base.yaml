@@ -1,0 +1,24 @@
+date: 2027-01-01
+date_precision: day
+title: Arcee releases Neo-Flash-Base and Neo-Lite-Base as open weights
+label: "Arcee Neo bases"
+organization: Arcee AI
+product:
+  - Neo-Flash-Base
+  - Neo-Lite-Base
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: Arcee published two pretrained mixture-of-experts base models, Neo-Flash-Base with 426B total and about 7B active parameters, trained on 18 trillion tokens with looped middle layers and a 512K context, and Neo-Lite-Base with 206B total and 4B active parameters, trained on 65 trillion tokens, which Arcee calls the largest reported training budget for an open-weight language model.
+tags:
+  - open-weights
+  - base-model
+  - mixture-of-experts
+source_url: https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base
+source_type: primary
+secondary_sources:
+  - https://huggingface.co/arcee-ai/Neo-Flash-Base
+  - https://huggingface.co/arcee-ai/Neo-Lite-Base
+verification: verified
+notes: Neo-Flash-Base is released under the OpenMDW License 1.1 (per its Hugging Face page) and was trained in about 19 days on 2,016 Nvidia GB300 GPUs; counting the extra passes through looped layers it uses 13.19B weight activations per token. Arcee says it scores 5.16 points above its Trinity Large on its code evaluation suite with about 24% less training compute, and that looping adds 2.0 to 4.7 points on its 69-task base-model suite. No instruct versions were announced.

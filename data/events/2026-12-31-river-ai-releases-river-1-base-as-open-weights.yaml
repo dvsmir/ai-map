@@ -1,0 +1,23 @@
+date: 2026-12-31
+date_precision: day
+title: River AI releases River-1-Base, a 2.66-trillion-parameter open-weight base model
+label: "River-1-Base"
+organization: River AI
+product:
+  - River-1-Base
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: false
+description: River AI, the startup of xAI co-founder Igor Babuschkin, published the weights of River-1-Base, a pretrained mixture-of-experts model with 2.66 trillion parameters, 52.8 billion active per token and a native 1M-token context, trained on 15.42 trillion tokens. River puts the run at about 1.38 million GB300 GPU-hours on 2,304 GPUs, roughly $7.5 million, by a team of four in about 60 days.
+tags:
+  - open-weights
+  - base-model
+  - mixture-of-experts
+source_url: https://river.ai/river-1-base
+source_type: primary
+secondary_sources:
+  - https://huggingface.co/riverai-org/River-1-Base
+  - https://traictory.com/news/2027-01-01-river-1-base-open-weights
+verification: verified
+notes: It is a base model only, with no instruct or chat version; post-training is offered through the River API (SFT, RL, distillation) on River Cloud or in a customer's own cluster. The River Open Model License allows commercial use, fine-tuning, distillation and redistribution, but derivatives must carry "River" in their name. The weights are 254 safetensors shards, 5.32 TB in BF16. River's self-reported comparisons against DeepSeek-V4-Pro-Base include SWE-bench Verified (functional) 59.91% vs 44.40% and GPQA Diamond 57.07% vs 51.52%; it trails on SimpleQA and TriviaQA.

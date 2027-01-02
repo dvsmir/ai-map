@@ -1,0 +1,23 @@
+date: 2026-12-30
+date_precision: day
+title: China Telecom releases Xing4.1-Flash as open weights
+label: "Xing4.1-Flash"
+organization: China Telecom
+product:
+  - Xing4.1-Flash
+category: open_weights_model
+event_type: release
+significance: 1
+is_developer_tooling: true
+description: China Telecom's AI unit published Xing4.1-Flash under Apache 2.0, a mixture-of-experts model for coding and agent work with 285B total and 17B active parameters and a native 1M-token context, trained on 8,192 Huawei Ascend 910C chips with MindSpore. Its model card reports 50 on Terminal-Bench 4.1 and 73.5% on DeepSWE v1.1.
+tags:
+  - open-weights
+  - coding
+  - china
+source_url: https://huggingface.co/XingChen-AGI/Xing4.1-Flash
+source_type: primary
+secondary_sources:
+  - https://www.voltable.com/blog/posts/2026-12-30-xing4-1-flash-285b-open-weights/
+  - https://ai.info/news/china-telecom-xing41-flash-open-weights
+verification: candidate
+notes: The model card carries no release date; the date is from Voltable, which says the Hugging Face repository appeared on December 30, and the card lists SGLang support on December 30 and vLLM-Ascend support on December 31. The developer is China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. The card compares it with DeepSeek-V4.1-Flash and GLM-5.3, and reports 65.6 on SWE-Bench ProMax (internal run) and 86.8 on MMLU-Pro; the Terminal-Bench score is taken from the Artificial Analysis leaderboard. Weights come in native MindSpore and converted PyTorch safetensors formats.

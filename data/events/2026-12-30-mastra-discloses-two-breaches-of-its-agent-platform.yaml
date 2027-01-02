@@ -1,0 +1,22 @@
+date: 2026-12-30
+date_precision: day
+title: Mastra discloses two breaches of its agent platform that exposed customer secrets
+label: "Mastra platform breaches"
+organization: Mastra
+product:
+  - Mastra Platform
+category: safety_security
+event_type: incident
+significance: 1
+is_developer_tooling: true
+description: Mastra, maker of the TypeScript agent framework, said attackers breached its hosted platform twice in December. A flaw in the Agent Builder server package allowed remote code execution on servers without authentication and ended in the exposure of customers' unencrypted environment variables, and on December 25 a GitHub App key stolen in the Railway breach gave access to production secrets for about 46 minutes.
+tags:
+  - security
+  - agents
+  - breach
+source_url: https://mastra.ai/blog/december-2026-security-incidents-mastra-platform
+source_type: primary
+secondary_sources:
+  - https://ai.info/news/mastra-two-security-incidents-agent-platform
+verification: verified
+notes: Post by CEO Sam Bhagwat. The first incident began November 30 and was patched by December 1; the attacker used credentials from the servers to reach internal analytics tooling (PostHog), read customer environment variables again on December 3 with a second key, was found again on December 8, and all platform customers were notified on December 15. In the second, the attacker searched for inference provider API keys; credentials were rotated across dozens of services through December 29, with downtime. Mastra now encrypts secrets at rest with per-customer keys and turns on server authentication for every project, and asks all customers to rotate their secrets. It gives no count of affected customers.

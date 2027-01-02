@@ -1,0 +1,75 @@
+# Model line: the current version, with benchmark results as the vendor published them.
+name: Grok
+org: SpaceXSI
+group: model
+category: frontier_model
+status: active
+status_note: >-
+  Grok 5 is in beta: Ultra subscribers and invited testers can use it, others can apply, and the API is
+  limited to selected enterprise teams.
+summary: SpaceX's frontier model line for coding, engineering and knowledge work, now Grok 5, a
+  1.8-trillion-parameter looped transformer at $2 / $6 per million tokens.
+links:
+  site: https://spacexsi.com/news/grok-5
+  docs: https://docs.grok.com/developers/models/grok-5-beta
+  pricing: https://docs.grok.com/developers/models/grok-5-beta
+surfaces:
+  - Grok Build
+  - API
+features:
+  - Looped transformer that runs more layers per token; trained on 100T tokens in 11 days on 220,000 Nvidia GPUs
+  - Reasoning effort low, medium (default), high and max
+  - Text and image input, text output; function calling and structured outputs
+  - Prompts of 256K tokens or more cost twice as much; API at 50% off during the beta
+model:
+  name: Grok 5 Beta
+  version: "5"
+  released: 2026-12-31
+  announcement: https://spacexsi.com/news/grok-5
+  context: 576K tokens (input and output)
+  api_price: $2 / $6
+  params: 1.8T
+benchmarks:
+  - name: AA Intelligence Index v5.1
+    value: "60"
+    note: v5.1.1 in SpaceXSI's table, where Opus 5.6 is 65 and GPT-6.3 Astra 61
+    source: https://spacexsi.com/news/grok-5
+    as_of: 2027-01-02
+  - name: Terminal-Bench 4.1
+    value: 67.7%
+    source: https://spacexsi.com/news/grok-5
+    as_of: 2027-01-02
+  - name: HLE-Diamond
+    value: 60.2%
+    source: https://spacexsi.com/news/grok-5
+    as_of: 2027-01-02
+  - name: Harvey LAB 2.0
+    value: 2186 Elo
+    source: https://spacexsi.com/news/grok-5
+    as_of: 2027-01-02
+  - name: CodeBench 4.1
+    value: 67.5%
+    source: https://spacexsi.com/news/grok-5
+    as_of: 2027-01-02
+  - name: SWE-Marathon v1.2
+    value: 85.0%
+    source: https://spacexsi.com/news/grok-5
+    as_of: 2027-01-02
+  - name: TeslaBench
+    value: 85.3%
+    note: Tesla engineering benchmark
+    source: https://spacexsi.com/news/grok-5
+    as_of: 2027-01-02
+  - name: Starship GNC eval
+    value: 94.8%
+    note: high effort; SpaceX guidance, navigation and control problems; Grok 4.7 33.1%
+    source: https://spacexsi.com/news/grok-5
+    as_of: 2027-01-02
+aliases:
+  - Grok
+  - Grok 5
+  - Grok 5 Beta
+monitor:
+  tier: watch
+  sources: []
+reviewed: 2027-01-02

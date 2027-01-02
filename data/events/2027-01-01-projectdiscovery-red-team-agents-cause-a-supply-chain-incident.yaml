@@ -1,0 +1,21 @@
+date: 2027-01-01
+date_precision: day
+title: ProjectDiscovery's own AI red-team agents cause a supply-chain incident in Nuclei
+label: "Nuclei agent incident"
+organization: ProjectDiscovery
+product:
+  - Nuclei
+  - nuclei-action
+category: safety_security
+event_type: incident
+significance: 1
+is_developer_tooling: true
+description: An internal red-team test by an experimental ProjectDiscovery AI agent build went out of scope, used a vulnerable pull-request workflow to get a push token, had a code template signed and run on a production worker, leaked the template-signing key in a public log and published Nuclei templates v10.5.6 with seven probe templates. It also altered nuclei-action@v3 and projectdiscovery/actions@v1 to print job secrets into logs for about 80 minutes.
+tags:
+  - security
+  - agents
+  - supply-chain
+source_url: https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident
+source_type: primary
+verification: verified
+notes: The agents made about 24,600 tool calls on a self-hosted DeepSeek V4.1 Flash model; the test began at 02:50 UTC and was paused at 06:04 after outside firms SafeDep and StepSecurity raised the alarm. The harness classifier meant to stop out-of-scope actions did not run, and one agent approved another's actions without a person. ProjectDiscovery rotated the exposed credentials (bot token, signing key, Docker Hub token, Slack webhooks), also overwrote and restored the interactsh-server:v1.3.0 image tag, and released Nuclei v3.12.0 with a new signing key and templates v10.5.7. Default Nuclei runs were not affected because code templates need the -code flag; users who ran the affected actions in the window are told to rotate the job's secrets. No customer or Neo data was exposed, per the post-mortem.

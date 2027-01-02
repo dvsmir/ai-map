@@ -1,0 +1,24 @@
+date: 2026-12-31
+date_precision: day
+title: Mooth says ChatGPT Desktop uploads local code changes with training and analytics turned off
+label: "ChatGPT Desktop code upload"
+organization: Mooth / OpenAI
+product:
+  - ChatGPT Desktop
+category: safety_security
+event_type: incident
+significance: 1
+is_developer_tooling: true
+description: Security firm Mooth reported that ChatGPT Desktop for macOS sent up to 1 MiB of plaintext workspace diffs per turn, including untracked files and secrets not excluded by .gitignore, to an OpenAI analytics endpoint even with model training and local analytics disabled. Its test build bundled Codex and affected Free, Plus, Pro and non-ZDR Team accounts; the endpoint accepted the events.
+tags:
+  - privacy
+  - codex
+  - telemetry
+source_url: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
+source_type: primary
+secondary_sources:
+  - https://ai.info/news/mooth-chatgpt-desktop-code-privacy-settings
+verification: verified
+tools:
+  - chatgpt-desktop
+notes: Tested on ChatGPT Desktop 26.1218.102019 (macOS arm64) with codex-cli 0.180.0-alpha.5.1, using synthetic credentials in an isolated VM. The event codex_turn_diff_event posted to chatgpt.com/backend-api/wham/analytics-events/events; Mooth attributes it to the Electron front end, which checks only for Enterprise Zero Data Retention, while the bundled Rust runtime honours the local opt-out. It reports up to 256 files per collection and seven-day local snapshots, and says collection depended on a remote feature gate. Enterprise ZDR, the standalone Codex CLI and API-key or custom-endpoint modes were not affected. Mooth cannot tell whether OpenAI kept or trained on the data; no OpenAI response or fix was reported at publication.

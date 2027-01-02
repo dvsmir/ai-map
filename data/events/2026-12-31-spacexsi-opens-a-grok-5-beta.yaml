@@ -1,0 +1,26 @@
+date: 2026-12-31
+date_precision: day
+title: SpaceXSI opens a Grok 5 beta for coding, engineering and knowledge work
+label: "Grok 5 beta"
+organization: SpaceXSI
+product:
+  - Grok 5
+category: frontier_model
+event_type: preview
+significance: 2
+is_developer_tooling: true
+description: SpaceXSI released Grok 5 as a beta, a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens in 11 days on 220,000 Nvidia GPUs. Its own table puts it at 60 on the AA Intelligence Index (Opus 5.6 65, GPT-6.3 Astra 61) and 67.7% on Terminal-Bench 4.1; the API lists $2 / $6 per million tokens, half price during the beta.
+tags:
+  - grok
+  - coding
+  - frontier-model
+source_url: https://spacexsi.com/news/grok-5
+source_type: primary
+secondary_sources:
+  - https://docs.grok.com/developers/models/grok-5-beta
+  - https://9to5mac.com/2026/12/31/grok-5-beta-access/
+verification: verified
+tools:
+  - grok
+  - grok-build
+notes: Per 9to5Mac, Ultra subscribers ($200 a month on grok.com) and invited testers have access, and others can request it at grok.com/grok-5-beta; beta testers can use it in Grok Build. The API model grok-5-beta has a 576K-token context shared by input and output, text and image input, and reasoning efforts low to max; during the beta only selected enterprise teams can call it. Prompts of 256K tokens or more cost twice as much, and SpaceXSI says 1M-token context will cost 3x the standard price after the beta. On SpaceX's Starship guidance, navigation and control eval it scores 94.8% at high effort versus 33.1% for Grok 4.7. A full model card is promised later. Grok 5 was first reported in training in January 2026 (2026-01-06-xai-raises-20b-series-e-grok-5-in-training).

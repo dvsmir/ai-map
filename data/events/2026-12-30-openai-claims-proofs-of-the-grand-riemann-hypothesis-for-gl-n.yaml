@@ -1,0 +1,21 @@
+date: 2026-12-30
+date_precision: day
+title: OpenAI claims proofs of the grand Riemann hypothesis for GL(n) and a failure of cosmic censorship
+label: "OpenAI GRH claim"
+organization: OpenAI
+category: research_benchmark
+event_type: milestone
+significance: 2
+is_developer_tooling: false
+description: Two new families of model-generated preprints in OpenAI's math repository make major claims. A 29-paper series says it proves the grand Riemann hypothesis and the generalized Ramanujan conjecture for unitary cuspidal representations of GL(n) over every number field, with Langlands reciprocity for GL(n) among its titles, and a separate series claims an open set of smooth four-dimensional vacuum data for which both weak and strong cosmic censorship fail.
+tags:
+  - math
+  - research
+  - physics
+source_url: https://github.com/openai/math/tree/main/preprints/The-arithmetic-tensor-curve-December-30-2026
+source_type: primary
+secondary_sources:
+  - https://github.com/openai/math/tree/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026
+  - https://explainx.ai/blog/openai-math-december-31-cosmic-censorship-navier-stokes-grand-riemann-claimed-vs-verified-2026
+verification: verified
+notes: Family 389 ("The arithmetic tensor curve", 29 numbered papers and 10 companions, some over 2,000 pages) and family 390 ("Vacuum gravitational collapse", Paper I of six), both labelled the December 30, 2026 edition. Neither README mentions a Lean formalization or outside review, and no independent confirmation had appeared by January 1. The GL(n) claims overlap with the anonymous Lean repository of December 28 (2026-12-28-anonymous-lean-repository-claims-langlands-reciprocity-for-gl-n), which the README does not mention. Per explainx, the same update added a fourth unforced Navier-Stokes blow-up paper (family 388, dated December 28) and a series on Newtonian many-body motion (family 391). Extends OpenAI's earlier claim of an extended Riemann hypothesis (2026-12-12-openai-claims-proofs-of-the-abc-conjecture-and-extended-riemann-hypothesis).

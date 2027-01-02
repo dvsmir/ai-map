@@ -25,6 +25,7 @@ features:
   - Voice chat with agents (Grok Voice)
   - Plan Mode, plugins, skills, MCP servers and rules in one place
   - Automations and code review
+  - Grok 5 Beta for beta testers (2026-12-31)
 pricing:
   - { plan: Free, price: $0, note: limited chat and agent requests }
   - { plan: Plus, price: $8/month, note: shared usage pool with Grok Chat and API }
@@ -47,4 +48,4 @@ videos:
   - { url: "https://www.youtube.com/watch?v=_EA33zKk75w", title: "Cursor Is Now Grok Build: What Actually Changed (and Should You Care?)", channel: "The Metaverse Guy", published: 2026-12-03, length: "8:12" }
 screenshots:
   - { url: "https://cursor.com", selector: "img[src*=\"_next/image\"]", caption: "Grok Build (formerly Cursor) desktop app" }
-reviewed: 2026-12-07
+reviewed: 2027-01-02

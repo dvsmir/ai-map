@@ -1,0 +1,24 @@
+date: 2026-12-30
+date_precision: day
+title: US agencies urge a fast exit from P-256 and Ed25519 as NIST deprecates them
+label: "P-256 deprecated"
+organization: US Government
+product:
+  - P-256
+  - Ed25519
+category: policy
+event_type: regulation
+significance: 2
+is_developer_tooling: false
+description: A follow-up statement from ODNI, ONCD, NSA, CISA and NIST says mathematical discoveries by US frontier AI labs put some public-key cryptography at risk, asks for DSA, deprecated Diffie-Hellman groups and pairing-based cryptography to be mitigated immediately, and for quick migration off prime-field elliptic curves other than P-384 and P-521. NIST's revised schedule deprecates P-256 and Ed25519 now and disallows them for new signatures and keys after 2027.
+tags:
+  - cryptography
+  - post-quantum
+  - regulation
+source_url: https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography
+source_type: primary
+secondary_sources:
+  - https://csrc.nist.gov/projects/crypto-transitions/timelines
+  - https://cyberinsider.com/nist-accelerates-post-quantum-cryptography-transition/
+verification: verified
+notes: Follows the agencies' December 2 guidance (2026-12-02-nsa-and-eight-tech-firms-urge-faster-move-to-post-quantum-cr) and cites Executive Order 14412 of June 2026; the statement uses the term "frontier SI labs" and does not describe the discoveries. NIST's transitions page, updated December 30, lets existing P-256 and Ed25519 signatures still be verified after 2027, deprecates RSA and P-384/P-521 from 2029 and plans to disallow them after 2032. Per CyberInsider, NIST's confidence in ML-KEM, ML-DSA and SLH-DSA is unchanged and the new schedule supersedes SP 800-131A and IR 8547. National security systems are to move to CNSA 2.0.
